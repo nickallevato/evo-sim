@@ -1,0 +1,129 @@
+{
+  "id": "M-920",
+  "date": "2026-11-29",
+  "script": "docs/research/math/records/M-920.py",
+  "script_sha256": "9a63b43279e29e83b3ae31ac37254cc87dbdef97ef4ea376dc91423091c67c0c",
+  "object": "M-920",
+  "variant_of": "M-013",
+  "inputs": [
+    {
+      "name": "b (age at reproduction), D (age at death), y",
+      "value": [
+        [
+          20,
+          25
+        ],
+        [
+          75,
+          80
+        ]
+      ],
+      "cite": "gg1@01:00:27, 01:00:47"
+    },
+    {
+      "name": "Kimura time, efficiency",
+      "value": [
+        20,
+        0.8
+      ],
+      "cite": "gg1@01:14:35 (slide, GG-47)"
+    },
+    {
+      "name": "t_div, g, G_f",
+      "value": [
+        6300000,
+        25,
+        1400
+      ],
+      "cite": "gg1@01:24:24 (slide); M-711"
+    },
+    {
+      "name": "relayed d per year",
+      "value": 0.0225,
+      "cite": "gg1@01:23:08 (friend's text about the book, p. 153)"
+    }
+  ],
+  "values": {
+    "ne_over_n_b_over_D": {
+      "range": [
+        0.25,
+        0.3333
+      ],
+      "cross": [
+        0.2667,
+        0.3125
+      ],
+      "low_vs_third": -0.25,
+      "reduced_by_a_third": 0.6667,
+      "reduced_over_range": [
+        2.0,
+        2.667
+      ],
+      "N_over_Ne": [
+        3,
+        4
+      ],
+      "literal_k_over_mu": [
+        3,
+        4
+      ]
+    },
+    "generations_alive_D_over_b": [
+      3,
+      4
+    ],
+    "gg47_20_over_0.8": 25,
+    "gg22_F_max_d_eq_g": {
+      "book_G_f_1400": 4500,
+      "over_180": 25
+    },
+    "relayed_d": {
+      "x20": 0.45,
+      "x25": 0.5625,
+      "turnover_years": 44.444,
+      "over_0.018": 1.25
+    },
+    "quotes": {
+      "map_rows": 43,
+      "on_file": 24,
+      "on_file_exact_in_fetch": 12,
+      "cue_offsets_s": {
+        "GG-14": 36,
+        "GG-15": 32,
+        "GG-17": 9,
+        "GG-18": 1,
+        "GG-19": 3,
+        "GG-20": 10,
+        "GG-21": 9,
+        "GG-22": 12,
+        "GG-23": 0,
+        "GG-32": 11,
+        "GG-33": -1,
+        "GG-34": 9,
+        "GG-35": 9,
+        "GG-36": 5,
+        "GG-39": 7,
+        "GG-40": 6,
+        "GG-41": 12,
+        "GG-42": 8,
+        "GG-43": 12,
+        "GG-44": 4,
+        "GG-45": 3,
+        "GG-46": 3,
+        "GG-47": 0,
+        "GG-48": 5
+      }
+    }
+  },
+  "positions": {
+    "day": {
+      "reading": "overlap is a fact both sides state (4-5 generations alive on the slide, D/b = 3-4 on Hancock's inputs); d rescales selected change, which N_e does not touch",
+      "holds": "20/0.8 = 25 and 0.0225 x 20 = 0.45 reproduce; 'plug N_e into any fixation probability' taken literally gives k = 3-4 mu at his N_e/N, the N/N_e error Day withdrew (B3g); GG-22's cancellation is not Day's d"
+    },
+    "critic": {
+      "reading": "N_e (or the Moran model) already carries overlap into the standard formulas",
+      "holds": "N_e/N = b/D = 0.25-0.333 on his inputs ('about a third'); with d = g F_max is 4,500, 25x the 180, so d and g_len are not independent if d is defined through time; the slide's 1/(2N_e) is the position Day withdrew; on M-013 a per-generation s needs no 0.80 factor, so the 25 generations do not follow"
+    }
+  },
+  "notes": "Rationals throughout except the 44.4 y turnover. N_e = N b/D is the mapper's reading of a formula spoken without its operator (the speaker's 'about a third' matches it at 25/75); its life-table basis and the speaker's citation (Felsenstein, early 1970s) are not retrieved. 'Generations alive at once' D/b is a rough count. The book page behind d = 0.0225 per year is not held; the relay is two steps removed."
+}
