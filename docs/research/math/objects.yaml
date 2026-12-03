@@ -254,6 +254,11 @@ objects:
   - gg1@01:32:47
   - gg1@01:40:27
   - gg1@01:41:58
+  - gg1@02:05:30
+  - gg1@02:06:08
+  - gg1@02:16:01
+  - gg1@02:16:05
+  - gg1@02:17:06
   positions:
     day: MITTENS is a rate calculation, not a latency calculation; anticipated in the book
     critic: 'Hancock: the arithmetic assumes each mutation arises and fixes before the next; the LTEE regime may not transfer (M-103)'
@@ -409,7 +414,7 @@ objects:
   kind: formula
   statement: 'Finite-window neutral count from an empty start: E[F(T)] = mu L int_0^T F_X(u) du ~ mu L (T - 4 Ne), against the naive mu L T; with mu L = 30 and T = 252,000, naive = 7,560,000'
   used_by: [B1, B1a, B6a]
-  sources: [B1#q1, B1a#q1, B1a#q2, mc1c#337116873, mc2@L16, kt@L43, ps1@s3.4]
+  sources: [B1#q1, B1a#q1, B1a#q2, mc1c#337116873, mc2@L16, kt@L43, ps1@s3.4, gg1@02:16:05, gg1@02:17:06]
   positions: {day: Exact for an empty start; the leading-order correction subtracts the mean fixation time from the window, critic: 'Exact for the empty-start case (a point for Day); the premise is the empty start, and F_X holds only for new post-split mutations while pairwise divergence is not reduced by the empty-pipe term (R4 B1c/B4a)'}
   resolution: derivation
   status: resolved
@@ -427,7 +432,7 @@ objects:
   kind: parameter
   statement: Mean neutral fixation time conditional on fixation = 4 Ne generations (Kimura and Ohta 1969 Eq. 15); the "pipe length"; Day applies 4 Ne = 228,000 at ancestral census ~100,000 (Vk=5) and 29 billion at census 8 billion
   used_by: [B1, B1a, B1b, B1d, B5f, B7b, E4, F, F3, F5, H9]
-  sources: [B1a#q1, B1b#q1, B1d#q2, B1d#q3, B7b#q1, mc1c#337074301, mc2@L10, mc2c#375157428, kt@L39, kt@L45, ps1@s3.2, jb1@p12]
+  sources: [B1a#q1, B1b#q1, B1d#q2, B1d#q3, B7b#q1, mc1c#337074301, mc2@L10, mc2c#375157428, kt@L39, kt@L45, ps1@s3.2, jb1@p12, gg1@02:15:33, gg1@02:15:45, gg1@02:16:01, gg1@02:16:23, gg1@02:16:50]
   positions: {day: 4Ne is the transit time that sets the window correction and the pipe length; at census 8 billion the pipe is 29 billion generations long, critic: 'The 4Ne average is textbook and accepted; the 29 billion does not follow from the same Ne/N (4Ne = 1.83e10); elapsed time is long compared with 4Ne for 252,000 generations only if Ne is small (justatest90)'}
   resolution: lookup
   status: resolved
@@ -481,7 +486,7 @@ objects:
   kind: model-choice
   statement: 'Which population size enters neutral substitution: supply 2N mu uses census N; fixation probability is 1/(2Ne) (Day Feb 2026: k = mu N/Ne), vs 1/(2N) in the same N so that k = mu (critics; Day concession 2026-08-27, keruru retraction, Maruyama invariance in Day''s own Hard Limits); includes 2N x 1/(2Ne) = N/Ne > 1 (Matev) and 8e9/1e4 = 800,000 (Grok exchange)'
   used_by: [B5, B7, B1e, B3a, B3c, B3e, B3f, B3g, B3i, B5b, B5f, B5g, B7a, B7b, B7c, ROOT-DE]
-  sources: [B3a#q1, B3a#q2, B3a#q3, B3e#q1, B3f#q1, B3f#q2, B3g#q1, B3i#q1, B5#q1, B5#q3, B5g#q1, B7#q1, B7c#q1, B7c#q4, mc2@L7, mc2c#375422209, mc2c#375855613, mc2c#345248135, kt@L39, ps1@s2.1, jb1@p13, gg1@01:43:58, gg1@01:45:35, gg1@01:48:50, gg1@00:44:47, gg1@01:02:47, gg1@01:17:57, gg1@01:18:29]
+  sources: [B3a#q1, B3a#q2, B3a#q3, B3e#q1, B3f#q1, B3f#q2, B3g#q1, B3i#q1, B5#q1, B5#q3, B5g#q1, B7#q1, B7c#q1, B7c#q4, mc2@L7, mc2c#375422209, mc2c#375855613, mc2c#345248135, kt@L39, ps1@s2.1, jb1@p13, gg1@01:43:58, gg1@01:45:35, gg1@01:48:50, gg1@00:44:47, gg1@01:02:47, gg1@01:17:57, gg1@01:18:29, gg1@02:15:10, gg1@02:15:18, gg1@02:16:05, gg1@03:16:15]
   positions: {day: 'Original: N/Ne enters k; later concession: no Ne on either side of the Kimura identity; 3rd edition needed', critic: 'The cancellation holds: supply and fixation share the same N; N/Ne > 1 is not a probability; neutral mutations fix at the mutation rate (Hancock, Mansfield, DarwinZDF42, Paul King, keruru, Kimura 1962)'}
   resolution: derivation
   status: resolved
@@ -580,7 +585,7 @@ objects:
   kind: inference
   statement: 'Is neutral theory a post-hoc retreat: drift dominates molecular evolution while selection dominates phenotypes; neutral and parallel-fixation models predate Day (Kimura 1968, Ohta)'
   used_by: [B5j]
-  sources: [B5j#q1, B5j#q2, mc2@L6, mc2c#339603943, mc2c#340102853, mc2c#375855613, kt@L85]
+  sources: [B5j#q1, B5j#q2, mc2@L6, mc2c#339603943, mc2c#340102853, mc2c#375855613, kt@L85, gg1@02:13:36, gg1@02:15:10, gg1@02:15:33, gg1@02:18:20, gg1@02:20:16]
   positions: {day: 'Neutral theory is the fleeing place of neo-Darwinists; removing selection removes Darwin (Duffy slide, relayed)', critic: Neutral theory exists independently of Day and is not a rescue; selection acts at the phenotypic level}
   resolution: lookup
   status: resolved
@@ -589,7 +594,7 @@ objects:
   kind: inference
   statement: 'Rhetorical finality and incredulity statements: "nothing can salvage selection or neutral theory" (Day), "mystifying" (Mansfield), "we are not here to save Darwin as a human" (Hancock); rule RH: no verdict, device and dialectical core recorded in ledgers/slips.md'
   used_by: [B, B5, B5j, D2k, D8, D13, G4, ROOT, ROOT-M, ROOT-B, ROOT-EP, ROOT-PG, FM8b]
-  sources: [B#q1, B5#q2, B5j#q3, FM8b#q1, mc2@L3, mc2@L7, mc2@L11, mc2@L20, mc2c#338945912, mc2c#339661243, mc2c#340154038, mc2c#344346806, mc2c#344345706, mc2c#375243661, kt@title, kt@L1, kt@L75, kt@L115, ktc#pdta6e3, ktc#pdtdju7, ktc#pdtfksi, ktc#pdtfyab, jb1@p1, jb1@p17, jb1@p19, jg1@00:10, jg1@01:52, jg1c#AbPL4ON-POa, jg1c#AbQ_ZrVnAua, B2026-09-30@title, gg1@title, gg1@01:28:48, gg1@01:29:10, gg1@01:33:32, gg1@01:36:48, gg1@01:39:35, gg1@01:40:03, gg1@01:41:03, gg1@02:02:18, gg1@02:02:29, gg1@02:03:19, gg1@02:03:53, gg1@02:04:59, gg1@00:26:50, gg1@01:19:59]
+  sources: [B#q1, B5#q2, B5j#q3, FM8b#q1, mc2@L3, mc2@L7, mc2@L11, mc2@L20, mc2c#338945912, mc2c#339661243, mc2c#340154038, mc2c#344346806, mc2c#344345706, mc2c#375243661, kt@title, kt@L1, kt@L75, kt@L115, ktc#pdta6e3, ktc#pdtdju7, ktc#pdtfksi, ktc#pdtfyab, jb1@p1, jb1@p17, jb1@p19, jg1@00:10, jg1@01:52, jg1c#AbPL4ON-POa, jg1c#AbQ_ZrVnAua, B2026-09-30@title, gg1@title, gg1@01:28:48, gg1@01:29:10, gg1@01:33:32, gg1@01:36:48, gg1@01:39:35, gg1@01:40:03, gg1@01:41:03, gg1@02:02:18, gg1@02:02:29, gg1@02:03:19, gg1@02:03:53, gg1@02:04:59, gg1@00:26:50, gg1@01:19:59, gg1@02:16:31]
   positions: {day: 'Finality claim: both mechanisms fail', critic: Incredulity and motive disclaimers; the dialectical core is in the neighbouring quotes}
   resolution: rhetoric
   status: resolved
@@ -997,6 +1002,12 @@ objects:
   - F1a#q5
   - F3#q1
   - F3#q2
+  - gg1@02:15:55
+  - gg1@02:16:01
+  - gg1@02:16:17
+  - gg1@02:16:23
+  - gg1@02:16:41
+  - gg1@02:16:50
   positions:
     day: Kimura gives the time equations; (2/s) ln(2Ne) is the fixation time of a beneficial allele and enters the six/seven-fixation figure
     critic: The formula is the deterministic sweep time, not the mean conditional fixation time (8,532 at s = 0.001, simulated 8,480); it is a latency, not a spacing between fixations (F1)
@@ -1027,6 +1038,7 @@ objects:
   - F3a#q1
   - F3a#q2
   - F1a#q3
+  - gg1@02:15:55
   positions:
     day: 0.001 is the empirical mean selection coefficient from Zeng 2021 and a defensible order of magnitude for trait-affecting variants; even category means 0.0005-0.0010 keep the sentence true
     critic: Zeng measures negative (purifying) selection, so the attribution to beneficial mutations is a misread and the sign matters; the steady-state rate does not depend on latency (F1)
@@ -1240,6 +1252,8 @@ objects:
   - gg1@01:40:27
   - gg1@01:42:05
   - gg1@02:04:14
+  - gg1@02:16:05
+  - gg1@02:24:59
   positions:
     day: 'MITTENS 3.0 includes parallel fixation; G_f is a measured throughput; Appendix A argues fixation must be sequential from the Barrier, which Day says is worded badly but correct'
     critic: "The calculation divides by a per-allele time and so assumes each mutation fixes before the next; evolution acts on populations in parallel; Appendix A's inference from p^n to sequential fixation is a non-sequitur"
@@ -1292,6 +1306,7 @@ objects:
   sources:
   - G1a#q1
   - G1a#q2
+  - gg1@02:19:10
   positions:
     day: 'Every Ara+2 sweep event was sequential and each carried 5.3 neutral hitchhikers, so the LTEE count is serial'
     critic: 'Gaps of 1,500 or more between fixation times do not exclude overlap during the rise, 5.3 does not reconcile with 66 and 14 unless it averages over populations, and one clonal population does not show the human regime'
@@ -1323,6 +1338,8 @@ objects:
   - gg1@00:29:05
   - gg1@00:50:35
   - gg1@01:19:44
+  - gg1@03:06:52
+  - gg1@03:09:05
   positions:
     day: '180 total fixations is all there is time for at the fastest rate ever observed, against 205 million required'
     critic: 'The arithmetic reproduces exactly; the fastest-rate claim is not true of the point-mutator LTEE populations (43-183 gen/fix), and dividing by a per-lineage latency is the serial reading (see M-706)'
@@ -1336,6 +1353,7 @@ objects:
   sources:
   - G2c#q1
   - GG-13
+  - gg1@02:24:59
   positions:
     day: 'MITTENS models parallel fixation, so the premise that sweeps go one at a time does not describe it (Appendix A asserts the serial reading but the 1-22 reply denies it)'
     critic: 'A strictly serial sweep model makes a specific prediction about polymorphism in the data, which the conditional correctly states'
@@ -1380,6 +1398,13 @@ objects:
   - kt@L94
   - PS-04
   - jb1@p11
+  - gg1@02:05:30
+  - gg1@02:05:38
+  - gg1@02:06:22
+  - gg1@02:07:31
+  - gg1@02:11:12
+  - gg1@02:11:21
+  - gg1@02:12:17
   positions:
     day: 'Haldane''s 10% selective mortality is a total budget for the population, so parallel fixation does not multiply the limit: about 1 beneficial substitution per 300 generations for mammals'
     critic: 'The arithmetic 30/0.10 = 300 is accepted (Nesslig20, Nunney report it); the cost bounds selected substitutions only, applies to hard selection only (M-803), and does not apply to neutral drift'
@@ -1418,6 +1443,11 @@ objects:
   - H7#q1
   - mc2c#375371851
   - kt@L94
+  - gg1@02:05:38
+  - gg1@02:07:31
+  - gg1@02:08:20
+  - gg1@02:11:12
+  - gg1@02:12:37
   positions:
     day: 'Nunney confirms that hard selection imposes the cost and that directional change makes hard selection dominate; the budget is real for the adaptive process'
     critic: 'The cost is not a general bound: it needs hard selection, shrinks at M > 1/2 and with standing variation, and no human hard/soft split is given; Nunney restricts soft-selection relief to intraspecific competition (reading-dependent, claim file H2a)'
@@ -1518,6 +1548,7 @@ objects:
   - jb1@p9
   - jb1@p14
   - gg1@00:29:34
+  - gg1@02:24:40
   positions:
     day: "Every mechanism with a computed bound fails the same rate bound; the asserted rows contribute negligible divergence; the unnamed remainder is the critics' burden (Z18452504 'burden of the alternative'); the time-budget reading is the repo's operational form"
     critic: "No critic addresses ROOT as a whole; they attack the branches (A5, B, F1, G, C1); a universal over unnamed mechanisms is untestable until each is named and 5 of 18 named rows have no computation; 'statistically impossible' is a category error for a covariance, though the time-budget version is a separate claim"
@@ -1696,6 +1727,7 @@ objects:
   - gg1@00:50:35
   - gg1@01:19:44
   - gg1@01:20:39
+  - gg1@02:24:40
   positions:
     day: Formula is a rate calculation with five stated inputs; all versions after 2019 reconcile; dropping d in 3.0 makes the shortfall smaller than with d (2.39e6 with d = 0.45), so the drop is conservative
     critic: The formula is arithmetic on inputs whose transfer is the dispute (M-103, M-713); the 2019 table does not reconcile (125, 562 against 281.25)
@@ -2121,6 +2153,9 @@ objects:
   - A6#q2
   - A6a#q1
   - kt@L43
+  - gg1@02:06:08
+  - gg1@02:18:20
+  - gg1@02:19:10
   positions:
     day: All required fixations are sweeps (linkage blocks are swept whole)
     critic: Only adaptive fixations pass through sweeps; neutral fixations need no sweep
@@ -2227,7 +2262,7 @@ objects:
   statement: "Gutsick Gibbon + Hancock GG-1 window 1 (t=01:28-02:05) arithmetic not held elsewhere: the slide's 205e6 - 180 = 204,999,820; Kimura's u(1/2N) -> 1/(2N) as s -> 0 and 2N mu x 2s/(4Ns) = mu; (98 + 206)/2 = 152; 'orders of magnitude' 76.8 / (180/252,000) = 107,520 (53,760 at 38.4); first estimate 40M is +3.3% over 38,707,200, and on the haploid SNV 19,353,600 the cited 35-40M SNVs are 1.81-2.07x; E. coli '4e-5' is -13% on 4.6e-5, and the measured mu moves the stated 22,000 to 2,439 (-88.9%) while 4.1e-4 < 1 < 38.4; GG-11 205e6/(2 x 252,000) = 406.75 ('407'), /76.8 = 5.30, /6.4e9 = 6.355e-8 ('6.1e-8', -4.0%), /3.2e9 = 1.271e-7; on Day's per-lineage 205M 813.5 per generation, 10.6x 76.8, 21.2x 38.4, 2.542e-7 per haploid site (+100%)"
   variant_of: M-212
   used_by: [B5c, A3d, A3x, A5c, B5]
-  sources: [gg1@01:28:09, gg1@01:43:58, gg1@01:52:18, gg1@01:53:22, gg1@01:54:24, gg1@01:54:31, gg1@01:57:02, gg1@02:00:51, gg1@02:01:07, gg1@02:01:20, gg1@02:01:58]
+  sources: [gg1@01:28:09, gg1@01:43:58, gg1@01:52:18, gg1@01:53:22, gg1@01:54:24, gg1@01:54:31, gg1@01:57:02, gg1@02:00:51, gg1@02:01:07, gg1@02:01:20, gg1@02:01:58, gg1@02:06:08, gg1@02:17:06]
   positions:
     day: "The 205M is per human lineage (slide gg1@01:26:49; Q14), so GG-11 needs 813.5 per generation, 10.6x the 76.8 and 21.2x the haploid SNV 38.4; the 38M match rests on the diploid 76.8, and on 38.4 the post-split SNV count is 19.35M, 1.81-2.07x short of the 35-40M cited; at the measured E. coli mu the neutral clock is 2,439 generations, not 22,000"
     critic: "k = mu reproduces exactly; human neutral supply is 107,520x the slide's per-generation rate (53,760x at 38.4); 205M is bases, not events (M-011), so neither 407 nor 813 is a point-mutation rate; the SNV remainder is ancestral polymorphism (B5c R4 B4a), which the null leaves out"
@@ -2290,3 +2325,15 @@ objects:
     critic: "The LTEE count is fixed mutations in one line, many beneficial (M-110, M-122); the model's kappa = 1e-10 is a per-site rate for the starting strain, and a mutator phenotype or selection explains more than a neutral clock would; the 45 is Day's reading of Barrick 2009 (abstract-only in the held literature), to be looked up"
   resolution: lookup
   status: open
+- id: M-925
+  kind: identity
+  statement: "Gutsick Gibbon + Hancock GG-1 window 3 (t=02:05-03:30) arithmetic not held elsewhere: the slide's 4N_e = 40,000 generations at N_e = 10,000, x 20 y = 800,000 y; the spoken 's equals 0.001 ... approximately 2,000 generations' is 9.9x short of (2/s) ln(2N_e) = 19,807 and matches s = 0.01 (1,981, M-601), the input the passage restates; 40,000/1,980.7 = 20.19 ('more than 20 times slower'), 30.4 against the stochastic mean 1,313.7, 2.02 at s = 0.001 (-90%); Hancock's factor of two: with s the homozygote advantage (1, 1+s/2, 1+s) the diploid sweep time is (4/s) ln(2N_e) = 3,961 and the ratio 10.1 (-50%), with s the per-allele advantage (1, 1+s, 1+2s) the slide's formula is already the diploid one; N haploid copies give 1,842 and the haploid neutral time is 2N = 20,000; a 40,000-generation latency costs 15.87% of a neutral count in 252,000 generations (M-201); against Day's own Haldane interval (300 generations, M-801) a serial chain of 1,981-generation sweeps runs 6.6x below the cap, so parallel sweeps buy up to 6.6x before the ceiling binds"
+  variant_of: M-601
+  used_by: [F3, B5j, F1, H2a]
+  sources: [gg1@02:11:12, gg1@02:15:45, gg1@02:15:55, gg1@02:16:01, gg1@02:16:23, gg1@02:16:41, gg1@02:16:50]
+  positions:
+    day: "Per allele, drift is far slower than selection: 4N_e = 40,000 and 1,981 at s = 0.01 reproduce, 40,000/1,981 = 20.19 is 'more than 20', and against the stochastic mean the ratio is 30.4; under the per-allele (genic) convention the sweep formula is the diploid one, so the factor of two is not an error; the s = 0.001 is restated as 0.01 in the same passage"
+    critic: "The count in a window is set by the substitution rate (k = mu), not the per-allele latency, which costs 15.87% of a neutral count in 252,000 generations, not a factor of 20 (M-201, M-115); as spoken, s = 0.001 gives 19,807 and a ratio of 2.02; if s is the homozygote advantage the diploid time is 3,961 and the ratio 10.1"
+  resolution: derivation
+  status: resolved
+  resolved_by: docs/research/math/records/M-925.json
