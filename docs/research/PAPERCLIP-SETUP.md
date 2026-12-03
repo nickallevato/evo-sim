@@ -47,7 +47,7 @@ Paperclip's default skills stay. Agents are created **paused** and resumed toget
 |---|---|---|
 | Weekly status to the owner | Lead | schedule `0 17 * * 5`, America/Denver |
 | Weekly argument digest (skill `weekly-digest`, D-39) | Operator | schedule `0 8 * * 0`, America/Denver |
-| Daily loop restart (owner, 2026-11-01) | Lead | schedule `0 7 * * *`, America/Denver. Does nothing if a worker issue is open; otherwise runs the loop once. Added because the loop stalls whenever a chain breaks (a cancelled task, a pause and resume) |
+| Weekly loop restart (owner, 2026-11-01; weekly since D-42, 2026-12-03) | Lead | schedule `0 7 * * 1`, America/Denver (Monday). Does nothing if a worker issue is open; otherwise runs the loop once. Added because the loop stalls whenever a chain breaks (a cancelled task, a pause and resume) |
 
 There is no host-watch routine (long runs aren't polled) and no backstop routine.
 
