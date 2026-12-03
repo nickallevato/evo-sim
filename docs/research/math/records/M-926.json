@@ -1,0 +1,132 @@
+{
+  "id": "M-926",
+  "date": "2026-12-03",
+  "script": "docs/research/math/records/M-926.py",
+  "script_sha256": "1080ba55b2b732d1e5da25cbdbd8a9a8d5a2c434afcf59105e2adc459ea6f88c",
+  "object": "M-926",
+  "variant_of": "M-019",
+  "inputs": [
+    {
+      "name": "required, 2025 and 3.0",
+      "value": [
+        20000000,
+        205000000.0
+      ],
+      "cite": "gg4@00:53:55, gg4@00:59:35; M-008, Q01"
+    },
+    {
+      "name": "LLM ceiling, interval, span (y)",
+      "value": [
+        1600,
+        300.0,
+        [
+          6000000.0,
+          7000000.0
+        ]
+      ],
+      "cite": "gg4@01:37:05 (LLM output read aloud)"
+    },
+    {
+      "name": "positively selected alleles, as read",
+      "value": [
+        1000,
+        2000
+      ],
+      "cite": "gg4@01:41:23 ('approximately 1 to 2,000'; uncited)"
+    },
+    {
+      "name": "year of the Origin",
+      "value": 1859,
+      "cite": "for '170 years' (Q81) and 'over 150 years'"
+    }
+  ],
+  "values": {
+    "ten_times_worse": {
+      "requirement_205M_over_20M": 10.25,
+      "shortfall_unrounded": 4.92,
+      "shortfall_printed": 4.89,
+      "headline_over_snv_requirement": 11.71,
+      "headline_over_snv_shortfall_printed": 11.74
+    },
+    "snv_row_below_2025_pct": -12.5,
+    "llm_haldane": {
+      "generations_for_1600": 480000.0,
+      "years_per_gen": [
+        12.5,
+        14.6
+      ],
+      "budget_6_7My_at_20y": [
+        1000,
+        1167
+      ],
+      "budget_6_7My_at_25y": [
+        800,
+        933
+      ],
+      "over_day_no_d_pct": 47.7,
+      "over_day_with_d": 3.28,
+      "r1_move_pct": [
+        -32,
+        -70
+      ],
+      "equals_day_G_f": true
+    },
+    "adaptive_1000_2000": {
+      "orders_below_20M": [
+        4.0,
+        4.3
+      ],
+      "orders_below_205M": [
+        5.01,
+        5.31
+      ],
+      "orders_below_17.5M": [
+        3.94,
+        4.24
+      ],
+      "over_ceiling": {
+        "3.0_nonmutator_190.62": [
+          5.25,
+          10.49
+        ],
+        "2025_91.41": [
+          10.94,
+          21.88
+        ],
+        "3.0_mutator_2407": [
+          0.42,
+          0.83
+        ],
+        "haldane_d_487.5": [
+          2.05,
+          4.1
+        ],
+        "haldane_no_d_1083": [
+          0.92,
+          1.85
+        ],
+        "one_per_300_6_7My_20y": [
+          0.86,
+          2.0
+        ]
+      }
+    },
+    "years_since_origin": 167,
+    "quotes": {
+      "map_rows": 50,
+      "on_file": 16,
+      "on_file_exact_in_fetch": 16
+    }
+  },
+  "positions": {
+    "day": {
+      "reading": "separating neutral from selected substitutions does not close the gap",
+      "holds": "on the panel's own 1,000-2,000 adaptive fixations, the 3.0 non-mutator ceiling (190.62) is 5.25-10.49x short and the 2025 ceiling 10.94-21.88x; the LLM answered a 1,600-fixation ceiling Day never stated (1,600 is his G_f; his Haldane figures are 1,083 and 487.5)"
+    },
+    "critic": {
+      "reading": "the required count is the adaptive one",
+      "holds": "1,000-2,000 is 4.0-4.3 orders below 20M and 5.0-5.3 below 205M; it sits within the 1/300 budget over 6-7 My at 20 y (0.86-2.0x), within Day's no-d Haldane figure (0.92-1.85x) and under the 3.0 mutator row (0.42-0.83x); '10 times worse' is 10.25 on the base-pair requirement, which is about 10x the event count (M-011)"
+    }
+  },
+  "notes": "'1 to 2,000' is read as one to two thousand; the speaker cites 'the literature' without a reference, so the input is unverifiable (rule F) and the ratios are conditional on it. Day's ceilings are LTEE-derived (M-003, M-103); whether they transfer is not settled here. '10 times worse' is the host's relay; Day's own words are not on file, so which ratio he meant (10.25 on the requirement, 4.9 on the shortfall) cannot be told."
+}
