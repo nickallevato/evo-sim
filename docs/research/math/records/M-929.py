@@ -32,6 +32,8 @@ The record asserts every number the D-41 item-9 RE-1 review page states that is 
 - HappiestIguana's parody: 200,000 x 12 / 9 = 266,666.7 ("266.666");
 - 3.0 s2's generation-time bullet: 60,000 / 6.64 = 9,036 days = 24.74 y ("roughly 25 years"); 60,000 x 25 = 1.5e6;
 - 3.0 lists two authors (Zenodo creators Day, Vox and Athos, Claude), not three; its reference list has 11 entries.
+- the thread: 103 comment objects (the num_comments field reads 93), two removed (pcopk3j by Reddit, pcsuf77), the
+  poster's link fix and AI disclosure 1,108 s (18.5 min) after posting, top comment pco74v0 at score 51; post 1,157 words.
 Every quote in the source map's table is asserted to be in the map and, when this checkout holds the fetch, in the
 fetched post line or comment it is located at; relayed 3.0 sentences are checked in the held 3.0 text when present. The
 eleven quotes on file (RE-01..RE-07, RE-13, RE-16..RE-18) are checked as filed in quotes-critics.md and in the fetch.
@@ -100,6 +102,24 @@ if all((HELD / f).exists() for f in SHA):
     assert "Link corrected, AI assistance disclosed." in COMMENTS["pco5vxo"][1]
     assert "Disclosure: My objections were prepared with the help of AI" in COMMENTS["pcoh58g"][1]
     assert not any("Disclosure" in l for l in POST)                       # the archived selftext is the first version
+    assert len(" ".join(POST).split()) == 1157                             # "about 1,160 words"
+    raw = json.loads((HELD / "tree-1wss2wj.json").read_text(encoding="utf-8"))["data"]
+    created = {}
+
+    def walk2(c):
+        if c.get("kind") == "more":
+            return
+        x = c["data"]; created[x["id"]] = (x["created_utc"], x.get("score"))
+        r = x.get("replies")
+        if r and isinstance(r, dict):
+            for ch in r["data"]["children"]:
+                walk2(ch)
+
+    for c in raw:
+        walk2(c)
+    assert sorted(k for k, (a, b) in COMMENTS.items() if b.strip() in ("[removed]", "[ Removed by Reddit ]")) == ["pcopk3j", "pcsuf77"]
+    assert created["pco5vxo"][0] - p["created_utc"] == 1108                 # link fix and disclosure 18.5 min after posting
+    assert max(created.items(), key=lambda kv: kv[1][1])[0] == "pco74v0" and created["pco74v0"][1] == 51   # top comment
 
 M30_TEXT = None
 if (M30 / "main.txt").exists() and (M30 / "main.pdf").exists():
