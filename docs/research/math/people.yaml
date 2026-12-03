@@ -19,3 +19,4 @@ people:
   grayson:        {name: "Grayson (GG-4 panel, named in the turn)", side: critic, aliases: ["Grayson"]}
   gg4-panel:      {name: "GG-4 panel member not named in the turn (quotes-critics attribution rule, 2026-10-13)", side: critic, aliases: ["panel"]}
   pz-myers:       {name: "P.Z. Myers (Pharyngula, freethoughtblogs.com; bib PM-1..PM-3)", side: critic, aliases: ["Myers", "PZ Myers", "P.Z. Myers"]}
+  camestros-felapton: {name: "Camestros Felapton (camestrosfelapton.wordpress.com; bib CF-1..6)", side: critic, aliases: ["Camestros", "Camestros Felapton", "CF"]}

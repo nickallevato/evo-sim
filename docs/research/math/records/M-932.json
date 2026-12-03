@@ -1,0 +1,207 @@
+{
+  "id": "M-932",
+  "date": "2026-12-03",
+  "script": "docs/research/math/records/M-932.py",
+  "script_sha256": "58221f6cd227928b7fe0095a514c8066e7443a22c30627eb02b39127ccd5295d",
+  "object": "M-932",
+  "inputs": [
+    {
+      "name": "fetches",
+      "value": {
+        "cf1.html": {
+          "sha256": "3e815b105390ab5ffcf136af9d5558ce6a0df3c359ea02c7fc024454aca72e93",
+          "bytes": 368820
+        },
+        "cf2.html": {
+          "sha256": "5013dc0a1453f921624b2cadd690fe056458d6a3060cee76a8aff77732b82646",
+          "bytes": 238715
+        },
+        "cf3.html": {
+          "sha256": "8f69552b17b61f69fe08095c4c91d91f5eb3254a89aece5f30defb48cba12b68",
+          "bytes": 264805
+        },
+        "cf4.html": {
+          "sha256": "ddad42a6f4e97097749547438e399bd418022d27b878ebc1542a141c42b4299d",
+          "bytes": 489737
+        },
+        "cf5.html": {
+          "sha256": "11dadbfd85d9922a81a4a79586f4701b856e78a00ccd38471618268427a8e40d",
+          "bytes": 335396
+        },
+        "cf6.html": {
+          "sha256": "1d9c0e8c6a05b66cfbd1faf8ca1867a20fb767fdb57d8a60bcb8348000db8aa9",
+          "bytes": 278265
+        }
+      },
+      "cite": "sources/raw/cf-2026-12-03/ (read-only curl, 2026-12-03); bib-critics CF-1..6"
+    },
+    {
+      "name": "first-edition introduction",
+      "value": {
+        "t_div_y": 9000000.0,
+        "g_len_y": 20,
+        "d": 1,
+        "G_f": 1600,
+        "required": 20000000.0
+      },
+      "cite": "cf2@p37-p42 (relay); M-001"
+    },
+    {
+      "name": "Camestros LTEE recount",
+      "value": {
+        "mutations": 35,
+        "quoted_thirty_four": 34,
+        "generations": 15000,
+        "printed": "1500÷35≈429",
+        "printed_F": 1051
+      },
+      "cite": "cf3@p26, cf3@p28 (CA-06)"
+    },
+    {
+      "name": "Wikipedia LTEE relay",
+      "value": {
+        "beneficial": [
+          10,
+          20
+        ],
+        "total_below": 100,
+        "generations": 20000
+      },
+      "cite": "cf3@p30, cf3@p32"
+    },
+    {
+      "name": "sweep relay",
+      "value": {
+        "s": 0.1,
+        "from_gen": 200,
+        "to_gen": 300
+      },
+      "cite": "cf3@p36"
+    },
+    {
+      "name": "world population",
+      "value": {
+        "camestros": 7000000000.0,
+        "day_rrme_2025": 8200000000.0
+      },
+      "cite": "cf2@p47; claim B3c via M-210"
+    },
+    {
+      "name": "ancestral polymorphism share",
+      "value": 0.156,
+      "cite": "claim A3c (R4 GAP-07c)"
+    },
+    {
+      "name": "Ayala",
+      "value": {
+        "people": 5000000000.0,
+        "paragraphs": 250000000000.0,
+        "log10_combinations": 1061,
+        "minutes": 8000000000000000.0,
+        "printed": "10⁻¹⁰⁹⁸"
+      },
+      "cite": "cf4c#105875"
+    }
+  ],
+  "values": {
+    "fetch": {
+      "comments": {
+        "[1]": 73,
+        "[2]": 22,
+        "[3]": 30,
+        "[4]": 114,
+        "[5]": 60,
+        "[6]": 37
+      },
+      "hash_equals_bib": false,
+      "quotes_on_file_exact": [
+        "CA-01",
+        "CA-02",
+        "CA-03",
+        "CA-04",
+        "CA-05",
+        "CA-06",
+        "CA-07",
+        "CA-08",
+        "CA-09",
+        "CA-10",
+        "CA-11",
+        "CA-12",
+        "CA-13",
+        "CA-14"
+      ],
+      "map_rows": 107,
+      "comment_rows": 13
+    },
+    "cross_relays": {
+      "CA-01_terms_match_Q06": true,
+      "darwillion_matches_MC-1": true,
+      "GG-1_frame_with_1400": true,
+      "tree_of_woe_quotes_holistic": true
+    },
+    "batch_analogy": {
+      "product": 30,
+      "reciprocal": 30.0
+    },
+    "ca06": {
+      "15000_over_35": 428.57,
+      "15000_over_34": 441.18,
+      "1500_over_35": 42.86,
+      "F_at_429": 1048.95,
+      "F_at_428.57": 1050.0,
+      "F_at_428": 1051.4,
+      "F_at_34": 1020.0,
+      "printed_1051_reproduces_at": 428,
+      "over_281.25": 3.737
+    },
+    "ltee_relay": {
+      "20": 1000.0,
+      "10": 2000.0,
+      "1600": 12.5,
+      "100": 200.0
+    },
+    "lotto_first_ball": 0.02222,
+    "khan_share": 0.005,
+    "population_7e9_vs_8.2e9": -0.1463,
+    "sweep": {
+      "odds_gain_100_gen": 22026.47,
+      "p_at_300_from_5pct": 0.99914
+    },
+    "ancestral_cut_shortfall": 60017.8,
+    "required_2025_over_2019": 1.3333,
+    "wind": {
+      "v1_w0.5": 1.3333,
+      "identity": "0.5/(v+w) + 0.5/(v-w) = v/(v^2 - w^2) > 1/v"
+    },
+    "ayala": {
+      "log10_denominator": 1098.0,
+      "log10_26_pow_750": 1061.23
+    },
+    "loaded": {
+      "M-001": {
+        "F_max_1e": 281.25,
+        "N_gen": 450000.0
+      },
+      "M-703": {
+        "log10_darwillion": -86020599.9
+      },
+      "M-914": {
+        "log10_two_lineages": -172041200
+      },
+      "M-928": {
+        "shortfall": 71111
+      }
+    }
+  },
+  "positions": {
+    "day": {
+      "reading": "The series grants the first edition's arithmetic (CA-02) and that G_f is an average (CA-10); its own recount (CA-06) carries three slips and compares a sweep's duration with a mean spacing; independence and 1/(2N) are standard",
+      "holds": "281.25 and 10^-86,020,600 reproduce; ancestral polymorphism at 15.6% leaves a 60,018-fold gap"
+    },
+    "critic": {
+      "reading": "1,600 is an average called a maximum and is moved from bacteria to apes without a factor; the Darwillion prices a named list, not the event that happened",
+      "holds": "on the relayed LTEE counts 1,600 sits inside 1,000-2,000 and all-cause spacing can be as short as 200; Ayala's 10^-1098 parody reproduces"
+    }
+  },
+  "notes": "CF-1..6 re-fetched 2026-12-03; no hash equals the bib row's combined hash (eight older files not on disk); the fourteen quotes on file match the bodies exactly. The book (first edition) is not held, so every Day passage is a relay (rule U); CA-01 and the Darwillion passage match independent held texts (Q06; McCarthy MC-1). Barrick 2009, Wikipedia, Tenaillon 2016 and the Google Books passage were not fetched; their numbers are scored on the relayed values only."
+}

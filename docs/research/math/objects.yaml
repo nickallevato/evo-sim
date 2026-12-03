@@ -393,6 +393,7 @@ objects:
   used_by: [H10, A4a, A4b]
   sources:
   - evo010
+  - CA-12
   positions:
     day: 'd = 0.86 for wild chimps and 0.015 for 2026 humanity; selection has "no medium to work through" at 0.015'
     critic: 'No data, chart or derivation in the post; three different d values for humans across one fortnight (0.80, 0.45, 0.015) leave the provenance of each open (parameters.yaml); not addressed first-hand'
@@ -569,7 +570,7 @@ objects:
   kind: formula
   statement: 'Expected neutral fixations on the human lineage as the product of a per-generation mutation count, a fixation probability and generations: McCarthy 450e9/20,000 = 22.5M (20M time-adjusted), Mansfield 1 per generation, Hancock 76.8 per generation, Nesslig20 2 x 75 x 252,000 = 37.8M, justatest90 38.4 x 252,000 = 9.7M, relayed 7.2M, Hossjer d x mu 7.6M, Day corrected 8.25'
   used_by: [B3e, B5a, B5b, B5c, B5d, B5e, B5f, B5h]
-  sources: [B3e#q1, B3e#q2, B5a#q1, B5a#q2, B5a#q3, B5b#q1, B5b#q2, B5c#q1, B5c#q4, B5d#q1, B5d#q2, B5e#q1, B5e#q2, B5f#q1, B5f#q3, B5h#q1, B5h#q2, mc1@L51, mc1@L53, mc1@L54, mc1c#337116873, mc2c#340149310, mc2@L9, mc2@L13-L15, mc2@L16, mc2@L18, mc2c#375371851, mc2c#345248135, kt@L39, kt@L41, kt@L115, ps1@s2.2, gg1@01:45:35, gg1@01:51:08, gg1@01:51:32, gg1@01:52:18, gg1@01:55:25, gg1@01:56:42, gg1@01:58:42, gg1@02:02:07, gg1@02:04:14, gg4@01:38:35, gg4@01:39:04, gg4@01:39:55, gg4@02:17:05, gg4@02:18:34, gg4@00:37:43, gg4@00:37:51, gg4@02:35:40, gg4@02:37:18, gg4@02:37:49, gg4@02:41:22, gg4@02:42:45, gg4@02:44:02, gg4@03:04:08, gg4@03:04:19, RE-06, re1@L13, re1@pcug1j0, gg3@pd8up6t, gg3@pdbgj4h, gg3@pdug1oj, gg3@pdcrd62, pm1c#2313318]
+  sources: [B3e#q1, B3e#q2, B5a#q1, B5a#q2, B5a#q3, B5b#q1, B5b#q2, B5c#q1, B5c#q4, B5d#q1, B5d#q2, B5e#q1, B5e#q2, B5f#q1, B5f#q3, B5h#q1, B5h#q2, mc1@L51, mc1@L53, mc1@L54, mc1c#337116873, mc2c#340149310, mc2@L9, mc2@L13-L15, mc2@L16, mc2@L18, mc2c#375371851, mc2c#345248135, kt@L39, kt@L41, kt@L115, ps1@s2.2, gg1@01:45:35, gg1@01:51:08, gg1@01:51:32, gg1@01:52:18, gg1@01:55:25, gg1@01:56:42, gg1@01:58:42, gg1@02:02:07, gg1@02:04:14, gg4@01:38:35, gg4@01:39:04, gg4@01:39:55, gg4@02:17:05, gg4@02:18:34, gg4@00:37:43, gg4@00:37:51, gg4@02:35:40, gg4@02:37:18, gg4@02:37:49, gg4@02:41:22, gg4@02:42:45, gg4@02:44:02, gg4@03:04:08, gg4@03:04:19, RE-06, re1@L13, re1@pcug1j0, gg3@pd8up6t, gg3@pdbgj4h, gg3@pdug1oj, gg3@pdcrd62, pm1c#2313318, cf3@p17]
   positions: {day: 'Mutations are not fixations: 30 cannot fixate per generation; the corrected calculation gives 8.25 fixations against 20 million required', critic: 'Neutral mutations fix at the rate they arise, so supply x 1/(2N) = mu per site per generation gives millions over 252,000 generations, within a factor of 2 of the 17.5-20 million required'}
   resolution: derivation
   status: resolved
@@ -632,7 +633,7 @@ objects:
   kind: formula
   statement: 'Pairwise human-chimp divergence D = 2 mu T + theta_anc with theta = 4 Ne mu per site (coalescent; t1 6-7 My, t2 1-2 My, Chimp Consortium 2005); differences include post-split fixations and polymorphism; Day: 4 x 1e4 x 1.2e-8 x 3e9 = 1.44M (0.35% of 410M, "a rounding error"); Camestros: Day counts all differences as post-split'
   used_by: [B6, B4a, B6a, B6b]
-  sources: [B4a#q1, B4a#q2, B4a#q3, B6#q1, B6#q2, B6a#q1, B6a#q2, B6b#q1, B6b#q2, ps1@s3.4, ps1#p2, re1@L13, re1@L15, RE-17]
+  sources: [B4a#q1, B4a#q2, B4a#q3, B6#q1, B6#q2, B6a#q1, B6a#q2, B6b#q1, B6b#q2, ps1@s3.4, ps1#p2, re1@L13, re1@L15, RE-17, CA-04]
   positions: {day: 'Ancestral polymorphism is a rounding error; the empty-pipe removal exceeds it (as stated, which is the arithmetic flag)', critic: Differences include ancestral polymorphism; pairwise divergence is not reduced by the empty-pipe term (d - 2 mu T = theta_anc); the full ancestral pipe supplies it}
   resolution: derivation
   status: resolved
@@ -659,7 +660,7 @@ objects:
   kind: inference
   statement: 'Extinction under unchecked drift: if drift could fix at the maximum neutral speed, selection is not operating, and 3x more harmful than neutral substitutions would make humans infertile and extinct within centuries'
   used_by: [B9, H10]
-  sources: [B9#q1, mc1c#337302874, mc2@L18, mc2@L19, gg4@02:01:26, gg4@02:10:35, gg4@02:11:11, gg4@02:12:03, gg4@02:12:26, gg4@02:12:52, gg4@03:00:47, gg4@04:05:16]
+  sources: [B9#q1, mc1c#337302874, mc2@L18, mc2@L19, gg4@02:01:26, gg4@02:10:35, gg4@02:11:11, gg4@02:12:03, gg4@02:12:26, gg4@02:12:52, gg4@03:00:47, gg4@04:05:16, cf5@p11, cf5c#105910]
   positions: {day: 'Reductio: if drift changed the genome, deleterious accumulation would extinguish humans', critic: 'R4 B9 reading A: fitness halves in 338-3,457 years (Lynch 2016) but the premise (all selection off at once) is a counterfactual; the 3x ratio is an input'}
   resolution: derivation
   status: resolved
@@ -737,7 +738,7 @@ objects:
   statement: 'Linear extrapolation of observed spread to a fixation time and its global rescaling: CCR5-delta32 at about 10% after 30 generations gives 300 generations (6,000-7,500 y), rescaled to 840,
     1,440, 2,278 and another 37,800 generations; used as a human generations-per-fixation (G_f) to compare with the LTEE (1,600 / 1,322)'
   used_by: [C3]
-  sources: [C3#q1, C3#q2, C3#q3, C3#q4]
+  sources: [C3#q1, C3#q2, C3#q3, C3#q4, cf4@p17, cf4@p22, cf4@p26]
   positions: {day: 'Even a generous linear extrapolation from the strongest observed selection gives 300 to 2,278 generations per fixation in humans', critic: 'Linear extrapolation is not the logistic spread;
       the rescalings 840, 1,440, 2,278, 37,800 are stated without formulas; the ratio to the LTEE reverses between the 2025 and 2026 posts'}
   resolution: derivation
@@ -1237,6 +1238,8 @@ objects:
   - jb1@p11
   - gg4@02:41:50
   - gg4@02:44:02
+  - cf4@p6
+  - cf4@p12
   positions:
     day: 'P(all) = p^n is the probability that all required fixations occur; it shows parallel or serial fixation is probabilistically self-defeating'
     critic: 'The arithmetic holds but prices pre-specified arisings, not the event history requires, and is timing-independent so it cannot force sequential fixation'
@@ -1270,6 +1273,8 @@ objects:
   - jb1@p17
   - mc2c#345248135
   - mc2c#347329000
+  - cf4@p13
+  - cf4c#105875
   positions:
     day: 'Either the specific fixations matter, so the Darwillion applies, or they are interchangeable and neutral noise cannot explain functional divergence'
     critic: 'History needs some 20 million out of an enormous candidate pool, so P_any is near 1 (McCarthy, Camestros lottery, Bowers); the threshold applies only to the adaptive subset, and the neutral k = mu assumption is disputed'
@@ -1377,6 +1382,8 @@ objects:
   - pm1c#2313319
   - pm2c#2313404
   - pm2c#2313407
+  - CA-10
+  - cf3@p38
   positions:
     day: 'MITTENS 3.0 includes parallel fixation; G_f is a measured throughput; Appendix A argues fixation must be sequential from the Barrier, which Day says is worded badly but correct'
     critic: "The calculation divides by a per-allele time and so assumes each mutation fixes before the next; evolution acts on populations in parallel; Appendix A's inference from p^n to sequential fixation is a non-sequitur"
@@ -1506,6 +1513,7 @@ objects:
   - gg4@00:50:32
   - gg4@00:52:36
   - gg4@01:28:51
+  - cf2@p47
   positions:
     day: 'G_f is a measured total throughput of the LTEE, so mutation supply, selection and parallelism are inside the number'
     critic: 'The formula constrains an observed rate without saying which process produced it, so it is not itself a test of selection; the objection restates the supply objection (M-103)'
@@ -1896,6 +1904,10 @@ objects:
   - gg4@00:19:37
   - gg4@00:20:09
   - re1@pcoxbu5
+  - cf2@p20
+  - cf2@p42
+  - CA-02
+  - CA-14
   positions:
     day: Formula is a rate calculation with five stated inputs; all versions after 2019 reconcile; dropping d in 3.0 makes the shortfall smaller than with d (2.39e6 with d = 0.45), so the drop is conservative
     critic: The formula is arithmetic on inputs whose transfer is the dispute (M-103, M-713); the 2019 table does not reconcile (125, 562 against 281.25)
@@ -1921,6 +1933,9 @@ objects:
   - mc2@L22
   - mc2c#375855613
   - gg1@00:59:35
+  - cf2@p38
+  - cf2@p40
+  - cf3@p11
   positions:
     day: Uses 6.3 My (the Yoo maximum) at 25 y; the 3.0 paper returns to 6.3 My after the May 2026 revision to 250 kya-1.3 Mya
     critic: Literature gives 5.5 to at least 8 My and 24-25 y; the two Day inputs cannot both be current (A1c); the input range alone is 2.7x and does not close a 1e5-1e6 shortfall
@@ -1959,6 +1974,9 @@ objects:
   - gg4@02:31:13
   - gg4@03:00:32
   - pm1@p3
+  - cf2@p41
+  - cf3@p28
+  - cf4@p2
   positions:
     day: Cites the LTEE for its fixation rate and updates the figure as the data improve (1,600, 1,322, 1,587)
     critic: The 1,400 matches neither the 1,322 nor the 1,587 count and the 1,600 citation drifts between papers; the version drift is a provenance issue, not an arithmetic one
@@ -2004,6 +2022,9 @@ objects:
   - gg4@01:49:44
   - gg4@02:28:28
   - gg4@03:03:12
+  - cf3@p10
+  - CA-11
+  - cf3c#105838
   positions:
     day: Wording "fastest" was meant of the throughput rate; Camestros concedes G_f is an average and not a time for one chromosome
     critic: A mean cannot be the fastest rate; point-mutator populations fix at 43-183 gen/fix
@@ -2043,6 +2064,10 @@ objects:
   - re1@L9
   - re1@L17
   - re1@pcug1j0
+  - CA-08
+  - cf3@p13
+  - cf3@p15
+  - cf5@p19
   positions:
     day: LTEE is the best case with every tool deployed under ideal conditions, so human shortfall is a lower bound
     critic: 'The ceiling needs the transfer to hold; a 93,659-fold supply gap and sexual recombination are unscaled (claim file A2e: non-sequitur)'
@@ -2287,6 +2312,9 @@ objects:
   - gg1@01:23:04
   - gg1@01:23:08
   - gg1@01:23:35
+  - cf2@p31
+  - cf5@p24
+  - CA-12
   positions:
     day: d is defined, derived in Ch.13 and App. A, and dimensionless; Hancock's cancellation uses a d that is not Day's
     critic: No equivalent term exists in population genetics; for per-generation s the correction is 1
@@ -2479,7 +2507,7 @@ objects:
   statement: "McCarthy MC-1 / MC-1c arithmetic not held elsewhere: the Day text he quotes (100 x 1e4 = 1e6 per generation = 50,000/y at g = 20 y; need 2e7/9e6 = 2.22/y, 1 in 22,727 ('23,000'), 0.0044% ('0.004%'), against supply x p_fix = 2.5/y, 12.5% above the need; two lineages 10^-172,041,200, printed 10^-172,000,000); the RF-7 lag (9e6/25 - 4 x 1e4 = 320,000 generations = 8e6 y, x 50,000/y / 20,000 = 2e7 as written) mixes a 20 y supply with a 25 y lag, single basis 16.0M (25 y, -20%) or 20.5M (20 y, +2.5%), ledger under R1; RF-6 writes 4e11/20,000 as 35M (true 2e7, printed +75%), ratio to F_max = 180 is 111,111 not 194,444, no flip; MC-1's 22.5M is +12.5% over 20M, and 5.6M (5.0M lag-adjusted) if only a quarter of new mutations are neutral (Day's '3x more harmful'); E. coli 1 - 4.1e-4 = 99.959%, human/E. coli per genome 146,341-243,902 at 60-100 de novo; Day's thread 4 x 1e4 x 25 = 1e6 y and 410e6/6e6 = 68.3"
   variant_of: M-212
   used_by: [B5a, B1b, A5, G4]
-  sources: [mc1@L35, mc1@L36, mc1@L42, mc1@L54, mc1@L61, mc1c#337035111, mc1c#337074301, mc1c#337116873, mc1c#337302874, mc2c#340149310, mc2@L9, mc2@L16, mc2c#375371851, jb1@p9, jb1@p10, jg1c#AbLX0qTkveZ, jg1c#AbPZ3OnnqSO, jg1c#AbTSnGMwWgS, gg1@01:55:25]
+  sources: [mc1@L35, mc1@L36, mc1@L42, mc1@L54, mc1@L61, mc1c#337035111, mc1c#337074301, mc1c#337116873, mc1c#337302874, mc2c#340149310, mc2@L9, mc2@L16, mc2c#375371851, jb1@p9, jb1@p10, jg1c#AbLX0qTkveZ, jg1c#AbPZ3OnnqSO, jg1c#AbTSnGMwWgS, gg1@01:55:25, cf4@p8]
   positions:
     day: "The count leaves out the fixation time and treats every mutation as neutral; with three harmful mutations per neutral one the expectation is a quarter (5.6M); 1e6 y per neutral fixation at 4Ne = 40,000 and 25 y"
     critic: "On Day's quoted inputs the neutral expectation meets the requirement (22.5M, 16-20.5M lag-adjusted); Day's own quoted need (1 in 22,727) is below his p_fix (1 in 20,000); RF-6's 35M is a slip for 20M and '>> 180' stands"
@@ -2685,3 +2713,14 @@ objects:
   resolution: derivation
   status: resolved
   resolved_by: docs/research/math/records/M-931.json
+- id: M-932
+  kind: identity
+  statement: "Camestros Felapton CF-1..6 ('Reading Vox Day So You Don't Have To 2026' [1]-[6], 2026-01-24 to 2026-01-31, on the first edition) and comment arithmetic and lookups not held elsewhere: the batch analogy 3 x 5 x 2 = 3 / (0.2 x 0.5) = 30; CA-06's LTEE recount 15,000 / 35 = 428.57 (printed '1500÷35≈429'; his own quoted Barrick passage says thirty-four, 441.18) and 9e6 / (20 x 429) = 1,048.95 (printed 1,051, which reproduces only at 428), 3.74x the first edition's 281.25; the relayed LTEE counts 20,000 / 20 to / 10 = 1,000-2,000 gen/fix (1,600 inside, 12.5 fixations) and / 100 = 200 for all-cause; a 10% sweep's odds grow e^10 = 22,026-fold from generation 200 to 300; Lotto 1/45; Khan 1/200; 7e9 against Day's 8.2e9 (-14.6%); 2019 to first edition required count 15e6 to 20e6 per lineage (1.333); A3c's 15.6% ancestral polymorphism leaves 60,018-fold of the 71,111; the wind identity 0.5/(v+w) + 0.5/(v-w) = v/(v^2 - w^2); Ayala's 10^-1098 and 26^750 = 10^1061.2; the six fetches (hashes, 336 comment ids, the 14 quotes on file exact; CA-01 matches Q06 term for term, the Darwillion passage matches McCarthy MC-1 word for word)"
+  used_by: [A, A2, A2a, A2d, A3c, B6, G3, G3a, G1c]
+  sources: [CA-01, CA-02, CA-03, CA-04, CA-05, CA-06, CA-07, CA-08, CA-09, CA-10, CA-11, CA-12, CA-13, CA-14, cf2@p27, cf2@p30, cf2@p47, cf3@p28, cf3@p32, cf3@p36, cf4@p6, cf4@p10, cf4@p26, cf5@p20, cf2c#105742, cf4c#105875]
+  positions:
+    day: "The series grants the first edition's arithmetic (CA-02) and that G_f is an average (CA-10); its own LTEE recount carries three slips and compares one sweep's duration (300) with a mean spacing (1,600); independence across sites and 1/(2N) are standard; ancestral polymorphism at 15.6% leaves a 60,018-fold gap"
+    critic: "1,600 is an average called a maximum and moved from bacteria to apes without a factor; on the relayed LTEE counts it sits inside 1,000-2,000 and all-cause spacing can be as short as 200; the Darwillion prices a named list, not the event that happened (Ayala's 10^-1098 parody reproduces)"
+  resolution: derivation
+  status: resolved
+  resolved_by: docs/research/math/records/M-932.json
