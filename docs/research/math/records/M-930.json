@@ -2,7 +2,7 @@
   "id": "M-930",
   "date": "2026-12-03",
   "script": "docs/research/math/records/M-930.py",
-  "script_sha256": "ad05a6ae5ac1a6b41f2917dc841a2f27927b16e20999ca5a71977d937ec5c938",
+  "script_sha256": "bde299db63e43439ab986cd619e13137d92a2de02a47cdecb41ad03018849c10",
   "object": "M-930",
   "variant_of": "M-212",
   "inputs": [
@@ -155,6 +155,9 @@
       "num_comments_field": 142,
       "bib_comments": 137,
       "self_described_doctorates": 3,
+      "list_entries": 10,
+      "list_entries_human": 9,
+      "comments_mapped": 32,
       "matev_comments": {
         "mc1c": 1,
         "mc2c": 6

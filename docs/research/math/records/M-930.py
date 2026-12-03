@@ -37,7 +37,8 @@ The record asserts every number the D-41 item-9 GG-3 / MV-1 review page states t
 - Day's relayed "60,000 generations of the 80,000 ... 40k more than Barrick": 60,000 - 40,000 = 20,000;
 - the fetches: GG-3 post 359 words, 2,034 characters, archived 31 s after posting, unedited, score 170; 157 comment
   objects (num_comments 142; bib row 137); no comment by Day; the comment-tree hash differs from the bib row; three
-  self-described doctorates among the credentialed replies; MV-1 seven Matev comments (one MC-1, six MC-2), none
+  self-described doctorates among the credentialed replies; the post's list holds ten degree-plus-error entries (nine
+  human, one signed as an AI); MV-1 seven Matev comments (one MC-1, six MC-2), none
   answered by anyone; the two held JSON hashes differ from the MV-1 bib row.
 Every quote in both maps' tables is asserted to be in the map and, when this checkout holds the fetch, in the fetched
 post line or comment it is located at (Matev rows: in a comment by handle ns670106); relayed 3.0 sentences are checked
@@ -127,6 +128,15 @@ if all((HELD_GG / f).exists() for f in SHA_GG):
     for k, s in phd.items():
         assert s in COMMENTS[k][1], k
     assert "Credentials: Am Major AI Model" in COMMENTS["pdcrd62"][1]
+    # the post's list (gg3@L17): replies that state a degree and name an error; ten entries, one of them signed as an AI
+    cred = {"pd8up6t": "Bachelors of Computer Science and Mathematics", "pd96ru6": "PhD in Medical Biochemistry",
+            "pd99y5x": "PhD in genetics and microbiology", "pd9atcm": "While I do have a relevant degree",
+            "pd9e9l9": "Masters in (bio)engineering", "pdbgj4h": "PhD population geneticist",
+            "pdc1m5n": "Bachelors in MCD Bio and Masters in Science Education", "pdcy1fo": "Credentials: M.S. in Mathematics.",
+            "pdug1oj": "My credential: BS, Computer Science", "pdcrd62": "Credentials: Am Major AI Model"}
+    for k, s in cred.items():
+        assert s in COMMENTS[k][1], k
+    assert len(cred) == 10 and len(cred) - 1 == 9 and len(phd) == 3
     assert "Removed, participate with effort" in COMMENTS["pdadp1y"][1]          # the ChatGPT critique removed
 
 # ---- the held copies: MV-1 -----------------------------------------------------------------------------------
@@ -178,6 +188,7 @@ def quote_of(cell, loc):
 GG_TEXT = (ROOT / MAP_GG).read_text(encoding="utf-8")
 rows_gg = [l for l in GG_TEXT.split("\n") if l.startswith("| gg3@")]
 assert len(rows_gg) == 84, len(rows_gg)
+assert len({r.split(" | ")[0] for r in rows_gg if r.startswith("| gg3@p")}) == 32   # 32 of the 157 comments mapped
 n_post = n_com = n_30 = 0
 for r in rows_gg:
     cells = [c.strip() for c in r.strip("|").split(" | ")]
@@ -409,6 +420,7 @@ finish({
                           "one_run_cv_mccarthy": 2.108e-4},
         "lookups": {"post_words": 359, "post_chars": 2034, "archived_after_s": 31, "comments": 157,
                     "num_comments_field": 142, "bib_comments": 137, "self_described_doctorates": 3,
+                    "list_entries": 10, "list_entries_human": 9, "comments_mapped": 32,
                     "matev_comments": {"mc1c": 1, "mc2c": 6}, "matev_replies_received": 0,
                     "barrick_gap": 20_000},
     },
