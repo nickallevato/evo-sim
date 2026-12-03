@@ -2,7 +2,7 @@
   "id": "M-932",
   "date": "2026-12-03",
   "script": "docs/research/math/records/M-932.py",
-  "script_sha256": "58221f6cd227928b7fe0095a514c8066e7443a22c30627eb02b39127ccd5295d",
+  "script_sha256": "bb53577490a3afe5ed1e88094b00967309815d8feb516c2cdba4f55a458d779a",
   "object": "M-932",
   "inputs": [
     {
@@ -105,6 +105,14 @@
   ],
   "values": {
     "fetch": {
+      "words": {
+        "[1]": 1769,
+        "[2]": 2534,
+        "[3]": 2301,
+        "[4]": 1483,
+        "[5]": 1240,
+        "[6]": 1643
+      },
       "comments": {
         "[1]": 73,
         "[2]": 22,

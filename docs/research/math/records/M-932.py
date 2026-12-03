@@ -13,8 +13,8 @@ Already settled elsewhere and only loaded here, not recomputed: 450,000 / 1,600 
 10^-86,020,600 (M-703); two lineages 10^-172,041,200 (M-914); 20e6 / 281.25 = 71,111 (M-928); 20e6 and 15e6 per
 lineage (M-008).
 The record asserts every number the D-41 item-10 Camestros review page states that is not in an earlier record:
-- the fetches: sizes and sha256 of the six pages, none equal to the bib row's combined hash; comment ids 73, 22, 30,
-  114, 60, 37, one page each; the fourteen quotes on file (CA-01..CA-14) are exact substrings of the paragraph the
+- the fetches: sizes and sha256 of the six pages, none equal to the bib row's combined hash; post bodies 1,769,
+  2,534, 2,301, 1,483, 1,240 and 1,643 words (footnotes included); comment ids 73, 22, 30, 114, 60, 37, one page each; the fourteen quotes on file (CA-01..CA-14) are exact substrings of the paragraph the
   quote file names; every quote in the source map is an exact substring of its locator (after whitespace
   normalisation);
 - cross-relays: CA-01's five terms are Q06's five terms; cf4@p6 is word for word in McCarthy's MC-1; GG-1 reads the
@@ -157,6 +157,8 @@ if HAVE:
     COMS = {k: comments(k) for k in range(1, 7)}
     assert {k: len(v) for k, v in COMS.items()} == N_COMMENTS, {k: len(v) for k, v in COMS.items()}
     assert {k: len(v) for k, v in POSTS.items()} == {1: 35, 2: 55, 3: 45, 4: 35, 5: 26, 6: 33}
+    WORDS = {k: sum(len(x.split()) for x in v) for k, v in POSTS.items()}
+    assert WORDS == {1: 1769, 2: 2534, 3: 2301, 4: 1483, 5: 1240, 6: 1643}, WORDS
     assert "[ETA: my error–it is also defined in Chapter 13]" in POSTS[2][31]                      # CA-03's SC
     assert "There are 2 supplementary numbers" in POSTS[4][30]                                    # Lotto: 1 to 45
 
@@ -302,7 +304,8 @@ finish({
                                     "minutes": 8e15, "printed": "10⁻¹⁰⁹⁸"}, "cite": "cf4c#105875"},
     ],
     "values": {
-        "fetch": {"comments": {f"[{k}]": n for k, n in N_COMMENTS.items()}, "hash_equals_bib": False,
+        "fetch": {"words": {"[1]": 1769, "[2]": 2534, "[3]": 2301, "[4]": 1483, "[5]": 1240, "[6]": 1643},
+                  "comments": {f"[{k}]": n for k, n in N_COMMENTS.items()}, "hash_equals_bib": False,
                   "quotes_on_file_exact": sorted(CA_PART), "map_rows": n_rows, "comment_rows": n_comment_rows},
         "cross_relays": {"CA-01_terms_match_Q06": True, "darwillion_matches_MC-1": mc1_match,
                          "GG-1_frame_with_1400": gg1_match, "tree_of_woe_quotes_holistic": tow_match},
