@@ -1,0 +1,140 @@
+{
+  "id": "M-931",
+  "date": "2026-12-03",
+  "script": "docs/research/math/records/M-931.py",
+  "script_sha256": "a749609669267e2e6467ee0a87621332fa964fb12104f817be3d070301e783c9",
+  "object": "M-931",
+  "inputs": [
+    {
+      "name": "fetches",
+      "value": {
+        "pm1.html": {
+          "sha256": "b4f3aef776cfeef03c58e531b383c8d69f164dfac9fc98ea38bce6b08b05e5e5",
+          "bytes": 127938
+        },
+        "pm2.html": {
+          "sha256": "9851c6251db98d1a132500271bfc25bc4c3ceb770249711a7c02bd7c84dc4be3",
+          "bytes": 82643
+        },
+        "pm3.html": {
+          "sha256": "55b04545c75da857660543c472d0923e0453c3dcf17c62c562d300edb53223ee",
+          "bytes": 128356
+        }
+      },
+      "cite": "sources/raw/pm-2026-12-03/ (read-only curl, 2026-12-03); bib-critics PM-1..PM-3"
+    },
+    {
+      "name": "3.0 reference list",
+      "value": [
+        "Barrick JE, Yu DS, Yoon SH (2009): LTEE",
+        "Blount ZD, Barrick JE, Davidson CJ, Lenski RE (2012): LTEE",
+        "Chimpanzee Sequencing and Analysis Consortium (2005): ape",
+        "Couce A, et al. (2024): LTEE",
+        "Day V, Athos C. The Mathematical Impossibility (2025): Day",
+        "Day V, Athos C. The Human-Derived Fixation Rate (2025): Day",
+        "Gerrish PJ, Lenski RE (1998): LTEE-theory",
+        "Good BH, McDonald MJ, Barrick JE, Lenski RE, Desai MM (2017): LTEE",
+        "Lenski RE. Revisiting the Design (2023): LTEE",
+        "Tenaillon O, Barrick JE, Ribeck N (2016): LTEE",
+        "Yoo D, et al. (2025): ape"
+      ],
+      "cite": "Z23003785 References (VID-01 copy, main.pdf 22bb4ef8...)"
+    },
+    {
+      "name": "imback",
+      "value": {
+        "seconds": 2100000000.0,
+        "cells": 30000000000000.0,
+        "stated": 7e-05
+      },
+      "cite": "pm1c#2313304"
+    },
+    {
+      "name": "zetopan per person",
+      "value": 100,
+      "cite": "pm1c#2313318"
+    },
+    {
+      "name": "3.0 per genome",
+      "value": 38.4,
+      "cite": "3.0 s6.4; M-212, M-213"
+    },
+    {
+      "name": "GG-1 runtime",
+      "value": "3:30:28",
+      "cite": "bib-critics GG-1"
+    }
+  ],
+  "values": {
+    "fetch": {
+      "words": {
+        "PM-1": 1686,
+        "PM-2": 172,
+        "PM-3": 185
+      },
+      "comments": {
+        "PM-1": 30,
+        "PM-2": 8,
+        "PM-3": 33
+      },
+      "hash_equals_bib": false,
+      "quotes_on_file_exact": [
+        "PZ-01",
+        "PZ-02",
+        "PZ-03",
+        "PZ-04",
+        "PZ-05",
+        "PZ-06",
+        "TI-02"
+      ],
+      "map_rows": 50,
+      "comments_mapped": 8
+    },
+    "references": {
+      "total": 11,
+      "ltee_population": 6,
+      "gerrish_lenski_1998": 1,
+      "ltee_as_myers_counts": 7,
+      "ape_genome": 2,
+      "day_self": 2,
+      "myers_11_7_2_2_reproduce": true
+    },
+    "interview": {
+      "distinct_questions": 68,
+      "maths_questions": 7,
+      "serial_question_asked": true,
+      "day_750_of_20_wording": true
+    },
+    "imback": {
+      "seconds_per_cell": 7e-05,
+      "reproduces_stated": true,
+      "years": 66.54
+    },
+    "zetopan": {
+      "per_person_3_0": 76.8,
+      "ratio": 1.302
+    },
+    "gg1_hours": 3.508,
+    "darwin_years": 167,
+    "loaded": {
+      "M-901": {
+        "F_max": 190.62,
+        "shortfall": 1075438
+      },
+      "M-008": {
+        "shortfall_at_191": 91623
+      }
+    }
+  },
+  "positions": {
+    "day": {
+      "reading": "3.0's G_f is an aggregate over overlapping sweeps (s8.1), so PM-1's serial description is a misread; the interview Myers links asks the serial question and Day answers it",
+      "holds": "seven of the interview's 68 questions are on the maths, one of them the serial objection; imback's parody hits a serial division, which G_f is not"
+    },
+    "critic": {
+      "reading": "PM-1's charge holds against 3.0 s8.2's drift count and Appendix A; the process points (no peer review, a short reference list, AI drafting) are facts",
+      "holds": "11 references, 7 LTEE-related, 2 ape-genome and 2 by Day: exact; zetopan's 100 is within 1.3x of 3.0's own 76.8 per person"
+    }
+  },
+  "notes": "PM-1..PM-3 re-fetched 2026-12-03; all three hashes differ from the bib rows (the pages are re-served), the seven quotes on file match the bodies exactly. Day's 'PZ on PZ' (bib-day B2026-10-03-pz-on-pz) is not held on the workstation or na-workhorse; PM-3's Day text is a relay (rule U). The PM-1 interview relays match DM-1b except for an italic tag's spacing and '...' against '…'."
+}
