@@ -1,0 +1,186 @@
+{
+  "id": "M-928",
+  "date": "2026-12-03",
+  "script": "docs/research/math/records/M-928.py",
+  "script_sha256": "2e29c59bbb884f7a6915c0880d1499cde707e5cb740520e0ccfb9d92112ac3c0",
+  "object": "M-928",
+  "variant_of": "M-212",
+  "inputs": [
+    {
+      "name": "2019 span and ceiling; 2025 count",
+      "value": [
+        450000,
+        281.25,
+        20000000.0
+      ],
+      "cite": "M-001, M-008; gg4@00:19:37"
+    },
+    {
+      "name": "panel's LTEE counts",
+      "value": [
+        25,
+        60000,
+        600
+      ],
+      "cite": "gg4@02:30:29 to 02:31:13"
+    },
+    {
+      "name": "spoken genome sizes and per-site rates",
+      "value": [
+        [
+          4000000.0,
+          1e-10
+        ],
+        [
+          3200000000.0,
+          1e-08
+        ]
+      ],
+      "cite": "gg4@02:36:23, 02:36:37 (the E. coli exponent is cut off in the captions)"
+    },
+    {
+      "name": "Day's per-genome supply and spans",
+      "value": [
+        38.4,
+        [
+          252000,
+          325000,
+          450000
+        ]
+      ],
+      "cite": "Q135; M-001"
+    },
+    {
+      "name": "98% and CSAC's 1.23%",
+      "value": [
+        0.02,
+        0.0123
+      ],
+      "cite": "gg4@02:54:30 (book); M-010"
+    },
+    {
+      "name": "fastest non-mutator counting rule",
+      "value": 523,
+      "cite": "M-503"
+    },
+    {
+      "name": "3.0's human N_e range as drift fixation times",
+      "value": [
+        20000,
+        66000
+      ],
+      "cite": "Q137 (s8.2)"
+    },
+    {
+      "name": "s6.4 inputs and the spoken 3,800",
+      "value": [
+        3200000000.0,
+        1.2e-08,
+        100,
+        3800
+      ],
+      "cite": "Q135; GGR-31"
+    },
+    {
+      "name": "book's extinction time",
+      "value": [
+        80,
+        4
+      ],
+      "cite": "gg4@04:05:16 (book, read aloud)"
+    }
+  ],
+  "values": {
+    "mixed_2019_shortfall": 71111,
+    "neutral_threshold_Ne_1e4": 5e-05,
+    "ltee_pairings": {
+      "60000_over_25": 2400,
+      "600_minus_25": 575,
+      "table_min_max": [
+        0,
+        68
+      ],
+      "table_sum_60K": 227
+    },
+    "k_mu_L": {
+      "ecoli_spoken": 0.0004,
+      "ecoli_below_4.1e-4_pct": 2.4,
+      "human_spoken": 32.0,
+      "ratio_spoken": 80000,
+      "two_mu_L": 76.8
+    },
+    "neutral_count_per_lineage": {
+      "252000": 9676800,
+      "325000": 12480000,
+      "450000": 17280000
+    },
+    "over_17.5M": [
+      0.55,
+      0.71,
+      0.99
+    ],
+    "over_20M": [
+      0.48,
+      0.62,
+      0.86
+    ],
+    "two_lineage_450k": 34560000,
+    "ninety_eight": {
+      "at_2pct": 60000000.0,
+      "at_1.23pct": 36900000.0,
+      "ratio": 1.63
+    },
+    "fastest_rule": {
+      "F_max": 481.84,
+      "shortfall_205M": 425456,
+      "shortfall_17.5M": 36319,
+      "against_3.0": 2.53
+    },
+    "drift_alone_4_13": [
+      3.82,
+      12.6
+    ],
+    "slip_38400": {
+      "product": 3840,
+      "printed_over_product": 10,
+      "r1_day_pct": 900,
+      "spoken_3800_pct": -1.04,
+      "order_check": 3000,
+      "one_minus_mu_to_L_ln": -3840.0,
+      "log10_e_-384": -166.8,
+      "log10_e_-3840": -1667.7,
+      "load_in_3.0_and_addendum": 0
+    },
+    "extinction_80y": {
+      "years_per_gen": 20,
+      "lynch_over_80": [
+        4.2,
+        43.2
+      ]
+    },
+    "quotes": {
+      "map_rows": 71,
+      "on_file": 5,
+      "on_file_exact_in_fetch": 5,
+      "cue_offsets_s": {
+        "GGR-31": 13,
+        "GGR-32": 10,
+        "GGR-33": 4,
+        "GGR-34": 14,
+        "GGR-35": 18
+      },
+      "mittens_3_0_checked": true
+    }
+  },
+  "positions": {
+    "day": {
+      "reading": "the LTEE G_f is a measured throughput; every fixation rides a sweep; s6.4's direction",
+      "holds": "the critics' load formula, adopted, gives e^-384 and strengthens 'functionally dead'; the neutral count at mu L per lineage is 9.68M-17.28M, below 20M, so 'way more' fails; the panel pairs 25 with 60,000 (2,400) and the fastest counting rule still leaves 425,456-fold"
+    },
+    "critic": {
+      "reading": "the required count is the adaptive one; drift is counted wrongly; the slip is real",
+      "holds": "38,400 is 10x the product of its own inputs, uncorrected in 3.0 and its addendum; k = mu gives 9.68M-17.28M per lineage against 3.0's 4-13 by drift alone; the 2019 formula on the 2025 count is 71,111-fold short only if every difference must be selected"
+    }
+  },
+  "notes": "The window's numbers are compared with Day's own inputs; the per-lineage neutral count uses mu L with L the haploid genome (one lineage), and 2 mu L = 76.8 is the per-diploid count or the two-lineage divergence rate. The E. coli exponent is cut off in the captions and 1e-10 is the reading that gives 3.0's 4.1e-4. Day's book (gg4@02:39:10, 02:54:30, 03:44:29, 04:05:16) is not held, so its numbers are checked only for internal consistency."
+}
