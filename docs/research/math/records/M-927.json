@@ -1,0 +1,130 @@
+{
+  "id": "M-927",
+  "date": "2026-12-03",
+  "script": "docs/research/math/records/M-927.py",
+  "script_sha256": "33e7f277e01525a86878a458e204a015f4dda4f33b0aae2299494d43f8e278e4",
+  "object": "M-927",
+  "variant_of": "M-103",
+  "inputs": [
+    {
+      "name": "spoken d-cut generations",
+      "value": [
+        450000,
+        225000
+      ],
+      "cite": "GGR-14, gg4@01:51:25"
+    },
+    {
+      "name": "harmful per neutral",
+      "value": 3,
+      "cite": "GGR-24 (book, read aloud); B9"
+    },
+    {
+      "name": "N, s for the fixation comparison",
+      "value": [
+        10000,
+        0.01
+      ],
+      "cite": "illustrative; N_e = 1e4 as M-103, M-925"
+    },
+    {
+      "name": "LTEE clone-pair fixations, hitchhiker rate, window",
+      "value": [
+        56.0,
+        0.00041,
+        50000
+      ],
+      "cite": "MITTENS 3.0 s4.3 (Q132)"
+    }
+  ],
+  "values": {
+    "d_cut": {
+      "spoken_225000_over_202500_pct": 11.1,
+      "cut_pct": 55,
+      "2019_281.25_x_d": 126.56,
+      "2025_no_d": 203.13,
+      "2025_with_d": 91.41,
+      "spoken_at_G_f_1600": 140.62
+    },
+    "harmful_share": 0.75,
+    "haploid_diploid": {
+      "u_haploid": 0.019801,
+      "u_diploid": {
+        "1": 0.019752,
+        "0.5": 0.00995,
+        "0.25": 0.005084,
+        "0.1": 0.002309,
+        "0": 0.000798
+      },
+      "per_mutation_haploid_over_diploid": {
+        "1": 1.0,
+        "0.5": 1.99,
+        "0.25": 3.9,
+        "0.1": 8.58,
+        "0": 24.82
+      },
+      "per_population_diploid_over_haploid": {
+        "1": 1.995,
+        "0.5": 1.005,
+        "0.25": 0.513,
+        "0.1": 0.233,
+        "0": 0.081
+      }
+    },
+    "same_proportion": {
+      "hitchhikers": 20.5,
+      "beneficial": 35.5,
+      "gf_beneficial": 1408.45,
+      "gf_all_clone_pair": 892.86,
+      "neutral_share_pct": 36.6,
+      "gf_ben_over_3.0_pct": 6.6,
+      "ceiling_beneficial_only": 178.92,
+      "ceiling_at_printed_1408": 178.98,
+      "ceiling_move_pct": -6.2
+    },
+    "quotes": {
+      "map_rows": 54,
+      "on_file": 25,
+      "on_file_exact_in_fetch": 25,
+      "cue_offsets_s": {
+        "GGR-11": 0,
+        "GGR-12": 0,
+        "GGR-13": 7,
+        "GGR-14": 11,
+        "GGR-15": 15,
+        "GGR-16": 3,
+        "GGR-17": 14,
+        "GGR-18": 4,
+        "GGR-19": 16,
+        "GGR-20": 11,
+        "GGR-21": 15,
+        "GGR-22": 17,
+        "GGR-23": 11,
+        "GGR-24": 2,
+        "GGR-25": 0,
+        "GGR-26": 4,
+        "GGR-27": 0,
+        "GGR-28": 11,
+        "GGR-29": 7,
+        "GGR-30": 15,
+        "GGR-41": 7,
+        "GGR-42": 0,
+        "GGR-43": 9,
+        "GGR-44": 4,
+        "GGR-46": 9
+      },
+      "mittens_3_0_checked": true
+    }
+  },
+  "positions": {
+    "day": {
+      "reading": "the LTEE's advantages make it a ceiling; dropping neutrals cuts both sides",
+      "holds": "no diploid masking is an advantage per new mutation for any h < 1 (1.99x additive, 24.8x recessive) and per population for recessive alleles (0.51 at h = 0.25, 0.081 at h = 0); the panel concedes it for no dominance; the spoken d figures are loose (225,000 against 202,500, 'half' against 55%)"
+    },
+    "critic": {
+      "reading": "the required count is the adaptive one and the LTEE rate does not transfer",
+      "holds": "per population, additive diploids fix as fast as haploids (1.005) and dominant ones twice as fast; 3.0's 'same proportion' needs the human neutral share to equal the LTEE's (36.6% clone-pair; 6.2% on 3.0's mixed basis), and the beneficial-only ceiling is 178.92, only 6.2% below the total"
+    }
+  },
+  "notes": "The fixation probabilities are diffusion values for one new copy with s the haploid or homozygote advantage; they compare per mutation and per population at equal N and mu per copy, and leave out mate-finding, linkage and N_e differences. The 3.0 sentences are checked against VID-01's held copy when present. Day's book (GGR-22 to GGR-24, gg4@02:19:28) is not held, so the 75% is checked only for consistency with B9 on file."
+}

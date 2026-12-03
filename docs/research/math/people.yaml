@@ -16,4 +16,5 @@ people:
   joe-bowers:     {name: "Joe Bowers (known only through Day's repost, bib JB-1)", side: critic, aliases: ["Bowers", "Joe Bowers", "Bowers (as reposted by Day)"]}
   jan-ghijselen:  {name: "Jan Ghijselen (@DeDzjang, YouTube; bib JG-1)", side: critic, aliases: ["Ghijselen", "Jan Ghijselen", "DeDzjang"]}
   jon:            {name: "Jon (GG-4 panel; geochronology, named by the host)", side: critic, aliases: ["Jon", "John"]}
+  grayson:        {name: "Grayson (GG-4 panel, named in the turn)", side: critic, aliases: ["Grayson"]}
   gg4-panel:      {name: "GG-4 panel member not named in the turn (quotes-critics attribution rule, 2026-10-13)", side: critic, aliases: ["panel"]}
