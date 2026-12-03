@@ -2246,3 +2246,47 @@ objects:
   resolution: derivation
   status: resolved
   resolved_by: docs/research/math/records/M-920.json
+- id: M-921
+  kind: formula
+  statement: "Day's re-run of the Cambridge Rate Equation (M-912) at L = 3,054,815,472 (HAL alignment length), n = 201,600 generations, kappa = 2e-8 and 1.2e-8: Tables 1-4 of the 11-26 post (L k = 61.1 and 36.7 per lineage per generation; 24.5M and 14.7M between lineages; 8.3% and 5.0% of the 296.3M total divergence; 14.3M and 24.1M short of the 38.76M SNVs) reproduce from the exact JC69 D(n) (24.50M, 14.73M; linear 24.63M, 14.78M); Table 3 (3.58M and 5.96M generations, 72 / 119 My at 20 y, 112 / 186 My at 25 y / 0.8) does not: the exact D(n) = 296.3M at n = 2.597M and 4.328M (52 and 87 My at 20 y; 81 and 135 My at 25 y / 0.8; linear 2.425M and 4.042M), so the post's generation counts are 1.38x the exact ones; the Table 3 years are internally 3.58M x 20 and x 25/0.8"
+  variant_of: M-912
+  used_by: [B4a, B5]
+  sources: [cre@L17, cre@L18, cre@L54-L66, cre@L67-L81, cre@L82-L93, cre@L94, cre@L95-L107, janitor@L13]
+  positions:
+    day: "Even on Rimmer's own equation and favourable settings the model supplies 8.3% (5.0% at Kong's rate) of the total divergence in 201,600 generations and 14.3M-24.1M too few single-base differences; the Table 3 generation counts are as published in the post"
+    critic: "The tables are pairwise supply from two isolated lineages with no fixation (M-912); Tables 1, 2, 4 reproduce, Table 3 does not (52 My, not 72 My, at Rimmer's inputs), and Table 2's 296.3M target includes 87% of bp the model excludes by design (M-922) and ancestral polymorphism (M-219)"
+  resolution: derivation
+  status: open
+- id: M-922
+  kind: model-choice
+  statement: "Composition of the human-chimpanzee divergence as Day's 11-26 post reports it (HAL eight-ape alignment): 38,758,644 bp single-base (13.1%), 66,347,932 bp gaps in aligned sequence (22.4%), 191,235,478 bp human sequence with no chimpanzee alignment (64.5%), total 296,342,054; the 'Single-base differences (1.386%)' label is 1.269% of the stated L = 3,054,815,472 and 1.386% only of an unstated 2.796e9 aligned bases; target for a neutral substitution model: SNVs (38.76M) or total bp (296.3M, M-011 unit question); '87 percent' excluded = 86.9%"
+  variant_of: M-011
+  used_by: [A3x, A3a, B4a]
+  sources: [cre@L4, cre@L31, cre@L35, cre@L36, cre@L48]
+  positions:
+    day: "A point-mutation model that excludes insertions, deletions and unaligned sequence leaves 87% of the observed difference unexplained, so the target is the 296.3M, not the SNV share"
+    critic: "bp of unaligned or gapped sequence are events, not per-site substitutions (M-011: one event can change millions of bp), and ancestral polymorphism sits in the 38.76M (M-219); the post's table is not held elsewhere (HAL accounting not released), so the shares are lookups against Day's own data"
+  resolution: derivation
+  status: open
+- id: M-923
+  kind: parameter
+  statement: "Provenance of the per-site mutation rate in Rimmer's model: Rimmer's 2e-8 (cites Kong 2012 and Nachman and Crowell 2000) against Kong 1.2e-8 (78 Icelandic trios, direct count) and Nachman and Crowell 2.5e-8 (pseudogene human-chimpanzee divergence with a 5 My split, as Day describes it); 1.2/2 = 0.60 ('40 percent lower'); a divergence-derived rate assumes the split time the model is used to test; 2.0/1.2 = 1.67x moves a linear D(n) by +67%"
+  variant_of: M-912
+  used_by: [B4a]
+  sources: [cre@L29]
+  positions:
+    day: "2e-8 is 'half circular': partly derived from the divergence under test; the measured rate is 1.2e-8"
+    critic: "Pedigree (1.2e-8) and phylogenetic (about 2e-8 to 2.5e-8) rates differ in the literature and Rimmer cites both with 'depending on how you count'; the phylogenetic rate is a different quantity (long-run substitution per generation including ancestral lineages); Nachman and Crowell's figures are Day's description, not held here"
+  resolution: lookup
+  status: open
+- id: M-924
+  kind: formula
+  statement: "Day's LTEE check of Rimmer's bacterial inputs (M-913: kappa = 1e-10, L = 4.6e6, 15 h): the model gives kappa L n = 4.6e6 x 1e-10 x 20,000 = 9.2 mutations per lineage in 20,000 generations (Day: 'about 9'), against 45 in Barrick et al. 2009 (Day's figure, cited, full text not held); Day: so the model 'produces too few mutations, not too many'"
+  variant_of: M-913
+  used_by: [B4a]
+  sources: [cre@L52]
+  positions:
+    day: "A neutral copying-error model undercounts what the LTEE observed (9 against 45), so the 'copying errors give too much divergence' claim fails on Rimmer's own bacterial example"
+    critic: "The LTEE count is fixed mutations in one line, many beneficial (M-110, M-122); the model's kappa = 1e-10 is a per-site rate for the starting strain, and a mutator phenotype or selection explains more than a neutral clock would; the 45 is Day's reading of Barrick 2009 (abstract-only in the held literature), to be looked up"
+  resolution: lookup
+  status: open
