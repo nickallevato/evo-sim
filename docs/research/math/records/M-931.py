@@ -16,8 +16,8 @@ The record asserts every number the D-41 item-10 Myers review page states that i
   whitespace normalisation), and every "Myers (relaying Vox Day)" row of PM-1 is also in the interview or in 3.0;
 - 3.0's reference list: 11 entries = 6 LTEE-population papers + Gerrish & Lenski 1998 + 2 ape-genome papers + 2 by
   Day V and Athos C, so Myers's 11 / 7 / 2 / 2 (PZ-03, pm1@p23) reproduce with Gerrish & Lenski counted as LTEE;
-- the interview: 68 distinct questions (the page holds each twice); seven of them are on MITTENS's maths, including
-  "evolution is not a serial search" (pm1@p6 says Dembski does not "dig into the mathematics");
+- the interview: 68 distinct questions (the page holds each twice); at least seven of them are on MITTENS's maths,
+  including "evolution is not a serial search" (pm1@p6 says Dembski does not "dig into the mathematics");
 - imback (pm1c#2313304): 2.1e9 s / 3e13 cells = 7.0e-5 s (the stated 0.00007), 2.1e9 s = 66.5 years;
 - zetopan (pm1c#2313318): 100 / (2 x 38.4) = 1.30;
 - PM-2: GG-1's 3:30:28 = 3.508 h ("3½ hour"); PM-3: 2026 - 1859 = 167.
@@ -293,7 +293,7 @@ finish({
                   "comments_mapped": n_mapped_comments},
         "references": {"total": 11, "ltee_population": 6, "gerrish_lenski_1998": 1, "ltee_as_myers_counts": 7,
                        "ape_genome": 2, "day_self": 2, "myers_11_7_2_2_reproduce": True},
-        "interview": {"distinct_questions": 68, "maths_questions": len(MATHS_Q),
+        "interview": {"distinct_questions": 68, "maths_questions_at_least": len(MATHS_Q),
                       "serial_question_asked": True, "day_750_of_20_wording": True},
         "imback": {"seconds_per_cell": cell_t, "reproduces_stated": True, "years": round(years, 2)},
         "zetopan": {"per_person_3_0": per_person_30, "ratio": round(zet, 3)},
@@ -304,7 +304,7 @@ finish({
     "positions": {
         "day": {"reading": "3.0's G_f is an aggregate over overlapping sweeps (s8.1), so PM-1's serial description is a "
                            "misread; the interview Myers links asks the serial question and Day answers it",
-                "holds": "seven of the interview's 68 questions are on the maths, one of them the serial objection; "
+                "holds": "at least seven of the interview's 68 questions are on the maths, one of them the serial objection; "
                          "imback's parody hits a serial division, which G_f is not"},
         "critic": {"reading": "PM-1's charge holds against 3.0 s8.2's drift count and Appendix A; the process points "
                               "(no peer review, a short reference list, AI drafting) are facts",

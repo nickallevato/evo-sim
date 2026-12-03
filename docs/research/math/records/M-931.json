@@ -2,7 +2,7 @@
   "id": "M-931",
   "date": "2026-12-03",
   "script": "docs/research/math/records/M-931.py",
-  "script_sha256": "a749609669267e2e6467ee0a87621332fa964fb12104f817be3d070301e783c9",
+  "script_sha256": "f5f469b13dfca6168298419821954c690b04d8886c2f84d318f2d368355e864f",
   "object": "M-931",
   "inputs": [
     {
@@ -101,7 +101,7 @@
     },
     "interview": {
       "distinct_questions": 68,
-      "maths_questions": 7,
+      "maths_questions_at_least": 7,
       "serial_question_asked": true,
       "day_750_of_20_wording": true
     },
@@ -129,7 +129,7 @@
   "positions": {
     "day": {
       "reading": "3.0's G_f is an aggregate over overlapping sweeps (s8.1), so PM-1's serial description is a misread; the interview Myers links asks the serial question and Day answers it",
-      "holds": "seven of the interview's 68 questions are on the maths, one of them the serial objection; imback's parody hits a serial division, which G_f is not"
+      "holds": "at least seven of the interview's 68 questions are on the maths, one of them the serial objection; imback's parody hits a serial division, which G_f is not"
     },
     "critic": {
       "reading": "PM-1's charge holds against 3.0 s8.2's drift count and Appendix A; the process points (no peer review, a short reference list, AI drafting) are facts",
