@@ -1,0 +1,240 @@
+{
+  "id": "M-929",
+  "date": "2026-12-03",
+  "script": "docs/research/math/records/M-929.py",
+  "script_sha256": "8ab11d6083ce18a34db270a154379633956c6fc501a32d12007a673c6d784358",
+  "object": "M-929",
+  "variant_of": "M-503",
+  "inputs": [
+    {
+      "name": "U_human, U_ecoli, T, L",
+      "value": [
+        38.4,
+        0.00041,
+        252000,
+        3200000000.0
+      ],
+      "cite": "M-007, M-212; MITTENS 3.0 s4.3, s6.4, s7.1"
+    },
+    {
+      "name": "3.0 s4.1 non-mutator table (>= 95%, 10K-60K)",
+      "value": {
+        "Ara+2": [
+          19,
+          25,
+          31,
+          45,
+          55,
+          64
+        ],
+        "Ara+4": [
+          4,
+          31,
+          36,
+          38,
+          28,
+          68
+        ],
+        "Ara+5": [
+          16,
+          13,
+          38,
+          34,
+          14,
+          0
+        ],
+        "Ara-5": [
+          9,
+          16,
+          36,
+          7,
+          63,
+          60
+        ],
+        "Ara-6": [
+          15,
+          22,
+          26,
+          24,
+          24,
+          35
+        ]
+      },
+      "cite": "3.0 s4.1 (held text); re1@L21, re1@L23"
+    },
+    {
+      "name": "3.0 s3.3 50K averages",
+      "value": [
+        56.0,
+        36.8
+      ],
+      "cite": "3.0 s3.3; re1@L19"
+    },
+    {
+      "name": "3.0 s8.2 human Ne and drift time",
+      "value": [
+        [
+          10000,
+          33000
+        ],
+        [
+          20000,
+          66000
+        ]
+      ],
+      "cite": "3.0 s8.2; re1@L11, re1@pcug1j0"
+    },
+    {
+      "name": "Yoo ancestral Ne (as quoted in PS-1)",
+      "value": [
+        132000,
+        198000
+      ],
+      "cite": "M-917 inputs Ne_values"
+    },
+    {
+      "name": "s6.4 inputs",
+      "value": [
+        3200000000.0,
+        1.2e-08,
+        100,
+        0.1,
+        [
+          0.001,
+          0.01
+        ]
+      ],
+      "cite": "3.0 s6.4; re1@L25"
+    },
+    {
+      "name": "analogies",
+      "value": {
+        "mortgage_years": 30,
+        "loans": 11000,
+        "years": 200000,
+        "gestation_months": 9
+      },
+      "cite": "re1@pcug1j0, re1@pco74v0"
+    }
+  ],
+  "values": {
+    "marginal_series": {
+      "averages": [
+        12.6,
+        21.4,
+        33.4,
+        29.6,
+        36.8,
+        45.4
+      ],
+      "increments": [
+        12.6,
+        8.8,
+        12.0,
+        -3.8,
+        7.2,
+        8.6
+      ],
+      "gen_per_fix": [
+        794,
+        1136,
+        833,
+        1389,
+        1163
+      ],
+      "first_to_last": -0.3175,
+      "halves": [
+        33.4,
+        12.0
+      ],
+      "halves_ratio": 2.7833,
+      "halves_without_ara_p5": [
+        32.25,
+        24.5
+      ],
+      "halves_without_ara_p5_ratio": 1.3163,
+      "change_30_40K": {
+        "Ara+2": 14,
+        "Ara+4": 2,
+        "Ara+5": -4,
+        "Ara-5": -29,
+        "Ara-6": -2
+      },
+      "change_30_40K_without_ara_m5": 2.5,
+      "falls_of_25": 8
+    },
+    "cross_validation": {
+      "ratio": 1.5217,
+      "gen_per_fix": [
+        892.86,
+        1358.7
+      ]
+    },
+    "serial_count": {
+      "at_2Ne": [
+        3.818,
+        12.6
+      ],
+      "at_4Ne": [
+        1.909,
+        6.3
+      ]
+    },
+    "s6_4_per_individual": {
+      "mutations": 7680,
+      "deleterious": 768,
+      "printed_over_768": 5,
+      "fitness_768": {
+        "s=0.001": 0.4637,
+        "s=0.01": 0.000444
+      },
+      "reduction_768_s0.001": 0.5363,
+      "printed_fitness_s0.001": 0.0215
+    },
+    "chlca": {
+      "gap": 7823200.0,
+      "in_transit_4Ne": [
+        1536000.0,
+        5068800.0
+      ],
+      "pipe_full_count": 9676800.0,
+      "pipe_full_closes": 0.0,
+      "ancestral_per_lineage": {
+        "10000": 10444800.0,
+        "33000": 12211200.0,
+        "132000": 19814400.0,
+        "198000": 24883200.0
+      },
+      "share_of_gap_closed": {
+        "10000": 0.0982,
+        "33000": 0.324,
+        "132000": 1.2958,
+        "198000": 1.9438
+      },
+      "N_anc_to_close": 101864.6
+    },
+    "analogies": {
+      "loans_in_transit": 10950,
+      "loans_rounding": 0.00457,
+      "parody_population": 266666.67
+    },
+    "lookups": {
+      "ltee_wall_clock_years": 24.74,
+      "authors": 2,
+      "references": 11,
+      "thread_comments": 103,
+      "num_comments_field": 93
+    }
+  },
+  "positions": {
+    "day": {
+      "reading": "the LTEE net high-frequency count is the throughput; neutral fixation on a human timescale is hitchhiking bounded by sweeps",
+      "holds": "the marginal series halves 33.4 to 12.0 (still 1.32x with Ara+5 left out); a full ancestral pipe adds nothing above mu L T (9.68M, 1.81x short); 768 at s = 0.01 is still fitness 4.4e-4"
+    },
+    "critic": {
+      "reading": "the 4-13 is serial; >= 95% is not fixation; the series fluctuates",
+      "holds": "the series and 52% reproduce; the 30-40K drop is one population (Ara-5, -29); counts fall in 8 of 25 intervals, which a true-fixation count cannot do; per individual the s6.4 count is 768 and at s = 0.001 the cost is 54%, not 98%; ancestral polymorphism closes the gap at N_anc about 1.0e5"
+    }
+  },
+  "notes": "Fetched read-only 2026-12-03 from Arctic Shift: tree-1wss2wj.json sha256 fc57f761... (identical to bib-critics RE-1), post-1wss2wj.json sha256 d714ad47... (archived 20 s after posting: the first version, without the later 'Disclosure' line and link fix the thread reports). No comment by Day; no Day-side maths in the thread."
+}
