@@ -87,6 +87,8 @@ objects:
   - gg3@pdcdvzf
   - gg3@pd99y5x
   - pm2c#2313404
+  - cm1@00:07:13
+  - cm1@00:07:44
   positions:
     day: 'Standing variation shortens only the wait for a beneficial allele, not the fixation time; admits the LTEE is a worst case for mutation supply; cites Lynch on prokaryote efficiency. As stated this fails: a standing start (p0 0.01-0.5) cuts sweep time 27-50% at Ne = 1e4, capped at 2x for p0 <= 0.5 (M-103 record), which is small against the shortfalls'
     critic: Clonal start and no recombination make the comparison apples-to-oranges (Matthews, in vid02); Day replies to a position critics say they do not hold (that humans fixate faster than bacteria)
@@ -237,6 +239,7 @@ objects:
   used_by: [B, B2]
   sources:
   - mailvox
+  - cm1@00:14:40
   positions:
     day: Neutral drift and bottlenecks are not a retreat; the halving is "done the math" (unreleased here; Relictation paper)
     critic: No critic reply in the window; Gemini's concessions are an LLM output, not a derivation; the species-lifespan premise and what counts as one lineage are open
@@ -313,6 +316,8 @@ objects:
   - gg4@02:47:53
   - gg4@03:03:29
   - gg4@03:04:19
+  - cm1@00:07:39
+  - cm1@00:08:27
   positions:
     day: MITTENS is a rate calculation, not a latency calculation; anticipated in the book
     critic: 'Hancock: the arithmetic assumes each mutation arises and fixes before the next; the LTEE regime may not transfer (M-103)'
@@ -327,6 +332,8 @@ objects:
   - evo008
   - gg1@00:50:46
   - gg1@00:50:58
+  - cm1@00:14:50
+  - cm1@00:14:59
   positions:
     day: 'WD: not the waiting-time problem, "an empirical audit of observable fixations", better called the fixation problem'
     critic: 'Matthews: still a waiting-time problem, mutation rate and fixation rate used interchangeably since Axe''s early-2000s paper'
@@ -448,6 +455,7 @@ objects:
   sources:
   - smokescreen
   - gene-flow
+  - cm1@00:14:40
   positions:
     day: Relictation is an identified, proved and quantified mechanism; no further mechanism will close the gap
     critic: 'No inputs or derivation in either post (the Relictation paper is the source, unreleased calculation per M-112 context); the 8% depends on the M-102 required rate and on N_e, g, d choices (M-110, M-114); hitchhiking is linked sites, not an additional free count'
@@ -489,7 +497,7 @@ objects:
   kind: parameter
   statement: Mean neutral fixation time conditional on fixation = 4 Ne generations (Kimura and Ohta 1969 Eq. 15); the "pipe length"; Day applies 4 Ne = 228,000 at ancestral census ~100,000 (Vk=5) and 29 billion at census 8 billion
   used_by: [B1, B1a, B1b, B1d, B5f, B7b, E4, F, F3, F5, H9]
-  sources: [B1a#q1, B1b#q1, B1d#q2, B1d#q3, B7b#q1, mc1c#337074301, mc2@L10, mc2c#375157428, kt@L39, kt@L45, ps1@s3.2, jb1@p12, gg1@02:15:33, gg1@02:15:45, gg1@02:16:01, gg1@02:16:23, gg1@02:16:50, gg4@03:04:08, re1@L11, re1@pcug1j0, pm2c#2313404]
+  sources: [B1a#q1, B1b#q1, B1d#q2, B1d#q3, B7b#q1, mc1c#337074301, mc2@L10, mc2c#375157428, kt@L39, kt@L45, ps1@s3.2, jb1@p12, gg1@02:15:33, gg1@02:15:45, gg1@02:16:01, gg1@02:16:23, gg1@02:16:50, gg4@03:04:08, re1@L11, re1@pcug1j0, pm2c#2313404, cm1@00:08:17]
   positions: {day: 4Ne is the transit time that sets the window correction and the pipe length; at census 8 billion the pipe is 29 billion generations long, critic: 'The 4Ne average is textbook and accepted; the 29 billion does not follow from the same Ne/N (4Ne = 1.83e10); elapsed time is long compared with 4Ne for 252,000 generations only if Ne is small (justatest90)'}
   resolution: lookup
   status: resolved
@@ -570,7 +578,7 @@ objects:
   kind: formula
   statement: 'Expected neutral fixations on the human lineage as the product of a per-generation mutation count, a fixation probability and generations: McCarthy 450e9/20,000 = 22.5M (20M time-adjusted), Mansfield 1 per generation, Hancock 76.8 per generation, Nesslig20 2 x 75 x 252,000 = 37.8M, justatest90 38.4 x 252,000 = 9.7M, relayed 7.2M, Hossjer d x mu 7.6M, Day corrected 8.25'
   used_by: [B3e, B5a, B5b, B5c, B5d, B5e, B5f, B5h]
-  sources: [B3e#q1, B3e#q2, B5a#q1, B5a#q2, B5a#q3, B5b#q1, B5b#q2, B5c#q1, B5c#q4, B5d#q1, B5d#q2, B5e#q1, B5e#q2, B5f#q1, B5f#q3, B5h#q1, B5h#q2, mc1@L51, mc1@L53, mc1@L54, mc1c#337116873, mc2c#340149310, mc2@L9, mc2@L13-L15, mc2@L16, mc2@L18, mc2c#375371851, mc2c#345248135, kt@L39, kt@L41, kt@L115, ps1@s2.2, gg1@01:45:35, gg1@01:51:08, gg1@01:51:32, gg1@01:52:18, gg1@01:55:25, gg1@01:56:42, gg1@01:58:42, gg1@02:02:07, gg1@02:04:14, gg4@01:38:35, gg4@01:39:04, gg4@01:39:55, gg4@02:17:05, gg4@02:18:34, gg4@00:37:43, gg4@00:37:51, gg4@02:35:40, gg4@02:37:18, gg4@02:37:49, gg4@02:41:22, gg4@02:42:45, gg4@02:44:02, gg4@03:04:08, gg4@03:04:19, RE-06, re1@L13, re1@pcug1j0, gg3@pd8up6t, gg3@pdbgj4h, gg3@pdug1oj, gg3@pdcrd62, pm1c#2313318, cf3@p17]
+  sources: [B3e#q1, B3e#q2, B5a#q1, B5a#q2, B5a#q3, B5b#q1, B5b#q2, B5c#q1, B5c#q4, B5d#q1, B5d#q2, B5e#q1, B5e#q2, B5f#q1, B5f#q3, B5h#q1, B5h#q2, mc1@L51, mc1@L53, mc1@L54, mc1c#337116873, mc2c#340149310, mc2@L9, mc2@L13-L15, mc2@L16, mc2@L18, mc2c#375371851, mc2c#345248135, kt@L39, kt@L41, kt@L115, ps1@s2.2, gg1@01:45:35, gg1@01:51:08, gg1@01:51:32, gg1@01:52:18, gg1@01:55:25, gg1@01:56:42, gg1@01:58:42, gg1@02:02:07, gg1@02:04:14, gg4@01:38:35, gg4@01:39:04, gg4@01:39:55, gg4@02:17:05, gg4@02:18:34, gg4@00:37:43, gg4@00:37:51, gg4@02:35:40, gg4@02:37:18, gg4@02:37:49, gg4@02:41:22, gg4@02:42:45, gg4@02:44:02, gg4@03:04:08, gg4@03:04:19, RE-06, re1@L13, re1@pcug1j0, gg3@pd8up6t, gg3@pdbgj4h, gg3@pdug1oj, gg3@pdcrd62, pm1c#2313318, cf3@p17, cm1@00:08:17, cm1@00:08:27]
   positions: {day: 'Mutations are not fixations: 30 cannot fixate per generation; the corrected calculation gives 8.25 fixations against 20 million required', critic: 'Neutral mutations fix at the rate they arise, so supply x 1/(2N) = mu per site per generation gives millions over 252,000 generations, within a factor of 2 of the 17.5-20 million required'}
   resolution: derivation
   status: resolved
@@ -651,7 +659,7 @@ objects:
   kind: inference
   statement: 'Rhetorical finality and incredulity statements: "nothing can salvage selection or neutral theory" (Day), "mystifying" (Mansfield), "we are not here to save Darwin as a human" (Hancock); rule RH: no verdict, device and dialectical core recorded in ledgers/slips.md'
   used_by: [B, B5, B5j, D2k, D8, D13, G4, ROOT, ROOT-M, ROOT-B, ROOT-EP, ROOT-PG, FM8b]
-  sources: [B#q1, B5#q2, B5j#q3, FM8b#q1, mc2@L3, mc2@L7, mc2@L11, mc2@L20, mc2c#338945912, mc2c#339661243, mc2c#340154038, mc2c#344346806, mc2c#344345706, mc2c#375243661, kt@title, kt@L1, kt@L75, kt@L115, ktc#pdta6e3, ktc#pdtdju7, ktc#pdtfksi, ktc#pdtfyab, jb1@p1, jb1@p17, jb1@p19, jg1@00:10, jg1@01:52, jg1c#AbPL4ON-POa, jg1c#AbQ_ZrVnAua, B2026-09-30@title, gg1@title, gg1@01:28:48, gg1@01:29:10, gg1@01:33:32, gg1@01:36:48, gg1@01:39:35, gg1@01:40:03, gg1@01:41:03, gg1@02:02:18, gg1@02:02:29, gg1@02:03:19, gg1@02:03:53, gg1@02:04:59, gg1@00:26:50, gg1@01:19:59, gg1@02:16:31]
+  sources: [B#q1, B5#q2, B5j#q3, FM8b#q1, mc2@L3, mc2@L7, mc2@L11, mc2@L20, mc2c#338945912, mc2c#339661243, mc2c#340154038, mc2c#344346806, mc2c#344345706, mc2c#375243661, kt@title, kt@L1, kt@L75, kt@L115, ktc#pdta6e3, ktc#pdtdju7, ktc#pdtfksi, ktc#pdtfyab, jb1@p1, jb1@p17, jb1@p19, jg1@00:10, jg1@01:52, jg1c#AbPL4ON-POa, jg1c#AbQ_ZrVnAua, B2026-09-30@title, gg1@title, gg1@01:28:48, gg1@01:29:10, gg1@01:33:32, gg1@01:36:48, gg1@01:39:35, gg1@01:40:03, gg1@01:41:03, gg1@02:02:18, gg1@02:02:29, gg1@02:03:19, gg1@02:03:53, gg1@02:04:59, gg1@00:26:50, gg1@01:19:59, gg1@02:16:31, cm1@description, cm1@00:00:03, cm1@00:00:16, cm1@00:00:30, cm1@00:00:41, cm1@00:00:54, cm1@00:01:44, cm1@00:01:52, cm1@00:02:58, cm1@00:03:07, cm1@00:03:20, cm1@00:03:34, cm1@00:04:00, cm1@00:04:39, cm1@00:04:51, cm1@00:04:56, cm1@00:05:03, cm1@00:05:10, cm1@00:05:25, cm1@00:06:30, cm1@00:06:49, cm1@00:08:53, cm1@00:09:18, cm1@00:09:55, cm1@00:10:29, cm1@00:11:00, cm1@00:11:28, cm1@00:12:05, cm1@00:12:26, cm1@00:13:03, cm1@00:14:07, cm1@00:15:12, cm1@00:15:20, cm1@00:15:46, cm1@00:15:52]
   positions: {day: 'Finality claim: both mechanisms fail', critic: Incredulity and motive disclaimers; the dialectical core is in the neighbouring quotes}
   resolution: rhetoric
   status: resolved
@@ -1057,6 +1065,7 @@ objects:
   - E4#q4
   - F6#q1
   - Q72
+  - cm1@00:14:40
   positions:
     day: Below 10% replacement the formula holds; above it t = 4Ne breaks in quantifiable ways; the mechanism is established multiple-merger theory that is under-applied
     critic: The result is the known multiple-merger result and P_fix = 1/(2N) agrees with the critics' own chains (keruru); growth with N needs family size proportional to N (sweepstakes), and at 2N >= 1,000 with realistic vertebrate variance f is below 1%
@@ -1133,6 +1142,9 @@ objects:
   - gg4@02:09:15
   - gg4@00:42:17
   - gg4@03:03:34
+  - cm1@00:07:44
+  - cm1@00:07:51
+  - cm1@00:08:00
   positions:
     day: The active zone imposes a hard capacity near 230 simultaneous sweeps, so pipeline width is limited
     critic: Interference is real under tight linkage but the cap is not reproduced for r = 1/2; Good 2017 shows many simultaneous competing variants, which is parallelism with interference, not a hard cap; human-scale loci and hard selection with linkage are untested
@@ -1384,6 +1396,8 @@ objects:
   - pm2c#2313407
   - CA-10
   - cf3@p38
+  - cm1@00:07:39
+  - cm1@00:08:17
   positions:
     day: 'MITTENS 3.0 includes parallel fixation; G_f is a measured throughput; Appendix A argues fixation must be sequential from the Barrier, which Day says is worded badly but correct'
     critic: "The calculation divides by a per-allele time and so assumes each mutation fixes before the next; evolution acts on populations in parallel; Appendix A's inference from p^n to sequential fixation is a non-sequitur"
@@ -1514,6 +1528,8 @@ objects:
   - gg4@00:52:36
   - gg4@01:28:51
   - cf2@p47
+  - cm1@00:08:05
+  - cm1@00:14:59
   positions:
     day: 'G_f is a measured total throughput of the LTEE, so mutation supply, selection and parallelism are inside the number'
     critic: 'The formula constrains an observed rate without saying which process produced it, so it is not itself a test of selection; the objection restates the supply objection (M-103)'
@@ -1999,6 +2015,7 @@ objects:
   - gg4@01:58:13
   - gg4@03:03:42
   - re1@L23
+  - cm1@00:07:51
   positions:
     day: The 1,322 is an all-cause figure; the natural-selection-only count is higher (4,615 or 24,500)
     critic: No formula is shown for 24,500 and the 1,408 uses a different method than the 4,615; three different figures for one quantity
@@ -2025,6 +2042,7 @@ objects:
   - cf3@p10
   - CA-11
   - cf3c#105838
+  - cm1@00:07:21
   positions:
     day: Wording "fastest" was meant of the throughput rate; Camestros concedes G_f is an average and not a time for one chromosome
     critic: A mean cannot be the fastest rate; point-mutator populations fix at 43-183 gen/fix
@@ -2068,6 +2086,7 @@ objects:
   - cf3@p13
   - cf3@p15
   - cf5@p19
+  - cm1@00:07:13
   positions:
     day: LTEE is the best case with every tool deployed under ideal conditions, so human shortfall is a lower bound
     critic: 'The ceiling needs the transfer to hold; a 93,659-fold supply gap and sexual recombination are unscaled (claim file A2e: non-sequitur)'
@@ -2461,6 +2480,10 @@ objects:
   - gg4@02:54:13
   - gg4@03:03:42
   - gg4@03:03:54
+  - cm1@00:07:51
+  - cm1@00:08:00
+  - cm1@00:08:05
+  - cm1@00:08:27
   positions:
     day: All required fixations are sweeps (linkage blocks are swept whole)
     critic: Only adaptive fixations pass through sweeps; neutral fixations need no sweep
@@ -2567,7 +2590,7 @@ objects:
   statement: "Gutsick Gibbon + Hancock GG-1 window 1 (t=01:28-02:05) arithmetic not held elsewhere: the slide's 205e6 - 180 = 204,999,820; Kimura's u(1/2N) -> 1/(2N) as s -> 0 and 2N mu x 2s/(4Ns) = mu; (98 + 206)/2 = 152; 'orders of magnitude' 76.8 / (180/252,000) = 107,520 (53,760 at 38.4); first estimate 40M is +3.3% over 38,707,200, and on the haploid SNV 19,353,600 the cited 35-40M SNVs are 1.81-2.07x; E. coli '4e-5' is -13% on 4.6e-5, and the measured mu moves the stated 22,000 to 2,439 (-88.9%) while 4.1e-4 < 1 < 38.4; GG-11 205e6/(2 x 252,000) = 406.75 ('407'), /76.8 = 5.30, /6.4e9 = 6.355e-8 ('6.1e-8', -4.0%), /3.2e9 = 1.271e-7; on Day's per-lineage 205M 813.5 per generation, 10.6x 76.8, 21.2x 38.4, 2.542e-7 per haploid site (+100%)"
   variant_of: M-212
   used_by: [B5c, A3d, A3x, A5c, B5]
-  sources: [gg1@01:28:09, gg1@01:43:58, gg1@01:52:18, gg1@01:53:22, gg1@01:54:24, gg1@01:54:31, gg1@01:57:02, gg1@02:00:51, gg1@02:01:07, gg1@02:01:20, gg1@02:01:58, gg1@02:06:08, gg1@02:17:06, gg4@00:49:14, gg4@01:38:35, gg4@01:39:55, gg4@01:59:11, gg4@02:12:03, gg4@02:13:09, gg4@02:18:34, gg4@00:37:43, gg4@00:37:51, gg4@02:35:40, gg4@02:37:18, gg4@02:44:02, gg4@03:00:47]
+  sources: [gg1@01:28:09, gg1@01:43:58, gg1@01:52:18, gg1@01:53:22, gg1@01:54:24, gg1@01:54:31, gg1@01:57:02, gg1@02:00:51, gg1@02:01:07, gg1@02:01:20, gg1@02:01:58, gg1@02:06:08, gg1@02:17:06, gg4@00:49:14, gg4@01:38:35, gg4@01:39:55, gg4@01:59:11, gg4@02:12:03, gg4@02:13:09, gg4@02:18:34, gg4@00:37:43, gg4@00:37:51, gg4@02:35:40, gg4@02:37:18, gg4@02:44:02, gg4@03:00:47, cm1@00:08:00]
   positions:
     day: "The 205M is per human lineage (slide gg1@01:26:49; Q14), so GG-11 needs 813.5 per generation, 10.6x the 76.8 and 21.2x the haploid SNV 38.4; the 38M match rests on the diploid 76.8, and on 38.4 the post-split SNV count is 19.35M, 1.81-2.07x short of the 35-40M cited; at the measured E. coli mu the neutral clock is 2,439 generations, not 22,000"
     critic: "k = mu reproduces exactly; human neutral supply is 107,520x the slide's per-generation rate (53,760x at 38.4); 205M is bases, not events (M-011), so neither 407 nor 813 is a point-mutation rate; the SNV remainder is ancestral polymorphism (B5c R4 B4a), which the null leaves out"
@@ -2647,7 +2670,7 @@ objects:
   statement: "Gutsick Gibbon roundtable GG-4 window 1 (t=00:45-01:45) arithmetic not held elsewhere: the relayed 'the latest numbers make the problem 10 times worse' is 205e6/20e6 = 10.25 on the requirement and 1,075,440/218,803 = 4.92 on the shortfall (printed 4.89), and 3.0's headline is 11.71x its own s7.3 requirement (11.74x on the printed shortfalls); the SNV-only 17.5e6 is 12.5% below the 2025 20e6; the LLM's 'roughly 1,600 selected fixations ... one substitution per 300 generations' over 6-7 My needs 480,000 generations (12.5-14.6 y each), the 1/300 budget is 1,000-1,167 at 20 y and 800-933 at 25 y, 1,600 is +47.7% on Day's 1,083 (no d) and 3.28x his 487.5 (d), and equals Day's G_f in generations per fixation; the panel's 1,000-2,000 positively selected alleles are 4.0-4.3 orders below 20e6 (5.0-5.3 below 205e6, 3.9-4.2 below 17.5e6) and stand against Day's own ceilings at 5.25-10.49x (3.0, 190.62), 10.94-21.88x (2025, 91.41), 0.42-0.83x (3.0 mutator, 2,407), 2.05-4.10x (Haldane with d, 487.5), 0.92-1.85x (without d, 1,083) and 0.86-2.0x (1/300 over 6-7 My at 20 y); 2026 - 1859 = 167 ('170 years')"
   variant_of: M-019
   used_by: [A6, A3a, A3b, H, A]
-  sources: [gg4@00:47:18, gg4@00:54:37, gg4@00:55:18, gg4@00:55:30, gg4@01:05:09, gg4@01:37:05, gg4@01:39:24, gg4@01:39:30, gg4@01:41:23, gg4@01:41:59, gg4@01:48:09, gg4@02:17:05, gg4@00:20:09, gg4@03:03:54, gg4@03:04:19]
+  sources: [gg4@00:47:18, gg4@00:54:37, gg4@00:55:18, gg4@00:55:30, gg4@01:05:09, gg4@01:37:05, gg4@01:39:24, gg4@01:39:30, gg4@01:41:23, gg4@01:41:59, gg4@01:48:09, gg4@02:17:05, gg4@00:20:09, gg4@03:03:54, gg4@03:04:19, cm1@00:08:05, cm1@00:08:27]
   positions:
     day: "On the panel's own adaptive count (1,000-2,000, uncited) MITTENS 3.0's non-mutator ceiling of 190.62 is still 5.25-10.49x short and the 2025 ceiling 10.94-21.88x, so separating neutral from selected substitutions shrinks the shortfall from 4-5 orders to about one but does not close it; the LLM 'review' answered a 1,600-fixation ceiling Day never stated (1,600 is his G_f; his Haldane figures are 1,083 and 487.5)"
     critic: "The required count is the adaptive one: 1,000-2,000 is 4.0-4.3 orders below 20e6; it fits Haldane's own 1/300 budget over 6-7 My at 20 y (0.86-2.0x), Day's no-d Haldane figure (0.92-1.85x) and the 3.0 mutator row (0.42-0.83x), and the LTEE G_f behind 190.62 does not transfer to humans (M-103); '10 times worse' is 10.25 on a base-pair requirement that is about 10x the event count (M-011)"
@@ -2659,7 +2682,7 @@ objects:
   statement: "Gutsick Gibbon roundtable GG-4 window 2 (t=01:45-02:20) arithmetic not held elsewhere: the spoken d cut 'like 225,000' is 450,000/2, 11.1% above 450,000 x 0.45 = 202,500, and 0.45 is a 55% cut, not a half (281.25 -> 126.56, 203.13 -> 91.41); 'and 75% of that is harmful' is 3/(3+1); MITTENS 3.0's 'No diploid masking' against the panel's 'faster in haploids ... if there is no dominance': Kimura's diffusion u for one new copy at N = 1e4, s = 0.01 is 0.0198 haploid and 0.0198, 0.00995, 0.00508, 0.00231, 0.000798 diploid at h = 1, 0.5, 0.25, 0.1, 0, so haploid/diploid per mutation is 1.00, 1.99, 3.90, 8.58, 24.8 and diploid/haploid per population (2N copies) 1.99, 1.005, 0.51, 0.23, 0.081; 3.0 s8.2's 'reduces the achievable fixations by the same proportion': 20.5 of 56 clone-pair fixations are hitchhikers (36.6%), 50,000/35.5 = 1,408.45 gen per beneficial fixation, 6.6% above 3.0's 1,321.59, so the beneficial-only ceiling is 252,000/1,408.45 = 178.92, 6.2% below the total"
   variant_of: M-103
   used_by: [A2e, A5f, A4, A4d, B9, A6]
-  sources: [gg4@01:48:09, gg4@01:51:25, gg4@01:52:03, gg4@02:05:26, gg4@02:05:42, gg4@02:05:58, gg4@02:06:23, gg4@02:12:26, gg4@02:17:05, gg4@03:03:04, gg4@03:04:19, re1@pcovtvf, re1@pcug1j0]
+  sources: [gg4@01:48:09, gg4@01:51:25, gg4@01:52:03, gg4@02:05:26, gg4@02:05:42, gg4@02:05:58, gg4@02:06:23, gg4@02:12:26, gg4@02:17:05, gg4@03:03:04, gg4@03:04:19, re1@pcovtvf, re1@pcug1j0, cm1@00:07:13, cm1@00:08:27]
   positions:
     day: "3.0's 'No diploid masking' holds per new mutation for any h < 1 (haploid 1.99x additive, 24.8x recessive) and per population for recessive alleles (0.51 at h = 0.25, 0.081 at h = 0); the panel itself grants it 'if ... there is no dominance', and Haldane's sieve is masking at work (recessive beneficial alleles are lost); the panel's d figures are loose (225,000 against 202,500, 'half' against 55%); 3.0 s8.2 answers the neutral-share objection: removing neutrals cuts the achievable count too"
     critic: "Per population at equal N and mu per copy, additive diploids fix as fast as haploids (1.005) and dominant ones twice as fast (1.99), so masking slows only recessive alleles; 3.0's 'same proportion' needs the human neutral share to equal the LTEE's 36.6% (6.2% on 3.0's own mixed basis), while the panel holds most human differences are neutral, and the beneficial-only ceiling (178.92) is barely below the total (190.68)"
@@ -2671,7 +2694,7 @@ objects:
   statement: "Gutsick Gibbon roundtable GG-4 window 3 (t=00:00-00:45, 02:20-end) arithmetic not held elsewhere: the 2019 formula on the 2025 count is 20e6/281.25 = 71,111-fold short; the panel's 25 over 60,000 is 2,400 gen/fix (1,600 is 40,000/25) and 600 - 25 = 575; 3.0's non-mutator table runs 0 to 68 (227 in all at 60K, mean 45.4); k = mu L as spoken is 4e6 x 1e-10 = 4e-4 for E. coli and 3.2e9 x 1e-8 = 32 for humans (80,000x); at mu L = 38.4 per lineage the neutral count is 9.68M, 12.48M and 17.28M over 252,000, 325,000 and 450,000 generations (0.55-0.99 of 17.5M, 0.48-0.86 of 20M), 34.56M only at 2 mu L over 450,000; the book's 98% gives 3e9 x 0.02 = 6e7 against 3.69e7 at 1.23%; at the fastest counting rule (523 gen/fix) 3.0's shortfall is 425,456 (205M) or 36,319 (17.5M); 3.0's 4-13 drift fixations are 252,000/66,000 to 252,000/20,000; the 38,400 slip as spoken: 38,400 = 10 x 3,840, 'like 3,800' is 1.04% low, (1 - 1.2e-6)^3.2e9 = e^-3,840, log10 e^-384 = -166.8; the book's 80 years is 4 x 20 years, 4.2-43x shorter than Lynch's fitness-halving times"
   variant_of: M-212
   used_by: [A, A2, A2e, A3, A5h, A6, B, B9]
-  sources: [gg4@00:17:44, gg4@00:19:37, gg4@02:20:46, gg4@02:30:29, gg4@02:31:04, gg4@02:31:13, gg4@02:36:23, gg4@02:36:37, gg4@02:37:49, gg4@02:41:22, gg4@02:49:25, gg4@02:54:30, gg4@03:00:32, gg4@03:04:08, gg4@03:44:55, gg4@03:46:17, gg4@03:46:27, gg4@03:46:44, gg4@04:05:16, RE-02, re1@L11]
+  sources: [gg4@00:17:44, gg4@00:19:37, gg4@02:20:46, gg4@02:30:29, gg4@02:31:04, gg4@02:31:13, gg4@02:36:23, gg4@02:36:37, gg4@02:37:49, gg4@02:41:22, gg4@02:49:25, gg4@02:54:30, gg4@03:00:32, gg4@03:04:08, gg4@03:44:55, gg4@03:46:17, gg4@03:46:27, gg4@03:46:44, gg4@04:05:16, RE-02, re1@L11, cm1@00:08:17]
   positions:
     day: "The critics' own load formula, adopted, gives e^-384 at the corrected count and strengthens 'functionally dead'; the neutral count at mu L per lineage is 9.68M-17.28M, below the 20M the panel says it exceeds; the panel pairs 25 with 60,000 (2,400, not 1,600) and calls the LTEE-derived 1,600 made up; even the fastest counting rule leaves 3.0 425,456-fold short; the book's 98% gives 60M, consistent with the genome-wide 1.23% rounded"
     critic: "38,400 is 10x the product of its own printed inputs and stands uncorrected in 3.0 and its addendum; k = mu gives 9.68M-17.28M neutral fixations per lineage, within 2x of the requirement, against 3.0's 4-13 by drift alone, a serial count; the 2019 formula's 71,111-fold gap assumes every difference must be selected; the counting-rule spread moves 3.0's shortfall 2.53x"
