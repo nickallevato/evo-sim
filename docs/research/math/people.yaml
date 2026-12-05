@@ -6,7 +6,7 @@ people:
   will-duffy:     {name: "Will Duffy", side: ally, aliases: ["WD", "Will", "Will Duffy", "Duffy"]}
   erica:          {name: "Erica (Gutsick Gibbon)", side: critic, aliases: ["EV", "Erica", "GG", "Gutsick Gibbon"]}
   zach-hancock:   {name: "Zach Hancock", side: critic, aliases: ["Zach", "ZH", "Hancock", "Zach Hancock"]}
-  dan:            {name: "Dr. Dan", side: critic, aliases: ["Dan", "Dr. Dan"]}
+  dan:            {name: "Dr. Dan (GG-4 panel; narrator of the Creation Myths YouTube channel, @CreationMyths, bib CM-1: self-named \"Dan\" at cm1@00:01:44, GG-4 turns shown as \"what I said there\", cm1@00:01:30)", side: critic, aliases: ["Dan", "Dr. Dan", "Creation Myths", "CM"]}
   maddie:         {name: "Dr. Maddie", side: critic, aliases: ["Maddie", "Matty", "Dr. Maddie"]}
   mike-griffiths: {name: "Mike Griffiths", side: ally, aliases: ["Mike Griffiths", "MG"]}
   michael-lynch:  {name: "Michael Lynch", side: literature, aliases: ["Lynch", "Michael Lynch"]}
