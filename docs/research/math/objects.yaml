@@ -2747,3 +2747,14 @@ objects:
   resolution: derivation
   status: resolved
   resolved_by: docs/research/math/records/M-932.json
+- id: M-933
+  kind: model-choice
+  statement: "Fixation counts as a distance between human groups and an ape (Day 12-06, no number stated): the post reads 'the known number of different fixations' as setting each group's distance to chimpanzees or orangutans, so groups should differ in that distance; the inputs are the per-group fixed-difference counts to an ape genome and the split time of each lineage, none given. 'Closer' is read either as fixations since the human-chimp split or as within-species allele-frequency distance (PCA, the quantity the post says it does not know)"
+  used_by: []
+  new_claim: "Group-level genetic distances among human populations are, or will be shown to be, large enough that a group could be closer to a chimpanzee or orangutan than another group; Vox Day (day side)"
+  sources: [nau@L2, nau@L3]
+  positions:
+    day: "If fixations are the unit of distance (M-011, M-102), the count from each human group to an ape is a measurable number that need not be equal across groups, and the post expects the data to show it"
+    critic: "Fixed differences since the human-chimp split are shared by all humans, so the count to an ape differs between groups only through within-human variation (a small fraction); the post gives no data and the PCA measure it dismisses is an allele-frequency distance, a different quantity (to be looked up, not held)"
+  resolution: lookup
+  status: open
