@@ -1,0 +1,173 @@
+# Pass 2a (D-44, map only): evidence links for objects M-0xx, M-1xx, M-2xx, M-3xx with gap `link`.
+# Nothing computed. A check is linked only where its write-up computes or simulates the object's own statement
+# (grep of the R4 file for the object's quantity; heading and line range recorded). Locators are line numbers in
+# research/checks/results/<id>.md as of 2026-12-10. R4-X1-*, R4-RHclose* and R4-Q93close are never linked.
+M-001:
+  evidence: [R4-GAP06, R4-P1]
+  evidence_loc:
+    R4-GAP06: "'Results' table, l.11-28 (rows A1 generations, MITTENS F_max at G_f 1,322 = 190.6, shortfall on 205 M = 1.075e6): re-computes F_max = N_gen / G_f and the shortfall with Yoo's mu and generation times"
+    R4-P1: "Block E rows Q03, Q09, Q14, Q17, l.46-51: exact-rational recomputation of 9e6/20/1,600 = 281.25 (table printed 125), 91.41, 205e6/(252,000/1,322) = 1,075,437 and 91,623 (this check is not on the objinfo near list; added because it recomputes the version arithmetic)"
+M-002:
+  evidence: [R4-GAP06]
+  evidence_loc:
+    R4-GAP06: "'Files' l.5-10 and 'Results' table l.11-28: propagates Yoo 2025 mu 1.25e-8 and node generation times 24.5 / 21.75 y through the 252,000-generation count (252,000 / 257,143 / 289,655), i.e. tests the t_div and g_len inputs"
+M-003:
+  evidence: [R4-P1]
+  evidence_loc:
+    R4-P1: "Block E rows Q58, Q62, Q85, l.58: recomputes 1,321.6 (60,000/45.4), 909.1 and 1,587.3 from the printed inputs; arithmetic of the G_f values only, the provenance of the inputs (LTEE 20,000 vs 40,000 generations, 25 mutations) is not tested (P1 is not on the near list; flagged uncertain)"
+M-006:
+  evidence: [R4-A2e, R4-F2-A]
+  evidence_loc:
+    R4-A2e: "'Headline' l.11-19 and 'Results against the pre-registered predictions' l.21-47: per-generation F = human rate / (1/G_f) from a clonal class process plus Weissman-Barton, with supply scaling kappa = 1 to 93,659, recombination mode and N_e varied; tests whether 1/G_f caps the human rate with no scaling"
+    R4-F2-A: "'A-sim / LTEE scaling results' l.35-56: simulated supply response of G_f = 1/k (100x supply gives 2.9-4.8x, not 100x) and the asexual vs free-recombination factor; tests the no-scaling and no-recombination assumption of the ceiling"
+M-008:
+  evidence: [R4-GAP07b-alignment, R4-GAP07c, R4-GAPS-04-07-02, R4-P1]
+  evidence_loc:
+    R4-GAP07b-alignment: "'0. Headline' l.7-20 and '9. Comparison with the literature figures' l.270-281: direct alignment count of SNV (37.77 M) and indel (4.30 M) events, 21.05 M per lineage, against the 35e6 SNV + 5e6 indel basis and the 15e6 / 20e6 / 17.5e6 requirements"
+    R4-GAP07c: "'5. Corrected ratio' l.122-128: Day's SNV-only 17.5 M (35 M / 2) against 15.94 M measured fixed SNVs per lineage (+9.8%), all events 17.89 M (-2.2%), and the 91,800 shortfall rescaled"
+    R4-GAPS-04-07-02: "'2.1 Headline' l.251-258 (GAP-07): event count 18-22.5 M per lineage, 'supports Day's 17.5M (A3b) and 20M (A3, 2025) magnitudes'"
+    R4-P1: "Block E row Q17, l.51: 17.5e6/191 = 91,623, 252,000/105 = 2,400, 7,270.5; implied G_f 104.7 (not on the near list; added for the 3.0 version arithmetic)"
+M-012:
+  evidence: [R4-GAP07b-alignment]
+  evidence_loc:
+    R4-GAP07b-alignment: "'7. Lineage split' l.234-254: SNV polarization against gorilla gives human 48.0% / chimp 50.8%, per-lineage events 20.1-20.6 M vs 21.5-22.0 M; 'the support for halving the total comes from the SNV split'; tests whether the total should be halved to a per-lineage figure"
+M-013:
+  evidence: [R4-H-C2]
+  evidence_loc:
+    R4-H-C2: "'C2 / C2a / A4: the turnover coefficient d', 'Derivation' and 'Simulation results' l.63-87: d = int(mu l v) = mean cumulative hazard at age of mothers (0.789 vs 0.784), T x dr / s_gen = 1.000 for hazard, fecundity and survival scenarios; d is a hazard-scale to per-generation unit conversion"
+M-014:
+  evidence: [R4-H-C2]
+  evidence_loc:
+    R4-H-C2: "'C2d / identifiability' l.94-99: three trajectories fit with four unknowns; Day's published s ranges give d in [0.481, 0.568]; scaling s by 0.75 / 1.25 moves it to [0.638, 0.756] / [0.387, 0.456]; tests the d = 0.45 estimate, does not reproduce it from the aDNA trajectories"
+M-017:
+  evidence: [R4-P1]
+  evidence_loc:
+    R4-P1: "Block E row Q19, l.52: 252,000 / 27,600 = 9.13 against the printed 8 (-12%), exact rational arithmetic"
+M-018:
+  evidence: [R4-GAPS-04-07-02]
+  evidence_loc:
+    R4-GAPS-04-07-02: "'3. GAP-02: sweep-scan detection window' l.388-536 (3.1 headline l.390-399, 3.4 model E_detect = K x W / T l.447-459, 3.5 results l.460-495): 3,200 sweeps over 325,000 generations give about 98 detectable in a 10,000-generation window at power 1; 32,000 or N_e 33,000 gives 1,000-3,250"
+M-019:
+  evidence: [R4-GAPS-04-07-02]
+  evidence_loc:
+    R4-GAPS-04-07-02: "'3.7 Answer to the brief' l.506-514 with 3.4-3.5 l.447-495: detectable-sweep counts under Day's all-fixations reading (K 3,200-32,000, hitchhikers carried by sweeps) and under an adaptive-only count (10^3-10^6); reports both, does not settle which model is right"
+M-103:
+  evidence: [R4-A2e, R4-F2-A]
+  evidence_loc:
+    R4-A2e: "'Results against the pre-registered predictions' l.21-47, rows P2b (clonal vs map 36.8, 5.8-40x) and P4b (clonal humans at kappa 93,659): effect of recombination on the transfer of the LTEE rate to humans"
+    R4-F2-A: "'F2 results' l.10-34 and 'A interpretation' l.51-55: interference factor under clonal, free and map recombination; the asexual LTEE ceiling vs a recombining genome (factor about 7 at s = 0.01, extrapolated)"
+M-106:
+  evidence: [R4-H3-human, R4-H8, R4-HF]
+  evidence_loc:
+    R4-H3-human: "'Headline' l.7-22 and '6. Adjudication' l.433-437: tests the shared reproductive budget (sum s_i <= s_max) with concurrent sweeps in individual-based runs; structure held, the parameter is ln R not a fixed 10%"
+    R4-H8: "'3. Main results' l.26-59 and '5. Interpretation' l.88-91: measures open loci and sum s_i in hard and soft arms; with free recombination a bounded differential does not bound sum s_i (bears on whether the budget sets the throughput)"
+    R4-HF: "'HF-a soft-selection rate limit' l.60-102 and 'HF-b truncation and synergistic epistasis' l.103-135 (scoring table l.120-127): s_max under truncation is R by construction; Term 3 as a rate bound tested across selection mechanisms"
+M-107:
+  evidence: [R4-H-C2]
+  evidence_loc:
+    R4-H-C2: "'C2 / C2a / A4' l.65-80: 'Equivalence: g_eff = d g_nominal is the same as standard theory with generation length T/d'; d is a unit conversion, not a correction to the speed of selection; Day-side steelman l.69-70 (d s is exact for hazard-scale s)"
+M-108:
+  evidence: [R4-GAPS-04-07-02, R4-GAP07b-alignment, R4-GAP07c, R4-GAP07t]
+  evidence_loc:
+    R4-GAPS-04-07-02: "'2. GAP-07: indel and SV event counts from germline rates (k = mu)' l.249-360 (headline l.251-258, procedure l.306-316): SNV plus indel plus SV events per lineage from rates x T, 18-22.5 M, against the SNV-only divergence"
+    R4-GAP07b-alignment: "'5. Indel events by size class' l.153-169 and '0. Headline' l.7-20: indel events counted directly from the alignment (4.30 M) alongside 37.77 M SNV columns"
+    R4-GAP07c: "'4. Indels and SVs' l.92-121: human-lineage indel/SV events and the fixed share"
+    R4-GAP07t: "'Results' l.16-44: the same event count redone on the T2T alignment (24.14 M events per lineage)"
+M-111:
+  evidence: [R4-B3b-C1, R4-B2f, R4-P1, R4-XT, R4-B1c-B4a]
+  evidence_loc:
+    R4-B3b-C1: "'B3b: Balloux and Lehmann 2012 reproduced' l.5-33: simulated k/mu for constant, fluctuating and overlapping-generation cases (overlap with selection gives k/mu 0.2639-0.4583 vs theory, no overlap gives 1.000)"
+    R4-B2f: "'Results against predictions' row P7, l.50: stationary-start flux/mu = 1.000 at every T, empty-start flux/mu = F(T) (0, 0.0031, 0.614, 0.766, 0.99999)"
+    R4-P1: "Result table row A4, l.26: stationary past gives exactly mu per generation, an empty start gives a deficit tending to mu E[tau]"
+    R4-XT: "'Results' rows B0.5 (neutral k/U at equilibrium, l.18) and B3b (non-overlapping fluctuating N, l.25): fwdpy11 replication of k = mu at equilibrium and under fluctuating size"
+    R4-B1c-B4a: "'1. B1c' l.33-91: K / (U T) over 252,000 generations is 1.000 for constant Ne and 1.9-4.0 after a contraction; k = mu does not hold in finite time unless the population is static"
+M-113:
+  evidence: [R4-P1, R4-XT]
+  evidence_loc:
+    R4-P1: "Result table rows B1-B3, l.27-29: Kimura u(p) solves the backward equation, limits at p = 1/(2N), exact diploid WF / Kimura = 0.9944-0.9996 at the audit's parameters"
+    R4-XT: "'Results' row B0.3, l.16: fwdpy11 Kimura u(s, N) within 1.2-4.9% (n = 57) of the formula"
+M-115:
+  evidence: [R4-F1a, R4-F1b]
+  evidence_loc:
+    R4-F1a: "'Method' l.9-12 and 'Results' l.14-22: window of 7 latencies (L = (2/s) ln 2N) with k = 1, 10, 100 successful alleles per latency gives 7.1 / 71.9 / 702 fixations against the serial reading of 7; the average rate holds whether serial or overlapping (count fixed by construction of the supply, per the fix pass)"
+    R4-F1b: "'Method' l.10-12 and 'Results' l.13-21: in-transit count measured (L direct 333.3 / 17.07 / 0.984 vs rate x latency 335.5 / 16.8 / 1.01), Little's law, Poisson dispersion; overlap in 26% of generations even at the serial boundary"
+M-121:
+  evidence: [R4-H-C2]
+  evidence_loc:
+    R4-H-C2: "'C2 / C2a / A4' l.80 (Table 1 d values): Siler life-table family gives d(e0 = 32) = 0.79 and 0.93 against Day's 0.53 and 0.13-0.21 at e0 = 78 against 0.015; Table 1 not reproduced (stand-in tables), only the monotone decline in d with e0 is confirmed; the 0.86 wild-chimp value and the 'chart' are not tested"
+M-201:
+  evidence: [R4-B1c-B4a, R4-XT, R4-P1, R4-B2f]
+  evidence_loc:
+    R4-B1c-B4a: "'1.4 Reading' l.87-91: new-mutation column 0.84 (0.77) confirms Day's (T - 4Ne)/T = 0.84 at Ne = 1e4 as correct accounting for post-split mutations from an empty start; the ancestral-allele term is what an empty-start count omits"
+    R4-XT: "'Results' rows B1 empty-start counts and equilibrium counts, l.20-21: fwdpy11 empty-start counts 2.75 / 37.1 / 249 / 639 vs targets 2.53 / 41.1 / 304 / 802 (miss from T = 400, 10-20% low)"
+    R4-P1: "Result table row A4, l.26: empty start gives a deficit tending to mu E[tau], exact WF chain at M = 20"
+    R4-B2f: "'Results against predictions' row P7, l.50: empty-start flux/mu = chain F(T), within 5% of diffusion at x >= 4"
+M-203:
+  evidence: [R4-XT, R4-P1, R4-B2]
+  evidence_loc:
+    R4-XT: "'Results' rows B0.2 (neutral mean t_fix = 3.911-3.970 N, l.15) and B3 (mean t_fix / 4Ne = 0.98-0.995, l.24)"
+    R4-P1: "Result table rows C1-C2, l.31-32: diffusion conditional neutral fixation time tends to 4N; exact WF ratio 3.727 to 3.9995 N for N = 10 to 1e4"
+    R4-B2: "'Results against predictions' row P2, l.14: exact chain conditional mean 396.5 vs 4Ne = 400 (not on the near list; added because it computes the 4Ne mean directly)"
+M-204:
+  evidence: [R4-B2, R4-B2f, R4-B1e-Q2, R4-XT, R4-P1]
+  evidence_loc:
+    R4-B2: "'Results against predictions' rows P2-P4, l.14-16: exact chain F(T) vs exp(-pi^2 Ne / T) (ratio 19 to 4,850), human exponent pi^2 x 1.825e7 / ln 10 = 7.823e7 decimal orders, Day's WF demonstration of six fixations"
+    R4-B2f: "'Results against predictions' l.36-67 (P1-P7) and the table of exact F against C = exp(-pi^2 Ne / T) at T / Ne = 0.05 to 25.2"
+    R4-B1e-Q2: "'Results against predictions' rows P6c and P7, l.39-40: exact chain vs the Chalub-derived closed form F_C within 0.02, and its value against B2f at six x"
+    R4-XT: "'Results' row B2a exact-chain F_cond, l.19: fwdpy11 within 1.5% of the exact chain at G / N = 1-4; Day's exp(-pi^2/r) 1-2 orders below at r = 1 to 2"
+    R4-P1: "Result table row E-B2a, l.39 (the arccos transform gives the exponent -pi^2 N / G; Varadhan's theorem cited, prefactor not proved) and Block E row Q30, l.53 (pi^2 x 1.8e7 / ln 10 = 77.15 million decades vs printed 78 million)"
+M-205:
+  evidence: [R4-B2b, R4-B2, R4-P1]
+  evidence_loc:
+    R4-B2b: "'Results' l.12-24: simulated Ne against Wright (4N - 2) / (V_k + 2) for V_k 1-10 (sim / Wright 0.998-1.022) and the ceiling X = (V_k + 2) G / 16 (113,750 lineage and 35,000 species at V_k = 5)"
+    R4-B2: "'Results against predictions' row P5, l.17: 4Ne(N*) = G exactly with N* = X + 1/2"
+    R4-P1: "Result table row E-HL, l.38 (Ne = (4N - 2)/(V_k + 2) equals N at the WF V_k; solving 4Ne = G gives N = (V_k + 2) G / 16 + 1/2) and Block E row Q33, l.61 (113,750; 35,000; 28,409)"
+M-206:
+  evidence: [R4-C1d]
+  evidence_loc:
+    R4-C1d: "'4. keruru's temporal N_e' l.123-153 (including the estimator simulation l.144-153) and 'Result in brief' item 7, l.16: replicates keruru's temporal Ne (7.8k and 9.7k) and tests whether it contradicts Wright's 4N/(V_k + 2) at censuses 1e5 to 1e7 (gap of at least 6x survives; not established at an unsourced 1e7)"
+M-207:
+  evidence: [R4-B2, R4-B2f]
+  evidence_loc:
+    R4-B2: "'Results against predictions' rows P6 and P7, l.18-19: Day's best case (census 1e5, V_k = 5, 2 My, 25 y) exact F = 0.029; F = 0.95 at Ne 1e4 over 2 My"
+    R4-B2f: "table 'Exact F against C ... at the paper's three inputs', l.57-66: exact F 0.99999 / 0.761 / 0.606 at Ne 1e4 / 5e4 / 6.3e4, T = 252,000"
+M-212:
+  evidence: [R4-B5b]
+  evidence_loc:
+    R4-B5b: "'Inputs' l.10-14 and 'Results' l.15-26: supply S = n_dn x f / 2 x G per lineage with 100 and 76.8 mutations per zygote and neutral fraction 0.02 vs 0.918; identity 2 x N x 1/(2N) = 1"
+M-217:
+  evidence: [R4-B3g]
+  evidence_loc:
+    R4-B3g: "'Results against predictions' row P3, l.14: B4's 200-580 kya recalibration reproduces within 5% (corners 198 and 576 kya); with the N/Ne ratios set to 1 the divergence returns to 6-7 My (not on the near list; added because it recomputes eq. 7 outputs)"
+M-219:
+  evidence: [R4-B1c-B4a]
+  evidence_loc:
+    R4-B1c-B4a: "'2. B4a: two-lineage divergence with ancestral polymorphism' l.93-170 (comparison with CSAC l.164-170): exact expected pairwise divergence vs 2 mu T + 4 Ne_anc mu for Ne_anc 1e4 to 1.98e5, fixed vs polymorphic-but-different shares"
+M-222:
+  evidence: [R4-B9]
+  evidence_loc:
+    R4-B9: "'Readings' l.21-26 and 'Results' l.27-40: years to half and tenth fitness under relaxed selection (Lynch inputs 338-11,484 y to W = 0.5; Day premise 2 inputs 12-292 y); criterion centuries = 100-999 y"
+M-223:
+  evidence: [R4-B1e-Q2]
+  evidence_loc:
+    R4-B1e-Q2: "'Results against predictions' rows P3-P5, l.34-36 (Beta start: b(inf) = 4/9, a(inf) = 5/9; b' = -J(1); constraint 1 alone does not conserve the mean) and P6 l.37-39 (chain vs diffusion F)"
+M-301:
+  evidence: [R4-B3b-C1]
+  evidence_loc:
+    R4-B3b-C1: "'C1 / C1a / C6' l.35-54: panel designs D1 (same-population MAF >= 5%), D2 (African single male heterozygote), D3 (African MAF >= 5%) on the 1,143,671-SNP panel; enrichment of 10-90% starts 1.2-3.4x but suppression of >= 90% starts 5-30x; new-in-window mutations 5e-151 per site"
+M-302:
+  evidence: [R4-B3b-C1, R4-C1b, R4-C1c, R4-C1e]
+  evidence_loc:
+    R4-B3b-C1: "'C1 / C1a / C6' l.35-54: C6 denominator 630 = 150M x 1.2e-8 x 350 verified; uniform scaling to 1,233,013 sites 5.2; panel-aware model expectation 1,500-1,850 fixations on the panel"
+    R4-C1b: "'Results' l.8-20: simulated S21 (0-6000 BP counts) 17,198 (Ne 7,000), 10,959 (1e4) against Day's 21"
+    R4-C1c: "'Result in brief' l.8-15: model S21 1.5k-3.9k at constant Ne 1e4 (70-190x Day's 21); reaches 21 only at Ne about 1e5-2e5"
+    R4-C1e: "'Results' l.9-20 and post hoc rerun l.39-56: S21 under each published Holocene Ne trajectory vs Day's 21"
+M-303:
+  evidence: [R4-B3b-C1, R4-L5]
+  evidence_loc:
+    R4-B3b-C1: "'C1 / C1a / C6' l.35-54: exact neutral WF chain at Ne = 1e4, 280 generations: 50-90% starts expected 0.04 (v62) and 0.11 (v66), observed 1 and 3; equals expectation at Ne about 7,000; blog-style < 10% to > 90% event about 1e-48"
+    R4-L5: "'5. Results: mainstream model (ii) and neutral model (i)' l.190-217: neutral drift expectation for Z50, Z10, B10 is 0 and for M10 is 0.0196 (v62) / 0.83 (v66) at constant Ne 1e4"
+M-304:
+  evidence: [R4-H-C2]
+  evidence_loc:
+    R4-H-C2: "'C2c ratio identity' l.88-93 (TYR / SLC45A2 required-s ratio 0.4646-0.4778 for d 0.2-2.0, constant within 3%) and 'C2d / identifiability' l.94-99 (exact fit for every d, d interval comes from priors on s, s scaled by 0.75 / 1.25 moves d, chicken TSHR d 0.845 additive / 1.13 recessive)"
