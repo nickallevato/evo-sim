@@ -18,7 +18,12 @@ source (post, paper, video, book)  ->  statements (verbatim, located)
 | `people.yaml` | Speaker registry (alias -> person, side). `research/tools/people_pages.py` writes `docs/people/` from the source maps. |
 | `pilot/` | Test runs of the `deref-source` skill and their scoring. |
 | `research/tools/math_map.py` | Read-only: lint the map, and print what is left (open objects by resolution, CPU-hours by host). |
-| `research/tools/math_trace.py` | Read-only: grade each object and node T0-T4 (record -> study -> computed check -> simulation); `--write` regenerates `TRACEABILITY.md`. |
+| `research/tools/math_trace.py` | Read-only: grade each object on two axes, computation T0-T4 and rooting R0-R3, against its required level; `--write` regenerates `TRACEABILITY.md`. |
+| `research/tools/arg_map.py` | Argument ids (`AR-xxxxxx`), `show` (trace), `test` (re-run records), `index` (`arguments.yaml`, `ARGUMENTS.md`), `cards` (`WORKLIST.md`, `worklist/`). |
+| `arguments.yaml`, `ARGUMENTS.md` | Generated: every mapped argument with its id, speaker, side, objects and node; the reverse index object -> arguments. |
+| `WORKLIST.md`, `worklist/M-NNN.md` | Generated: one work card per object short of the standard. The math team's queue. |
+| `MATH-TEAM.md` | How the math team takes and closes a card. |
+| `literature-candidates.md` | Search results per math family (D-44 brief), to be turned into `literature:` fields card by card. |
 | `TRACEABILITY.md` | Generated matrix: tiers per object and node, unlinked checks, unverified parameters. |
 | `REVIEW-2026-12-10-traceability.md` | The traceability review (D-44) and its findings TR-1..TR-9. |
 | `REMAINING.md`, `compute-manifest.md` | The plan; the simulation queue (part 1 open sims, part 2 cross-checks; nothing registered). |
@@ -55,10 +60,12 @@ Every object that is settled by computation gets a **record** that later work ci
 
 `research/tools/math_map.py --lint` checks that every `resolved_by` file exists.
 
-## Traceability standard (proposed, D-44; owner approval pending)
-The aim: every verdict the audit sets rests on maths we hold as code, inputs we can trace to a study, and, where the claim is a population-genetic dynamic, a simulation inside the claim's own range. Tiers (computed by `math_trace.py`):
+## Traceability standard (D-44; the definition of "rooted" is the owner's, the tiers and required levels are proposed)
+**Rooted** (owner, 2026-12-10, verbatim): "a paper with experiements, and math, and whatever other research is our there that has math related to this argumen". So an object is rooted when it has published maths behind it, published experiments or data where it is a quantity, and a recorded search for other research with maths on the same argument. Our own record then reproduces the paper's maths. Where the claim is a population-genetic dynamic, our simulation reproduces it inside the claim's range.
 
-| Tier | An object reaches it when |
+Two axes, both computed by `research/tools/math_trace.py`:
+
+| Computation tier | An object reaches it when |
 |---|---|
 | T0 | mapped only: open or blocked |
 | T1 | resolved with a record (`.py` with asserts and a `.json` whose sha256 matches) |
@@ -66,10 +73,39 @@ The aim: every verdict the audit sets rests on maths we hold as code, inputs we 
 | T3 | `evidence:` (or `resolved_by`) names an R4 check whose write-up names its script |
 | T4 | that script, or the record itself, is stochastic (random draws or a forward simulator) |
 
-**Required tier by kind** (`required_tier:`):
-- `identity`, and arithmetic of a speaker's stated numbers: **T1**. A simulation cannot test an identity.
-- `parameter`, `empirical`: **T2**. The `variables:` keys must be `verified: true` against raw text (hard rule 2).
-- `formula`, `model-choice`, `inference` stating a time, rate, probability or capacity under drift or selection that a verdict field leans on: **T4**, a stochastic cross-check inside the claim's own parameter range. If every input of such a simulation is uncited (rule F, ST-05), the result shows only the input. Record it as `required_tier: T2` with a reason.
-- `rhetoric`: **none**.
+| Rooting | An object reaches it when |
+|---|---|
+| R0 | it cites no published paper (in `bib-literature.md`) |
+| R1 | it cites papers, none held in full text |
+| R2 | it cites at least one paper held in full text |
+| R3 | `literature:` is complete: the maths paper(s) are held, an experiment/data paper is held for parameters and empirical objects, `reproduces` names the paper equation or table the record asserts against, and `search` is recorded |
 
-An object short of its required tier is a gap. A verdict field resting only on gap objects is reported as "not yet rooted" in R5. It is not moved to `pending`; the field rules are unchanged. Node-level links inferred from claim-file prose do not count toward an object's tier. Only `evidence:` counts.
+**Required level by kind.** The default is computed by `required_for()` in `math_trace.py`; `required_tier:` on an object overrides it, with a reason.
+- `identity` → **T1** plus a recorded search (a simulation cannot test an identity).
+- `parameter`, `empirical` → **T2+R3**.
+- `formula`, `model-choice` that state a time, rate, probability or capacity under drift or selection → **T4+R3**. If every input of the simulation would be uncited (rule F, ST-05), set `required_tier: T2+R3` with a reason.
+- other `formula`, `model-choice` and `inference` → **T2+R3**.
+- `rhetoric` → **none**.
+
+Gaps named per object: `settle`, `papers`, `search`, `reproduce`, `link`, `variables`, `sim`. Each gap becomes a work card (`WORKLIST.md`, `worklist/M-NNN.md`, written by `arg_map.py cards`). A verdict resting only on objects with gaps is reported as "not yet rooted" in R5. It is not moved to `pending`; the field rules are unchanged.
+
+New object fields (all optional until the card is worked):
+```yaml
+  evidence: [R4-F2-A]               # R4 checks that compute THIS object (confirmed against the R4 section, not a claim-file mention)
+  required_tier: T4+R3              # override of the default, with a comment giving the reason
+  literature:
+    math: [Kimura1962]              # bib-literature keys: where the formula or model comes from
+    experiment: [Kong2012]          # experiments or data for the quantity
+    related: [Hossjer2021, DesaiFisher2007]   # other research with maths on the argument, both sides
+    reproduces: "Kimura1962 eq. 10 -> records/M-203.py assert l.40"
+    search: "2026-12-10; Google Scholar, PubMed; 'fixation probability beneficial'; see literature-candidates.md §2"
+```
+
+## Arguments, ids and quick tests
+Every mapped argument (one row of a source map: a located verbatim statement, its steps and its objects) has a stable id `AR-xxxxxx`. The id is a hash of the source map, locator and quote. `research/tools/arg_map.py`:
+- `index` writes `arguments.yaml` and `ARGUMENTS.md`: arguments by object, by person, and dialectic arguments with no object.
+- `show <AR-id | M-id | node | person>` traces an argument through its steps and objects to records, checks, papers, node verdicts and argmap defeaters.
+- `test <ref> [--run]` re-runs the records behind a reference in check mode (asserts plus a staleness check of the `.json`). It takes about 10-30 s per object locally. R4 simulations are listed, not run.
+- `cards` writes one work card per object short of the standard.
+
+Cite an argument as `AR-xxxxxx` in claim files, reviews and posts. A row edit changes its id, and `index` reports ids that disappeared.

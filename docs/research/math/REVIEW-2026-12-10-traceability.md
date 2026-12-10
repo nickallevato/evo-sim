@@ -98,3 +98,32 @@ Phases P6a–P6e are token work with zero CPU. P6f is deferred CPU.
 - Node-level links overstate (see "Tiers").
 - No record was re-run (no CPU). Integrity was checked by sha256 and assert presence only. "Settled" means the record exists, not that it was re-executed today.
 - No source was fetched.
+
+## Addendum (same day): the owner's definition of "rooted", argument ids, and the math team
+The owner then defined the target, verbatim: "to me rooted is: a paper with experiements, and math, and whatever other research is our there that has math related to this argumen"; "i want the math objects and the arguments mapped. i want each argument made to be referencable to math and more quicily tested"; and "another agent team will run the math if you set up the project well enough, but they will do it slowly as issues come up".
+
+**Measured against that definition**, the audit is further from "rooted" than the tiers above suggest:
+- **107 of 160 objects (67%) cite no published paper at all.** 10 cite papers we don't hold in full. 43 cite one we hold. None has a complete `literature:` set (maths paper, experiment paper, search, and a record reproducing the paper).
+- **Several founding theory papers are not held in full text** (`bib-literature.md`):
+  - Kimura 1962, fixation probability: used by 8+ objects; OA but bot-blocked;
+  - Kimura and Ohta 1969, fixation time;
+  - Haldane 1957, cost of selection: quoted only through Nunney 2003;
+  - Crow and Kimura 1970;
+  - Barrick 2009, LTEE: used by 6 objects; paywalled;
+  - Desai and Fisher 2007, Hermisson and Pennings 2005, and Lynch 2010: abstracts only;
+  - Cannings 1974, Wright 1938, Charlesworth 2009, Frankham 1995.
+
+  A record such as M-205 (census ceiling) reproduces Day's arithmetic exactly, but no object cites the published Ne/Vk derivation it rests on (Wright 1938, Crow and Kimura 1970). Under the owner's definition that is a gap on both sides: the critics' replies cite the same unheld classics.
+- **Gaps against the standard:** search 158, reproduce 134, variables 134, link 110, papers 97, sim 44, settle 23. 2 of 160 objects meet it.
+
+**Built (mapping only):**
+- `arg_map.py`: 1,744 arguments with stable `AR-` ids. `show` traces an argument to its maths, papers, checks, verdicts and defeaters; `test --run` re-runs the records in about 10-30 s each, locally.
+- Generated files: `ARGUMENTS.md` (object ↔ argument index, by person), `WORKLIST.md` plus 158 cards, and `MATH-TEAM.md` (the slow, card-by-card procedure).
+- A Sonnet literature search (brief `owner-D44-lit-search-1`) fills `literature-candidates.md` for 16 math families.
+
+**Map gaps found on the way:**
+- 61 dialectic argument rows have no math object;
+- 94 speaker names are not in `people.yaml`;
+- 9 source-map rows are malformed (7 in `camestros-cf.md`, 2 in `branch-E.md`).
+
+They are listed in `ARGUMENTS.md` and are mapping fixes for the math team's first cards.

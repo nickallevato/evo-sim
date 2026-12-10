@@ -14,6 +14,9 @@ Mapped, not done. Counts are measured from the files of record at `cf9e0b0` by `
 | Objects with an object-level computed-check link | — | — | **14** (52 computed R4 checks unlinked) |
 | Parameters verified / total | — | — | 29 / 66 (11 literature entries unverified) |
 | Load-bearing nodes at T3+ (node level) | — | — | 32 of 33 (ROOT at T2, roll-up) |
+| Objects citing any published paper (rooting R1+) / one held in full (R2+) / fully rooted (R3) | — | — | **53 / 43 / 0** of 160 |
+| Objects meeting the standard (no gaps) | — | — | **2** of 160 (158 work cards) |
+| Mapped arguments with an `AR-` id / with a math object | — | — | 1,744 / 1,622 (61 dialectic rows with no object; 94 speakers not in people.yaml) |
 
 Tier counts and the full matrix: `TRACEABILITY.md`. Findings: `REVIEW-2026-12-10-traceability.md`.
 
@@ -27,12 +30,14 @@ P1 (map backfill, X-MATHMAP) and P2 (settle derivations and lookups, X-MATHRESOL
 | P2 | Settle derivations and lookups | done 2026-11-26 (0 open then) | — | — | — |
 | **P6a** | **Link pass.** Add `evidence:` to every object that an R4 check computes or simulates. Each link needs a located R4 section that tests the object's statement. A claim-file mention is not enough. Start with the 44 objects that have a computed check nearby (TRACEABILITY.md). | 52 checks, about 60 objects | Sonnet; seeded spot check, 8 links | 0 | — |
 | **P6b** | **Variables pass.** Fill `variables:` with `parameters.yaml` keys. Add the missing keys named in compute-manifest part 1: U_b, beneficial DFE, 100x mutator multiplier, chromosome count, hard-selection R, panel constants, E2's Ne 500 / T 5,000 / K / mu_b. | 160 objects | Sonnet | 0 | — |
-| **P6c** | **Verify the 11 literature parameters** against raw text (verbatim quote and locator): Kong 2012, Keightley 2012, Ne_modern_human, Yoo 2025 ancestral Ne, Takahata 1995, Charlesworth 2009, Frankham 1995, Haldane 1957, LTEE gens/day, old Ne placeholder (retire it), common-citation mutations per genome. Day's 26 unverified figures follow, cross-referenced to the fidelity checks already in claim files. | 11 + 26 entries | Sonnet lookup; Opus spot check | 0 | owner, only for texts not held (Frankham 1995 known not retrievable) |
+| **P6c** | **Root in published work** (owner's definition, D-44). For each object: the maths paper, the experiment or data paper, and a recorded search for other research with maths. Start from `literature-candidates.md` (Sonnet search, brief owner-D44-lit-search-1), then build a fetch list for the owner. Then extend records to reproduce the paper's equation or table. Within this phase, first **verify the 11 literature parameters** against raw text (verbatim quote and locator): Kong 2012, Keightley 2012, Ne_modern_human, Yoo 2025 ancestral Ne, Takahata 1995, Charlesworth 2009, Frankham 1995, Haldane 1957, LTEE gens/day, old Ne placeholder (retire it), common-citation mutations per genome. Day's 26 unverified figures follow, cross-referenced to the fidelity checks already in claim files. | 11 + 26 entries | Sonnet lookup; Opus spot check | 0 | owner, only for texts not held (Frankham 1995 known not retrievable) |
 | **P6d** | **Required-tier pass.** Set `required_tier:` on every object under the README standard. Then `math_trace.py` lists objects short of their tier. That list replaces the hand-picked part 2 queue. | 160 objects | Opus, one pass | 0 | owner approval of the standard (D-44 Q2) |
 | **P6e** | **Settle the 5 open objects** (M-921 and M-922: derivation; M-923, M-924, M-933: lookup). Teach `exit_gap.py` to count open objects as gap items so digest-added maths cannot sit invisible again (TR-5). | 5 objects + 1 tool change | Opus design, Sonnet lookup; lead for the tool | trivial local | — |
 | P3 / **P6f** | **Simulation campaign (deferred: no CPU now).** Part 1: M-301 (registered 1c6e983, launch only), M-505 + M-604 (shared engine), M-506. Part 2: the cross-check queue (compute-manifest part 2), refreshed by P6d. Each design is pre-registered before any run. | 4 + about 10 objects | Opus designs; operator runs | about 26 + ≤12 + ≤40 CPU-h, unmeasured | CPU availability (owner, 2026-12-10) |
 | P4 | Roll-ups: ROOT, ROOT-M, ROOT-FM | 3 nodes | Opus | none | P6f part 1; B5 aggregation rule (owner) |
 | P5 | R5: sensitivity table = simulator variable list (X-VARLIST); criticality pass; exit | — | Opus | small | P4, **P6b** (the variable list needs `variables:` filled) |
+
+**Who does it, and how fast:** a separate math agent team works the cards in `WORKLIST.md` one at a time, **slowly, as issues come up** (owner, 2026-12-10). It is not a campaign. Procedure: `MATH-TEAM.md`. The phases below describe the work, and the cards are how it is done. A card closes when `math_trace.py` shows no gaps for it. Progress is the card count in `WORKLIST.md`, not a date.
 
 **Order with no CPU:** P6e, then P6c, P6a, P6b and P6d. P6c comes early for balance: the unverified literature inputs are mostly critics' and consensus numbers (review, "Balance check"). P6a and P6b can run back to back but not in parallel, because both edit `objects.yaml` (one agent per shared file). P6d comes last because it reads P6a's links.
 
@@ -40,7 +45,7 @@ P1 (map backfill, X-MATHMAP) and P2 (settle derivations and lookups, X-MATHRESOL
 ```yaml
 - id: X-TRACE
   blocker: none
-  next: "P6a-P6e of docs/research/math/REMAINING.md: object-level evidence links, variables, literature parameter verification, required_tier, the 5 open objects. Done when math_trace.py reports no object short of its required tier except those queued in compute-manifest part 2 or blocked with a reason."
+  next: "P6a-P6e of docs/research/math/REMAINING.md, worked as the cards in WORKLIST.md (MATH-TEAM.md): object-level evidence links, variables, rooting in published maths/experiment papers plus a recorded search, records reproducing the papers, required_tier, the 5 open objects. Done when math_trace.py reports no object short of its required tier except those queued in compute-manifest part 2 or blocked with a reason."
 ```
 
 ## Known blockers only the owner can clear
