@@ -106,8 +106,14 @@ def main(argv):
                 block = keep
             while block and not block[-1].strip():
                 block.pop()
-            frag = yaml.safe_dump(a, sort_keys=False, allow_unicode=True, width=10**9, default_flow_style=None)
-            block += ["  " + l + "\n" for l in frag.splitlines()]
+            for k, v in a.items():  # one key at a time: a scalar-only mapping must not collapse to {k: v}
+                if isinstance(v, (dict, list)):
+                    frag = yaml.safe_dump({k: v}, sort_keys=False, allow_unicode=True, width=10**9, default_flow_style=None)
+                    if frag.startswith("{"):
+                        frag = f"{k}:\n" + "".join("  " + l + "\n" for l in yaml.safe_dump(v, sort_keys=False, allow_unicode=True, width=10**9, default_flow_style=False).splitlines())
+                else:
+                    frag = f"{k}: " + yaml.safe_dump(v, allow_unicode=True, width=10**9).replace("\n...\n", "").strip() + "\n"
+                block += ["  " + l + "\n" for l in frag.splitlines()]
             n += 1
         out.extend(block)
     new = "".join(out)
