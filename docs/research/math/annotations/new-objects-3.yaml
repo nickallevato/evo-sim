@@ -1,0 +1,218 @@
+# D-44 pass 3 (2026-12-10, map only): proposed new objects for the dialectic rows that fit no existing object.
+# Nothing computed. The lead assigns real ids (the NEW-3-nn ids are placeholders), adds the objects to objects.yaml, and puts the ids in the rows' Objects column.
+# Rows keep their quote and text; the Objects column of these rows stays 'none' until the lead applies this file. 'rows' lists the argument ids; 'sources' the source map and locator of each row.
+# Rows that do fit an existing object were mapped directly in docs/research/math/sources/*.md and are not listed here.
+objects:
+- id: NEW-3-01
+  kind: empirical
+  statement: 'Form, venue, length and availability of a source document, as opposed to its maths: page counts (MITTENS 3.0 as ''17 pages''), reference counts (an
+    appendix paper with 12-14 references against a stated 70-80 journal minimum), where in the book ''fixation'' is defined (chapter 12 of 16, after the fixation
+    arguments), a count of errors ''listed'' (40), Zenodo as repository not publisher, a link broken or corrected, a 3.5-hour lecture format. Several of these are
+    not held (book paywalled) and none moves a number in the MITTENS arithmetic.'
+  positions:
+    day: 'Day-side: the form of a document is not an argument; the tests are the numbers, and a late definition or a short reference list changes none of them (no
+      row argues that it does).'
+    critic: 'Critic-side: a late definition of the central term, a thin reference list and repository publication bear on how far a reader can rely on the text without
+      checking it; the audit scores that as exposition and authority, not as a verdict on the maths.'
+  used_by:
+  - A
+  - A4d
+  rows:
+  - AR-ee8dee
+  - AR-140877
+  - AR-cc7aab
+  - AR-203dfe
+  - AR-e24515
+  - AR-98ba52
+  - AR-ea7c93
+  - AR-610184
+  - AR-b70197
+  - AR-7e0a96
+  - AR-28f60e
+  - AR-e9e3e1
+  sources:
+  - creation-myths-cm1:cm1@00:05:36 (gg4@01:13:26)
+  - creation-myths-cm1:cm1@00:05:45 (gg4@01:13:34)
+  - creation-myths-cm1:cm1@00:05:57 (gg4@01:13:52)
+  - gutsick-gibbon-gg4-w1:gg4@01:07:43
+  - gutsick-gibbon-gg4-w1:gg4@01:23:04
+  - gutsick-gibbon-gg4-w1:gg4@01:23:15
+  - gutsick-gibbon-gg4-w1:gg4@01:07:34
+  - reddit-re1:re1@L1
+  - reddit-re1:re1@pco2kdp
+  - reddit-re1:re1@pco3ud3
+  - reddit-re1:re1@pco5vxo
+  - myers-pm:pm2c#2313409
+  resolution: lookup
+  status: open
+- id: NEW-3-02
+  kind: empirical
+  statement: 'AI authorship and AI assistance as a fact about the texts: MITTENS 3.0 names ''Vox Day and Claude Athos'' (two bylines, Zenodo creators ''Day, Vox''
+    and ''Athos, Claude''); the critics'' own posts (KITTENS, RE-1 and others) are AI-assisted; whether either matters to the merits. The byline fact is checkable
+    (one commenter misread it, another corrected it); the ''irrelevant to the merits'' and ''unquestionably some generative AI in the text'' statements are scope
+    or hedged claims.'
+  positions:
+    day: 'Day-side: the co-author is credited openly and authorship is not evidence; the maths is checked on its own terms.'
+    critic: 'Critic-side: AI involvement in the text, level unknown, is a reason for extra care in checking quotations and numbers; the same standard applies to the
+      AI-assisted critiques (the KITTENS post says so itself).'
+  used_by: []
+  rows:
+  - AR-150e17
+  - AR-d5a4ba
+  - AR-03baa4
+  - AR-b25845
+  - AR-28f60e
+  sources:
+  - creation-myths-cm1:cm1@00:02:34 (gg4@01:10:24)
+  - kittens-re2:kt@L11
+  - reddit-re1:re1@L5
+  - reddit-re1:re1@pcopjeu
+  - reddit-re1:re1@pco5vxo
+  resolution: lookup
+  status: open
+- id: NEW-3-03
+  kind: empirical
+  statement: 'Fidelity of a critic''s account of what Day argues: Bowers''s point 6 (''Day argues that new biological information cannot arise via mutation and selection''),
+    against Day''s reply (''I never made any such argument. Nothing like this ever appears in the book''). The library holds no Day statement of that claim; the book
+    is paywalled and not held, so it is unverifiable either way. Same family as M-416 (fidelity of Day''s account of the Wistar volume) with the direction reversed.'
+  positions:
+    day: 'Day-side: the attribution is a straw man; the thesis is a rate (fixations per generation), not that information cannot arise.'
+    critic: 'Critic-side: the attribution may paraphrase the book''s chapters on information (not held); until the text is read, neither the charge nor the denial
+      can be scored.'
+  used_by: []
+  rows:
+  - AR-096e75
+  - AR-b5564b
+  sources:
+  - bowers-jb1:jb1@p7
+  - bowers-jb1:jb1@p15
+  resolution: lookup
+  status: open
+- id: NEW-3-04
+  kind: empirical
+  statement: 'External biology claims in the Bowers reposting that bear on how many changes a phenotype needs rather than on the fixed-difference count: new genetic
+    information arises by gene duplication, horizontal transfer, exon shuffling and de novo genes; evo-devo shows small regulatory changes can produce large phenotypic
+    effects. Not checked here; no library object computes either.'
+  positions:
+    day: 'Day-side: regulatory changes are substitutions too and sit inside the observed count (jb1@p16); the throughput constraint is not exempted by calling them
+      regulatory.'
+    critic: 'Critic-side: if few regulatory changes suffice for a large phenotypic effect, the required number of fixations could be far below the observed divergence
+      count that the constraint is applied to; that is a claim about the requirement, not the rate.'
+  used_by: []
+  rows:
+  - AR-649702
+  - AR-70456b
+  sources:
+  - bowers-jb1:jb1@p7
+  - bowers-jb1:jb1@p8
+  resolution: lookup
+  status: open
+- id: NEW-3-05
+  kind: inference
+  statement: 'Stated competence and scope of a commentator or critic as a limit on what the source can be used for: ''I''m not a biologist, I''m not really a mathematician''
+    (Camestros, reading the book on its own terms), ''literature citations are from memory and should be verified'' and ''I have not seen Probability Zero'' (KITTENS),
+    ''80 to 90% of the science went straight over my head'' (a commenter vetting with AI), deferral of the population-genetics reading to another party''s videos
+    (Rimmer to Erika). Scope notes with no maths.'
+  positions:
+    day: 'Day-side: a reviewer who has not read the book or cannot follow the maths cannot have refuted it; the audit should not count such rows as rebuttals.'
+    critic: 'Critic-side: the limits are stated openly and every row is scored on its own checkable content; a speaker''s declared limits do not make a checkable
+      statement false.'
+  used_by:
+  - B
+  rows:
+  - AR-5db832
+  - AR-6e1a90
+  - AR-236d7e
+  - AR-f2ff0c
+  sources:
+  - camestros-cf:cf1@p12
+  - kittens-re2:kt@L11
+  - kittens-re2:ktc#pdtdju7
+  - paul-rimmer-2026-11-08:paul@L55
+  resolution: derivation
+  status: open
+- id: NEW-3-06
+  kind: inference
+  statement: 'Demarcation, testability and motive: whether science can say that certain genetic changes could not have occurred by undirected processes while being
+    silent on angels (Day, relayed by Camestros); the reply that a claim which cannot be tested is not scientific; the Lakatosian test of a research programme (does
+    it respond to criticism by adapting productively); ''explanations that can explain anything also explain nothing''; and Day''s statement that his faith is not
+    based on the historical origins of homo sapiens. No maths beyond the MITTENS conclusion it presupposes.'
+  positions:
+    day: 'Day-side: a demonstrated rate shortfall is a scientific result about undirected processes, and a limit on science''s reach (angels) is not a weakness of
+      the result.'
+    critic: 'Critic-side: a mechanism-agnostic design hypothesis can absorb any outcome, so it cannot be tested against the same data; the demarcation point is independent
+      of whether the arithmetic holds.'
+  used_by:
+  - ROOT
+  rows:
+  - AR-ad1ace
+  - AR-511ee7
+  - AR-9e9260
+  - AR-6edb69
+  - AR-6ec60c
+  sources:
+  - camestros-cf:cf6@p13
+  - camestros-cf:cf6@p15
+  - camestros-cf:cf6@p17
+  - camestros-cf:cf5@p6
+  - myers-pm:pm1@p26
+  resolution: derivation
+  status: open
+- id: NEW-3-07
+  kind: inference
+  statement: 'Whether a critique engages the mathematics or only asserts: Day on Bowers (''recombination is capable of resolving the problem without demonstrating
+    how it changes the mathematics''), Hunchback on the Camestros series (''does not really explain where VD''s math fails, he just shotguns his book''), and Matev''s
+    reading of Day''s refusal to engage McCarthy until his own basic-math questions are answered. The arithmetic is granted in several critic posts (CA-02); the dispute
+    is over inputs and readings.'
+  positions:
+    day: 'Day-side: a rebuttal without an equation or a number of its own is not a rebuttal of a quantitative claim; the critics supply no own G_f.'
+    critic: 'Critic-side: the arithmetic is not what is disputed; naming the inputs and readings that carry the conclusion is the rebuttal, and the ''step through
+      basic questions'' format is a procedural demand, not a calculation.'
+  used_by:
+  - A
+  - A5f
+  rows:
+  - AR-a9ac4d
+  - AR-08fe55
+  sources:
+  - camestros-cf:cf5c#106098
+  - matev-mv1:mc2c#339796317
+  resolution: derivation
+  status: open
+- id: NEW-3-08
+  kind: empirical
+  statement: 'Constancy of the mutation spectrum as an input to transfer from the LTEE and between humans and the mutators: MITTENS 3.0 s6 says ''the spectrum was
+    examined'' with no analysis, data or reference (KITTENS); documented shifts in particular human mutation types are said to undercut an unchanging spectrum without
+    implying an enormous rate increase (RE-1, uncited, rule F).'
+  positions:
+    day: 'Day-side: the spectrum was examined and does not change the rate-based ceiling; a shift in types is not a rate increase.'
+    critic: 'Critic-side: s6 shows no analysis or reference for the spectrum claim, and a changed spectrum bears on whether mutator-derived rates transfer; the point
+      is stated without a source.'
+  used_by:
+  - E
+  rows:
+  - AR-b03afc
+  - AR-78e466
+  sources:
+  - kittens-re2:kt@L79
+  - reddit-re1:re1@L25
+  resolution: lookup
+  status: open
+- id: NEW-3-09
+  kind: inference
+  statement: 'Wording slips and framing statements with no maths: Camestros''s ''has shown the necessary working out'' (the sense requires ''has not shown''; ledger
+    level) and the narrator''s framing sentence in the Creation Myths video (clips of his GG-4 turns ''sum up my feelings''). Recorded so that the row is not an unexplained
+    gap; no numerical content.'
+  positions:
+    day: 'Day-side: a typo in a critic''s post and a framing sentence in a video are not arguments.'
+    critic: 'Critic-side: agreed; the slip is corrected by the next paragraph of the same post and the framing sentence carries the dialectical content in the clips
+      it introduces.'
+  used_by: []
+  rows:
+  - AR-73d95e
+  - AR-4d334c
+  sources:
+  - camestros-cf:cf3@p41
+  - creation-myths-cm1:cm1@00:01:30
+  resolution: derivation
+  status: open

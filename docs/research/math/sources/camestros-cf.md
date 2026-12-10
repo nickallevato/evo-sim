@@ -2,14 +2,14 @@
 
 Held copies: `sources/raw/cf-2026-12-03/` (repo root, gitignored), fetched read-only 2026-12-03 with curl from the six post URLs listed on the category page of bib-critics CF-1..6 (`category.html`, `feed.xml` fetched with them):
 
-| Part | URL date | File | Bytes | sha256 |
-|---|---|---|---|---|
-| [1] | 2026/01/24 | `cf1.html` | 368,820 | 3e815b105390ab5ffcf136af9d5558ce6a0df3c359ea02c7fc024454aca72e93 |
-| [2] | 2026/01/25 | `cf2.html` | 238,715 | 5013dc0a1453f921624b2cadd690fe056458d6a3060cee76a8aff77732b82646 |
-| [3] | 2026/01/28 | `cf3.html` | 264,805 | 8f69552b17b61f69fe08095c4c91d91f5eb3254a89aece5f30defb48cba12b68 |
-| [4] | 2026/01/29 | `cf4.html` | 489,737 | ddad42a6f4e97097749547438e399bd418022d27b878ebc1542a141c42b4299d |
-| [5] | 2026/01/29 | `cf5.html` | 335,396 | 11dadbfd85d9922a81a4a79586f4701b856e78a00ccd38471618268427a8e40d |
-| [6] | 2026/01/31 | `cf6.html` | 278,265 | 1d9c0e8c6a05b66cfbd1faf8ca1867a20fb767fdb57d8a60bcb8348000db8aa9 |
+Part | URL date | File | Bytes | sha256
+---|---|---|---|---
+[1] | 2026/01/24 | `cf1.html` | 368,820 | 3e815b105390ab5ffcf136af9d5558ce6a0df3c359ea02c7fc024454aca72e93
+[2] | 2026/01/25 | `cf2.html` | 238,715 | 5013dc0a1453f921624b2cadd690fe056458d6a3060cee76a8aff77732b82646
+[3] | 2026/01/28 | `cf3.html` | 264,805 | 8f69552b17b61f69fe08095c4c91d91f5eb3254a89aece5f30defb48cba12b68
+[4] | 2026/01/29 | `cf4.html` | 489,737 | ddad42a6f4e97097749547438e399bd418022d27b878ebc1542a141c42b4299d
+[5] | 2026/01/29 | `cf5.html` | 335,396 | 11dadbfd85d9922a81a4a79586f4701b856e78a00ccd38471618268427a8e40d
+[6] | 2026/01/31 | `cf6.html` | 278,265 | 1d9c0e8c6a05b66cfbd1faf8ca1867a20fb767fdb57d8a60bcb8348000db8aa9
 
 The bib row holds one combined hash (`3817c193…`) over eight files of an earlier harvest (`ca-part1.html` … `ca-reading-vox-probzero.html`) that are not on disk; the new files cannot match it (the site re-serves each page with its theme, sidebar and the comments posted since). The fourteen quotes on file (CA-01..CA-14) are exact substrings of the paragraphs the quote file names, so the body matches (as the brief allows). The URL dates are one day later than the bib's first dates (2026-01-23/24 etc.; time zones); part [6] is dated 2026-01-31 in its URL, not 2026-01-30. Record M-932 re-checks every quote below against the fetch.
 
@@ -153,7 +153,7 @@ Other [4] paragraphs: the Gariépy debate and Wistar (p2), chapter 8's preamble 
 | cf4c#106218 | SteveK | "1) We ran 10,000 independent evolutionary trials (each individual lineage) 2) Each trial involved 20 million probabilistic events (fixations) 3) All 10,000 trials produced the same functional outcome (humanity)" | dialectic | Day-side argument. P1 fails: fixation is a population event, so 10,000 individuals in one population are not 10,000 trials of 20 million fixations; their lineages share ancestors and fixations. The step from the Darwillion to "identical outcomes" needs P1. | M-703, M-704 | G3 | n/a |
 | cf4c#106219 | Camestros | "Each individual lineage is not an independent event." | dialectic | Holds against P1 of cf4c#106218 (shared ancestry). | M-703 | G3 | n/a |
 | cf4c#106266 | Camestros | "Mutation is like, you pick out a lottery ball, change the number written on it slightly or maybe throw it away or put it back. There’s still a ton of randomness but independence is gone." | dialectic | Mixed: sequential states of a lineage are dependent (true, a Markov chain), but this is not the independence the Darwillion assumes (across sites), which holds approximately (M-703). The analogy aims at the wrong independence. | M-703 | G3 | n/a |
-| cf4c#106307 | Camestros | "No, I think independence of two events means that event A happening or not happening doesn’t change the probability of event B." | dialectic | The textbook definition; holds. | none | G3 | n/a |
+| cf4c#106307 | Camestros | "No, I think independence of two events means that event A happening or not happening doesn’t change the probability of event B." | dialectic | The textbook definition; holds. | M-703 | G3 | n/a |
 
 Other [4] comments (109): Shakespeare, Wistar and Ayala, a priori against a posteriori probability (PhilRM, cf4c#105886), blood groups, Y-chromosomal Adam, consanguinity, lactase (peersylvester asks whether 35% is the allele or the phenotype, cf4c#105909), Gariépy, and the rest of the SteveK thread (convergence of phenotypes; no numbers).
 

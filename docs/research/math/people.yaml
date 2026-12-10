@@ -20,3 +20,93 @@ people:
   gg4-panel:      {name: "GG-4 panel member not named in the turn (quotes-critics attribution rule, 2026-10-13)", side: critic, aliases: ["panel"]}
   pz-myers:       {name: "P.Z. Myers (Pharyngula, freethoughtblogs.com; bib PM-1..PM-3)", side: critic, aliases: ["Myers", "PZ Myers", "P.Z. Myers"]}
   camestros-felapton: {name: "Camestros Felapton (camestrosfelapton.wordpress.com; bib CF-1..6)", side: critic, aliases: ["Camestros", "Camestros Felapton", "CF"]}
+  # D-44 pass 3 (2026-12-10): speakers that were missing. Side comes from the speaker's own rows and the bib-* side column; no identity is asserted beyond the handle.
+  # Literature authors and the 1966 Wistar symposium participants (side literature: cited texts, not parties to the Day/critic exchange).
+  axe:            {name: "Axe (literature; the 1-in-10^64 and 1-in-10^77 prevalence papers cited by Day and Eden)", side: literature, aliases: ["Axe"]}
+  balloux-lehmann: {name: "Balloux and Lehmann (literature, cited for neutral substitution under population-size fluctuation)", side: literature, aliases: ["Balloux & Lehmann"]}
+  barrick-et-al:  {name: "Barrick et al. (literature; the 2009 LTEE genome-evolution paper, cited without year in branch E)", side: literature, aliases: ["Barrick et al.", "Barrick et al. 2009"]}
+  good-et-al:     {name: "Good et al. (literature; the 2017 LTEE dynamics paper)", side: literature, aliases: ["Good et al.", "Good et al. 2017"]}
+  tenaillon-et-al: {name: "Tenaillon et al. (literature; the 2016 LTEE 50,000-generation paper)", side: literature, aliases: ["Tenaillon et al.", "Tenaillon et al. 2016"]}
+  csac:           {name: "Chimpanzee Sequencing and Analysis Consortium (literature; CSAC 2005)", side: literature, aliases: ["Chimpanzee Sequencing and Analysis Consortium", "CSAC"]}
+  fu-et-al:       {name: "Fu et al. (literature; ancient-DNA capture panel)", side: literature, aliases: ["Fu et al."]}
+  haak-et-al:     {name: "Haak et al. (literature; ancient-DNA panel)", side: literature, aliases: ["Haak et al."]}
+  mallick-et-al:  {name: "Mallick et al. (literature; ancient-DNA panel)", side: literature, aliases: ["Mallick et al."]}
+  mathieson-et-al: {name: "Mathieson et al. (literature; ancient-DNA panel)", side: literature, aliases: ["Mathieson et al."]}
+  keefe-szostak:  {name: "Keefe and Szostak (literature; random-library protein selection)", side: literature, aliases: ["Keefe and Szostak"]}
+  taylor-et-al:   {name: "Taylor et al. (literature; protein sequence-space count)", side: literature, aliases: ["Taylor et al."]}
+  keightley:      {name: "Keightley (literature; deleterious mutation rate)", side: literature, aliases: ["Keightley"]}
+  kimura:         {name: "Motoo Kimura (literature)", side: literature, aliases: ["Kimura"]}
+  kimura-ohta:    {name: "Kimura and Ohta (literature; the 1969 time-to-fixation paper)", side: literature, aliases: ["Kimura & Ohta"]}
+  nunney:         {name: "Nunney (literature; cost of selection, 2003)", side: literature, aliases: ["Nunney"]}
+  zeng-et-al:     {name: "Zeng et al. (literature; the 2021 selection-coefficient paper)", side: literature, aliases: ["Zeng et al."]}
+  yoo-et-al:      {name: "Yoo et al. 2025 (literature; human-chimpanzee ILS and split-time paper)", side: literature, aliases: ["Yoo et al. 2025", "Yoo et al."]}
+  langergraber-et-al: {name: "Langergraber et al. 2012 (literature; chimpanzee generation time)", side: literature, aliases: ["Langergraber et al. 2012"]}
+  scally-et-al:   {name: "Scally et al. 2012 (literature; gorilla genome and split dates)", side: literature, aliases: ["Scally et al. 2012"]}
+  # 1966 Wistar symposium participants as quoted in the symposium volume (branch D).
+  eden:           {name: "Murray Eden (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Eden"]}
+  schutzenberger: {name: "Schutzenberger (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Schützenberger", "Schutzenberger"]}
+  ulam:           {name: "Ulam (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Ulam"]}
+  waddington:     {name: "Waddington (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Waddington"]}
+  mayr:           {name: "Mayr (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Mayr"]}
+  wald:           {name: "Wald (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Wald"]}
+  lewontin:       {name: "Lewontin (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Lewontin"]}
+  crosby:         {name: "Crosby (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Crosby"]}
+  bossert:        {name: "Bossert (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Bossert"]}
+  fraser:         {name: "Fraser (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Fraser"]}
+  wright:         {name: "Sewall Wright (Wistar 1966 symposium, as printed in the volume)", side: literature, aliases: ["Wright"]}
+  davis-wistar:   {name: "Davis (Wistar 1966 symposium; the branch-D row relays Eden)", side: literature, aliases: ["Davis"]}
+  # Day-side allies and commenters (side from the row's content; the bib-critics side column where the speaker is listed there).
+  bill-dembski:   {name: "Bill Dembski (Substack; bib DM-1, DM-2; editor of the Hossjer review)", side: ally, aliases: ["Dembski", "Bill Dembski"]}
+  steve-keen:     {name: "Steve Keen (preface to The Frozen Gene; bib KN-1)", side: ally, aliases: ["Keen", "Steve Keen"]}
+  tree-of-woe:    {name: "Tree of Woe (interviewer, Substack; bib TW-1; relays Tipler's foreword)", side: ally, aliases: ["Tree of Woe"]}
+  john-samson:    {name: "John Samson (Uncle John's Band Substack; bib UJ-1, UJ-2)", side: ally, aliases: ["Samson", "John Samson"]}
+  dene-scoggins:  {name: "Dene Scoggins (commenter under McCarthy MC-2; defends Day's reading)", side: ally, aliases: ["Dene Scoggins"]}
+  pleasedebunkthis: {name: "pleasedebunkthis (commenter under Myers PM-2; argues the LTEE rate already includes parallel fixation)", side: ally, aliases: ["pleasedebunkthis"]}
+  stevek:         {name: "SteveK (commenter under Camestros CF-4; argues the Darwillion as 10,000 independent trials)", side: ally, aliases: ["SteveK"]}
+  hunchback:      {name: "Hunchback (commenter under Camestros CF-5; charges the series with not explaining where the maths fails)", side: ally, aliases: ["Hunchback"]}
+  robertbyers1:   {name: "RobertByers1 (Reddit commenter, r/DebateEvolution GG-3 thread; Day-side on credentials)", side: ally, aliases: ["RobertByers1"]}
+  fearless-oil5750: {name: "Fearless_Oil5750 (Reddit commenter, GG-3 thread; posts AI-written defences of MITTENS, relayed as ChatGPT or Karl Oehking)", side: ally, aliases: ["Fearless_Oil5750"]}
+  twizzjewink:    {name: "twizzjewink (Reddit commenter, RE-1 thread; posts Day's conclusion from 3.0 s9)", side: ally, aliases: ["twizzjewink"]}
+  # Critics and critic-side commenters.
+  dumb-and-dumber: {name: "Dumb-and-Dumber (Reddit r/DebateEvolution; bib RE-1, RE-4)", side: critic, aliases: ["Dumb-and-Dumber"]}
+  sparky-6-4:     {name: "Sparky_6_4 (Reddit, AI-assisted 'Clauwd Meowgorithm'; KITTENS, bib RE-2)", side: critic, aliases: ["Sparky_6_4"]}
+  matev:          {name: "Matev (Substack @ns670106; commenter under McCarthy; bib MV-1)", side: critic, aliases: ["Matev"]}
+  nesslig20:      {name: "Nesslig20 (Peaceful Science; bib PS-1, PS-2)", side: critic, aliases: ["Nesslig20"]}
+  justatest90:    {name: "justatest90 (Reddit r/DebateEvolution commenter, RE-1 and GG-3 threads)", side: critic, aliases: ["justatest90"]}
+  keruru:         {name: "keruru (C. Kereru; Substack and Zenodo drafts; bib KR-1..KR-8, listed there as adjacent, an ally who retracted; the rows argue Day's census input is measurably wrong)", side: critic, aliases: ["keruru"]}
+  darwinzdf42:    {name: "DarwinZDF42 (Reddit commenter)", side: critic, aliases: ["DarwinZDF42"]}
+  dzugavili:      {name: "Dzugavili (Reddit commenter)", side: critic, aliases: ["Dzugavili"]}
+  mansfield:      {name: "Mansfield (YouTube commenter; Day replied to him, 2026-10-01; no independent publication found, harvest-log-critics)", side: critic, aliases: ["Mansfield"]}
+  mercer:         {name: "Mercer (quoted in the Peaceful Science thread PS-1)", side: critic, aliases: ["Mercer"]}
+  rumraket:       {name: "Rumraket (Peaceful Science commenter)", side: critic, aliases: ["Rumraket"]}
+  gariepy:        {name: "Gariepy (2019 debate with Day, relayed by Day, voxday.net 2019-02-11)", side: critic, aliases: ["Gariépy", "Gariepy"]}
+  felsenstein:    {name: "Joe Felsenstein (Panda's Thumb 2022-05-18, describing Rosenhouse; bib RO-1)", side: critic, aliases: ["Felsenstein"]}
+  paul-king:      {name: "Paul King (commenter under Camestros CF-2)", side: critic, aliases: ["Paul King"]}
+  stewart:        {name: "stewart (commenter under Camestros CF-2, CF-5)", side: critic, aliases: ["stewart"]}
+  andrewnotwerdna: {name: "andrewnotwerdna (commenter under Camestros CF-2, CF-3)", side: critic, aliases: ["andrewnotwerdna"]}
+  owlmirror:      {name: "Owlmirror (commenter under Camestros CF-4; relays Francisco Ayala)", side: critic, aliases: ["Owlmirror"]}
+  imback:         {name: "imback (commenter under Myers PM-1; parody argument)", side: critic, aliases: ["imback"]}
+  zetopan:        {name: "zetopan (commenter under Myers PM-1)", side: critic, aliases: ["zetopan"]}
+  drmarcushill:   {name: "drmarcushill (commenter under Myers PM-1; credential offered ironically against Day)", side: critic, aliases: ["drmarcushill"]}
+  theresa-richter: {name: "theresa_richter (Reddit commenter, GG-3 thread)", side: critic, aliases: ["theresa_richter"]}
+  sinaticus-apologia: {name: "Sinaticus_Apologia (Reddit commenter, RE-1 and GG-3 threads)", side: critic, aliases: ["Sinaticus_Apologia"]}
+  tricky-okra8291: {name: "Tricky_Okra8291 (Reddit commenter, GG-3 thread)", side: critic, aliases: ["Tricky_Okra8291"]}
+  oscardssmith:   {name: "oscardssmith (Reddit commenter, GG-3 thread)", side: critic, aliases: ["oscardssmith"]}
+  gitgud-x:       {name: "gitgud_x (Reddit commenter, GG-3 thread)", side: critic, aliases: ["gitgud_x"]}
+  wrevellyn:      {name: "Wrevellyn (Reddit commenter, GG-3 thread)", side: critic, aliases: ["Wrevellyn"]}
+  jbiemans:       {name: "jbiemans (Reddit commenter, GG-3 thread)", side: critic, aliases: ["jbiemans"]}
+  scry-games:     {name: "Scry_Games (Reddit commenter, GG-3 thread)", side: critic, aliases: ["Scry_Games"]}
+  lordulubulu:    {name: "LordUlubulu (Reddit commenter, GG-3 thread)", side: critic, aliases: ["LordUlubulu"]}
+  artistic-course-1334: {name: "Artistic-Course-1334 (Reddit commenter, GG-3 thread)", side: critic, aliases: ["Artistic-Course-1334"]}
+  dramatic-society-450: {name: "Dramatic-Society-450 (Reddit commenter, GG-3 thread)", side: critic, aliases: ["Dramatic-Society-450"]}
+  crisprcse2:     {name: "CrisprCSE2 (Reddit commenter, GG-3 thread)", side: critic, aliases: ["CrisprCSE2"]}
+  pure-dare166:   {name: "Pure-Dare166 (Reddit commenter, GG-3 thread)", side: critic, aliases: ["Pure-Dare166"]}
+  goldeneye0242:  {name: "Goldeneye0242 (Reddit commenter, GG-3 thread; relays a Day post)", side: critic, aliases: ["Goldeneye0242"]}
+  evocativename:  {name: "evocativename (Reddit commenter, GG-3 thread; relays Day)", side: critic, aliases: ["evocativename"]}
+  fun-friendship4898: {name: "Fun-Friendship4898 (Reddit commenter, KITTENS, RE-1 and GG-3 threads)", side: critic, aliases: ["Fun-Friendship4898"]}
+  ctr0:           {name: "CTR0 (Reddit commenter under KITTENS; points to Erika's own thread)", side: critic, aliases: ["CTR0"]}
+  curious-passion5167: {name: "Curious_Passion5167 (Reddit commenter, RE-1 thread)", side: critic, aliases: ["Curious_Passion5167"]}
+  happiest-iguana: {name: "HappiestIguana (Reddit commenter, RE-1 thread)", side: critic, aliases: ["HappiestIguana"]}
+  zero-joke:      {name: "-zero-joke- (Reddit commenter, RE-1 thread)", side: critic, aliases: ["-zero-joke-"]}
+  ursisterstoy:   {name: "ursisterstoy (Reddit commenter, RE-1 thread)", side: critic, aliases: ["ursisterstoy"]}
+  jnpha:          {name: "jnpha (Reddit commenter, RE-1 thread; answers a broken-link question, takes no side on the maths)", side: unknown, aliases: ["jnpha"]}
