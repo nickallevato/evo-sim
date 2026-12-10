@@ -1164,6 +1164,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-401.json
   family: none
+  evidence_rejected: {R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity}
 - id: M-402
   kind: parameter
   statement: 'Count of protein molecules that ever existed: Eden''s printed biosphere inputs (1 cm layer, 30% protein, density 1, 10^10 y, 1 s lifetime) give 10^55.0 and the working paper says less than 10^55, against the printed 10^52; Day''s ch.6 inputs reproduce 3.5e51 only if 1e-4 is a mass fraction; molecules are not distinct sequences (Eden''s own ''say 10^40'')'
@@ -1177,6 +1178,7 @@ objects:
   variables_missing: ['biosphere layer 1 cm, protein share 30%, density 1, age 10^10 y, protein lifetime 1 s (Eden''s inputs)', Day chapter 6 inputs giving 3.5e51, Eden's 'say 10^40' for non-distinct sequences]
   literature:
     math: [Wistar1967]
+  evidence_rejected: {R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity}
 - id: M-403
   kind: empirical
   statement: 'Prevalence of function in random sequences and what it implies for search: Axe 1e-64 per signature-consistent sequence and 1e-77 overall (10^52 x 10^-77 = 1e-25 expected hits), Taylor 5.04e23 library for a 100-mer chorismate mutase (about 2e-24, 20^100 = 1.27e130), Keefe and Szostak 4 binders in 6e12 (6.7e-13); different proteins, lengths and functions; the spread of about 53 orders of magnitude covers Axe (1e-77) against Taylor (about 2e-24) only, and is about 65 with Keefe and Szostak (6.7e-13)'
@@ -1193,6 +1195,7 @@ objects:
     experiment: [Taylor2001, KeefeSzostak2001]
     candidates: ['Tian and Best 2017, Biophys J 113:1719 (literature-candidates.md §11, S)']
     search: literature-candidates.md §11 (2026-12-10)
+  evidence_rejected: {R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity}
 - id: M-404
   kind: empirical
   statement: 'Local landscape ruggedness: the fraction of single-residue or single-nucleotide changes that keep function (Wald ''hard put to find'' a neutral hemoglobin change; Lewontin ''a very large proportion'' do not render the molecule meaningless; Waddington a large fraction of the single-step space); R4 D1 measures 53% of singles below 0.8 of the WT-like level in 114 DMS sets, 71% keeping at least half, GB1 one connected component (99.8%)'
@@ -1279,6 +1282,7 @@ objects:
   literature:
     math: [Wistar1967]
     search: literature-candidates.md §10 (2026-12-10); the section lists M-409 but covers waiting times for coordinated mutations, not serial improvement
+  evidence_rejected: {R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity}
 - id: M-410
   kind: formula
   statement: 'Spetner chain: per step 1/600 x 1/500 = 1/300,000, over 500 steps 300,000^500 = 10^2738.56 (3.64e2738 to 1), and the p = 0.9727 per step (1,080,000 candidate beneficial mutations) needed for a 1e-6 overall chance; single specific path assumed, which the same post disowns'
@@ -1308,6 +1312,7 @@ objects:
     related: [Kimura1962]
     candidates: ['Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)']
     search: literature-candidates.md §2 (2026-12-10)
+  evidence_rejected: {R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-412
   kind: formula
   statement: 'Eden''s genetic-transfer count: 1/(1e-15 x 1e-21) = 1e36 transfers for one ordered pair of genes, population needed 1e36/(1e12 x 1e-6) = 1e30; unsourced probabilities in an operon-transposition model, Eden''s ''very rough estimate'''
@@ -1367,6 +1372,7 @@ objects:
     related: [Wistar1967]
     candidates: ['Weinreich et al. 2006, Science 312:111 (literature-candidates.md §11, S)']
     search: literature-candidates.md §11 (2026-12-10), the connectivity part only; the object is a lookup of who replied
+  evidence_rejected: {R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity}
 - id: M-416
   kind: empirical
   statement: 'Fidelity of Day''s account of the Wistar volume: what the volume prints against what Day''s chapter 6 and posts attribute (Ulam ''come to Eden''s conclusions'' is not in the volume; the ''quasi-continuity ... I don''t know'' exchange is Schützenberger p.79 and Levins p.79, not Lewontin; Mayr''s ''this conference'' sentence and the Bossert remark attributed to Eden are not in the volume; Eden''s biosphere inputs and hemoglobin result differ)'
@@ -1471,6 +1477,9 @@ objects:
     experiment: [Good2017, Tenaillon2016, Barrick2009]
     candidates: ['Wiser, Ribeck, Lenski 2013, Science 342:1364 (literature-candidates.md §8/§9, M)']
     search: literature-candidates.md §9 (2026-12-10)
+  evidence: [R4-E5E6, R4-E5-external, R4-L6]
+  evidence_loc: {R4-E5E6: '''Results'' table l.12-20 and ''What this does and does not settle'' l.27-29: recounts the LTEE fixation count under four rules (snapshot 227 / 45.4 / G_f 1,322; naive 95% first crossing 364 / 824; strict 189 / 1,587; within-lineage 574 / 523), per-population disagreement (Ara+5 0 vs 14, Ara-5 60 vs 9); the clone-pair ''-906'' formula was not recomputed', R4-E5-external: '''Result (REGISTERED, as printed)'' l.15-30 and ''Predictions scorecard'' l.52-74: recomputes Ara-2 F95 = 708 and D_min = 480.5 (against -906) and shows Ara+5 has no sample within 500 generations of 60K (last 57,500, F95 14); tests whether the ''-906'' and ''Ara+5 = 0 at 60K'' cells are estimator artefacts', R4-L6: '''Results'' table l.17-41: recount of the >= 95% snapshot counts 10K-60K for all twelve populations from Good 2017 trajectories against the HMM ''fixed'' counts; 28 of 29 comparable Day cells match, Ara+5 has no sample near 60K (l.35); tests the snapshot counting rule'}
+  evidence_rejected: {R4-F2-A: 'simulation, not a count of LTEE fixations under a rule', R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-504
   kind: empirical
   statement: 'Beneficial share of LTEE fixations: Barrick 2009 and Tenaillon 2016 report that most fixed mutations in non-mutators were beneficial with neutral mutations accumulating at a constant rate, against Day''s blog pair of 4,615 gen per beneficial fixation and 1,322 per all-cause fixation (implied share 29% only if the two share a time base; Z23003785 gives about 1,408 per beneficial fixation by clone pair); no fitness-effect classification of the 5,496 whole-population fixations exists in the repo'
@@ -1530,6 +1539,9 @@ objects:
     experiment: [Good2017, Tenaillon2016, Barrick2009]
     candidates: ['Gerrish and Lenski 1998, Genetica 102/103:127 (literature-candidates.md §8, S)', 'Weissman and Barton 2012, PLoS Genet 8:e1002740 (§8, S; the sexual-vertebrate transfer leg)', 'Sniegowski, Gerrish, Lenski 1997, Nature 387:703 (§9, S)']
     search: literature-candidates.md §8 (2026-12-10)
+  evidence: [R4-E5E6, R4-F2-A]
+  evidence_loc: {R4-E5E6: '''Results'' l.12-22: mutators (7) strict 5,307 over 424,500 generations = 80 gen/fix against non-mutator strict 1,587 (the 19.7x inputs) and snapshot 1,322; arithmetic of the inputs to R, the exponent itself is not fitted here', R4-F2-A: '''A-sim / LTEE scaling results'' l.35-56: simulated supply response of the asexual LTEE-calibrated class process, 100x supply gives 2.9-4.8x (exponent a = 0.23-0.34) against Day''s 8.5-17x; tests sublinearity of fixation rate in mutation supply and its transfer'}
+  evidence_rejected: {R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-506
   kind: formula
   statement: 's_min = 2 K_new ln(2 Ne) / T from K_new serial sweeps each of duration (2/s) ln(2 Ne) within T generations, with K_new = (1 - F_sv) K_total / P (F_sv 0.2-0.7, P 2-10, K_total 20-200); at Ne = 500 s_min = 13.8 K/T, giving three zones (SAFE s < 0.01, DANGER 0.01-0.10, IMPOSSIBLE > 0.10); a floor with no clonal interference; (2/s) ln(2N) overstates the conditional mean fixation time by 1.6-2.2x in the range tested (RESULTS.md B0.4), so the boundaries shift'
@@ -1606,6 +1618,9 @@ objects:
     related: [Kimura1962, KimuraOhta1969]
     candidates: ['Maynard Smith and Haigh 1974, Genet Res 23:23 (literature-candidates.md §2, S)', 'Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (§2, M)', 'Durrett and Schweinsberg 2004, Theor Popul Biol 66:129 (§2, M)']
     search: literature-candidates.md §2 (2026-12-10)
+  evidence: [R4-F1b, R4-F3a]
+  evidence_loc: {R4-F1b: '''Results'' l.13-23: measured mean latency W_hat 847 / 850 / 844 generations against the diffusion value 847 at N = 1000, s = 0.01 (Ne scaled); the in-transit time of fixing alleles, measured not formula', R4-F3a: '''Results against predictions'' l.9-18, rows P3 and P5: recomputes (2/s) ln(2Ne) = 19,807 at s = 0.001, Ne = 1e4 and the stochastic asymptote (2/s)(ln 4Ns + gamma) = 8,532, Day overstating it 2.32x'}
+  evidence_rejected: {R4-F1a: uses the latency formula as a window unit and checks the engine's Kimura rate; does not test the formula or the stochastic mean, R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-602
   kind: formula
   statement: 'Human 19,800 divisor: t = (2/s) ln(2Ne) = 2000 x 9.9035 = 19,807 at Ne = 10,000, s = 0.001 (T = 22 y, L = 51 y), called "generations per fixation" and used as the divisor for the six/seven fixations in the human window (9e6 y / 32.5 y x 0.45 / 19,807 = 6.3; 146,250 / 19,807 = 7.4, claim-file reconstruction since Day does not print the inputs), with no parallel-width factor; compared with the LTEE 1,600 and 1,322 gen/fix, a throughput'
@@ -1629,6 +1644,8 @@ objects:
     related: [Kimura1962]
     candidates: ['Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)']
     search: literature-candidates.md §2 (2026-12-10)
+  evidence: [R4-F1a, R4-F1b, R4-F3a]
+  evidence_loc: {R4-F1a: '''Method'' l.9-12 and ''Results'' l.14-21: tests the serial division W / latency (7 at any supply) against supply-set counts (7.1, 71.9, 702 at k = 1, 10, 100) with Day''s latency formula 1,520 at the scaled inputs (19,807 at his scale); the divisor use is the object', R4-F1b: '''Results'' l.13-23 and ''What this does and does not settle'' l.25-29: measured in-transit count (333, 17.1, 0.98 against serial cap 24.8): the window / latency cap is violated where supply exceeds one per latency (the object''s divisor use)', R4-F3a: '''Results against predictions'' l.14 (P3): recomputes (2/s) ln(2Ne) = 19,807 at s = 0.001, Ne = 1e4 (not on the objinfo near list; added because it recomputes the 19,807 itself)'}
 - id: M-603
   kind: parameter
   statement: 'Selection coefficient s = 0.001 attributed to Zeng et al. 2021 as the empirical mean for beneficial mutations in humans; Zeng reports a predicted mean selection coefficient of about 0.001 across 155 traits from signatures of negative selection, and the repo holds no sourced human beneficial mean; latency scales as 1/s (19,807 at 0.001, 1,981 at 0.01), within 25% only for s between 0.0008 and 0.00133'
@@ -1650,6 +1667,9 @@ objects:
     experiment: [Zeng2021]
     related: [Boyko2008, Kim2017, Galtier2016, EyreWalker2006]
     search: literature-candidates.md §15 (2026-12-10)
+  evidence: [R4-F3a]
+  evidence_loc: {R4-F3a: 'Whole write-up, ''Results against predictions'' l.9-18 and ''Proposed verdicts'' l.20-24: greps the Zeng 2021 text for numeric mean-s sentences (6 found, all in a negative-selection context, none a measured beneficial mean), recomputes 19,807 and the crossover Ne 4,559; tests the attribution of s = 0.001'}
+  evidence_rejected: {R4-F1a: uses s = 0.001 only as a scaled 4Ns = 40 input; does not test the Zeng attribution, R4-F1b: uses s = 0.01 scaled input; does not test the Zeng attribution}
 - id: M-604
   kind: empirical
   statement: 'Parallel sweep capacity under interference: does the active zone of intermediate-frequency alleles cap simultaneous sweeps at about 230 (Z18167588, not derived, worked backward from the constraint), or does R_int stay near 1 with free recombination (0.975 at 272 active loci, N = 1000, s = 0.01, soft selection) and fall with linkage (clonal 0.645 to 0.088; 1.5 M map 0.572); the F2 grid covers N = 1000 and soft selection; the Weissman and Barton asymptotes R/4-R/2 = 8.75-19 per generation at R = 35-38 M bound the interference leg only below adaptive shares of 13-27%'
@@ -1685,6 +1705,9 @@ objects:
     experiment: [Good2017]
     candidates: ['Weissman and Barton 2012, PLoS Genet 8:e1002740 (literature-candidates.md §8, S)', 'Hill and Robertson 1966, Genet Res 8:269 (§8, S)', 'Gerrish and Lenski 1998, Genetica 102/103:127 (§8, S)', 'Good, Rouzine, Balick, Hallatschek, Desai 2012, PNAS 109:4950 (§8, S)']
     search: literature-candidates.md §8 (2026-12-10)
+  evidence: [R4-F2-A, R4-H2-hard, R4-G1, R4-GAPS-04-07-02]
+  evidence_loc: {R4-F2-A: '''F2 results'' l.10-26 and ''F2 interpretation'' l.27-33: R_int by supply and recombination mode; free recombination keeps R_int = 0.975 at 272 active-zone loci, above the claimed ~230 cap; 1.5 M map gives 0.57 at 208 loci', R4-H2-hard: '''Results'' table l.14-23 and Findings 1 l.25: with free recombination and hard selection k_obs = lam up to about 260 simultaneous open loci (lam = 0.4, 256 open, k = 0.397); ''nothing saturates near 230 concurrent sweeps''', R4-G1: 'Headline l.43 and section 5 ''Mechanism, dilution'' l.177-243 (table l.185): ''no cap appears near 230''; fitness-dilution at 230 concurrent loci is 0.85x (add_excl) or 0.83x (add_incl), best/mean fitness 1.33 at 230 loci', R4-GAPS-04-07-02: '''1. GAP-04: Weissman & Barton finite-map limit'' l.50-247 (headline l.52-74, F2 grid vs W&B l.101-120, ''Concurrency (POST HOC)'' l.191-203): W&B soft-selection ceiling at R/2 is 33-72x higher than 230 at s = 0.01; reaches only with the supply of l.159-190'}
+  evidence_rejected: {R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-605
   kind: inference
   statement: 'Fixation probability against rate and time: u (about 2s for a beneficial allele under weak selection in diploids, 1/(2N) for a neutral one) is a per-mutation probability with no time variable, and the substitution rate is k = 2N x flux x u (k_neutral = mu; k_ben = 2N U_b x 2s = 4N s U_b); is a statement about 1/(2N) or 2s a statement about when or how fast fixations complete'
@@ -1707,6 +1730,9 @@ objects:
     math: [Kimura1962, Kimura1968]
     candidates: ['Haldane 1927, Proc Camb Phil Soc 23:838 (literature-candidates.md §2, S)']
     search: literature-candidates.md §2 and §3 (2026-12-10)
+  evidence: [R4-F2-A]
+  evidence_loc: {R4-F2-A: '''Model and scaling'' l.4-9 and ''F2 results'' l.10-26: defines R_int = (fixations per generation) / (2N U_b u(s)) with u = wf.kimura_u and measures it (1.05 free recombination at low supply, 0.975 at 2N U_b = 32), i.e. tests the rate = supply x u relation with no time term (weak: u is an input, not derived; flagged uncertain)'}
+  evidence_rejected: {R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-606
   kind: formula
   statement: 'Spread of the neutral fixation time: SD of the conditional neutral fixation time = 0.538 x 4Ne (0.538 = sqrt(pi^2/3 - 3), about 2.15 Ne), against mean 4Ne; simulated SD of t_fix/N = 2.105 (N = 50) and 2.108 (N = 200); the figure is not in Kimura and Ohta 1969, which derives the first moment only'
@@ -1746,6 +1772,9 @@ objects:
   resolved_by: docs/research/math/records/M-701.json
   family: none
   variables_missing: ['n = 157,000 loci, p = 0.5, N = 10,000, s = 0.01 (Z18167588 s3.1)']
+  evidence: [R4-G1]
+  evidence_loc: {R4-G1: '''2. Arithmetic'' l.71-82: SD = 198.12, CV = 0.252%, the paper''s 1,474 = 2 z SD with z = 3.719 (1,473.6), the ''14.7x'' as 1,474 x 0.01 = 14.74 or 1,474 x ln 1.01 = 14.667; (1.01)^1474 = 2.34e6 so the printed equation is wrong'}
+  evidence_rejected: {R4-F2-A: interference scaling at 2N U_b <= 32; does not compute the binomial count differential, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-702
   kind: inference
   statement: 'Coefficient of variation against variance: for K ~ Binomial(n, p), Var = n p (1-p) rises with n and CV = sqrt((1-p)/(n p)) falls as 1/sqrt(n) (n = 157,000: Var 39,250, CV 0.252%); does a falling CV of the beneficial allele count mean a falling response to selection, or does the infinitesimal model (many loci of small effect, additive variance maintained) describe the standard regime; the audit has not checked whether the infinitesimal model answers the CV step'
@@ -1778,6 +1807,9 @@ objects:
   variables_missing: ['n = 157,000, p = 0.5 (as M-701)']
   literature:
     candidates: ['Barton, Etheridge, Veber 2017, Theor Popul Biol 118:50 (the infinitesimal model; named as unchecked in the object statement, not in bib; not from literature-candidates.md; evidence M)']
+  evidence: [R4-G1]
+  evidence_loc: {R4-G1: 'Headline l.32 and ''2. Arithmetic'' l.76, section 5 l.207 and l.243: CV of the beneficial-allele count falls as 1/sqrt(n) (Day correct), absolute variance grows; under multiplicative fitness the per-locus response does not fall with n (l.279)'}
+  evidence_rejected: {R4-F2-A: interference scaling at 2N U_b <= 32; does not compute CV against variance, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-703
   kind: formula
   statement: 'Joint probability of a pre-specified set of fixations, P = p^n: Ga p = 0.02 (= 2s at s = 0.01), n = 2e7 gives 10^-33,979,400 (printed 10^-34,000,000); Gb p = 0.5, n = 157,000 gives 10^-47,262; the Darwillion as rendered by McCarthy (1/20,000)^(2e7) gives 10^-86,020,600; three different (p, n) pairs, each timing-independent and valid under independence (joint/product 1.03 at free recombination, lower when linked)'
@@ -1813,6 +1845,9 @@ objects:
   variables_missing: ['p = 0.02 (2s at s = 0.01), n = 2e7 (Ga)', 'p = 0.5, n = 157,000 (Gb)']
   literature:
     related: [Kimura1962]
+  evidence: [R4-G1]
+  evidence_loc: {R4-G1: '''2. Arithmetic (part A)'' l.71-75: log10 0.02^(2e7) = -33,979,400.1 (printed 10^-34,000,000), log10 0.5^157,000 = -47,261.7, log10 (1/20,000)^(2e7) = -86,020,599.9 and both lineages -172,041,200'}
+  evidence_rejected: {R4-D1-spike: RNA/DMS landscape spike; does not compute p^n}
 - id: M-704
   kind: inference
   statement: "Specific against any: P_specific(n) = product of p_i for a named list, P_any(>= k of M) = P(Binomial(M, p) >= k); at McCarthy's inputs (M = 4.5e11, p = 5e-5, k = 2e7) the mean is 22.5e6, SD 4,743, k is 527 sigma below it, so P_any is about 1 under neutral k = mu; the middle case (k of M interchangeable alternatives) flips at lambda_50 = 12.3-17.2 alternatives per needed change, for the adaptive subset only; Day's dilemma (specific, or interchangeable and neutral) omits it; per-locus lambda is 0.1-6 at s = 0.01 and a gene-level pool clears the flip for about ten needed changes (R4 D1)"
@@ -1851,6 +1886,9 @@ objects:
   family: none
   variables: [divergence.required_fixations.day_2025, population.Ne_modern_human]
   variables_missing: [M = 4.5e11 mutations (McCarthy), p = 5e-5 = 1/(2Ne), flip threshold lambda_50 = 12.3-17.2 alternatives per needed change (R4 D1)]
+  evidence: [R4-G1]
+  evidence_loc: {R4-G1: '''3. Specific vs any (part B)'' l.95-110: P_any = P(Binomial(M, p) >= n), transition at M50 = n/p; McCarthy inputs M = 4.5e11, p = 5e-5, n = 2e7 lie 527 SD below the mean so P_any is about 1 (l.109); specific horn l.145'}
+  evidence_rejected: {R4-D1-spike: RNA/DMS landscape spike; does not compute specific-vs-any}
 - id: M-705
   kind: inference
   statement: 'Does a longer fixation time enter the Darwillion: Day says raising the time to fixation from 1,600 to 40,000 increases the Darwillion by 25x (40,000/1,600 = 25); the Darwillion as rendered, (1/20,000)^(2e7), has no time input, a x25 on P moves log10 by 1.4 of 86,020,600 and a x25 on the exponent moves it 25-fold, and the harvested text does not say which; the formula connecting a fixation time to the Darwillion is in the paywalled book'
@@ -1967,6 +2005,9 @@ objects:
   family: none
   variables: [ltee.gens_per_fixation.day_mittens3_nonmutator, generations_available.day_2026]
   variables_missing: [per-allele fixation time t_fix = (2/s) ln(2N) (see M-601)]
+  evidence: [R4-G1, R4-F1a, R4-F1b]
+  evidence_loc: {R4-G1: '''4. Is multiplying probabilities valid'' l.158-176 (''Rate vs product (G1)'' l.176) and ''Adjudication'' l.259-300: E[K] = sum p_i is rate x time; p^k is the price of a specified set; with free recombination K is Poisson-like (dispersion 1.03)', R4-F1a: '''Results'' l.14-21 and ''What this does and does not settle'' l.23-26: serial reading (count = window / latency = 7 at any supply) against the aggregate throughput reading (rate x window = 7, 70, 700); the two coincide only at k = 1 (not on the objinfo near list; added)', R4-F1b: '''Results'' l.13-23 and l.25-29: measured in-transit count 333 / 17 / 0.98 against a serial cap of 24.8 generations; shows overlap in 26% of generations even at the serial boundary (not on the objinfo near list; added)'}
+  evidence_rejected: {R4-G2c: 'tests standing variation under a serial model, not the serial vs aggregate count readings', R4-RHclose-critics: rule/scoring note, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-707
   kind: formula
   statement: "Required beneficial input: C / P_escape = 230 / 0.02 = 11,500 per transit period, times 300,000/440 transit periods = 7.84e6 beneficial mutations; P_escape = 2s = 0.02 (Kimura 1962) at s = 0.01; against about 2.3e11 new mutations over 300,000 generations (77 per individual x 10,000) the need is a fraction 3.4e-5 (1.7e-5 on McCarthy's 4.5e11); the paper calls the beneficial fraction an empirical question"
@@ -1985,6 +2026,8 @@ objects:
     math: [Kimura1962]
     candidates: ['Haldane 1927, Proc Camb Phil Soc 23:838 (literature-candidates.md §2, S)']
     search: literature-candidates.md §2 (2026-12-10)
+  evidence: [R4-G1]
+  evidence_loc: {R4-G1: '''2. Arithmetic'' l.92 (''Gd''): 230 / 0.02 = 11,500 and the total 7.84e6 = 157,000 / 0.02 = 7.85e6 for ''any'' 157,000 fixations; section 3 table l.101-103'}
 - id: M-708
   kind: formula
   statement: "Derivation of the 230 cap: t_transit = (2/s) ln 9 = 439.4, about 440, fixations <= (T/t_transit) x C with T = 300,000: 681.8 x 230 = 156,818, about 157,000; 230 is exactly the C that reproduces the paper's own n = 157,000, so the match to the requirement is circular; the paper's own criterion (available additive differential 2 z sqrt(n/4) s >= n s, z = 3.72 at N = 10,000) gives n <= 13.8, not 230; near candidates 200 (additive halving) and 100-200 (s6.1 ceiling); the requirement elsewhere is 20e6 or 205e6 (127x and 1,306x of 157,000)"
@@ -2005,6 +2048,9 @@ objects:
   literature:
     candidates: ['Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)', 'Weissman and Barton 2012, PLoS Genet 8:e1002740 (§8, S; cap on parallel sweeps)']
     search: literature-candidates.md §2 (2026-12-10), sweep-time part only; the cap C is not derived in any source found
+  evidence: [R4-G1, R4-GAPS-04-07-02]
+  evidence_loc: {R4-G1: '''2. Arithmetic'' l.85-86: t_transit = (2/s) ln 9 = 439.44, (300,000/440) x 230 = 156,818, and 230 equals target x t_transit / T to 0.01% (back-solved)', R4-GAPS-04-07-02: '''1.7 Concurrency (POST HOC)'' l.191-203 and ''Gc as a cap / as a number'' l.201-202: W&B gives no ceiling near 230, but 230 is of the same order as the concurrency implied by K_a = 1e5 (s = 0.01) or 1e4 (s = 0.001)'}
+  evidence_rejected: {R4-F2-A: 'tests whether a cap exists (M-604), not the arithmetic of the 230 derivation', R4-H2-hard: 'tests whether a cap exists (M-604), not the arithmetic of the 230 derivation', R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-709
   kind: empirical
   statement: 'Whether MITTENS 3.0 omits the Bernoulli Barrier and the Averaging Problem, and whether both remain entirely correct: in a sha256-matched re-fetch of Z23003785 "Bernoulli" occurs once (s1, a rhetorical clause, undefined and underived) and "averaging problem" 0 times in body and addendum, so the omission half is true as stated; "entirely correct" is a claim about G, whose own external verdict is contested'
@@ -2020,6 +2066,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-709.json
   family: none
+  evidence_rejected: {R4-X1-verdict-rule: rule/scoring note}
 - id: M-710
   kind: empirical
   statement: 'Ara+2 fixation events: Day reports 14 sequential fixation events (smallest gap 1,500, largest 9,500 generations) and 5.3 neutral mutations carried per selective fixation; Z23105291 Table 1 gives 66 fixations in 60,500 generations (blog 66 in 60,000, 909 gen per fixation); 66/14 = 4.71 per event (3.71 hitchhikers), 5.3 x 14 = 74 against 66 is 12%; claim file defines parallel as the same 500-generation slice, and sweeps 1,500 or more apart can still overlap during their rise; the basis of 5.3 is unstated'
@@ -2041,6 +2088,9 @@ objects:
     math: [Good2017-SI]
     experiment: [Good2017, Tenaillon2016]
     search: literature-candidates.md §9 (2026-12-10)
+  evidence: [R4-E5E6]
+  evidence_loc: {R4-E5E6: '''Results'' l.10-22: Ara+2 snapshot 64 vs strict 66 (Table 1 sums reproduce; 66 fixations in 60,500 generations); the 14 events and the 5.3 neutral per selective fixation are not tested (not on the objinfo near list; flagged uncertain)'}
+  evidence_rejected: {R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-711
   kind: formula
   statement: "Duffy 180: 252,000 effective generations (6.3e6 y / 25 y) divided by the book's G_f of 1,400 gives 180 fixations; with the 3.0 value 1,322 it is 190.6; against 205e6 required the shortfall is 205e6/180 = 1,138,889 (the paper prints 1,139,000x); the 1,400 is a measured LTEE throughput, so the division is a rate calculation if read as T/G_f"
@@ -2082,6 +2132,9 @@ objects:
     experiment: [Barrick2009, Tenaillon2016, Good2017]
     related: [Haldane1957, Nunney2003, ReMine2005]
     search: 'literature-candidates.md §16 (2026-12-10): no external derivation of the rate-division formula located'
+  evidence: [R4-P1, R4-GAP06]
+  evidence_loc: {R4-P1: 'Result table row Q91 l.59 (Block E): 180; 0.0000878%; 1,138,889 recomputed from 252,000 / 1,400 and 205e6 / 180, printed 1,139,000 (not on the objinfo near list; added)', R4-GAP06: '''Results'' table l.11-28: F_max = N_gen / G_f at G_f 1,322 = 190.6 over 252,000 generations and the shortfall on 205 M (not on the objinfo near list; the 1,400 / 180 leg is in P1 Q91)'}
+  evidence_rejected: {R4-G1: 'does not compute 252,000 / 1,400 = 180 or the 1,138,889 shortfall'}
 - id: M-712
   kind: empirical
   statement: "Prediction of a strictly serial sweep model for segregating variation: Hancock says there would be basically no variation among individuals except the rising mutation; under free recombination neutral diversity at unlinked sites is set by theta = 4 Ne mu and reduced by sweeps only at linked sites; R4 G2c forward simulation (N = 1e4, s = 0.01, free recombination, 500 neutral loci) gives unlinked neutral heterozygosity 0.97-1.03 of the no-sweep control at a sweep rate of 1/1,322 per generation and 1.00-1.01 at about 146 concurrent sweeps against Hancock's falsifier of below 0.10"
@@ -2103,6 +2156,9 @@ objects:
     related: [MesserPetrov2013]
     candidates: ['Maynard Smith and Haigh 1974, Genet Res 23:23 (literature-candidates.md §2, S)', 'Kaplan, Hudson, Langley 1989, Genetics 123:887 (§2, M)']
     search: literature-candidates.md §2 (2026-12-10), hitchhiking part only
+  evidence: [R4-G2c]
+  evidence_loc: {R4-G2c: '''Results'' l.8-14 (table), ''Post hoc: diagnosis and rerun'' and ''A_long'' tables: neutral heterozygosity Hn stays at 0.97-1.02 of control at 0.6 to 228 concurrent sweeps with free recombination; a strictly serial model keeps almost no variation by construction (l.20-21)'}
+  evidence_rejected: {R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-713
   kind: inference
   statement: "F_max = t_div x d / (g_len x G_f) has no mutation rate, population size or selection coefficient term: it divides a time by an empirical generations-per-fixation figure; Day's reading is that G_f is a measured total throughput that already includes supply, selection and parallelism, so the transfer to humans (not the formula) is the question; the supply scaling (about 690x) favours the critic on transfer"
@@ -2138,6 +2194,9 @@ objects:
     experiment: [Barrick2009, Tenaillon2016, Good2017]
     related: [Haldane1957, Nunney2003, ReMine2005]
     search: 'literature-candidates.md §16 (2026-12-10): no external derivation of the rate-division formula located'
+  evidence: [R4-F2-A, R4-A2e]
+  evidence_loc: {R4-F2-A: '''A-sim / LTEE scaling results'' l.35-56 and ''A interpretation'' l.51-56: supply response of G_f = 1/k (100x supply gives 2.9-4.8x, 94,000x gives 23-216x; free recombination exponent 1): tests whether G_f is a supply-free throughput that transfers to humans', R4-A2e: '''Headline'' l.11-19 and ''Results against the pre-registered predictions'' l.21-47: per-generation human F = rate x G_f from a coupled LTEE / human simulation with supply scaling kappa 1 to 93,659, tests the transfer of G_f (not on the objinfo near list; added)'}
+  evidence_rejected: {R4-GAP05: slightly deleterious fixations under a sourced DFE; does not compute this object, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-H-C2: 'derives d; does not test the absence of mu, Ne and s terms or the transfer of G_f', R4-H3-human: 'human-scale cost model (R, D, U, linkage); does not compute this object''s statement', R4-H8: Haldane 1/300 in its own regime; does not compute this object, R4-HF: soft/truncation/epistasis rate limits and GAP-05; does not compute this object, R4-L2: sourced hardness h for humans; does not compute this object, R4-RHclose-critics: rule/scoring note, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-801
   kind: formula
   statement: "Haldane cost budget: cost per substitution C = 30 N selective deaths (diploid, single new copy), sustainable selective mortality 10% of N per generation, so the minimum interval is 30/0.10 = 300 generations per beneficial substitution; the limit bounds selected (adaptive) substitutions, not total substitutions; the 300 is verified only as reported by Nunney 2003 (Haldane 1957 not retrieved) and is restated by Day (Z18168236), Nesslig20 and Hössjer"
@@ -2180,6 +2239,9 @@ objects:
     related: [ReMine2005]
     candidates: ['Van Valen 1963, Am Nat 97:185 (literature-candidates.md §7, F)', 'Felsenstein 1971, Am Nat 105:1 (§7, F)', 'Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (§7, F)']
     search: literature-candidates.md §7 (2026-12-10)
+  evidence: [R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8]
+  evidence_loc: {R4-H-C2: '''H: cost of selection (a) Haldane''s 300, reproduced'' l.7-12 and ''(c) Day''s cost figures'' l.50-56: 30 / 0.10 = 300, D = 30 needs p0 = 9e-14 (haploid) or 3e-7 (diploid); standing variation p0 1e-2 to 1e-6 gives diploid D 9.2-27.8; Term 3 implies budget s_max = 1.0 against Haldane 0.10', R4-H2-hard: '''Results'' l.14-23, Findings 2-3 l.26-27 and ''Verdict on Day''s residual claim'' l.32-34: hard-selection multilocus simulation, realised death 2-3% at lam = 1/300 (D about 7, not 30), cap on substitution rate = ln R / D, not a fixed 10%', R4-H3-human: '''Headline'' l.7-20 and section 1 ''Analytic results'' l.159-225: Haldane''s cost as a hard-selection persistence limit; sustainable rate phi (ln R - U) / D, structure confirmed (shared budget) but the 10% parameter replaced by ln R; l.19 restates 300 and 487', R4-H8: 'Sections 3 ''Main results'' l.26-44 and 5 ''Interpretation'' l.85-93: 1/300 in Haldane''s own regime (R 1.05-3, D measured), lam50 against a D = 30 rescale; tests whether 300 generations per substitution holds under hard and two soft arms'}
+  evidence_rejected: {R4-FM: mesa replication on the T2T alignment; does not compute this object, R4-FMnull: neutral-null calibration of the '80 times more variable' statement; does not compute this object, R4-GAP05: slightly deleterious fixations under a sourced DFE; does not compute this object, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-HF: soft/truncation rate limits (M-803 side); does not recompute 30 N deaths or 10%, R4-L2: hardness h; does not recompute the 300, R4-P1: exact-rational recheck of printed block-E figures; does not compute this object}
 - id: M-802
   kind: formula
   statement: "Day's extension of the Haldane limit with d: G_eff = G x d = 325,000 x 0.45 = 146,250 effective generations, achievable fixations 146,250/300 = 487 (487.5 truncated), shortfall 20,000,000/487 = 41,068-fold; without d 325,000/300 = 1,083; the claim that selection runs at 45% of Haldane's rate applies d to a death-budget argument as an additional step (Z18168236 s4.2; the 88 Million x post uses the same 146,250)"
@@ -2205,6 +2267,9 @@ objects:
     related: [Haldane1957, Nunney2003]
     candidates: ['Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (literature-candidates.md §7, F)']
     search: literature-candidates.md §7 (2026-12-10)
+  evidence: [R4-H-C2, R4-H3-human, R4-P1]
+  evidence_loc: {R4-H-C2: '''(a)'' l.7-12 and ''(c)'' l.50-56: 146,250 / 300 = 487.5 (paper truncates to 487), 146,250 effective generations; over 450,000 generations Haldane 1,500, Haldane + d 675', R4-H3-human: '''Headline'' l.19-20, section 1 l.180 and table l.400: Day''s 487 = 1/667 per nominal generation corresponds to R about 1.02-1.05 in the mean-field formula for D = 15-30; R needed at 146,250 effective generations', R4-P1: 'Result table rows Q48, Q49 l.56: 487.5 against the printed 487, 1,200 (not on the objinfo near list; added)'}
+  evidence_rejected: {R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-H2-hard: 'no d factor or 146,250 effective generations', R4-H8: 'Haldane regime interval at D = 30; no d-adjusted 487 or 41,068-fold shortfall', R4-HF: soft/truncation rate limits; no d-adjusted 487, R4-L2: hardness h; no d-adjusted 487}
 - id: M-803
   kind: model-choice
   statement: "Does a cost-of-selection budget exist: Nunney 2003 (M = 2Ku new mutations per generation; cost C = C_0(M) + n C_1(M)) finds the cost below Haldane's for M > 1/2 and rising for M < 1/2, soft selection removing the cost and hard selection likely under directional environmental change, with soft selection limited to intraspecific competition; Hancock says the cost applies only to hard selection and is smaller for an allele starting at intermediate frequency; Keightley 2012 reads U = 2.2 as intolerable under hard selection; the M-dependence figures (D about 6.5 at M = 1 up to 99-163 at M = 0.01) are R4 H3 results, Nunney's K = 10,000, u = 5e-6 gives M = 0.1 and extinction below one substitution per 300 generations"
@@ -2241,6 +2306,9 @@ objects:
     related: [Haldane1957, KimuraMaruyama1969, ReMine2005]
     candidates: ['Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (literature-candidates.md §7, F)', 'Van Valen 1963, Am Nat 97:185 (§7, F)']
     search: literature-candidates.md §7 (2026-12-10)
+  evidence: [R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8, R4-HF, R4-L2]
+  evidence_loc: {R4-H-C2: '''(b) Individual-based hard vs soft selection'' l.13-49: reconstruction of Nunney 2003 (T50 against M, R = 2.2 reaches hard T50 170 against Nunney''s about 300); soft selection did not remove the cost at equal mutation supply (l.46); ''M undetermined for humans'' l.47', R4-H2-hard: '''Results'' table l.14-23 and Findings 1-3 l.25-27: hard persistence limit ln R / D and soft vs hard convergence within about 15% (Validation l.8-12), D = ln M-type scaling', R4-H3-human: 'l.33, l.53 and l.125 (Nunney quote table): finite supply raises D to about 15 + 1/M at M <= 0.03 (40-160), M = 0.01 even R = 2 sustains only about 1/430; the M-dependence figures the object cites are this check''s', R4-H8: 'Section 3 l.26-44: ''softJ: all 15 cells 0/3 failures'' (l.44) and the hard arm lam50 table: hard vs soft arms of the cost-of-selection budget', R4-HF: '''HF-a: soft-selection rate limit'' l.60-102: soft-selection and truncation sustain lam_max of 0.8-1.6+ at R >= 1.111 (>= 217x the hard cap), mix h = 0.1 gives 1.7-4.7x; tests whether soft selection removes the cap', R4-L2: '''Result in one line'' l.5-14 and ''Results (REGISTERED)'' l.64-172: sourced hardness h for humans (route (a) 0.125-0.256, route (b) 0.284-0.641, disjoint); bears on whether the cost budget applies (hard share) rather than computing the budget (flagged uncertain)'}
+  evidence_rejected: {R4-GAP05: deleterious fixations under a DFE; not the cost-of-selection budget}
 - id: M-804
   kind: formula
   statement: "Deleterious-mutation load under hard selection: mean fitness relative to a mutation-free genotype W = e^(-U), with U = 2.2 for the whole diploid genome (W = 0.11, 20 x (1 - 0.1108) = 17.8 selective deaths for 20 offspring per female) and 0.35 for amino-acid-changing mutations (W = 0.70), from mu about 1.1e-8 and about 70 new mutations per diploid genome per generation (Keightley 2012 abstract); the sqrt(N) truncation-selection purge of mutational load (Worden/LessWrong, relayed via a commenter) concerns this deleterious side, which Day says does not speed adaptation"
@@ -2263,6 +2331,9 @@ objects:
     experiment: [Keightley2012]
     related: [Kondrashov1995, Charlesworth2013, Lesecque2012, Lynch2016]
     search: literature-candidates.md §7 (2026-12-10) for the cost-of-selection setting; the mutation-load papers filed above are from the in-bib list of §15
+  evidence: [R4-H-C2, R4-H2-hard, R4-H3-human]
+  evidence_loc: {R4-H-C2: '''(d) Keightley U = 2.2'' l.57-62: hard selection with U = 2.2 extinct at Fmax 4-20, persists at Fmax 30 with N/K 0.174 (predicted 0.188), threshold 2 e^U = 18.1 offspring per female; soft persists at every Fmax; Keightley''s 20 offspring consistent', R4-H2-hard: 'Findings 6 ''Keightley load (hard)'' l.30: dead fraction 1 - e^-U (U = 0.35 about 31%, N/K 0.69; U = 2.2 N/K 0.10-0.11); U = 2.2 extinct at R = 5 and 10, persists at R = 20 / 50; combined condition lam D + U < ln R', R4-H3-human: '''Headline'' table rows ''hard / hard, amino-acid class only (U = 0.35)'' and ''whole genome (U = 2.2)'' l.30-35, and l.421, l.474: U = 2.2 rules out every R < 9; supports Keightley''s conclusion that the load is not hard'}
+  evidence_rejected: {R4-GAP05: fixed slightly deleterious load along one lineage; not the U load under hard selection}
 - id: M-805
   kind: inference
   statement: "Hössjer's cost step: F_max = (t_div x d)/(g_len x G_f) = 9e6 x 0.45/(20 x 1,600) = 127 (his eq. 2.2), x (1.25e-8/1e-10) = 15,800 for the human mutation rate (his eq. 3), x (3e9/4.6e6) = 10 million for genome length (his eq. 4), then 'far less than eq. (4), perhaps more in line with eq. (3)'; the cost step is not computed: eq. (3) is a rate scaling, Haldane's limit over 450,000 generations is 1,500, so 15,800 is 10.5 times it (HO-03 and HO-06, p.3 of the Hössjer PDF)"
@@ -2284,6 +2355,9 @@ objects:
   literature:
     related: [Haldane1957]
     search: 'literature-candidates.md §16 (2026-12-10): no external derivation of the rate-division formula located'
+  evidence: [R4-H-C2, R4-H8]
+  evidence_loc: {R4-H-C2: '''(c) Day''s cost figures'' l.55 and ''Suggested updates'' l.106: Hossjer''s ''perhaps more in line with equation (3)'' 15,800 is 10.5x Haldane''s own 1,500 over 450,000 generations (1,500 / 675 with d); it comes from a mutation-rate scaling, not a cost computation', R4-H8: 'Section 5 l.88 and l.96, and Review resolution l.151: simulates whether Hossjer''s 0.0351 (= 15,800 / 450,000) is payable under hard selection (reachable from R about 2-2.7); the cost step itself stays uncomputed (internal non-sequitur)'}
+  evidence_rejected: {R4-GAP05: deleterious fixations (HO-11 side); not eq. 2.2-4, R4-H3-human: general cost model; does not recompute Hossjer's eqs 2.2-4, R4-HF: soft/truncation rate limits; does not recompute Hossjer's eqs 2.2-4, R4-L2: hardness h; does not recompute Hossjer's eqs 2.2-4}
 - id: M-806
   kind: identity
   statement: "Dawkins figures used by Day: time to half frequency 11,739 generations (dominant) and 321,444 (recessive) for s about 0.001 (999 survive per 1,000, secondhand from The Genetic Book of the Dead); Day takes t_site = 2 x 321,444 = 642,888, divides by G_eff = 146,250 (4.3958) and multiplies by n = 20,000,000 to get 87,916,307x; the doubling from half frequency to fixation is unexplained, the recessive/dominant choice moves the answer by 27.4 (321,444/11,739), and 20M x t_site treats the substitutions as sequential"
@@ -2341,6 +2415,9 @@ objects:
     related: [DesaiFisher2007]
     candidates: ['Weissman and Barton 2012, PLoS Genet 8:e1002740 (literature-candidates.md §8, S)', 'Barton 1995, Genetics 140:821 (§8, M)', 'Hill and Robertson 1966, Genet Res 8:269 (§8, S)']
     search: literature-candidates.md §8 (2026-12-10)
+  evidence: [R4-H-C2, R4-HF]
+  evidence_loc: {R4-H-C2: '''(c) Day''s cost figures'' l.51-53: 0.45 / (2 ln 6600) = 8.25e-12 per site, 0.0256 per genome per generation (one per 39.1), 6,652 over 260,000 generations; correction: 17.1x Haldane + d, not 7.7x; implied D = 2 ln(2Ne) = 17.6 against budget 1.0', R4-HF: '''HF-b: truncation and synergistic epistasis vs Term 3'' l.103-135 (table l.124-128) and l.175: simulates Term 3 (lam_T3 = ln R / (2 ln 2K)) as a rate bound; truncation exceeds it >= 22-231x, synergy stays within it; holds in-model for hard selection and h = 0.3 (l.390)'}
+  evidence_rejected: {R4-H3-human: general cost model; Term 3 not recomputed, R4-H8: Haldane regime in-model; Term 3 formula not recomputed, R4-L2: Term 3 appears only as a comparison value (l.188-190) in the hardness h analysis, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-901
   kind: inference
   statement: "ROOT as a universal over mechanisms: for every M in S (selection hard and soft, parallel fixation, drift, neutral sweeps, hitchhiking, ILS, gBGC, relictation-type drift, recombination, hypermutation, 'every other imagined mechanism') F_M(T) < F_req; operational form F_max = T_gen/G_f = 252,000/1,322 = 190.6 against F_req = 2.05e8, shortfall 1.0754e6 (6.03 orders; reproduces the stated 1,075,000; this is the MITTENS 3.0 value, the '3-5 orders' is Z18452504 only and 220,000x is an older version, held only in quotes-day.md row 14 and PLAN.md, not in ledgers/versions.md); the catalogue of 18 named mechanisms has 9 computed or bounded, 3 partial, 5 asserted not computed and relictation not excluded by Day (claim file ROOT-M); the 2026-09-30 post exempts three minor mechanisms (recombination, ILS, HGT) while the 2026-10-05 sentence names ILS as excluded; and whether 'impossible' means this time-budget reading or a statement that selection cannot exist (Hancock: selection is a covariance, a descriptive statistic, so 'statistically impossible' is a category error; she concedes the live question next sentence)"
@@ -2373,6 +2450,7 @@ objects:
   family: none
   variables: [shortfall.mittens3_full, divergence.required_fixations.day_2026, ltee.gens_per_fixation.day_mittens3_nonmutator, generations_available.day_2026]
   variables_missing: [the 18-mechanism catalogue (ROOT-M)]
+  evidence_rejected: {R4-FM: 'tests one mechanism (mesa excess), not F_M(T) < F_req for every M in S', R4-FMnull: 'tests the ''80 times'' overdispersion statement, not F_M(T) for every mechanism', R4-GAPS-04-07-02: 'tests interference, event counts and sweep scans, not the universal over mechanisms', R4-H3-human: 'tests hard selection only (one mechanism), not the universal'}
 - id: M-902
   kind: empirical
   statement: "Substitution density along the T2T ape genomes: Day, 'more than 80 times more variable than a uniform-rate process predicts' (window size and dispersion statistic not given) and contiguous dense blocks with sharp boundaries ('mesas', no coordinates); R4 FMnull: the sentence is true at W >= 1 Mb in every lineage and both maskings and, wherever true at W <= 1 Mb, the measured index is inside or below a heterogeneous-mutation-rate neutral band (index/N_hi 0.11-0.91, eight parameter sets); R4 FM: 32-53% of human-mesa windows lie inside chimp mesas against a 0.56-1.0% background and a shared-rate null reproduces 64-69% of human mesas at 100 kb; the null is uniform mutation rate against variable mutation rate"
@@ -2412,6 +2490,9 @@ objects:
   literature:
     related: [Yoo2025]
     search: 'literature-candidates.md §7 and §16 (2026-12-10): no external source for the mesa-against-ceiling comparison'
+  evidence: [R4-FM]
+  evidence_loc: {R4-FM: '''Against the predictions'' row P6 FM5 l.55 and ''Reading'' l.64: some human-lineage mesa exceeds 840 (Haldane) and 191 (MITTENS) substitutions at 100 kb, equally true of the chimp lineage (H 32, C 29, ratio 0.91): Day''s sentence is literally true and non-discriminating'}
+  evidence_rejected: {R4-FMnull: 'tests the ''80 times'' overdispersion statement, not the mesa vs two ceilings comparison'}
 - id: M-904
   kind: inference
   statement: "From the mesa pattern to the mechanism: sigillation (some mesas are discrete deliberate-modification events that wrote contiguous blocks into one lineage; hedged as 'initial evidence', introduced after the data) and FM10 'neither natural selection nor neutral diffusive drift can still be considered viable'; the step needs the implicit premise that neutral diffusive drift implies a uniform per-window rate, which no harvested Day text states (rule-N grep 2026-10-10) and which Day's own relictation (time-varying, non-diffusive drift) contradicts (the audit's reading; claim file ROOT-FM says rule N2b is not triggered); R4 FM pre-registered discriminating cells P3, P4, P5 and P7 all fall on the critics' side; chrX F1 100 kb (R 3.76 on hs1, 3.39 chimp-referenced) is the single Day-side cell, one orthologous centromeric-transition window"
@@ -2428,6 +2509,9 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-904.json
   family: none
+  evidence: [R4-FM]
+  evidence_loc: {R4-FM: '''Reading'' l.66-67 (FM10, FM7) and ''Mirror test'' l.144-168: tests the step from the mesa pattern to ''neither selection nor drift''; the autosomal human-specific mesa signal is contradicted on alignable sequence (FM10 external contested, leaning critic); the sigillation hypothesis itself is not tested'}
+  evidence_rejected: {R4-FMnull: 'tests the ''80 times'' premise (FM3), not the mesa-to-mechanism step or sigillation (l.596 notes FM10 unchanged)'}
 - id: M-905
   kind: empirical
   statement: "Genome-wide human-chimp dN/dS and its sensitivity to gene set and filters: Day, 0.80 on 20,400 GENCODE v46 genes (Nei-Gojobori, T2T alignment; single-SNV codons 71.6% nonsynonymous, 28.4% synonymous, dN/dS 0.71; implied N/S = (71.6/28.4)/0.71 = 3.55 against a correct site ratio of 3.34, at which his 71.6% gives (71.6/28.4)/3.34 = 0.755, not 0.71) against the Consortium's Ka/Ks 0.23 on 13,454 1:1 orthologs (CSAC 2005); 'no combination of quality filters moves the number below 0.65' (full stack 0.64 on 10 genes); gene-set arithmetic 20,400 - 13,454 = 6,946 (34.05% of Day's set), 20,400/13,454 = 1.516, which sets Day's set against CSAC's and is not CSAC's exclusion: CSAC's curation removed 2,591 of its own 16,045 genes (16.1%); audit R4 L1 on hg38/panTro5: all genes 0.271, Ensembl one2one 0.207; R4 L1b on T2T and Cactus: all 0.271 (V0), one2one 0.238, minimum over 32 filter stacks 0.214; no correct-frame computation reproduces 0.80 (range 0.15-0.45); Day's code, gene list and per-gene table are unreleased"
@@ -2462,6 +2546,8 @@ objects:
   literature:
     experiment: [CSAC2005, CSAC2005-S23]
     related: [Nielsen2005, Bakewell2007, Galtier2016]
+  evidence: [R4-L1, R4-L1b, R4-L1c]
+  evidence_loc: {R4-L1: '''Results'' table l.22-39 and ''Interpretation'' l.103-111: pooled dN/dS 0.271 (23,183 genes), 0.207 (one2one), 0.447 (non-one2one), single-difference codon nonsynonymous share 45.8% against Day''s 71.6%, 32 filter stacks give 0.23-0.28; no stack reproduces 0.80', R4-L1b: '''Results'' table l.29-42, ''Band'' l.70-80: T2T hs1 vs mPanTro3, pooled dN/dS 0.271 (ALL, 19,310 genes), 0.238 (one2one), 0.209 (synteny-passing), nonsynonymous share 44.9%; band CRITIC (Day''s 0.80 not reproduced by any variant)', R4-L1c: '''Target'' l.11-20, ''Results'' l.39-277 and ''Bands and readings'' l.278-310: tests Day''s protein-guided alignment explanation (excluded codons enriched for nonsynonymous change) on the L1b codons, with a synthetic transfer table (l.384-493); band CRITIC on every registered rule'}
 - id: M-906
   kind: empirical
   statement: "Does a protein-guided CDS alignment bias dN/dS downward: with A the aligned codons of a genome (Cactus) alignment and P the subset kept by a protein-guided aligner, claim dN/dS(P) < dN/dS(A) because A minus P is enriched for nonsynonymous change; observables |A minus P|/|A| and dN/dS(A minus P), neither given by Day, and the premise needs human-chimp proteins (about 99% identical, unverified by Day) to have enough divergent stretches to matter; R4 L1c (audit's in-script aligner, hs1 / mPanTro3 Cactus, GENCODE v35): realistic arms lower dN/dS by 2% to 6% on all genes and 1% to 4% on the real 2005 list, dropped codons nonsynonymous-enriched (0.71-0.85 against 0.479); the held CSAC 2005 Methods put the 13,454-gene set on the BLASTZ genome alignment with Clustal W only for a 7,043-gene subset"
@@ -2496,6 +2582,7 @@ objects:
   variables_missing: [dN/dS 0.80 read as 20% purifying removal, adaptive share bias-corrected 9-13% (A2e-alpha)]
   literature:
     related: [Galtier2016, EyreWalkerKeightley2009, Nielsen2005, Bakewell2007]
+  evidence_rejected: {R4-L1: 'computes dN/dS values (0.27, 0.21) and scores Day''s step from his own text (rule N, l.110, l.173); does not compute what the ratio measures about selection strength'}
 - id: M-908
   kind: inference
   statement: "Superlative endorsement: Tipler's foreword called Probability Zero 'the most rigorous mathematical challenge to Neo-Darwinian theory ever published' (relayed by the interviewer, foreword not retrieved); a ranking claim rigor(PZ) > rigor(all other published challenges) with no comparison set and no calculation; rule RH, ledger RH-13: not scored, device and dialectical core recorded in ledgers/slips.md"
@@ -3330,6 +3417,7 @@ objects:
     experiment: [Zhao2000, Kong2012]
     candidates: ['Jukes and Cantor 1969, in Munro (ed), Mammalian Protein Metabolism, pp 21-132 (literature-candidates.md §6, S)', 'Nei and Li 1979, PNAS 76:5269 (§6, M)']
     search: 'literature-candidates.md §6 (2026-12-10): the exact D(t) of this object (no drift, no fixation) was not located in a result'
+  evidence_rejected: {R4-B1c-B4a: 'forward Wright-Fisher with drift and ancestral polymorphism (d = 2 mu T + theta_anc); no JC69 saturation formula (3L/4)[1 - (1 - 4 kappa/3)^(2 floor(t/tau))]', R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; no JC69 divergence, R4-RHclose-critics: rule/scoring note}
 - id: M-913
   kind: formula
   statement: "M-912 at Paul Rimmer's bacteria-like inputs (L = 4.6e6, kappa = 1e-10, tau = 15 h, corrected from 30 min): D/L = 10.8% at 1 My, 59.2% at 10 My, 75.0% (saturated) at 100 My; the superseded 30 min gives 74.3% at 1 My (rule SC); 75% is the expected saturation value, not the possible maximum (1.0), with SD 0.0002 at L = 4.6e6"
@@ -3348,6 +3436,7 @@ objects:
   literature:
     candidates: ['Jukes and Cantor 1969, in Munro (ed), Mammalian Protein Metabolism, pp 21-132 (literature-candidates.md §6, S)']
     search: 'literature-candidates.md §6 (2026-12-10): the exact D(t) of this object (no drift, no fixation) was not located in a result'
+  evidence_rejected: {R4-B1c-B4a: 'human-scale ancestral Ne; no bacterial L = 4.6e6, kappa = 1e-10, 15 h inputs'}
 - id: M-914
   kind: identity
   statement: "McCarthy MC-1 / MC-1c arithmetic not held elsewhere: the Day text he quotes (100 x 1e4 = 1e6 per generation = 50,000/y at g = 20 y; need 2e7/9e6 = 2.22/y, 1 in 22,727 ('23,000'), 0.0044% ('0.004%'), against supply x p_fix = 2.5/y, 12.5% above the need; two lineages 10^-172,041,200, printed 10^-172,000,000); the RF-7 lag (9e6/25 - 4 x 1e4 = 320,000 generations = 8e6 y, x 50,000/y / 20,000 = 2e7 as written) mixes a 20 y supply with a 25 y lag, single basis 16.0M (25 y, -20%) or 20.5M (20 y, +2.5%), ledger under R1; RF-6 writes 4e11/20,000 as 35M (true 2e7, printed +75%), ratio to F_max = 180 is 111,111 not 194,444, no flip; MC-1's 22.5M is +12.5% over 20M, and 5.6M (5.0M lag-adjusted) if only a quarter of new mutations are neutral (Day's '3x more harmful'); E. coli 1 - 4.1e-4 = 99.959%, human/E. coli per genome 146,341-243,902 at 60-100 de novo; Day's thread 4 x 1e4 x 25 = 1e6 y and 410e6/6e6 = 68.3"
@@ -3361,6 +3450,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-914.json
   family: none
+  evidence_rejected: {R4-G1: 'recomputes only 50,000 / 2.2 = 22,727 (l.93); not the supply, p_fix, lag-basis or E. coli arithmetic of MC-1', R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-915
   kind: identity
   statement: "McCarthy MC-2 (revised 2026-10-31) / MC-2c arithmetic not held elsewhere: 2Ne = 20,000 x 50 = 1e6 per generation, x 1/20,000 = 50; 360,000 x 50 = 18M and 320,000 x 50 = 16M (-10%, -20% against 2e7); the same post's L9 keeps 4e11/20,000 = 2e7 (the 20 y basis of M-914; 4e11 is +25% over its own 3.2e11, correction -20%, ledger under R1); 2e6 fixations per My with about 2e6 destined-to-fix alleles in transit at a 1 My mean transit; neutral share 0.97 (MC-10, 3% deleterious: 17.46M, 15.52M) against Day's 1/4 (3:1: 4.5M, 4.0M), a 3.88x input that flips the match, both uncited; 1.5% coding x 3/4 = 1.125% <= 3%; Day's relayed 410e6/35e6 = 11.7 ('10x') and 410e6/0.138 = 2.97e9 implied base; thread: 400e6/6e6 = 66.7 (Day asked 410), Kelvin 4.54e9/2e7 = 227, MITTENS 180/205e6 = 0.0000878%, Day's corrected 1.32e11/1.6e10 = 8.25 and 2,424,242x (his '133x' does not reproduce)"
@@ -3374,6 +3464,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-915.json
   family: none
+  evidence_rejected: {R4-B9: relaxed-load extinction arithmetic; does not compute this object, R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic, R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic, R4-GAP07t: T2T event counts; does not recompute this object's speaker arithmetic, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-L1: human-chimp dN/dS on two gene sets; does not compute this object, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-916
   kind: identity
   statement: "KITTENS (Sparky_6_4, RE-2) arithmetic not held elsewhere: LTEE neutral clock 4.1e-4 x 50,000 = 20.5 of 56 (36.6%), 1/1,322 = 1.85 x U_E (clone-pair basis 2.73); human neutral 9.68M is 1.81x short of 17.5M; Day's s8.2 20,000-66,000 generations per neutral fixation are 2Ne (4-13 = 252,000/66,000 and /20,000); 4Ne = 40,000-132,000 < 252,000, empty-start count 38.4 x (252,000 - 4Ne) = 8.14M-4.61M (2.15x-3.80x short); LTEE 4 x 3e7 = 1.2e8; both lineages 2 x 38.4 x 252,000 = 19.35M against 35M; mutators: all seven 8.53x, Ara-2 out 12.65x, KITTENS's four lines 966.5/56.0 = 17.26x (51.7 gen/fix), exponents a = 0.4655 / 0.551 / 0.6185, scaled achievable 39,285 / 104,601 / 226,610 and SNV-only shortfall 445x / 167x / 77x (205M: 5,218x / 1,960x / 905x); neutral mutator prediction 4.1e-4 x 70-100 x 50,000 = 1,435-2,050 against 803-1,153 observed; table jumps 56 and 40 against 4.1 per 10,000 generations (13.7x, 9.8x); 1,359/893 = 1.52; 35e6 + 2 x 187e6 = 409e6; on event counts 21.05M / 24.14M per lineage the '12 times' is 9.74 / 8.49 (-17% / -28%) and RE-08's parity 0.85 / 0.74"
@@ -3387,6 +3478,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-916.json
   family: none
+  evidence_rejected: {R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects, R4-E5-external: Ara-2 / Ara+5 cells only; not the KITTENS arithmetic, R4-E5E6: 'G_f under counting rules; does not recompute KITTENS 4.1e-4 x 50,000 or the mutator exponents', R4-F2-A: 'simulation; does not recompute KITTENS neutral-clock, mutator-exponent or event-count arithmetic', R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic, R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic, R4-GAP07t: T2T event counts; does not recompute this object's speaker arithmetic, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note, R4-XT: fwdpy11 cross-tool replication of k vs mu; does not compute this object}
 - id: M-917
   kind: identity
   statement: "Nesslig20 PS-1 (Peaceful Science 18094, post 1 v11) arithmetic not held elsewhere: lottery n_50 = 69,314,717.7 (bound 69,314,718), P(2e8) 0.8647, P(4e8) 0.9817, P(any of 7e7) 0.5034 against the printed 0.51; P_fix 0.05% at Ne 1,000; R1 of PS-01: 75 per haploid genome = 2.34e-8 per site, pedigree 1.1-1.5e-8 gives 35.2-48.0 and 17.74M-24.19M both lineages (-53% to -36% against 37.8M; zygote reading 18.9M, -50%; under 25% only at >= 1.758e-8), 31-62M = 1-2% of 3.1e9, 19.35M is 37.6% below 31M; Yoo ancestral Ne 132,000-198,000 gives 4Ne 528,000-792,000 (2.1x-3.1x the window) and an empty-start delivered share 0.0190-0.0017 (0.8413 at 10,000); conditional fixation-time CDF median 3.4788Ne, F(4Ne) 0.6063, 95/99/99.9% at 8.1878/11.4075/16.0127 Ne, mean 4Ne; theta gloss (2Ne mu)(2Ne) = 4Ne^2 mu, mean sojourn of a new mutation 2 H_(2Ne-1) = 20.96 generations at Ne 10,000, not 2Ne; toy alignment 1/60, 9/60, 10/60; 410e6/2 = 205e6; LTEE 20,000/45 = 444.4 (clone count), 13,500/593 = 22.77, 1/444 = 5.49 U_E; 1e-8 x 3.2e9 = 32; s3.5 printed 12.6e6/0.33 = 38.18M (+1.0%) for the exact 37.8M"
@@ -3400,6 +3492,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-917.json
   family: none
+  evidence_rejected: {R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects, R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; does not compute this object, R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic, R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic, R4-GAP07t: T2T event counts; does not recompute this object's speaker arithmetic, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-RHclose-critics: rule/scoring note, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note, R4-XT: fwdpy11 cross-tool replication of k vs mu; does not compute this object}
 - id: M-918
   kind: identity
   statement: "Ghijselen JG-1 arithmetic not held elsewhere: the per-fixation time two ways, g x G_f = 25 x 1,400 = 35,000 y and 6.3e6/180 = 35,000 y (T / F_max, one quantity: the mean spacing on the aggregate reading, one allele's time on the serial one); marathon 60,000 x 4 h = 240,000 h = 10,000 d = 27.38 y ('27'); the marathon as M-706's overlap case at a constructed bound (all runners in one 4 h window): 0.24 s per finisher at the line, mean concurrency 60,000, serial count 1 against aggregate 60,000, so the analogy's 4 h is a per-runner latency and T/G_f's analogue is the line time; comment's logarithm: 2e6/200 = 1e4 and log10 1e4 = 4, but the exponent reading keeps the ratio 1e4 (n ln p) and the concurrent-completion reading gives ln(2e6)/ln(200) = 2.738 (H_k ratio 2.566), so the '4 times' reproduces under neither (correcting it to 2.738 is -31.5% on the charitable one); neutral 4Ne = 40,000 > 10,000"
@@ -3426,6 +3519,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-919.json
   family: none
+  evidence_rejected: {R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects, R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; does not compute this object, R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic, R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic, R4-GAP07t: T2T event counts; does not recompute this object's speaker arithmetic, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-RHclose-critics: rule/scoring note, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-920
   kind: identity
   statement: "Gutsick Gibbon + Hancock GG-1 window 2 (t=00:00-01:28) arithmetic not held elsewhere: Hancock's overlapping-generation N_e read as N b/D gives 20/80 = 0.25 to 25/75 = 0.333 ('about a third' is the top; 'reduced by about a third' = 2/3 is outside, 2.0-2.67x); N/N_e = 3-4, so plugging N_e into a new mutation's fixation probability literally gives k = 3-4 mu; D/b = 3-4 generations alive against the slide's 'four or five'; GG-47 20/0.8 = 25; GG-22 d = g gives F_max = 6.3e6/1,400 = 4,500 = 25 x 180; the relayed d = 0.0225 per year x 20 y = 0.45 (Day's d), x 25 = 0.5625, turnover 44.4 y, 1.25x the 0.018/y of d = 0.45 at g = 25"
@@ -3439,6 +3533,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-920.json
   family: none
+  evidence_rejected: {R4-H-C2: 'Haldane 300, d derivation, Day''s cost figures; does not compute this object'}
 - id: M-921
   kind: formula
   statement: "Day's re-run of the Cambridge Rate Equation (M-912) at L = 3,054,815,472 (HAL alignment length), n = 201,600 generations, kappa = 2e-8 and 1.2e-8: Tables 1-4 of the 11-26 post (L k = 61.1 and 36.7 per lineage per generation; 24.5M and 14.7M between lineages; 8.3% and 5.0% of the 296.3M total divergence; 14.3M and 24.1M short of the 38.76M SNVs) reproduce from the exact JC69 D(n) (24.50M, 14.73M; linear 24.63M, 14.78M); Table 3 (3.58M and 5.96M generations, 72 / 119 My at 20 y, 112 / 186 My at 25 y / 0.8) does not: the exact D(n) = 296.3M at n = 2.597M and 4.328M (52 and 87 My at 20 y; 81 and 135 My at 25 y / 0.8; linear 2.425M and 4.042M), so the post's generation counts are 1.38x the exact ones; the Table 3 years are internally 3.58M x 20 and x 25/0.8"
@@ -3457,6 +3552,7 @@ objects:
     experiment: [Kong2012]
     candidates: ['Jukes and Cantor 1969, in Munro (ed), Mammalian Protein Metabolism, pp 21-132 (literature-candidates.md §6, S)']
     search: 'literature-candidates.md §6 (2026-12-10): the exact D(t) of this object (no drift, no fixation) was not located in a result'
+  evidence_rejected: {R4-B1c-B4a: 'no HAL-length L = 3,054,815,472 Cambridge Rate Equation tables', R4-B3b-C1: no HAL-length Cambridge Rate Equation tables, R4-RHclose-critics: rule/scoring note}
 - id: M-922
   kind: model-choice
   statement: "Composition of the human-chimpanzee divergence as Day's 11-26 post reports it (HAL eight-ape alignment): 38,758,644 bp single-base (13.1%), 66,347,932 bp gaps in aligned sequence (22.4%), 191,235,478 bp human sequence with no chimpanzee alignment (64.5%), total 296,342,054; the 'Single-base differences (1.386%)' label is 1.269% of the stated L = 3,054,815,472 and 1.386% only of an unstated 2.796e9 aligned bases; target for a neutral substitution model: SNVs (38.76M) or total bp (296.3M, M-011 unit question); '87 percent' excluded = 86.9%"
@@ -3475,6 +3571,9 @@ objects:
   variables_missing: ['HAL composition: 38,758,644 bp single-base, 66,347,932 bp gaps, 191,235,478 bp unaligned', aligned bases 2.796e9 (unstated in the post)]
   literature:
     experiment: [Yoo2025, CSAC2005]
+  evidence: [R4-GAP07b-alignment, R4-GAP07t]
+  evidence_loc: {R4-GAP07b-alignment: '''0. Headline'' l.7-20 (events, SNV 37.77 M, indel 4.30 M), ''6. Base pairs next to events'' l.170-233 and ''10. Caveats'' l.282-293 (item 3 ''unaligned is a statement about the assemblies, not a measurement of difference''): composition of human-chimp difference on the UCSC hg38/panTro6 net; Day''s HAL eight-ape figures (38.76 M / 66.3 M / 191 M) are not recomputed (flagged uncertain)', R4-GAP07t: '''Results'' l.16-24 and l.35, l.89: composition on the T2T ape alignment (hs1 / mPanTro3): SNV columns 42.87 M, indel events 5.40 M, 80.3 M hs1 bp with no chimp row; not Day''s HAL alignment (flagged uncertain)'}
+  evidence_rejected: {R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects, R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-923
   kind: parameter
   statement: "Provenance of the per-site mutation rate in Rimmer's model: Rimmer's 2e-8 (cites Kong 2012 and Nachman and Crowell 2000) against Kong 1.2e-8 (78 Icelandic trios, direct count) and Nachman and Crowell 2.5e-8 (pseudogene human-chimpanzee divergence with a 5 My split, as Day describes it); 1.2/2 = 0.60 ('40 percent lower'); a divergence-derived rate assumes the split time the model is used to test; 2.0/1.2 = 1.67x moves a linear D(n) by +67%"
@@ -3494,6 +3593,7 @@ objects:
     related: [Moorjani2016]
     candidates: ['Nachman and Crowell 2000, Genetics 156:297 (literature-candidates.md §12, M)', 'Scally and Durbin 2012, Nat Rev Genet 13:745 (§12, S)']
     search: literature-candidates.md §12 (2026-12-10)
+  evidence_rejected: {R4-B1c-B4a: takes mu = 1.2e-8 as an input; does not compare Rimmer's 2e-8 with Kong 1.2e-8 and Nachman-Crowell 2.5e-8}
 - id: M-924
   kind: formula
   statement: "Day's LTEE check of Rimmer's bacterial inputs (M-913: kappa = 1e-10, L = 4.6e6, 15 h): the model gives kappa L n = 4.6e6 x 1e-10 x 20,000 = 9.2 mutations per lineage in 20,000 generations (Day: 'about 9'), against 45 in Barrick et al. 2009 (Day's figure, cited, full text not held); Day: so the model 'produces too few mutations, not too many'"
@@ -3512,6 +3612,7 @@ objects:
     experiment: [Barrick2009, Tenaillon2016]
     candidates: ['Wielgoss et al. 2011, G3 1:183 (literature-candidates.md §9, M)']
     search: literature-candidates.md §9 (2026-12-10)
+  evidence_rejected: {R4-B1c-B4a: human-chimp divergence; no LTEE bacterial kappa L n = 9.2 mutation check}
 - id: M-925
   kind: identity
   statement: "Gutsick Gibbon + Hancock GG-1 window 3 (t=02:05-03:30) arithmetic not held elsewhere: the slide's 4N_e = 40,000 generations at N_e = 10,000, x 20 y = 800,000 y; the spoken 's equals 0.001 ... approximately 2,000 generations' is 9.9x short of (2/s) ln(2N_e) = 19,807 and matches s = 0.01 (1,981, M-601), the input the passage restates; 40,000/1,980.7 = 20.19 ('more than 20 times slower'), 30.4 against the stochastic mean 1,313.7, 2.02 at s = 0.001 (-90%); Hancock's factor of two: with s the homozygote advantage (1, 1+s/2, 1+s) the diploid sweep time is (4/s) ln(2N_e) = 3,961 and the ratio 10.1 (-50%), with s the per-allele advantage (1, 1+s, 1+2s) the slide's formula is already the diploid one; N haploid copies give 1,842 and the haploid neutral time is 2N = 20,000; a 40,000-generation latency costs 15.87% of a neutral count in 252,000 generations (M-201); against Day's own Haldane interval (300 generations, M-801) a serial chain of 1,981-generation sweeps runs 6.6x below the cap, so parallel sweeps buy up to 6.6x before the ceiling binds"
@@ -3525,6 +3626,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-925.json
   family: none
+  evidence_rejected: {R4-F1b: 'in-transit count at scaled inputs; does not recompute the slide''s 4Ne = 40,000 generations or 2,000 vs 19,807', R4-H3-human: 'cost model; does not recompute the slide''s 4Ne x 20 y = 800,000 y or 2,000 vs 19,807'}
 - id: M-926
   kind: identity
   statement: "Gutsick Gibbon roundtable GG-4 window 1 (t=00:45-01:45) arithmetic not held elsewhere: the relayed 'the latest numbers make the problem 10 times worse' is 205e6/20e6 = 10.25 on the requirement and 1,075,440/218,803 = 4.92 on the shortfall (printed 4.89), and 3.0's headline is 11.71x its own s7.3 requirement (11.74x on the printed shortfalls); the SNV-only 17.5e6 is 12.5% below the 2025 20e6; the LLM's 'roughly 1,600 selected fixations ... one substitution per 300 generations' over 6-7 My needs 480,000 generations (12.5-14.6 y each), the 1/300 budget is 1,000-1,167 at 20 y and 800-933 at 25 y, 1,600 is +47.7% on Day's 1,083 (no d) and 3.28x his 487.5 (d), and equals Day's G_f in generations per fixation; the panel's 1,000-2,000 positively selected alleles are 4.0-4.3 orders below 20e6 (5.0-5.3 below 205e6, 3.9-4.2 below 17.5e6) and stand against Day's own ceilings at 5.25-10.49x (3.0, 190.62), 10.94-21.88x (2025, 91.41), 0.42-0.83x (3.0 mutator, 2,407), 2.05-4.10x (Haldane with d, 487.5), 0.92-1.85x (without d, 1,083) and 0.86-2.0x (1/300 over 6-7 My at 20 y); 2026 - 1859 = 167 ('170 years')"
@@ -3538,6 +3640,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-926.json
   family: none
+  evidence_rejected: {R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity, R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic, R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-H-C2: 'Haldane 300, d derivation, Day''s cost figures; does not compute this object', R4-H2-hard: hard-selection multilocus treadmill; does not compute this object, R4-H3-human: 'human-scale cost model (R, D, U, linkage); does not compute this object''s statement', R4-H8: Haldane 1/300 in its own regime; does not compute this object, R4-HF: soft/truncation/epistasis rate limits and GAP-05; does not compute this object, R4-L2: sourced hardness h for humans; does not compute this object, R4-P1: exact-rational recheck of printed block-E figures; does not compute this object, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-927
   kind: identity
   statement: "Gutsick Gibbon roundtable GG-4 window 2 (t=01:45-02:20) arithmetic not held elsewhere: the spoken d cut 'like 225,000' is 450,000/2, 11.1% above 450,000 x 0.45 = 202,500, and 0.45 is a 55% cut, not a half (281.25 -> 126.56, 203.13 -> 91.41); 'and 75% of that is harmful' is 3/(3+1); MITTENS 3.0's 'No diploid masking' against the panel's 'faster in haploids ... if there is no dominance': Kimura's diffusion u for one new copy at N = 1e4, s = 0.01 is 0.0198 haploid and 0.0198, 0.00995, 0.00508, 0.00231, 0.000798 diploid at h = 1, 0.5, 0.25, 0.1, 0, so haploid/diploid per mutation is 1.00, 1.99, 3.90, 8.58, 24.8 and diploid/haploid per population (2N copies) 1.99, 1.005, 0.51, 0.23, 0.081; 3.0 s8.2's 'reduces the achievable fixations by the same proportion': 20.5 of 56 clone-pair fixations are hitchhikers (36.6%), 50,000/35.5 = 1,408.45 gen per beneficial fixation, 6.6% above 3.0's 1,321.59, so the beneficial-only ceiling is 252,000/1,408.45 = 178.92, 6.2% below the total"
@@ -3551,6 +3654,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-927.json
   family: none
+  evidence_rejected: {R4-A2e: human adaptive-rate coupling simulation; does not recompute this object's speaker arithmetic, R4-A2e-alpha: human adaptive-rate coupling simulation (alpha variant); does not recompute this object's speaker arithmetic, R4-B9: relaxed-load extinction arithmetic; does not compute this object, R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-H-C2: 'Haldane 300, d derivation, Day''s cost figures; does not compute this object', R4-L1: human-chimp dN/dS on two gene sets; does not compute this object, R4-L3: does not recompute this object's speaker arithmetic, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-928
   kind: identity
   statement: "Gutsick Gibbon roundtable GG-4 window 3 (t=00:00-00:45, 02:20-end) arithmetic not held elsewhere: the 2019 formula on the 2025 count is 20e6/281.25 = 71,111-fold short; the panel's 25 over 60,000 is 2,400 gen/fix (1,600 is 40,000/25) and 600 - 25 = 575; 3.0's non-mutator table runs 0 to 68 (227 in all at 60K, mean 45.4); k = mu L as spoken is 4e6 x 1e-10 = 4e-4 for E. coli and 3.2e9 x 1e-8 = 32 for humans (80,000x); at mu L = 38.4 per lineage the neutral count is 9.68M, 12.48M and 17.28M over 252,000, 325,000 and 450,000 generations (0.55-0.99 of 17.5M, 0.48-0.86 of 20M), 34.56M only at 2 mu L over 450,000; the book's 98% gives 3e9 x 0.02 = 6e7 against 3.69e7 at 1.23%; at the fastest counting rule (523 gen/fix) 3.0's shortfall is 425,456 (205M) or 36,319 (17.5M); 3.0's 4-13 drift fixations are 252,000/66,000 to 252,000/20,000; the 38,400 slip as spoken: 38,400 = 10 x 3,840, 'like 3,800' is 1.04% low, (1 - 1.2e-6)^3.2e9 = e^-3,840, log10 e^-384 = -166.8; the book's 80 years is 4 x 20 years, 4.2-43x shorter than Lynch's fitness-halving times"
@@ -3564,6 +3668,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-928.json
   family: none
+  evidence_rejected: {R4-A2e: human adaptive-rate coupling simulation; does not recompute this object's speaker arithmetic, R4-A2e-alpha: human adaptive-rate coupling simulation (alpha variant); does not recompute this object's speaker arithmetic, R4-B2: does not recompute this object's speaker arithmetic, R4-B9: relaxed-load extinction arithmetic; does not compute this object, R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity, R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic, R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-L1: human-chimp dN/dS on two gene sets; does not compute this object, R4-L3: does not recompute this object's speaker arithmetic, R4-RHclose: rule/scoring note, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-929
   kind: identity
   statement: "Dumb-and-Dumber RE-1 (r/DebateEvolution 1wss2wj) and thread arithmetic not held elsewhere: MITTENS 3.0's non-mutator averages 12.6, 21.4, 33.4, 29.6, 36.8, 45.4 give the post's increments 12.6, 8.8, 12.0, -3.8, 7.2, 8.6 (794, 1,136, 833, 1,389, 1,163 gen/fix); first to last -31.7%; halves 33.4 against 12.0 (2.78x), 32.25 against 24.5 without Ara+5 (1.32x); the 30-40K -3.8 is Ara-5's 36 -> 7 (-29 of -19; +2.5 without it); counts fall in 8 of 25 population-intervals; 56/36.8 = 1.52; serial drift count at 4Ne 1.91-6.3; s6.4 per individual 7,680 and 768 deleterious (5x below 3,840), 0.999^768 = 0.464 (54%, not 98%), 0.99^768 = 4.44e-4; the CHLCA point: a full pipe holds mu L x 4Ne = 1.54M-5.07M in transit, exactly the empty-start deficit, so the count stays mu L T = 9.68M (0% of the 7.82M gap), while ancestral polymorphism mu L (T + 2 N_anc) gives 10.44M-12.21M at Ne 10,000-33,000 (9.8-32.4% of the gap), 19.81M-24.88M at 132,000-198,000, and closes it at N_anc = 101,865; bank 30 x 365 = 10,950 ('11,000'); parody 200,000 x 12/9 = 266,667; 3.0 s2 60,000/6.64 per day = 24.74 y; 3.0 has two authors and 11 references"
@@ -3577,6 +3682,9 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-929.json
   family: none
+  evidence: [R4-E5E6]
+  evidence_loc: {R4-E5E6: '''Results'' l.21: the snapshot series by timepoint reproduces 12.6, 21.4, 33.4, 29.6, 36.8, 45.4 (the non-mutator averages whose differences give the post''s increments); the increments and gen/fix figures are not themselves printed'}
+  evidence_rejected: {R4-A2e: human adaptive-rate coupling simulation; does not recompute this object's speaker arithmetic, R4-A2e-alpha: human adaptive-rate coupling simulation (alpha variant); does not recompute this object's speaker arithmetic, R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects, R4-E5-external: Ara-2 and Ara+5 estimator cells only; does not compute this object, R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity, R4-G1: Bernoulli Barrier / p^n check; does not compute this object, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-L3: does not recompute this object's speaker arithmetic, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note, R4-XT: fwdpy11 cross-tool replication of k vs mu; does not compute this object}
 - id: M-930
   kind: identity
   statement: "Gutsick Gibbon GG-3 (r/DebateEvolution 1wv4zeg) thread and Matev MV-1 arithmetic not held elsewhere: Tricky_Okra8291's 60,000/36.8 = 1,630 (1,359 is 50,000/36.8); haploid LTEE drift time 2N = 6e7, 1,000x the 60,000 elapsed; k = mu taken as the per-individual 70 doubles the per-gamete rate (35, or 3.0's 38.4): 1.4M and 21M become 768,000 and 10.5-11.5M (-45% to -50%), 1.5-1.7x short of 17.5M, still about 0.078 gen/fix against 1,359; beneficial substitution rate scales with N (P_fix 0.0198 at N = 1e4 and 3e7, ratio 3,000) while the neutral rate is mu; Artistic-Course-1334 repeats Matev mc1c#338963242 (similarity 0.88); Bernoulli CV step under additive fitness: Var(w)/wbar^2 falls 109x from n = 1,000 to 157,000 (per-locus s/wbar 1.27e-5), under multiplicative Var(ln w) rises 157x; Matev's binomial test at k = mu: log10 P(X <= 180) = -4,201,652.7 (mean 9.68M), P = 1 at Day's mean 8.25; one-run CV 2.1e-4 at McCarthy's inputs"
@@ -3590,6 +3698,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-930.json
   family: none
+  evidence_rejected: {R4-A2e: human adaptive-rate coupling simulation; does not recompute this object's speaker arithmetic, R4-A2e-alpha: human adaptive-rate coupling simulation (alpha variant); does not recompute this object's speaker arithmetic, R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects, R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; does not compute this object, R4-E5E6: 'reports G_f as 60,000 / mean (1,322 for 45.4); does not compute Tricky_Okra''s 60,000 / 36.8 = 1,630 or the 2N = 6e7 drift time', R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity, R4-G1: Bernoulli Barrier / p^n check; does not compute this object, R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-L3: does not recompute this object's speaker arithmetic, R4-P1: exact-rational recheck of printed block-E figures; does not compute this object, R4-RHclose-critics: rule/scoring note, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-931
   kind: identity
   statement: "P.Z. Myers PM-1..PM-3 (Pharyngula 2026-10-02/03/04) and comment arithmetic and lookups not held elsewhere: MITTENS 3.0's 11 references = 6 LTEE-population papers + Gerrish & Lenski 1998 + 2 ape-genome papers (CSAC 2005, Yoo 2025) + 2 by Day V and Athos C, so Myers's 11 / 7 / 2 / 2 (PZ-03) reproduce with Gerrish & Lenski counted as LTEE; the Dembski interview Myers links (DM-1b) holds 68 distinct questions, at least seven on MITTENS's maths, one of them 'evolution is not a serial search', which Day answers there; imback's parody 2.1e9 s / 3e13 cells = 7.0e-5 s (reproduces 0.00007; 66.5 years), a serial division that G_f is not; zetopan's 100 new mutations per person is 1.30x 3.0's 2 x 38.4 = 76.8; GG-1's 3:30:28 = 3.508 h; 2026 - 1859 = 167; the three fetches (1,686 / 172 / 185 words, 30 / 8 / 33 comments, hashes differ from the bib rows, quotes on file exact)"
@@ -3602,6 +3711,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-931.json
   family: none
+  evidence_rejected: {R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects, R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; does not compute this object, R4-G1: Bernoulli Barrier / p^n check; does not compute this object, R4-RHclose-critics: rule/scoring note}
 - id: M-932
   kind: identity
   statement: "Camestros Felapton CF-1..6 ('Reading Vox Day So You Don't Have To 2026' [1]-[6], 2026-01-24 to 2026-01-31, on the first edition) and comment arithmetic and lookups not held elsewhere: the batch analogy 3 x 5 x 2 = 3 / (0.2 x 0.5) = 30; CA-06's LTEE recount 15,000 / 35 = 428.57 (printed '1500÷35≈429'; his own quoted Barrick passage says thirty-four, 441.18) and 9e6 / (20 x 429) = 1,048.95 (printed 1,051, which reproduces only at 428), 3.74x the first edition's 281.25; the relayed LTEE counts 20,000 / 20 to / 10 = 1,000-2,000 gen/fix (1,600 inside, 12.5 fixations) and / 100 = 200 for all-cause; a 10% sweep's odds grow e^10 = 22,026-fold from generation 200 to 300; Lotto 1/45; Khan 1/200; 7e9 against Day's 8.2e9 (-14.6%); 2019 to first edition required count 15e6 to 20e6 per lineage (1.333); A3c's 15.6% ancestral polymorphism leaves 60,018-fold of the 71,111; the wind identity 0.5/(v+w) + 0.5/(v-w) = v/(v^2 - w^2); Ayala's 10^-1098 and 26^750 = 10^1061.2; the six fetches (hashes, 336 comment ids, the 14 quotes on file exact; CA-01 matches Q06 term for term, the Darwillion passage matches McCarthy MC-1 word for word)"
@@ -3614,6 +3724,7 @@ objects:
   status: resolved
   resolved_by: docs/research/math/records/M-932.json
   family: none
+  evidence_rejected: {R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects, R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity, R4-G1: Bernoulli Barrier / p^n check; does not compute this object, R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic, R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object'}
 - id: M-933
   kind: model-choice
   statement: "Fixation counts as a distance between human groups and an ape (Day 12-06, no number stated): the post reads 'the known number of different fixations' as setting each group's distance to chimpanzees or orangutans, so groups should differ in that distance; the inputs are the per-group fixed-difference counts to an ape genome and the split time of each lineage, none given. 'Closer' is read either as fixations since the human-chimp split or as within-species allele-frequency distance (PCA, the quantity the post says it does not know)"
