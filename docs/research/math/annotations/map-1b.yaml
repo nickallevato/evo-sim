@@ -1,0 +1,456 @@
+# Pass 1b (D-44, map only): families, variables, literature for objects M-4xx to M-9xx.
+# Compute nothing. Candidates are leads from literature-candidates.md (2026-12-10); evidence tags S/F/M as in that file.
+# Wistar1967 (the volume) is filed under math where Eden, Ulam or Schutzenberger's own derivation is the object's statement, and under related where the object is about the volume (reply, fidelity, provenance).
+M-401:
+  family: none
+M-402:
+  family: none
+  variables_missing: ["biosphere layer 1 cm, protein share 30%, density 1, age 10^10 y, protein lifetime 1 s (Eden's inputs)", "Day chapter 6 inputs giving 3.5e51", "Eden's 'say 10^40' for non-distinct sequences"]
+  literature:
+    math: [Wistar1967]
+M-403:
+  family: 11
+  variables_missing: ["Axe 2004 prevalence 1e-64 (signature-consistent) and 1e-77 (overall)", "Taylor 2001 library 5.04e23 for a 100-mer chorismate mutase", "Keefe and Szostak 2001 6.7e-13", "count of molecules ever, 10^52 (see M-402)"]
+  literature:
+    math: [Axe2004]
+    experiment: [Taylor2001, KeefeSzostak2001]
+    candidates: ["Tian and Best 2017, Biophys J 113:1719 (literature-candidates.md §11, S)"]
+    search: "literature-candidates.md §11 (2026-12-10)"
+M-404:
+  family: 11
+  variables_missing: ["fraction of single-residue changes keeping function (114 DMS sets: 53% below 0.8 of WT-like level, 71% keeping at least half)", "GB1 connected component 99.8%"]
+  literature:
+    related: [Axe2004]
+    candidates: ["Hayashi et al. 2006, PLoS ONE 1:e96 (literature-candidates.md §11, S)", "Sarkisyan et al. 2016, Nature 533:397 (§11, M)", "Reidhaar-Olson and Sauer 1990, Proteins 7:306 (§11, M)", "Bowie et al. 1990, Science 247:1306 (§11, M)"]
+    search: "literature-candidates.md §11 (2026-12-10)"
+M-405:
+  family: 11
+  variables_missing: ["path length bound by generations available", "per-step viability of intermediates"]
+  literature:
+    related: [Axe2004]
+    candidates: ["Weinreich et al. 2006, Science 312:111 (literature-candidates.md §11, S)", "Bloom and Arnold 2009, PNAS 106:9995 (§11, M)", "Hayashi et al. 2006, PLoS ONE 1:e96 (§11, S)"]
+    search: "literature-candidates.md §11 (2026-12-10)"
+M-406:
+  family: 10
+  variables_missing: ["120 point mutations by a unique path", "420 nucleotides, 8-9 amino acids reachable per step", "20 generations per conversion", "mutation rate 1e-6, population 1e6"]
+  literature:
+    math: [Wistar1967]
+    related: [DurrettSchmidt2008, BeheSnoke2004]
+    search: "literature-candidates.md §10 (2026-12-10)"
+M-407:
+  family: none
+  variables_missing: ["250 residues, 5 yes-or-no answers per residue", "Wright's 3e9 x 1e-5 = 3e4 (Wistar volume)"]
+  literature:
+    math: [Wistar1967]
+M-408:
+  family: none
+  variables_missing: ["fitness map supplied by the programmer (target string, RNA fold map): no numeric input"]
+  literature:
+    related: [Wistar1967]
+M-409:
+  family: 10
+  variables_missing: ["population 1e11", "per-individual mutation rate 1e-10", "selection gamma 1e-6", "1e6 improvements in series (Ulam)"]
+  literature:
+    math: [Wistar1967]
+    search: "literature-candidates.md §10 (2026-12-10); the section lists M-409 but covers waiting times for coordinated mutations, not serial improvement"
+M-410:
+  family: 10
+  variables_missing: ["per-step probabilities 1/600 and 1/500", "500 steps", "1,080,000 candidate beneficial mutations"]
+  literature:
+    candidates: ["Spetner 1997, Not by Chance! (named in the object statement; not in bib; citation details not verified)"]
+    search: "literature-candidates.md §10 (2026-12-10); the section covers waiting times, and no Spetner source was searched"
+M-411:
+  family: 2
+  variables_missing: ["N = 10,000 and s = 0.05 and 0.001 (weasel model inputs, not the human parameters)", "27 letters, Dawkins 50 generations"]
+  literature:
+    related: [Kimura1962]
+    candidates: ["Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)"]
+    search: "literature-candidates.md §2 (2026-12-10)"
+M-412:
+  family: none
+  required_tier: T2+R3
+  required_reason: "every input uncited (rule F): Eden's 1e-15 and 1e-21 are 'very rough' and unsourced, so a simulation would show only the input"
+  variables_missing: ["transfer probabilities 1e-15 and 1e-21", "population 1e12, transfer rate 1e-6 (Eden)"]
+  literature:
+    math: [Wistar1967]
+M-413:
+  family: 10
+  variables_missing: ["number of coordinated genes and non-beneficial intermediates", "target site count and population size in the Hossjer model", "9 My time window"]
+  literature:
+    math: [Hossjer2021, DurrettSchmidt2008]
+    related: [DurrettSchmidt2007, BeheSnoke2004, Lynch2010]
+    candidates: ["Hossjer, Bechly, Gauger 2018, SPAS 2017 volume (Springer) chapter 12 (literature-candidates.md §10, S)", "Sanford et al. 2015, Theor Biol Med Model 12:18 (§10, S)"]
+    search: "literature-candidates.md §10 (2026-12-10)"
+M-414:
+  family: none
+  variables_missing: ["Milton 1 in 10^65, Schutzenberger below 10^-1000 and 10^-100 (stated figures, no model)"]
+  literature:
+    related: [Wistar1967]
+M-415:
+  family: 11
+  literature:
+    related: [Wistar1967]
+    candidates: ["Weinreich et al. 2006, Science 312:111 (literature-candidates.md §11, S)"]
+    search: "literature-candidates.md §11 (2026-12-10), the connectivity part only; the object is a lookup of who replied"
+M-416:
+  family: none
+  literature:
+    related: [Wistar1967]
+M-417:
+  family: none
+  literature:
+    related: [Haldane1957, Wright1938]
+M-501:
+  family: none
+  variables_missing: ["carrier frequency 1/280 per diploid", "founder group size N = 100", "P(homozygote | at least 2 copies) = 1 - exp(-0.5)", "number of founder events n = 100"]
+M-502:
+  family: 9
+  variables_missing: ["mutator status of each LTEE population at 50,000 and 60,000 generations", "mutator share of point mutations 96.5% (Tenaillon 2016)", "IS-element mutator Ara+1 about 5x"]
+  literature:
+    experiment: [Tenaillon2016, Good2017, Barrick2009]
+    candidates: ["Sniegowski, Gerrish, Lenski 1997, Nature 387:703 (literature-candidates.md §9, S)"]
+    search: "literature-candidates.md §9 (2026-12-10)"
+M-503:
+  family: 9
+  variables: [ltee.gens_per_fixation.day_2019, ltee.gens_per_fixation.day_mittens3_nonmutator, ltee.gens_per_fixation.day_ara_plus2, ltee.gens_per_fixation.day_23105291_strict_nonmutator, ltee.gens_per_fixation.audit_cross_estimator_2887, ltee.whole_pop_fixations_lineage_aware.day_23105291]
+  variables_missing: ["pooled >= 95% snapshot at 10K marks, non-mutator mean 45.4", "Ara+5 count 38 at 30K and 0 at 60K", "clone-pair correction -906 for Ara-2"]
+  literature:
+    math: [Good2017-SI]
+    experiment: [Good2017, Tenaillon2016, Barrick2009]
+    candidates: ["Wiser, Ribeck, Lenski 2013, Science 342:1364 (literature-candidates.md §8/§9, M)"]
+    search: "literature-candidates.md §9 (2026-12-10)"
+M-504:
+  family: 9
+  variables: [ltee.gens_per_fixation.day_beneficial_only_clone_pair, ltee.gens_per_fixation.day_ns_only_parallel_max, ltee.gens_per_fixation.day_mittens3_nonmutator, ltee.gens_per_fixation.day_2019]
+  variables_missing: ["fraction of non-mutator fixations that were beneficial (Barrick 2009, Tenaillon 2016)", "neutral accumulation rate"]
+  literature:
+    math: [Good2017-SI]
+    experiment: [Barrick2009, Tenaillon2016, Good2017]
+    candidates: ["Behe 2010, Q Rev Biol 85:419 (literature-candidates.md §9, S; rel-ID)", "Wiser, Ribeck, Lenski 2013, Science 342:1364 (§9, M)"]
+    search: "literature-candidates.md §9 (2026-12-10)"
+M-505:
+  family: 8
+  variables: [ltee.mu_genome_ancestral, mutation.supply_ratio_kappa, ltee.Ne_effective, ltee.gens_per_fixation.day_mittens3_nonmutator, ltee.gens_per_fixation.day_beneficial_only_clone_pair, ltee.gens_per_fixation.day_23105291_strict_nonmutator, ltee.gens_per_fixation.audit_cross_estimator_2887]
+  variables_missing: ["mutator fixation counts 893 over 104.7 (clone pair), 1,322 over 78 (metagenomic), 5,307 over 424,500 and 189 over 298,500 (strict)", "100-fold mutator rate multiplier"]
+  literature:
+    math: [DesaiFisher2007]
+    experiment: [Good2017, Tenaillon2016, Barrick2009]
+    candidates: ["Gerrish and Lenski 1998, Genetica 102/103:127 (literature-candidates.md §8, S)", "Weissman and Barton 2012, PLoS Genet 8:e1002740 (§8, S; the sexual-vertebrate transfer leg)", "Sniegowski, Gerrish, Lenski 1997, Nature 387:703 (§9, S)"]
+    search: "literature-candidates.md §8 (2026-12-10)"
+M-506:
+  family: 2
+  variables_missing: ["F_sv 0.2-0.7", "P 2-10", "K_total 20-200", "Ne = 500", "T generations available"]
+  literature:
+    related: [DesaiFisher2007]
+    candidates: ["Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)", "Weissman and Barton 2012, PLoS Genet 8:e1002740 (§8, S; interference leg)"]
+    search: "literature-candidates.md §2 (2026-12-10), sweep-time part only; the s_min zones are the audit's construction"
+M-507:
+  family: 5
+  variables_missing: ["jackpot replacement fraction f", "2N = 20, 30, 50 gene copies", "Cannings chain transition matrix"]
+  literature:
+    math: [Cannings1974]
+    related: [KimuraOhta1969]
+    candidates: ["Eldon and Wakeley 2006, Genetics 172:2621 (literature-candidates.md §5, S)", "Sjodin, Kaj, Krone, Lascoux, Nordborg 2005, Genetics 169:1061 (§4/§5, M)"]
+    search: "literature-candidates.md §5 (2026-12-10)"
+M-601:
+  family: 2
+  variables: [population.Ne_modern_human, selection.s_zeng_2021]
+  literature:
+    experiment: [Good2017]
+    related: [Kimura1962, KimuraOhta1969]
+    candidates: ["Maynard Smith and Haigh 1974, Genet Res 23:23 (literature-candidates.md §2, S)", "Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (§2, M)", "Durrett and Schweinsberg 2004, Theor Popul Biol 66:129 (§2, M)"]
+    search: "literature-candidates.md §2 (2026-12-10)"
+M-602:
+  family: 2
+  variables: [population.Ne_modern_human, selection.s_zeng_2021, selection.turnover_d, divergence.t_div_years.day_2019, generation_time_years.day_alt]
+  variables_missing: ["T = 22 y and L = 51 y (sex-specific generation times)"]
+  literature:
+    related: [Kimura1962]
+    candidates: ["Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)"]
+    search: "literature-candidates.md §2 (2026-12-10)"
+M-603:
+  family: 15
+  variables: [selection.s_zeng_2021]
+  literature:
+    experiment: [Zeng2021]
+    related: [Boyko2008, Kim2017, Galtier2016, EyreWalker2006]
+    search: "literature-candidates.md §15 (2026-12-10)"
+M-604:
+  family: 8
+  variables: [genetic_map_morgans.human_w_b_regime]
+  variables_missing: ["cap of about 230 simultaneous sweeps (Z18167588, worked backward)", "R_int interference index", "N = 1000 in the F2 grid"]
+  literature:
+    math: [DesaiFisher2007]
+    experiment: [Good2017]
+    candidates: ["Weissman and Barton 2012, PLoS Genet 8:e1002740 (literature-candidates.md §8, S)", "Hill and Robertson 1966, Genet Res 8:269 (§8, S)", "Gerrish and Lenski 1998, Genetica 102/103:127 (§8, S)", "Good, Rouzine, Balick, Hallatschek, Desai 2012, PNAS 109:4950 (§8, S)"]
+    search: "literature-candidates.md §8 (2026-12-10)"
+M-605:
+  family: 3
+  literature:
+    math: [Kimura1962, Kimura1968]
+    candidates: ["Haldane 1927, Proc Camb Phil Soc 23:838 (literature-candidates.md §2, S)"]
+    search: "literature-candidates.md §2 and §3 (2026-12-10)"
+M-606:
+  family: 1
+  variables_missing: ["Ne (symbolic; simulation N = 50 and 200 only)"]
+  literature:
+    related: [KimuraOhta1969]
+    candidates: ["Kimura 1970, Genet Res 15:131 (literature-candidates.md §1, S)", "Narain 1970 (§1, S; citation not retrieved)"]
+    search: "literature-candidates.md §1 (2026-12-10)"
+M-701:
+  family: none
+  variables_missing: ["n = 157,000 loci, p = 0.5, N = 10,000, s = 0.01 (Z18167588 s3.1)"]
+M-702:
+  family: none
+  variables_missing: ["n = 157,000, p = 0.5 (as M-701)"]
+  literature:
+    candidates: ["Barton, Etheridge, Veber 2017, Theor Popul Biol 118:50 (the infinitesimal model; named as unchecked in the object statement, not in bib; not from literature-candidates.md; evidence M)"]
+M-703:
+  family: none
+  variables: [divergence.required_fixations.day_2025, population.Ne_modern_human]
+  variables_missing: ["p = 0.02 (2s at s = 0.01), n = 2e7 (Ga)", "p = 0.5, n = 157,000 (Gb)"]
+  literature:
+    related: [Kimura1962]
+M-704:
+  family: none
+  variables: [divergence.required_fixations.day_2025, population.Ne_modern_human]
+  variables_missing: ["M = 4.5e11 mutations (McCarthy)", "p = 5e-5 = 1/(2Ne)", "flip threshold lambda_50 = 12.3-17.2 alternatives per needed change (R4 D1)"]
+M-705:
+  family: none
+  variables_missing: ["time to fixation 1,600 and 40,000 generations (Day, 25x)"]
+M-706:
+  family: none
+  variables: [ltee.gens_per_fixation.day_mittens3_nonmutator, generations_available.day_2026]
+  variables_missing: ["per-allele fixation time t_fix = (2/s) ln(2N) (see M-601)"]
+M-707:
+  family: 2
+  variables_missing: ["C = 230, P_escape = 2s = 0.02 at s = 0.01", "300,000 generations over 440-generation transit periods", "2.3e11 new mutations over 300,000 generations"]
+  literature:
+    math: [Kimura1962]
+    candidates: ["Haldane 1927, Proc Camb Phil Soc 23:838 (literature-candidates.md §2, S)"]
+    search: "literature-candidates.md §2 (2026-12-10)"
+M-708:
+  family: 2
+  variables_missing: ["s = 0.01, ln 9 transit factor", "T = 300,000 generations", "C = 230 concurrent sweeps (worked backward)"]
+  literature:
+    candidates: ["Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)", "Weissman and Barton 2012, PLoS Genet 8:e1002740 (§8, S; cap on parallel sweeps)"]
+    search: "literature-candidates.md §2 (2026-12-10), sweep-time part only; the cap C is not derived in any source found"
+M-709:
+  family: none
+M-710:
+  family: 9
+  variables: [ltee.gens_per_fixation.day_ara_plus2]
+  variables_missing: ["14 sequential fixation events, gaps 1,500 to 9,500 generations", "66 fixations in 60,500 generations (Z23105291 Table 1)", "5.3 neutral mutations per selective fixation"]
+  literature:
+    math: [Good2017-SI]
+    experiment: [Good2017, Tenaillon2016]
+    search: "literature-candidates.md §9 (2026-12-10)"
+M-711:
+  family: 16
+  variables: [generations_available.day_2026, generation_time_years.day_2026, divergence.t_div_years.day_2026_mittens3, divergence.required_fixations.day_2026, ltee.gens_per_fixation.day_mittens3_nonmutator, shortfall.mittens3_full]
+  variables_missing: ["book G_f = 1,400 (Duffy 180)"]
+  literature:
+    experiment: [Barrick2009, Tenaillon2016, Good2017]
+    related: [Haldane1957, Nunney2003, ReMine2005]
+    search: "literature-candidates.md §16 (2026-12-10): no external derivation of the rate-division formula located"
+M-712:
+  family: 2
+  variables: [population.pi_human_pairwise, population.Ne_modern_human, mutation.mu_per_site_per_gen.pedigree_human]
+  variables_missing: ["sweep rate 1/1,322 per generation and about 146 concurrent sweeps (R4 G2c)", "Hancock's falsifier: heterozygosity below 0.10 of control"]
+  literature:
+    related: [MesserPetrov2013]
+    candidates: ["Maynard Smith and Haigh 1974, Genet Res 23:23 (literature-candidates.md §2, S)", "Kaplan, Hudson, Langley 1989, Genetics 123:887 (§2, M)"]
+    search: "literature-candidates.md §2 (2026-12-10), hitchhiking part only"
+M-713:
+  family: 16
+  variables: [divergence.t_div_years.day_2019, divergence.t_div_years.day_2026_mittens3, generation_time_years.day_2019, generation_time_years.day_2026, selection.turnover_d, ltee.gens_per_fixation.day_2019, ltee.gens_per_fixation.day_mittens3_nonmutator, mutation.supply_ratio_kappa, divergence.required_fixations.day_2026]
+  literature:
+    experiment: [Barrick2009, Tenaillon2016, Good2017]
+    related: [Haldane1957, Nunney2003, ReMine2005]
+    search: "literature-candidates.md §16 (2026-12-10): no external derivation of the rate-division formula located"
+M-801:
+  family: 7
+  variables: [haldane.gens_per_substitution]
+  variables_missing: ["cost 30 N selective deaths per substitution", "sustainable selective mortality 10% per generation"]
+  literature:
+    math: [Haldane1957, Nunney2003, KimuraMaruyama1969]
+    related: [ReMine2005]
+    candidates: ["Van Valen 1963, Am Nat 97:185 (literature-candidates.md §7, F)", "Felsenstein 1971, Am Nat 105:1 (§7, F)", "Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (§7, F)"]
+    search: "literature-candidates.md §7 (2026-12-10)"
+M-802:
+  family: 7
+  variables: [haldane.gens_per_substitution, selection.turnover_d, generations_available.day_2025_effective, divergence.required_fixations.day_2025]
+  variables_missing: ["325,000 nominal generations (Day 2025)"]
+  literature:
+    related: [Haldane1957, Nunney2003]
+    candidates: ["Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (literature-candidates.md §7, F)"]
+    search: "literature-candidates.md §7 (2026-12-10)"
+M-803:
+  family: 7
+  variables: [haldane.gens_per_substitution, hardness_h.declared_bracket]
+  variables_missing: ["Nunney M = 2Ku new mutations per generation", "share of selection that is soft"]
+  literature:
+    math: [Nunney2003]
+    related: [Haldane1957, KimuraMaruyama1969, ReMine2005]
+    candidates: ["Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (literature-candidates.md §7, F)", "Van Valen 1963, Am Nat 97:185 (§7, F)"]
+    search: "literature-candidates.md §7 (2026-12-10)"
+M-804:
+  family: 7
+  variables: [mutation.mu_per_site_per_gen.keightley_2012, mutation.new_mutations_per_genome.common_citation, hardness_h.declared_bracket]
+  variables_missing: ["deleterious mutation rate U = 2.2 (diploid) and 0.35 (amino-acid-changing)", "20 offspring per female"]
+  literature:
+    experiment: [Keightley2012]
+    related: [Kondrashov1995, Charlesworth2013, Lesecque2012, Lynch2016]
+    search: "literature-candidates.md §7 (2026-12-10) for the cost-of-selection setting; the mutation-load papers filed above are from the in-bib list of §15"
+M-805:
+  family: 16
+  variables: [divergence.t_div_years.day_2019, selection.turnover_d, generation_time_years.day_2019, ltee.gens_per_fixation.day_2019]
+  variables_missing: ["Hossjer eq. (3) mutation-rate ratio 1.25e-8 / 1e-10", "Hossjer eq. (4) genome-length ratio 3e9 / 4.6e6"]
+  literature:
+    related: [Haldane1957]
+    search: "literature-candidates.md §16 (2026-12-10): no external derivation of the rate-division formula located"
+M-806:
+  family: none
+  variables: [haldane.dawkins_figures, generations_available.day_2025_effective, selection.turnover_d, divergence.required_fixations.day_2025]
+M-807:
+  family: 7
+  variables: [haldane.gens_per_substitution]
+  variables_missing: ["Worden's O(1) bits per generation", "bits carried per substitution (about 300 needed for equality)"]
+  literature:
+    candidates: ["Worden 1995, J Theor Biol 176:137 (named in the object statement; not in bib; citation details not verified; literature-candidates.md §7 does not cover it)"]
+M-808:
+  family: 8
+  variables: [selection.turnover_d, population.day_2025_26_Ne_33000]
+  variables_missing: ["s_max = 1", "genome length L = 3.1e9", "260,000 generations"]
+  literature:
+    related: [DesaiFisher2007]
+    candidates: ["Weissman and Barton 2012, PLoS Genet 8:e1002740 (literature-candidates.md §8, S)", "Barton 1995, Genetics 140:821 (§8, M)", "Hill and Robertson 1966, Genet Res 8:269 (§8, S)"]
+    search: "literature-candidates.md §8 (2026-12-10)"
+M-901:
+  family: none
+  variables: [shortfall.mittens3_full, divergence.required_fixations.day_2026, ltee.gens_per_fixation.day_mittens3_nonmutator, generations_available.day_2026]
+  variables_missing: ["the 18-mechanism catalogue (ROOT-M)"]
+M-902:
+  family: none
+  variables_missing: ["window size W (not given by Day)", "dispersion index definition", "mesa coordinates"]
+  literature:
+    experiment: [Yoo2025, HodgkinsonEyreWalker2011, Smith2018, HwangGreen2004, DuretArndt2008, MasseyKoren2022]
+    related: [McVicker2009, Phung2016, Hobolth2007]
+M-903:
+  family: 16
+  variables: [haldane.gens_per_substitution, ltee.gens_per_fixation.day_mittens3_nonmutator, generations_available.day_2026, generations_available.day_2025_effective]
+  variables_missing: ["excess of human-lineage substitutions in one mesa on one chromosome (no count given)"]
+  literature:
+    related: [Yoo2025]
+    search: "literature-candidates.md §7 and §16 (2026-12-10): no external source for the mesa-against-ceiling comparison"
+M-904:
+  family: none
+M-905:
+  family: 15
+  variables_missing: ["dN/dS 0.80 on 20,400 GENCODE v46 genes (Day)", "Ka/Ks 0.23 on 13,454 1:1 orthologs (CSAC 2005)", "single-SNV codon split 71.6% nonsynonymous, N/S site ratio 3.55"]
+  literature:
+    experiment: [CSAC2005, CSAC2005-S23]
+    related: [Nielsen2005, Bakewell2007, Galtier2016]
+M-906:
+  family: none
+  variables_missing: ["aligned codon set A and protein-guided subset P", "nonsynonymous enrichment of A minus P"]
+M-907:
+  family: 15
+  variables_missing: ["dN/dS 0.80 read as 20% purifying removal", "adaptive share bias-corrected 9-13% (A2e-alpha)"]
+  literature:
+    related: [Galtier2016, EyreWalkerKeightley2009, Nielsen2005, Bakewell2007]
+M-909:
+  family: none
+M-910:
+  family: none
+  required_tier: T1
+  required_reason: "product of two stated figures and a ratio to the age of the Universe (arithmetic); a simulation cannot test it. The reading as a time multiplier at a fixed per-fixation rate is carried by M-901 and M-713"
+  variables: [divergence.t_div_years.day_2026_mittens3, shortfall.mittens3_full]
+  variables_missing: ["age of the Universe 13.8e9 y", "older shortfall 220,000x (quotes-day.md row 14 only)"]
+M-911:
+  family: none
+  variables: [divergence.snv_differences_total.chimp_consortium_2005, divergence.structurally_divergent_Mb_per_lineage.yoo_2025]
+  variables_missing: ["single-nucleotide differences inside human mesas (Day gives no fraction)"]
+  literature:
+    experiment: [Yoo2025, CSAC2005]
+M-912:
+  family: 6
+  variables: [mutation.mu_per_site_per_gen.pedigree_human, population.pi_human_pairwise, generation_time_years.day_2019]
+  variables_missing: ["Rimmer kappa = 2e-8 (cites Kong 2012 and Nachman and Crowell 2000)", "L = 3.05e9 aligned bases", "t = 1, 5, 10 My"]
+  literature:
+    experiment: [Zhao2000, Kong2012]
+    candidates: ["Jukes and Cantor 1969, in Munro (ed), Mammalian Protein Metabolism, pp 21-132 (literature-candidates.md §6, S)", "Nei and Li 1979, PNAS 76:5269 (§6, M)"]
+    search: "literature-candidates.md §6 (2026-12-10): the exact D(t) of this object (no drift, no fixation) was not located in a result"
+M-913:
+  family: 6
+  variables: [ltee.mu_genome_ancestral]
+  variables_missing: ["L = 4.6e6", "kappa = 1e-10", "tau = 15 h (corrected from 30 min)"]
+  literature:
+    candidates: ["Jukes and Cantor 1969, in Munro (ed), Mammalian Protein Metabolism, pp 21-132 (literature-candidates.md §6, S)"]
+    search: "literature-candidates.md §6 (2026-12-10): the exact D(t) of this object (no drift, no fixation) was not located in a result"
+M-914:
+  family: none
+M-915:
+  family: none
+M-916:
+  family: none
+M-917:
+  family: none
+M-918:
+  family: none
+M-919:
+  family: none
+M-920:
+  family: none
+M-921:
+  family: 6
+  variables: [mutation.mu_per_site_per_gen.pedigree_human, generation_time_years.day_2019, generation_time_years.day_2026, selection.turnover_d_day_2025_10]
+  variables_missing: ["L = 3,054,815,472 (HAL alignment length)", "kappa = 2e-8 (Rimmer)", "n = 201,600 generations (as in selection.turnover_d_day_2025_10)"]
+  literature:
+    experiment: [Kong2012]
+    candidates: ["Jukes and Cantor 1969, in Munro (ed), Mammalian Protein Metabolism, pp 21-132 (literature-candidates.md §6, S)"]
+    search: "literature-candidates.md §6 (2026-12-10): the exact D(t) of this object (no drift, no fixation) was not located in a result"
+M-922:
+  family: none
+  required_tier: T2+R3
+  required_reason: "composition of the divergence by a published post's alignment and the choice of counting unit (SNVs against total bp, M-011), not a dynamic; a simulation would only reproduce the chosen unit"
+  variables: [divergence.snv_differences_total.chimp_consortium_2005, divergence.structurally_divergent_Mb_per_lineage.yoo_2025, divergence.snv_divergence_fraction.csac_2005_total]
+  variables_missing: ["HAL composition: 38,758,644 bp single-base, 66,347,932 bp gaps, 191,235,478 bp unaligned", "aligned bases 2.796e9 (unstated in the post)"]
+  literature:
+    experiment: [Yoo2025, CSAC2005]
+M-923:
+  family: 12
+  variables: [mutation.mu_per_site_per_gen.pedigree_human, mutation.mu_per_site_per_gen.keightley_2012, mutation.mu_per_site_per_gen.bergeron_2023_mammal_mean]
+  variables_missing: ["Rimmer 2e-8", "Nachman and Crowell 2000 rate 2.5e-8 (pseudogene divergence with a 5 My split)"]
+  literature:
+    experiment: [Kong2012, Jonsson2017, Keightley2012, Bergeron2023]
+    related: [Moorjani2016]
+    candidates: ["Nachman and Crowell 2000, Genetics 156:297 (literature-candidates.md §12, M)", "Scally and Durbin 2012, Nat Rev Genet 13:745 (§12, S)"]
+    search: "literature-candidates.md §12 (2026-12-10)"
+M-924:
+  family: 9
+  variables: [ltee.mu_genome_ancestral]
+  variables_missing: ["45 mutations in 20,000 generations (Barrick 2009, Day's figure)", "kappa L n = 9.2 per lineage (Rimmer inputs)"]
+  literature:
+    experiment: [Barrick2009, Tenaillon2016]
+    candidates: ["Wielgoss et al. 2011, G3 1:183 (literature-candidates.md §9, M)"]
+    search: "literature-candidates.md §9 (2026-12-10)"
+M-925:
+  family: none
+M-926:
+  family: none
+M-927:
+  family: none
+M-928:
+  family: none
+M-929:
+  family: none
+M-930:
+  family: none
+M-931:
+  family: none
+M-932:
+  family: none
+M-933:
+  family: none
+  variables_missing: ["fixation count per human group to chimpanzee or orangutan (Day gives no number)", "split time per lineage"]
