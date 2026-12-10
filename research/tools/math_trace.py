@@ -64,8 +64,51 @@ def r4_index():
     return idx
 
 
+def literature_bib():
+    """bib-literature.md -> {key: held_in_full}. Held in full = a local file and sha256, and not a landing page/abstract."""
+    bib = {}
+    for line in (ROOT / "docs/research/sources/bib-literature.md").read_text().splitlines():
+        if not line.startswith("| ") or line.startswith("| key"):
+            continue
+        c = [x.strip() for x in line.strip("|").split("|")]
+        if len(c) < 7 or set(c[0]) <= set("- "):
+            continue
+        note = (c[6] + " " + (c[9] if len(c) > 9 else "")).lower()
+        held = c[4] not in ("-", "") and c[5] not in ("-", "")
+        bib[c[0]] = held and not re.search(r"landing|abstract only|preview|not the paper", note)
+    return bib
+
+
+def cited_papers(text, bib):
+    keys = {k for k in bib if re.search(r"\b" + re.escape(k) + r"\b", text)}
+    for k in bib:
+        m = re.match(r"([A-Z][A-Za-z]+?)(?:Etal)?((?:19|20)\d\d)[a-z]?$", k)
+        if m and re.search(m.group(1) + r"[^\n]{0,20}" + m.group(2), text):
+            keys.add(k)
+    return sorted(keys)
+
+
+DYNAMIC = re.compile(r"fixation|sweep|drift|N_?e\b|selection|substitution|probability|P\(fix|waiting|latency|interference|throughput|load", re.I)
+
+
+def required_for(o):
+    """Default required standard by kind (README, Traceability standard); `required_tier:` on the object overrides."""
+    if o.get("resolution") == "rhetoric":
+        return "none"
+    if o.get("required_tier"):
+        return str(o["required_tier"])
+    if o["kind"] == "identity":
+        return "T1"
+    if o["kind"] in ("parameter", "empirical"):
+        return "T2+R3"
+    if o["kind"] in ("formula", "model-choice") and DYNAMIC.search(o.get("statement", "")):
+        return "T4+R3"
+    return "T2+R3"
+
+
 def build():
     objs = load_yaml(MATH / "objects.yaml")["objects"]
+    bib = literature_bib()
     nodes = load_yaml(ROOT / "docs/research/hierarchy.yaml")["nodes"]
     r4 = r4_index()
     orows = {}
@@ -90,9 +133,33 @@ def build():
             tier = 3
         if any(r4[e]["stochastic"] for e in ev) or (tier and py.exists() and STOCH.search(py.read_text(errors="replace"))):
             tier = 4  # a linked stochastic check, or the record itself simulates
+        lit = o.get("literature") or {}
+        text = yaml.safe_dump(o) + (js.read_text() if js.exists() else "") + (py.read_text() if py.exists() else "")
+        papers = sorted(set(cited_papers(text, bib)) | {k for f in ("math", "experiment", "related") for k in (lit.get(f) or []) if k in bib})
+        held = [k for k in papers if bib[k]]
+        rooting = 0 if not papers else 2 if held else 1
+        if lit.get("math") and all(bib.get(k) for k in lit.get("math") or []) and lit.get("search") and lit.get("reproduces") \
+                and (o["kind"] not in ("parameter", "empirical") or lit.get("experiment")):
+            rooting = 3
+        req = required_for(o)
+        gaps = []
+        if o["status"] != "resolved":
+            gaps.append("settle")
+        if req != "none":
+            if "R3" in req and rooting < 2:
+                gaps.append("papers")
+            if "R3" in req and not lit.get("reproduces"):
+                gaps.append("reproduce")
+            if not lit.get("search"):
+                gaps.append("search")
+            if "R3" in req and not o.get("variables"):
+                gaps.append("variables")
+            if req.startswith("T4") and tier < 4:
+                gaps.append("sim")
         orows[oid] = dict(id=oid, kind=o["kind"], res=o["resolution"], status=o["status"], used_by=o.get("used_by") or [],
                           record=bool(rec), sha_ok=sha_ok, inputs=dict(cls), evidence=ev, tier=tier,
-                          variables=len(o.get("variables") or []), blocked_on=(o.get("blocked_on") or "")[:80])
+                          variables=len(o.get("variables") or []), blocked_on=(o.get("blocked_on") or "")[:80],
+                          papers=papers, papers_held=held, rooting=rooting, required=req, gaps=gaps)
     nrows = []
     for n in nodes:
         cf = ROOT / n["claim_file"] if n.get("claim_file") else None
@@ -104,6 +171,11 @@ def build():
         nrows.append(dict(id=n["id"], side=n["side"], lb=bool(n.get("load_bearing")), v=n["verdicts"],
                           objs=[r["id"] for r in mine], obj_tier=otier, claim_tier=ctier, tier=max(otier, ctier),
                           r4=refs, open_objs=[r["id"] for r in mine if r["status"] != "resolved"]))
+    for r in orows.values():
+        near = {x for n in nrows if n["id"] in r["used_by"] for x in n["r4"] if r4[x]["scripts"]}
+        if r["tier"] < 3 and near and r["required"] != "none":
+            r["gaps"].insert(0, "link")
+            r["near"] = sorted(near)
     params = load_yaml(ROOT / "docs/research/parameters.yaml")
     prow = []
 
@@ -139,6 +211,14 @@ def render(orows, nrows, prow, r4, orphans, obj_unlinked):
     for t in range(5):
         L.append(f"| T{t} | {names[t]} | {ot.get(t, 0)} | {nt.get(t, 0)} |")
     L.append(f"| | total | {len(orows)} | {len(nrows)} |")
+    rt = C(r["rooting"] for r in orows.values())
+    L += ["", "Rooting in published work (owner, D-44: a paper with the maths, a paper with experiments or data, and a search for other related research):", "",
+          "| Rooting | Meaning | Objects |", "|---|---|---|",
+          f"| R0 | cites no published paper | {rt.get(0, 0)} |", f"| R1 | cites papers, none held in full text | {rt.get(1, 0)} |",
+          f"| R2 | cites at least one paper held in full text | {rt.get(2, 0)} |",
+          f"| R3 | `literature:` complete: maths paper (and experiment paper for quantities) held, record reproduces it, search recorded | {rt.get(3, 0)} |", "",
+          "Gaps against the standard (an object can have several): " + ", ".join(f"{g} {n}" for g, n in C(g for r in orows.values() for g in r["gaps"]).most_common())
+          + f". Objects meeting the standard: {sum(1 for r in orows.values() if not r['gaps'])} of {len(orows)}.", ""]
     lb = [r for r in nrows if r["lb"]]
     L += ["", f"Load-bearing nodes: {len(lb)}; by tier " + ", ".join(f"T{t} {n}" for t, n in sorted(C(r['tier'] for r in lb).items())) + ".",
           f"Objects with `variables:` filled: {sum(1 for r in orows.values() if r['variables'])} of {len(orows)}. "
@@ -156,10 +236,11 @@ def render(orows, nrows, prow, r4, orphans, obj_unlinked):
     for r in lb:
         v = r["v"]
         L.append(f"| {r['id']} | {v.get('internal')} | {v.get('fidelity')} | {v.get('external')} | T{r['tier']} (T{r['obj_tier']} / T{r['claim_tier']}) | {', '.join(r['open_objs'])} | {', '.join(r['r4'][:6])} |")
-    L += ["", "## Objects", "", "| Object | Kind | Resolution | Status | Tier | Inputs (study/speaker/other/uncited) | Object-level checks | Used by |", "|---|---|---|---|---|---|---|---|"]
+    L += ["", "## Objects", "", "| Object | Kind | Resolution | Status | Tier | Rooting | Required | Gaps | Inputs (study/speaker/other/uncited) | Object-level checks | Papers (held in full marked *) | Used by |", "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in orows.values():
         i = r["inputs"]
-        L.append(f"| {r['id']} | {r['kind']} | {r['res']} | {r['status']} | T{r['tier']} | {i.get('study', 0)}/{i.get('speaker', 0)}/{i.get('other', 0)}/{i.get('uncited', 0)} | {', '.join(r['evidence'])} | {', '.join(r['used_by'][:6])} |")
+        pp = ", ".join(k + ("*" if k in r["papers_held"] else "") for k in r["papers"])
+        L.append(f"| {r['id']} | {r['kind']} | {r['res']} | {r['status']} | T{r['tier']} | R{r['rooting']} | {r['required']} | {', '.join(r['gaps'])} | {i.get('study', 0)}/{i.get('speaker', 0)}/{i.get('other', 0)}/{i.get('uncited', 0)} | {', '.join(r['evidence'])} | {pp} | {', '.join(r['used_by'][:6])} |")
     L += ["", "## Computed R4 checks with no object-level link", "", ", ".join(obj_unlinked), "",
           "## Parameters not verified against raw text", "", "| Key | Source | Kind |", "|---|---|---|"]
     for p in prow:
@@ -173,7 +254,7 @@ def main(argv):
     text = render(*out)
     if "--write" in argv:
         (MATH / "TRACEABILITY.md").write_text(text)
-    print("\n".join(text.splitlines()[5:18]))
+    print("\n".join(text.splitlines()[5:30]))
     return 0
 
 
