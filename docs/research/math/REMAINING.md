@@ -54,3 +54,4 @@ P1 (map backfill, X-MATHMAP) and P2 (settle derivations and lookups, X-MATHRESOL
 - Paywalled papers (ROADMAP D4); publication holds (B-R20/B-R21).
 - FM10 internal waits on Day releasing his method (outside).
 - CPU for P6f.
+- Fetch list for rooting (P6c): `literature-candidates.md`, section "Summary of what the math team should fetch first". Kimura 1962, Kimura-Ohta 1969 and Barrick 2009 are also unheld in `bib-literature.md`. Every candidate there is tagged S (search result), F (fetched) or M (memory) and must be checked at the source before it enters `literature:`.
