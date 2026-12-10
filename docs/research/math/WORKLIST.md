@@ -23,7 +23,7 @@ Cards: 157; load-bearing: 62; needing CPU: 14.
 | [M-202](worklist/M-202.md) | B1, B6, B1c | reproduce, search | M |
 | [M-203](worklist/M-203.md) | B1, F | reproduce | M |
 | [M-205](worklist/M-205.md) | B, B2, B2b | papers, reproduce | M |
-| [M-206](worklist/M-206.md) | B3 | settle, papers, reproduce | M |
+| [M-206](worklist/M-206.md) | B3 | link, settle, papers, reproduce | M |
 | [M-207](worklist/M-207.md) | B | reproduce | M |
 | [M-209](worklist/M-209.md) | B5, B7, B3a, B3g | reproduce | M |
 | [M-210](worklist/M-210.md) | B3 | reproduce | M |
@@ -109,7 +109,7 @@ Cards: 157; load-bearing: 62; needing CPU: 14.
 | [M-220](worklist/M-220.md) |  | reproduce, search, variables | M |
 | [M-222](worklist/M-222.md) |  | reproduce | M |
 | [M-223](worklist/M-223.md) |  | reproduce, variables | M |
-| [M-301](worklist/M-301.md) |  | settle, reproduce, variables | M |
+| [M-301](worklist/M-301.md) |  | link, settle, reproduce, variables | M |
 | [M-302](worklist/M-302.md) |  | reproduce | M |
 | [M-303](worklist/M-303.md) |  | reproduce | M |
 | [M-305](worklist/M-305.md) |  | papers, reproduce, search | M |

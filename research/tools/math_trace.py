@@ -129,9 +129,9 @@ def build():
             tier = 1
         if tier and cls.get("study"):
             tier = 2
-        if any(r4[e]["scripts"] for e in ev):
+        if tier and any(r4[e]["scripts"] for e in ev):  # an open/blocked object stays T0 even if a check bears on part of it
             tier = 3
-        if any(r4[e]["stochastic"] for e in ev) or (tier and py.exists() and STOCH.search(py.read_text(errors="replace"))):
+        if (tier and any(r4[e]["stochastic"] for e in ev)) or (tier and py.exists() and STOCH.search(py.read_text(errors="replace"))):
             tier = 4  # a linked stochastic check, or the record itself simulates
         lit = o.get("literature") or {}
         text = yaml.safe_dump(o) + (js.read_text() if js.exists() else "") + (py.read_text() if py.exists() else "")
