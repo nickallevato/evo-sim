@@ -3738,3 +3738,22 @@ objects:
   status: open
   family: none
   variables_missing: [fixation count per human group to chimpanzee or orangutan (Day gives no number), split time per lineage]
+- id: M-934
+  kind: empirical
+  statement: 'External biology claims in the Bowers reposting that bear on how many changes a phenotype needs rather than on the fixed-difference count: new genetic information arises by gene duplication, horizontal transfer, exon shuffling and de novo genes; evo-devo shows small regulatory changes can produce large phenotypic effects. Not checked here; no library object computes either.'
+  used_by: []
+  new_claim: External mechanisms (duplication, HGT, exon shuffling, de novo genes, regulatory evo-devo) lower the number of fixations a phenotype requires; critic side (jb1 relay of Bowers)
+  sources: [jb1@p7, jb1@p8]
+  positions: {day: 'Day-side: regulatory changes are substitutions too and sit inside the observed count (jb1@p16); the throughput constraint is not exempted by calling them regulatory.', critic: 'Critic-side: if few regulatory changes suffice for a large phenotypic effect, the required number of fixations could be far below the observed divergence count that the constraint is applied to; that is a claim about the requirement, not the rate.'}
+  resolution: lookup
+  status: open
+  note: added 2026-12-10 from pass 3 proposal NEW-3-04 (D-44); map only, nothing computed
+- id: M-935
+  kind: empirical
+  statement: 'Constancy of the mutation spectrum as an input to transfer from the LTEE and between humans and the mutators: MITTENS 3.0 s6 says ''the spectrum was examined'' with no analysis, data or reference (KITTENS); documented shifts in particular human mutation types are said to undercut an unchanging spectrum without implying an enormous rate increase (RE-1, uncited, rule F).'
+  used_by: [E]
+  sources: [kt@L79, re1@L25]
+  positions: {day: 'Day-side: the spectrum was examined and does not change the rate-based ceiling; a shift in types is not a rate increase.', critic: 'Critic-side: s6 shows no analysis or reference for the spectrum claim, and a changed spectrum bears on whether mutator-derived rates transfer; the point is stated without a source.'}
+  resolution: lookup
+  status: open
+  note: added 2026-12-10 from pass 3 proposal NEW-3-08 (D-44); map only, nothing computed

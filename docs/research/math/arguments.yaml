@@ -225,7 +225,8 @@ arguments:
   rh: dialectic
   quote: '"The claim that no new information arises is empirically false."'
   steps: 'External claim about gene duplication, HGT, exon shuffling and de novo genes. Not checked here: there is no library object, and it lies outside the throughput dispute. `secondhand`'
-  objects: []
+  objects:
+  - M-934
   nodes: []
   arithmetic: n/a
   flag: ''
@@ -239,7 +240,8 @@ arguments:
   rh: dialectic
   quote: '"He assumes that complex traits require many simultaneous coordinated mutations."'
   steps: 'Fidelity: unverifiable for Day (book not held). The coordinated-mutation waiting-time model in the library is Hössjer, Bechly and Gauger''s (an ally), not Day''s (D15). `secondhand`'
-  objects: []
+  objects:
+  - M-413
   nodes:
   - D15
   arithmetic: n/a
@@ -254,7 +256,8 @@ arguments:
   rh: dialectic
   quote: '"Evolutionary developmental biology shows that small regulatory changes can produce large phenotypic effects."'
   steps: External claim; not checked here. It bears on how many changes a phenotype needs, not on a count of observed fixed differences (p16). `secondhand`
-  objects: []
+  objects:
+  - M-934
   nodes: []
   arithmetic: n/a
   flag: ''
@@ -479,7 +482,9 @@ arguments:
   rh: dialectic
   quote: '"The reviewer asserts that recombination is capable of resolving the problem without demonstrating how it changes the mathematics."'
   steps: 'Accurate as to the reposted text: point 3 has no equation.'
-  objects: []
+  objects:
+  - M-103
+  - M-604
   nodes:
   - A5f
   arithmetic: n/a
@@ -648,7 +653,9 @@ arguments:
   rh: dialectic
   quote: '"Not a single calculation. Not a single specific engagement with any of my actual numbers."'
   steps: 'BO-04. Checkable and accurate as to the reposted text: the only maths in it is the symbols 2s and 1/N. Rhetorical form (anaphora), recorded in the review''s RH table.'
-  objects: []
+  objects:
+  - M-113
+  - M-605
   nodes: []
   arithmetic: 'holds: the Bowers paragraphs contain no number beyond the point labels'
   flag: ''
@@ -728,8 +735,8 @@ arguments:
   source: branch-A
   locator: A1a q1 (Yoo et al. 2025 main text, Divergence and selection)
   speaker: Yoo et al. 2025
-  person: unregistered:Yoo et al. 2025
-  side: '?'
+  person: yoo-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Our analyses dated the human-chimpanzee split between 5.5 and 6.3 million years ago (Ma; minimum to maximum estimate of divergence)"'
@@ -744,8 +751,8 @@ arguments:
   source: branch-A
   locator: A1a q2 (Langergraber et al. 2012 Abstract)
   speaker: Langergraber et al. 2012
-  person: unregistered:Langergraber et al. 2012
-  side: '?'
+  person: langergraber-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"We date the human-chimpanzee split to at least 7-8 million years and the population split between Neanderthals and modern humans to 400,000-800,000 y ago."'
@@ -760,8 +767,8 @@ arguments:
   source: branch-A
   locator: A1a q3 (Scally et al. 2012 Abstract)
   speaker: Scally et al. 2012
-  person: unregistered:Scally et al. 2012
-  side: '?'
+  person: scally-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"We propose a synthesis of genetic and fossil evidence consistent with placing the human-chimpanzee and human-chimpanzee-gorilla speciation events at approximately 6 and 10 million years ago (Mya)."'
@@ -776,8 +783,8 @@ arguments:
   source: branch-A
   locator: A1b q1 (Langergraber et al. 2012 Results (chimpanzee generation time))
   speaker: Langergraber et al. 2012
-  person: unregistered:Langergraber et al. 2012
-  side: '?'
+  person: langergraber-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The average generation time for the former communities was 24.9, whereas it was 24.3 for the latter."'
@@ -891,8 +898,8 @@ arguments:
   source: branch-A
   locator: A2c q1 (r/DebateEvolution Dumb-and-Dumber 2026-09-28 post 1wss2wj, RE-03)
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their correction formula then produces minus 906 “true fixations” in Ara−2."'
@@ -907,8 +914,8 @@ arguments:
   source: branch-A
   locator: A2c q2 (r/DebateEvolution Dumb-and-Dumber 2026-09-28 post 1wss2wj, RE-04)
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their Ara+5 count drops from 38 such mutations at 30,000 generations to zero at 60,000."'
@@ -923,8 +930,8 @@ arguments:
   source: branch-A
   locator: A2c q3 (r/DebateEvolution Sparky_6_4 2026-10-04 post 1wxgsjm, RE-10)
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"A count of fixed mutations cannot be negative; the negative value comes from the paper’s own correction"'
@@ -1061,8 +1068,8 @@ arguments:
   source: branch-A
   locator: A2g q1 (Tenaillon et al. 2016 Abstract)
   speaker: Tenaillon et al. 2016
-  person: unregistered:Tenaillon et al. 2016
-  side: '?'
+  person: tenaillon-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The populations that retained the ancestral mutation rate support a model where most fixed mutations are beneficial, the fraction of beneficial mutations declines as fitness rises, and neutral
@@ -1078,8 +1085,8 @@ arguments:
   source: branch-A
   locator: A2g q2 (Barrick et al. 2009 Abstract)
   speaker: Barrick et al. 2009
-  person: unregistered:Barrick et al. 2009
-  side: '?'
+  person: barrick-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Although adaptation decelerated sharply, genomic evolution was nearly constant for 20,000 generations."'
@@ -1094,8 +1101,8 @@ arguments:
   source: branch-A
   locator: A2g q3 (Good et al. 2017 Results)
   speaker: Good et al. 2017
-  person: unregistered:Good et al. 2017
-  side: '?'
+  person: good-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The number of fixed mutations closely tracks Mp(t) in some populations (e.g. Ara+2 and Ara+4), but there is a marked deficit of fixations in others (e.g. Ara-6)."'
@@ -1110,8 +1117,8 @@ arguments:
   source: branch-A
   locator: A2h q1 (r/DebateEvolution Dumb-and-Dumber 2026-09-28 post 1wss2wj (RE-02))
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Section 6.4 also makes a tenfold arithmetic mistake: 3.2 billion × 1.2 × 10⁻⁸ × 100 is 3,840 mutations per haploid genome, not 38,400."'
@@ -1143,8 +1150,8 @@ arguments:
   source: branch-A
   locator: A2i q1 (Matev comment on McCarthy Vox Day Responds 2026-09-18, comment 340270022 (RF-4))
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The reasoning is that 1/X1 is high (due to 1/B1 being high), so it very generous for the estimation of X2 to use the A1 value as an estimate for A2 even though A1 isn''t why 1/X1 is high."'
@@ -1318,8 +1325,8 @@ arguments:
   source: branch-A
   locator: A3c q1 (CSAC 2005 Introduction findings)
   speaker: Chimpanzee Sequencing and Analysis Consortium
-  person: unregistered:Chimpanzee Sequencing and Anal
-  side: '?'
+  person: csac
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The differences between one copy of the human genome and one copy of the chimpanzee genome include both the sites of fixed divergence between the species and some polymorphic sites within each
@@ -1336,8 +1343,8 @@ arguments:
   source: branch-A
   locator: A3c q2 (CSAC 2005 main text, Genome-wide rates)
   speaker: Chimpanzee Sequencing and Analysis Consortium
-  person: unregistered:Chimpanzee Sequencing and Anal
-  side: '?'
+  person: csac
+  side: literature
   relay: false
   rh: dialectic
   quote: '"we estimate that polymorphism accounts for 14-22% of the observed divergence rate"'
@@ -1352,8 +1359,8 @@ arguments:
   source: branch-A
   locator: A3c q3 (CSAC 2005 main text, Nucleotide divergence)
   speaker: Chimpanzee Sequencing and Analysis Consortium
-  person: unregistered:Chimpanzee Sequencing and Anal
-  side: '?'
+  person: csac
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Single-nucleotide substitutions occur at a mean rate of 1.23% between copies of the human and chimpanzee genome, with 1.06% or less corresponding to fixed divergence between the species."'
@@ -1404,8 +1411,8 @@ arguments:
   source: branch-A
   locator: A3x q2 (r/DebateEvolution Dumb-and-Dumber 2026-09-28 (RE-05))
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"bases affected by a rearrangement are not separate mutation events: one structural change can affect millions of bases."'
@@ -1420,8 +1427,8 @@ arguments:
   source: branch-A
   locator: A3x1 q1 (Yoo et al. 2025 main text, Divergence and selection)
   speaker: Yoo et al. 2025
-  person: unregistered:Yoo et al. 2025
-  side: '?'
+  person: yoo-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"We catalogued all structurally divergent regions (SDRs) among the ape genomes and found an average of 327 Mb of sequence (10%) per ape lineage"'
@@ -1436,8 +1443,8 @@ arguments:
   source: branch-A
   locator: A3x1 q2 (Yoo et al. 2025 main text, Divergence and selection)
   speaker: Yoo et al. 2025
-  person: unregistered:Yoo et al. 2025
-  side: '?'
+  person: yoo-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"12.5-27.3% of an ape genome failed to align or was inconsistent with a simple one-to-one alignment"'
@@ -1452,8 +1459,8 @@ arguments:
   source: branch-A
   locator: A3x1 q3 (Yoo et al. 2025 main text, Structural variation)
   speaker: Yoo et al. 2025
-  person: unregistered:Yoo et al. 2025
-  side: '?'
+  person: yoo-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"we curated 1,140 interspecific inversions, of which 522 are newly discovered"'
@@ -1893,8 +1900,8 @@ arguments:
   source: branch-A
   locator: A5b q1 (r/DebateEvolution Sparky_6_4 2026-10-04 post 1wxgsjm s3)
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The claimed shortfall is 94,000 × 11.7, or about 1.1 million."'
@@ -1910,8 +1917,8 @@ arguments:
   source: branch-A
   locator: A5b q2 (r/DebateEvolution Sparky_6_4 post 1wxgsjm (RE-08))
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Once one scales the LTEE rate for the mutation supply per genome and counts SNVs as events, the achievable number (17.9 million) is about equal to the required number (17.5 million)."'
@@ -1928,8 +1935,8 @@ arguments:
   source: branch-A
   locator: A5b q3 (r/DebateEvolution Sparky_6_4 post 1wxgsjm (RE-09))
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"I present this as an illustration, not as a proof that adaptive fixations scale linearly with mutation rate."'
@@ -2010,8 +2017,8 @@ arguments:
   source: branch-A
   locator: A5f q1 (r/DebateEvolution Dumb-and-Dumber 2026-09-28 (RE-07))
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"It follows largely nonrecombining bacteria descended from one clone, repeatedly transferred into the same glucose-limited environment."'
@@ -2026,8 +2033,8 @@ arguments:
   source: branch-A
   locator: A5f q2 (Whopping the floor voxday.net 2019-02-11 para 4 (GA-01))
   speaker: Gariépy (relayed by Day)
-  person: unregistered:Gariépy
-  side: '?'
+  person: gariepy
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Fixation rate in single cell organism is not equal to fixation rate in mammal. And there is two reasons for it. One is sexual reproduction. The second is variability of population size."'
@@ -2724,8 +2731,8 @@ arguments:
   source: branch-B
   locator: B2e q1 (keruru Zenodo 22184713 s6 l.689 (RF-12))
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Wright''s N_e = 4N/(V_k + 2) is the input to that argument. In the one period where it can be checked against a direct measurement it is wrong by three orders of magnitude"'
@@ -2740,8 +2747,8 @@ arguments:
   source: branch-B
   locator: B2e q2 (keruru Zenodo 22184713 l.696 (RF-13))
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"We do not claim the ceiling argument is refuted. We claim its input is measurably wrong where it can be tested"'
@@ -2870,8 +2877,8 @@ arguments:
   source: branch-B
   locator: B3b q2 (Balloux & Lehmann 2012 Abstract)
   speaker: Balloux & Lehmann
-  person: unregistered:Balloux & Lehmann
-  side: '?'
+  person: balloux-lehmann
+  side: literature
   relay: false
   rh: dialectic
   quote: '"we show that the substitution rate at neutral genes does depend on population size fluctuations in the presence of overlapping generations"'
@@ -2886,8 +2893,8 @@ arguments:
   source: branch-B
   locator: B3b q3 (Balloux & Lehmann 2012 Results)
   speaker: Balloux & Lehmann
-  person: unregistered:Balloux & Lehmann
-  side: '?'
+  person: balloux-lehmann
+  side: literature
   relay: false
   rh: dialectic
   quote: '"population size fluctuations do not affect substitution rates at neutral loci in a population with discrete nonoverlapping generations"'
@@ -3179,8 +3186,8 @@ arguments:
   source: branch-B
   locator: B3i q1 (Matev comment 345248135 (RF-2))
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"the probability that some allele from this set will eventually fix would be 2N/(2Nₑ) = N/Nₑ, which is greater than one and therefore not even a valid probability when N > Nₑ."'
@@ -3243,8 +3250,8 @@ arguments:
   source: branch-B
   locator: B4a q1 (Chimp Consortium 2005 Nature 437:69)
   speaker: Chimpanzee Sequencing and Analysis Consortium
-  person: unregistered:Chimpanzee Sequencing and Anal
-  side: '?'
+  person: csac
+  side: literature
   relay: false
   rh: dialectic
   quote: '"t 1 is constant across loci (,6-7 million years38), t 2 is a random variable that fluctuates across loci (with a mean that depends on population size and here may be on the order of 1-2 million
@@ -3428,7 +3435,8 @@ arguments:
   rh: dialectic
   quote: '"I agree with this conclusion, also after adjusting the MITTENS equation for the different mutation rates of humans and E. coli."'
   steps: 'P: MITTENS adjusted for human vs E. coli mu; C: agrees with the selection-side conclusion'
-  objects: []
+  objects:
+  - M-007
   nodes:
   - B4f
   arithmetic: n/a (scope is the MITTENS selection argument, branch A / F; no B object)
@@ -3437,8 +3445,8 @@ arguments:
   source: branch-B
   locator: B4g q1 (keruru, Epicycle para 21)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Calibrating against the fossil-dated human–chimpanzee split gives something closer to twice that."'
@@ -3469,8 +3477,8 @@ arguments:
   source: branch-B
   locator: B5 q2 (Mansfield comment (UgyhNdu...))
   speaker: Mansfield
-  person: unregistered:Mansfield
-  side: '?'
+  person: mansfield
+  side: critic
   relay: false
   rh: dialectic (RD)
   quote: '"Genetic drift happens in every population and his claim otherwise is mystifying. Population size only affects which alleles are effectively neutral."'
@@ -3486,8 +3494,8 @@ arguments:
   source: branch-B
   locator: B5 q3 (Reddit pcovtvf)
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"ignores that neutral mutations fix at approximately the mutation rate"'
@@ -3550,8 +3558,8 @@ arguments:
   source: branch-B
   locator: B5b q1 (Mansfield comment (UgyhNdu...))
   speaker: Mansfield
-  person: unregistered:Mansfield
-  side: '?'
+  person: mansfield
+  side: critic
   relay: false
   rh: dialectic
   quote: '"If even just 2 of these 100 are neutral - which is certainly way under the actual proportion - then in a population of size N there are about 2*N new neutral alleles introduced each generation."'
@@ -3566,8 +3574,8 @@ arguments:
   source: branch-B
   locator: B5b q2 (Mansfield comment (UgyhNdu...))
   speaker: Mansfield
-  person: unregistered:Mansfield
-  side: '?'
+  person: mansfield
+  side: critic
   relay: false
   rh: dialectic
   quote: '"So, the expectation is that there will be on average 1 neutral fixation every generation if just 2% of new mutations are neutral."'
@@ -3680,8 +3688,8 @@ arguments:
   source: branch-B
   locator: B5e q1 (Peaceful Science 18094 s2.2)
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Let’s assume a conservative neutral mutation rate of [ μ_G = 75 ]. That means [ k = 75 ] mutations will fix per generation."'
@@ -3696,8 +3704,8 @@ arguments:
   source: branch-B
   locator: B5e q2 (Peaceful Science 18094 s2.2)
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"So, the expected number of fixed neutral mutations that separates humans and chimps is ~37.8 million based on this rough calculation."'
@@ -3713,8 +3721,8 @@ arguments:
   source: branch-B
   locator: B5f q1 (Reddit 1wss2wj (Dumb-and-Dumber))
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"or about 9.7 million over its proposed 252,000 generations."'
@@ -3730,8 +3738,8 @@ arguments:
   source: branch-B
   locator: B5f q2 (Reddit pcug1j0 (RE-16))
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"It needs the elapsed time to be long compared with the fixation time."'
@@ -3747,8 +3755,8 @@ arguments:
   source: branch-B
   locator: B5f q3 (Reddit pcug1j0 (RE-17))
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The gap is under a factor of two (much of which is solved with the CHLCA point above), not a factor of 91,600."'
@@ -3763,8 +3771,8 @@ arguments:
   source: branch-B
   locator: B5f q4 (Reddit pcug1j0 (RE-18))
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Further, at the point of divergence from CHLCA, the ancestral population was already in process of fixing or eliminating mutations."'
@@ -3779,8 +3787,8 @@ arguments:
   source: branch-B
   locator: B5g q1 (Camestros comment Paul King 2026-01-25)
   speaker: Paul King
-  person: unregistered:Paul King
-  side: '?'
+  person: paul-king
+  side: critic
   relay: false
   rh: dialectic
   quote: '"There’s a well known result in population genetics that neutral mutations reach fixation at the same rate as they arrive. And yes, that involves a lot of parallelism because fixation without
@@ -3878,8 +3886,8 @@ arguments:
   source: branch-B
   locator: B6 q1 (Mansfield comment (UgyhNdu...mRP2))
   speaker: Mansfield
-  person: unregistered:Mansfield
-  side: '?'
+  person: mansfield
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The ‘pipeline’ would have been full from the X generations preceding that point in time."'
@@ -3895,8 +3903,8 @@ arguments:
   source: branch-B
   locator: B6 q2 (Chimp Consortium 2005 Nature 437:69)
   speaker: Chimpanzee Sequencing and Analysis Consortium
-  person: unregistered:Chimpanzee Sequencing and Anal
-  side: '?'
+  person: csac
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The differences between one copy of the human genome and one copy of the chimpanzee genome include both the sites of fixed divergence between the species and some polymorphic sites within each
@@ -4061,8 +4069,8 @@ arguments:
   source: branch-B
   locator: B7a q1 (Kimura 1962 p.715 Eq.10)
   speaker: Kimura
-  person: unregistered:Kimura
-  side: '?'
+  person: kimura
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The probability of fixation of an individual mutant gene is obtained from (8) by putting p = 1/(2N)."'
@@ -4077,8 +4085,8 @@ arguments:
   source: branch-B
   locator: B7a q2 (Kimura 1962 p.716)
   speaker: Kimura
-  person: unregistered:Kimura
-  side: '?'
+  person: kimura
+  side: literature
   relay: false
   rh: dialectic
   quote: '"if we let s → 0 in (10), we obtain U = 1/2N, the result known for a neutral gene."'
@@ -4093,8 +4101,8 @@ arguments:
   source: branch-B
   locator: B7a q3 (Kimura 1962 p.714 Eq.6)
   speaker: Kimura
-  person: unregistered:Kimura
-  side: '?'
+  person: kimura
+  side: literature
   relay: false
   rh: dialectic
   quote: '"where N is the number of reproducing individuals in the population."'
@@ -4110,8 +4118,8 @@ arguments:
   source: branch-B
   locator: B7a q4 (Kimura 1962 p.716)
   speaker: Kimura
-  person: unregistered:Kimura
-  side: '?'
+  person: kimura
+  side: literature
   relay: false
   rh: dialectic
   quote: '"the probability of ultimate survival of an advantageous mutant gene is approximately twice the selection coefficient"'
@@ -4126,8 +4134,8 @@ arguments:
   source: branch-B
   locator: B7b q1 (Kimura & Ohta 1969 p.770)
   speaker: Kimura & Ohta
-  person: unregistered:Kimura & Ohta
-  side: '?'
+  person: kimura-ohta
+  side: literature
   relay: false
   rh: dialectic
   quote: '"a single mutant gene, if it is selectively neutral, takes about 4Ne generations until fixation in a population of effective size Ne."'
@@ -4142,8 +4150,8 @@ arguments:
   source: branch-B
   locator: B7b q2 (Kimura & Ohta 1969 p.769)
   speaker: Kimura & Ohta
-  person: unregistered:Kimura & Ohta
-  side: '?'
+  person: kimura-ohta
+  side: literature
   relay: false
   rh: dialectic
   quote: '"the remaining minority (fraction 1/2N) spread over the entire population (i.e. reach fixation) taking a very large number of generations."'
@@ -4159,8 +4167,8 @@ arguments:
   source: branch-B
   locator: B7b q3 (Kimura & Ohta 1969 p.769)
   speaker: Kimura & Ohta
-  person: unregistered:Kimura & Ohta
-  side: '?'
+  person: kimura-ohta
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Since the ratio Ne/N is around 0.8 in man (CROW 1954), a single mutant gene which appeared in a human population will be lost from the population on the average in about 1.6 log_e 2N generations."'
@@ -4175,8 +4183,8 @@ arguments:
   source: branch-B
   locator: B7c q1 (keruru, Epicycle para 6)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Mutation supply is 2Nμ with N the census count — mutations occur in gametes, and every reproducing individual contributes gametes."'
@@ -4191,8 +4199,8 @@ arguments:
   source: branch-B
   locator: B7c q2 (keruru, Epicycle para 9)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The fixation probability of a single new mutant in both chains: exactly 1/(2N_census), to fifteen decimal places."'
@@ -4208,8 +4216,8 @@ arguments:
   source: branch-B
   locator: B7c q3 (keruru, Epicycle para 36)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The claim about the substitution rate is withdrawn. The claim about the ancient-DNA finding is withdrawn."'
@@ -4224,8 +4232,8 @@ arguments:
   source: branch-B
   locator: B7c q4 (keruru, broken math para 28)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"k = 2Nμ × 1/(2Ne) = (N/Ne)μ"'
@@ -4323,8 +4331,8 @@ arguments:
   source: branch-C
   locator: C1 q1 (Mathieson et al. 2015 first results paragraph)
   speaker: Mathieson et al.
-  person: unregistered:Mathieson et al.
-  side: '?'
+  person: mathieson-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The targeted sites include nearly all SNPs on the Affymetrix Human Origins and Illumina 610-Quad arrays, 49,711 SNPs on chromosome X and 32,681 on chromosome Y, and 47,384 SNPs with evidence
@@ -4340,8 +4348,8 @@ arguments:
   source: branch-C
   locator: C1 q2 (Fu et al. 2015 Results)
   speaker: Fu et al.
-  person: unregistered:Fu et al.
-  side: '?'
+  person: fu-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"we used three sets of oligonucleotide probes that cover about two million sites that are single nucleotide polymorphisms (SNPs) in present-day humans"'
@@ -4356,8 +4364,8 @@ arguments:
   source: branch-C
   locator: C1 q3 (Haak et al. 2015 Methods, 390k design)
   speaker: Haak et al.
-  person: unregistered:Haak et al.
-  side: '?'
+  person: haak-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"(discovered as heterozygous in a Yoruba male: HGDP00927)"'
@@ -4373,8 +4381,8 @@ arguments:
   source: branch-C
   locator: C1 q4 (Mallick et al. 2024 Data processing)
   speaker: Mallick et al.
-  person: unregistered:Mallick et al.
-  side: '?'
+  person: mallick-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"We process these bams to produce genotypes at a set of about 1.23 million SNPs that have been assayed for nearly all published individuals with ancient DNA data."'
@@ -4389,8 +4397,8 @@ arguments:
   source: branch-C
   locator: C1 q5 (Mathieson 2015 Methods, selection analysis)
   speaker: Mathieson et al.
-  person: unregistered:Mathieson et al.
-  side: '?'
+  person: mathieson-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"We removed SNPs that were monomorphic in all four of these modern populations"'
@@ -4895,8 +4903,8 @@ arguments:
   source: branch-C
   locator: C5 q1 (KR-03; keruru 2026-08-26 para 14)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Integrated across a million loci starting from intermediate frequencies, the expected number of fixations is somewhere near 10⁻²⁹."'
@@ -4912,8 +4920,8 @@ arguments:
   source: branch-C
   locator: C5 q2 (keruru 2026-08-26 s Zero fixations was the prediction)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Finding zero is not a coin landing on its edge. Finding one would have been the falsification."'
@@ -4928,8 +4936,8 @@ arguments:
   source: branch-C
   locator: C5 q3 (KR-04; keruru 2026-08-26 para 36)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The claim about the substitution rate is withdrawn. The claim about the ancient-DNA finding is withdrawn."'
@@ -4994,8 +5002,8 @@ arguments:
   source: branch-C
   locator: C5b q1 (keruru 2026-08-31 s What we found)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The temporal method takes allele frequencies from two dated ancient samples, the sample sizes, and the generations between them. No mutation rate. No coalescent. No substitution identity."'
@@ -5010,8 +5018,8 @@ arguments:
   source: branch-C
   locator: C5b q2 (keruru 2026-08-31 s What we found)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Applied to seventeen thousand ancient genomes: Bronze Age to Medieval West Eurasia gives Nₑ = 8,139 over 102 generations on 1.1 million autosomal positions. Early Neolithic to present gives 9,835
@@ -5028,8 +5036,8 @@ arguments:
   source: branch-C
   locator: C5b q3 (keruru 2026-08-31 s What we found)
   speaker: keruru
-  person: unregistered:keruru
-  side: '?'
+  person: keruru
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Drift is slowing, not accelerating."'
@@ -5211,8 +5219,8 @@ arguments:
   source: branch-D
   locator: D1 q1 (RO-01; Felsenstein, Panda's Thumb 2022-05-18, ch.4 entry)
   speaker: Felsenstein (relaying Rosenhouse)
-  person: unregistered:Felsenstein
-  side: '?'
+  person: felsenstein
+  side: critic
   relay: true
   rh: dialectic
   quote: '"The Legacy of the Wistar Conference. Using the 1966 conference called by some mathematical critics of evolutionary biology, explains why their critiques were refuted, and how present-day creationists
@@ -5262,8 +5270,8 @@ arguments:
   source: branch-D
   locator: D1c q1 (RO-02; Felsenstein 2022-05-18, ch.6 entry)
   speaker: Felsenstein (relaying Rosenhouse)
-  person: unregistered:Felsenstein
-  side: '?'
+  person: felsenstein
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Information and Combinatorial Search. Information theory, claims that random mutations always decrease the information content of biological systems. Protein space. Dawkins'' Weasel. The No Free
@@ -5398,8 +5406,8 @@ arguments:
   source: branch-D
   locator: D2a q5 (Wistar p.25)
   speaker: Ulam
-  person: unregistered:Ulam
-  side: '?'
+  person: ulam
+  side: literature
   relay: false
   rh: dialectic
   quote: '"In contrast to the tone of the discussion I, personally, believe that the numbers I took are very optimistic rather than the opposite."'
@@ -5482,8 +5490,8 @@ arguments:
   source: branch-D
   locator: D2b q6 (Wistar p.79)
   speaker: Lewontin
-  person: unregistered:Lewontin
-  side: '?'
+  person: lewontin
+  side: literature
   relay: false
   rh: dialectic
   quote: '"DR. LEWONTIN: I think the answer is that you have over-estimated the number of absolutely meaningless changes that occur when you change a single nucleotide. If we list all single nucleotide
@@ -5532,8 +5540,8 @@ arguments:
   source: branch-D
   locator: D2c q3 (Wistar p.19)
   speaker: Wald
-  person: unregistered:Wald
-  side: '?'
+  person: wald
+  side: literature
   relay: false
   rh: dialectic
   quote: '"One is hard put to find a single instance in which a change in one amino acid in sequence does not change markedly the properties. The restrictions are enormous."'
@@ -5566,8 +5574,8 @@ arguments:
   source: branch-D
   locator: D2d q2 (Wistar p.17)
   speaker: Crosby
-  person: unregistered:Crosby
-  side: '?'
+  person: crosby
+  side: literature
   relay: false
   rh: dialectic
   quote: '"But, your reading frame shift seems to decrease enormously the possibility of intermediate stages being viable. This isn''t a set of models we have got on a bench or a set of pretty pictures
@@ -5583,8 +5591,8 @@ arguments:
   source: branch-D
   locator: D2d q4 (Wistar p.31)
   speaker: Crosby
-  person: unregistered:Crosby
-  side: '?'
+  person: crosby
+  side: literature
   relay: false
   rh: dialectic
   quote: '"you cannot really start with year Xo; it has to be ION, where N is 3, 4 or 5. That seems to me to place the whole of that calculation completely out of court."'
@@ -5617,8 +5625,8 @@ arguments:
   source: branch-D
   locator: D2e q3 (Wistar p.93)
   speaker: Waddington
-  person: unregistered:Waddington
-  side: '?'
+  person: waddington
+  side: literature
   relay: false
   rh: dialectic
   quote: '"We are asserting that it is a large fraction of the total space which could be made from the nucleotides involved, but stiIl we are saying that the meaningful space is a minute fraction of the
@@ -5669,8 +5677,8 @@ arguments:
   source: branch-D
   locator: D2f q3 (Wistar p.30)
   speaker: Mayr
-  person: unregistered:Mayr
-  side: '?'
+  person: mayr
+  side: literature
   relay: false
   rh: dialectic
   quote: '"So all I am saying is we have so much variation in all of these things that somehow or other by adjusting these figures we will come out all right. We are comforted by knowing that evolution
@@ -5719,8 +5727,8 @@ arguments:
   source: branch-D
   locator: D2g q3 (Wistar p.117)
   speaker: Wright
-  person: unregistered:Wright
-  side: '?'
+  person: wright
+  side: literature
   relay: false
   rh: dialectic
   quote: '"it would require less than 1250 questions to arrive at a specified one of these proteins."'
@@ -5735,8 +5743,8 @@ arguments:
   source: branch-D
   locator: D2g q4 (Wistar p.119)
   speaker: Wright
-  person: unregistered:Wright
-  side: '?'
+  person: wright
+  side: literature
   relay: false
   rh: dialectic
   quote: '"In a population as large as the human species, 3 x 10 9 , a mutation rate of 10 5 at each locus implies that all single step mutations from the common alleles will recur in every generation."'
@@ -5751,8 +5759,8 @@ arguments:
   source: branch-D
   locator: D2g q5 (Wistar p.80)
   speaker: Fraser
-  person: unregistered:Fraser
-  side: '?'
+  person: fraser
+  side: literature
   relay: false
   rh: dialectic
   quote: '"What is surprising is how fast rational information is produced by the machine within the meaning of the original context."'
@@ -5837,8 +5845,8 @@ arguments:
   source: branch-D
   locator: D2j q3 (Wistar p.40)
   speaker: Bossert
-  person: unregistered:Bossert
-  side: '?'
+  person: bossert
+  side: literature
   relay: false
   rh: dialectic
   quote: '"DR. WADDINGTON: The variation is about 0.75 and you come to 0.001 away from the optimum in your earlier figure? DR. BOSSERT: I must apologize for having been so vague on the nature of R2 which
@@ -5920,8 +5928,8 @@ arguments:
   source: branch-D
   locator: D3 q1 (Eden, Wistar p.7)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"We may think of words which are 250 letters long, constructed from an alphabet of 20 different letters. There are about 20250 such words or about 10 325 •"'
@@ -5936,8 +5944,8 @@ arguments:
   source: branch-D
   locator: D3 q2 (Eden, Wistar p.7)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The number of protein molecules that ever existed is by this computation about 10 52 •"'
@@ -5952,8 +5960,8 @@ arguments:
   source: branch-D
   locator: D3 q3 (Eden, Wistar p.7)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Clearly the number of species of protein molecules is much smaller than this, say 1040, but it would be immaterial to our purposes to try to make such a reduction."'
@@ -5969,8 +5977,8 @@ arguments:
   source: branch-D
   locator: D3a q1 (Eden, Wistar p.7)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Assume a biosphere of cells 1 cm. thick over the surface of the earth, a protein concentration in these cells of 30%, a density of 1, an age for life on earth of 10 billion years and an average
@@ -5986,8 +5994,8 @@ arguments:
   source: branch-D
   locator: D3a q2 (Eden, Wistar p.7)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Yet this relatively small set of 1052 proteins contains within it all the useful proteins which have existed to date."'
@@ -6021,8 +6029,8 @@ arguments:
   source: branch-D
   locator: D3b q1 (Eden, Wistar p.7)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Either functionally useful proteins are very common in this space so that almost any polypeptide one is likely to find has a useful function to perform or else the topology appropriate to this
@@ -6039,8 +6047,8 @@ arguments:
   source: branch-D
   locator: D3b q3 (Eden, Wistar p.8)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Simply stated, there are some paths which lead fairly directly from one point to another in this space but there are many more paths of very much greater length between the same two points. The
@@ -6056,8 +6064,8 @@ arguments:
   source: branch-D
   locator: D3b q4 (Eden, Wistar p.8)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The mathematical problem appears to me to be a difficult one and I have no estimate to offer except that it clearly is many powers of 10 greater than the minimal distance of 120."'
@@ -6091,8 +6099,8 @@ arguments:
   source: branch-D
   locator: D3c q2 (Eden, Wistar p.8)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"On this basis we would expect on the order of 2,700,000 generations to be required for one hemoglobin chain to transform to the other. This is a little large but not implausible."'
@@ -6108,8 +6116,8 @@ arguments:
   source: branch-D
   locator: D4 q1 (Ulam, Wistar p.24)
   speaker: Ulam
-  person: unregistered:Ulam
-  side: '?'
+  person: ulam
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Let us assume that we have 1011 individuals. Each lives one day and let us say that the chance of a favorable mutation or "improvement" is 10- 10 per individual."'
@@ -6124,8 +6132,8 @@ arguments:
   source: branch-D
   locator: D4 q2 (Ulam, Wistar p.24)
   speaker: Ulam
-  person: unregistered:Ulam
-  side: '?'
+  person: ulam
+  side: literature
   relay: false
   rh: dialectic
   quote: '"y is, of course, a small number and with a tiny advantage given by this one improvement, let us say y is 10- 6 , it will take about 106 generations before most of the population is endowed with
@@ -6141,8 +6149,8 @@ arguments:
   source: branch-D
   locator: D4 q3 (Ulam, Wistar p.24)
   speaker: Ulam
-  person: unregistered:Ulam
-  side: '?'
+  person: ulam
+  side: literature
   relay: false
   rh: dialectic
   quote: '"In 10 6 generations, most of the population will have this advantage even with this small value of y. In 10 7 generations, say, almost all individuals will have it. Now, remember that we want
@@ -6159,8 +6167,8 @@ arguments:
   source: branch-D
   locator: D4a q1 (Ulam, Wistar p.21)
   speaker: Ulam
-  person: unregistered:Ulam
-  side: '?'
+  person: ulam
+  side: literature
   relay: false
   rh: dialectic
   quote: '"But, I believe that the comments of Professor Eden, in the first five minutes of his talk at least, refer to a random construction of such molecules and even those of us who are in the majority
@@ -6177,8 +6185,8 @@ arguments:
   source: branch-D
   locator: D4a q2 (Ulam, Wistar p.21)
   speaker: Ulam
-  person: unregistered:Ulam
-  side: '?'
+  person: ulam
+  side: literature
   relay: false
   rh: dialectic
   quote: '"A mathematical treatment of evolution, if it is to be formulated at all, no matter how crudely, must include the mechanism of the advantages that single mutations bring about and the process
@@ -6194,8 +6202,8 @@ arguments:
   source: branch-D
   locator: D4b q1 (Wistar p.24 discussion)
   speaker: Mayr
-  person: unregistered:Mayr
-  side: '?'
+  person: mayr
+  side: literature
   relay: false
   rh: dialectic
   quote: '"DR. MAYR: This gamma you chose is really quite unreasonable. Fisher and Wright also took extremely low gammas when they started; but the recent work indicates that very often a mutant has a 30
@@ -6211,8 +6219,8 @@ arguments:
   source: branch-D
   locator: D4b q2 (Wistar p.24 discussion)
   speaker: Mayr
-  person: unregistered:Mayr
-  side: '?'
+  person: mayr
+  side: literature
   relay: false
   rh: dialectic
   quote: '"DR. MAYR: Couldn''t they all go on simultaneously? DR. ULAM: This is extremely unlikely. DR. MAYR: No, no. DR. ULAM: Look, there will be only ten individuals which received an improvement in
@@ -6229,8 +6237,8 @@ arguments:
   source: branch-D
   locator: D4b q3 (Wistar p.24 discussion)
   speaker: Wald
-  person: unregistered:Wald
-  side: '?'
+  person: wald
+  side: literature
   relay: false
   rh: dialectic
   quote: '"DR. WALD: It is very good. You have exaggerated the difficulties, so your argument is going to be a minimum."'
@@ -6245,8 +6253,8 @@ arguments:
   source: branch-D
   locator: D5 q1 (Schützenberger, Wistar p.73)
   speaker: Schützenberger
-  person: unregistered:Schützenberger
-  side: '?'
+  person: schutzenberger
+  side: literature
   relay: false
   rh: dialectic
   quote: '"I intend to restrict my argument to show the existence of a serious gap in the current theory of evolution."'
@@ -6261,8 +6269,8 @@ arguments:
   source: branch-D
   locator: D5 q2 (Schützenberger, Wistar p.75)
   speaker: Schützenberger
-  person: unregistered:Schützenberger
-  side: '?'
+  person: schutzenberger
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Thus, to conclude, we believe that there is a considerable gap in the neo-Darwinian theory of evolution, and we believe this gap to be of such a nature that it cannot be bridged within the current
@@ -6278,8 +6286,8 @@ arguments:
   source: branch-D
   locator: D5 q3 (Schützenberger, Wistar p.75)
   speaker: Schützenberger
-  person: unregistered:Schützenberger
-  side: '?'
+  person: schutzenberger
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Their experience is quite conclusive to most of the observers: without some built-in matching, nothing interesting can occur."'
@@ -6311,8 +6319,8 @@ arguments:
   source: branch-D
   locator: D5a q1 (Schützenberger, Wistar p.75)
   speaker: Schützenberger
-  person: unregistered:Schützenberger
-  side: '?'
+  person: schutzenberger
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Further, there is no chance « I 0-1.000) to see this mechanism appear spontaneously and, if it did, even less for it to remain."'
@@ -6327,8 +6335,8 @@ arguments:
   source: branch-D
   locator: D6 q1 (Wright, Wistar p.117)
   speaker: Wright
-  person: unregistered:Wright
-  side: '?'
+  person: wright
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Natural selection may appear to be a vacuous and tautological principle if only a single step is considered, but considered over a long succession of little steps, it is the only guiding principle
@@ -6361,8 +6369,8 @@ arguments:
   source: branch-D
   locator: D7 q2 (Kimura 1962 p.716)
   speaker: Kimura
-  person: unregistered:Kimura
-  side: '?'
+  person: kimura
+  side: literature
   relay: false
   rh: dialectic
   quote: '"For a positive s and very large N we obtain the known result that the probability of ultimate survival of an ad- vantageous mutant gene is approximately twice the selection coefficient (HAL-
@@ -6583,8 +6591,8 @@ arguments:
   source: branch-D
   locator: D10 q1 (Axe 2004 abstract)
   speaker: Axe
-  person: unregistered:Axe
-  side: '?'
+  person: axe
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The prevalence of low-level function in four such experiments indicates that roughly one in 10(64) signature-consistent sequences forms a working domain. Combined with the estimated prevalence
@@ -6601,8 +6609,8 @@ arguments:
   source: branch-D
   locator: D10 q2 (Axe 2004 abstract)
   speaker: Axe
-  person: unregistered:Axe
-  side: '?'
+  person: axe
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Using these simplifications, the difficulty of specifying a working beta-lactamase domain is assessed here."'
@@ -6617,8 +6625,8 @@ arguments:
   source: branch-D
   locator: D11 q1 (Taylor et al. 2001 p.10596)
   speaker: Taylor et al.
-  person: unregistered:Taylor et al.
-  side: '?'
+  person: taylor-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"However, a 100-residue protein has 20100 (1.3 ⫻ 10130) possible sequences. Even a library with the mass of the Earth itself—5.98 ⫻ 1027 g—would comprise at most 3.3 ⫻ 1047 different sequences,
@@ -6634,8 +6642,8 @@ arguments:
   source: branch-D
   locator: D11 q2 (Taylor et al. 2001 p.10600)
   speaker: Taylor et al.
-  person: unregistered:Taylor et al.
-  side: '?'
+  person: taylor-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"we can estimate that if every position in the protein had been randomized, a library of ⬇1024 members would have been needed to obtain AroQ mutases."'
@@ -6650,8 +6658,8 @@ arguments:
   source: branch-D
   locator: D11 q3 (Taylor et al. 2001 p.10600)
   speaker: Taylor et al.
-  person: unregistered:Taylor et al.
-  side: '?'
+  person: taylor-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The required library size can thus be calculated as follows: 4,500 (binary patterned H1) ⫻ 17,500 (binary patterned H2兾H3) ⫻ 206 (randomized active site residues) ⫻ 102 (fully randomized L1)
@@ -6667,8 +6675,8 @@ arguments:
   source: branch-D
   locator: D11 q4 (Taylor et al. 2001 p.10601)
   speaker: Taylor et al.
-  person: unregistered:Taylor et al.
-  side: '?'
+  person: taylor-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Our estimate of the low frequency of protein catalysts in sequence space indicates that it will not be possible to isolate enzymes from unbiased random libraries in a single step."'
@@ -6683,8 +6691,8 @@ arguments:
   source: branch-D
   locator: D12 q1 (Keefe and Szostak 2001 abstract)
   speaker: Keefe and Szostak
-  person: unregistered:Keefe and Szostak
-  side: '?'
+  person: keefe-szostak
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Starting from a library of 6 x 1012 proteins each containing 80 contiguous random amino acids, we selected functional proteins by enriching for those that bind to ATP. This selection yielded
@@ -6700,8 +6708,8 @@ arguments:
   source: branch-D
   locator: D13 q1 (Dembski 2022-08-26 s3)
   speaker: Dembski
-  person: unregistered:Dembski
-  side: '?'
+  person: bill-dembski
+  side: ally
   relay: false
   rh: rhetoric
   quote: '"Rosenhouse’s book is objectively bad. It purports to be a critique of mathematics as used by ID proponents and of my mathematical work in particular. Yet it betrays a lack of comprehension throughout.
@@ -6717,8 +6725,8 @@ arguments:
   source: branch-D
   locator: D13 q3 (Dembski 2022-08-26 s5)
   speaker: Dembski
-  person: unregistered:Dembski
-  side: '?'
+  person: bill-dembski
+  side: ally
   relay: false
   rh: dialectic
   quote: '"The problem is not with the letter sequences, their randomization, or even the activity of a fitness function in guiding such an evolutionary process, but the very choice of fitness function."'
@@ -6750,8 +6758,8 @@ arguments:
   source: branch-D
   locator: D14 q1 (RD-03; Davis, Examining Origins 2026-09-23 t=00:12:05)
   speaker: Davis (relaying Eden)
-  person: unregistered:Davis
-  side: '?'
+  person: davis-wistar
+  side: literature
   relay: true
   rh: dialectic
   quote: '"it would take about 10 to the 36th power of genetic transmissions to do that."'
@@ -6766,8 +6774,8 @@ arguments:
   source: branch-D
   locator: D14 q2 (Eden, Wistar p.9)
   speaker: Eden
-  person: unregistered:Eden
-  side: '?'
+  person: eden
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Then to achieve a single ordered pair of genes on these assumptions would require something like 1036 genetic transfers."'
@@ -6828,24 +6836,24 @@ arguments:
   - E
   arithmetic: 6/12 reproduces; Clopper-Pearson 95% interval 0.211-0.789 reproduces; the 4+2 split is not in Tenaillon 2016 (claim file E)
   flag: ''
-- id: AR-68f203
+- id: AR-6e71e8
   source: branch-E
   locator: E q2 (Z23020792 §5.1; Q73 short form)
   speaker: Day
   person: vox-day
   side: day
   relay: false
-  rh: 'P: founder N = 100 gives P(>= 2 carriers) about 0.06; P: P(homozygote'
+  rh: dialectic
   quote: '"The compound probability, a founder event capturing two or more carriers, multiplied by the conditional probability of producing a homozygote, is approximately 0.06 × 0.39 ≈ 2.3% per founder
-    event." | dialectic'
-  steps: '>= 2 carriers) about 0.39; I: product; C: about 2.3% per founder event'
+    event."'
+  steps: 'P: founder N = 100 gives P(>= 2 carriers) about 0.06; P: P(homozygote \| >= 2 carriers) about 0.39; I: product; C: about 2.3% per founder event'
   objects:
   - M-501
   nodes:
   - E
   arithmetic: '0.06 x 0.39 = 2.34% reproduces; with the binomial 0.0509 it is 2.0%; 0.0509 x 0.1470 (Z23034852 Table 2) = 0.75%, so the two decompositions disagree (settled: holds, approximately, 2.0-2.75%
     across exact models (R4 E))'
-  flag: merged-quote
+  flag: ''
 - id: AR-41f71d
   source: branch-E
   locator: E q3 (Z23020792 §7)
@@ -6884,8 +6892,8 @@ arguments:
   source: branch-E
   locator: E1 q1 (Barrick et al. 2009 Abstract (no critic quotation located; the file says so))
   speaker: Barrick et al. (literature; no critic statement located)
-  person: unregistered:Barrick et al.
-  side: '?'
+  person: barrick-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Such clock-like regularity is usually viewed as the signature of neutral evolution, but several lines of evidence indicate that almost all of these mutations were beneficial."'
@@ -7099,49 +7107,28 @@ arguments:
   - E4
   arithmetic: 'n/a (settled with E4 q1: a known result (R4 E4))'
   flag: ''
-- id: AR-d63283
+- id: AR-e016f6
   source: branch-E
   locator: E5 q1 (RE-03; post 1wss2wj)
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
-  rh: 'P: the MITTENS 3.0 correction formula gives -906 for Ara-2; C: a negative count of true fixations is an artefact of the estimator'
-  quote: '"Their correction formula then produces minus 906 “true fixations” in Ara−2." | dialectic'
-  steps: M-503
-  objects: []
+  rh: dialectic
+  quote: '"Their correction formula then produces minus 906 “true fixations” in Ara−2."'
+  steps: 'P: the MITTENS 3.0 correction formula gives -906 for Ara-2; C: a negative count of true fixations is an artefact of the estimator'
+  objects:
+  - M-503
   nodes:
-  - '-906'
-  - is
-  - in
-  - Z23003785
-  - §5.1
-  - mean
-  - of
-  - seven
-  - mutators
-  - (110+932+803+978-906+273+1
-  - 153)/7
-  - '='
-  - '477.6'
-  - '50'
-  - 000/477.6
-  - '='
-  - '104.7'
-  - reproduces
-  - '(settled:'
-  - supported
-  - scoped
-  - to
-  - A2
-  arithmetic: G5 as registered (R4 E5-external))
-  flag: merged-quote
+  - E5
+  arithmetic: '-906 is in Z23003785 §5.1; mean of seven mutators (110+932+803+978-906+273+1,153)/7 = 477.6, 50,000/477.6 = 104.7 reproduces (settled: supported, scoped to A2 \| G5 as registered (R4 E5-external))'
+  flag: ''
 - id: AR-d67cd5
   source: branch-E
   locator: E5 q2 (RE-04; post 1wss2wj)
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their Ara+5 count drops from 38 such mutations at 30,000 generations to zero at 60,000."'
@@ -7156,8 +7143,8 @@ arguments:
   source: branch-E
   locator: E5 q3 (RE-10; KITTENS 1wxgsjm)
   speaker: Sparky_6_4 (AI-assisted)
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"A count of fixed mutations cannot be negative; the negative value comes from the paper’s own correction"'
@@ -7291,8 +7278,8 @@ arguments:
   source: branch-E
   locator: E8 q1 (Tenaillon et al. 2016, Results (literature))
   speaker: Tenaillon et al. (literature)
-  person: unregistered:Tenaillon et al.
-  side: '?'
+  person: tenaillon-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"six populations (Ara-1, Ara-2, Ara-3, Ara-4, Ara+3 and Ara+6) had 96.5% of the point mutations, having evolved hypermutable phenotypes"'
@@ -7307,8 +7294,8 @@ arguments:
   source: branch-E
   locator: E8 q2 (Tenaillon et al. 2016, Abstract (literature))
   speaker: Tenaillon et al. (literature)
-  person: unregistered:Tenaillon et al.
-  side: '?'
+  person: tenaillon-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The populations that retained the ancestral mutation rate support a model where most fixed mutations are beneficial, the fraction of beneficial mutations declines as fitness rises, and neutral
@@ -7324,8 +7311,8 @@ arguments:
   source: branch-E
   locator: E9 q1 (Good et al. 2017, Results (literature))
   speaker: Good et al. (literature)
-  person: unregistered:Good et al.
-  side: '?'
+  person: good-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"We find that the trajectories in Fig. 1 are inconsistent with a "periodic selection" model in which individual driver mutations fix in a sequence of discrete selective sweeps."'
@@ -7341,8 +7328,8 @@ arguments:
   source: branch-E
   locator: E9 q2 (Good et al. 2017, Results (literature))
   speaker: Good et al. (literature)
-  person: unregistered:Good et al.
-  side: '?'
+  person: good-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"The number of fixed mutations closely tracks Mp(t) in some populations (e.g. Ara+2 and Ara+4), but there is a marked deficit of fixations in others (e.g. Ara-6)."'
@@ -7357,8 +7344,8 @@ arguments:
   source: branch-E
   locator: E9 q3 (Good et al. 2017, Results (literature))
   speaker: Good et al. (literature)
-  person: unregistered:Good et al.
-  side: '?'
+  person: good-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"This striking separation of timescales between inter- and intra-clade fixations cannot be explained by clonal interference"'
@@ -7442,8 +7429,8 @@ arguments:
   source: branch-F
   locator: F1 q1 (F1)
   speaker: Mansfield (@brianmansfield6912)
-  person: unregistered:Mansfield
-  side: '?'
+  person: mansfield
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The time it takes for one allele to get fixed is not important, it is the time BETWEEN successive fixations that is important."'
@@ -7627,8 +7614,8 @@ arguments:
   source: branch-F
   locator: F2 q2 (F2)
   speaker: Good et al. (literature)
-  person: unregistered:Good et al.
-  side: '?'
+  person: good-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"molecular evolution continues to be characterized by signatures of rapid adaptation, with multiple beneficial variants simultaneously competing for dominance in each population"'
@@ -7693,8 +7680,8 @@ arguments:
   source: branch-F
   locator: F3a q2 (F3a)
   speaker: Zeng et al. (literature)
-  person: unregistered:Zeng et al.
-  side: '?'
+  person: zeng-et-al
+  side: literature
   relay: false
   rh: dialectic
   quote: '"We detect widespread signatures of negative selection in the genetic architecture across 155 complex traits with a predicted mean selection coefficient of ~0.001"'
@@ -7987,8 +7974,8 @@ arguments:
   source: branch-G
   locator: G1b q1 (UJ-01 (Uncle John's Band para 20))
   speaker: Samson
-  person: unregistered:Samson
-  side: '?'
+  person: john-samson
+  side: ally
   relay: false
   rh: dialectic
   quote: '"The total number of mutations separating species includes all of them. Parallel, sequential, or however else. Hence the word “total”."'
@@ -8004,8 +7991,8 @@ arguments:
   source: branch-G
   locator: G1b q2 (UJ-02 (same post, para 20))
   speaker: Samson
-  person: unregistered:Samson
-  side: '?'
+  person: john-samson
+  side: ally
   relay: false
   rh: dialectic
   quote: '"And dividing “total” by “amount of time” gives a simple, unweighted average number. The rate."'
@@ -8375,8 +8362,8 @@ arguments:
   source: branch-G
   locator: G5 q1 (RF-1 (Matev comment 338963242))
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"While this coefficient of variation does go to zero as n increases, the variance of the beneficial allele count of an individual just increases as n increases."'
@@ -8677,8 +8664,8 @@ arguments:
   source: branch-H
   locator: H2 q1 (Nunney 2003 Abstract)
   speaker: Nunney
-  person: unregistered:Nunney
-  side: '?'
+  person: nunney
+  side: literature
   relay: false
   rh: dialectic
   quote: '"For M > 1/2, the cost of natural selection is substantially less than Haldane''s estimate; however, when M < 1/2, the cost (and particularly the fixed cost) increases in an accelerating fashion
@@ -8694,8 +8681,8 @@ arguments:
   source: branch-H
   locator: H2 q2 (Nunney 2003 Abstract)
   speaker: Nunney
-  person: unregistered:Nunney
-  side: '?'
+  person: nunney
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Based on mutation-selection balance and 10% selective mortality, he suggested that the limit to adaptive evolution was about one allelic substitution per 300 generations."'
@@ -8710,8 +8697,8 @@ arguments:
   source: branch-H
   locator: H2 q3 (Nunney 2003 Introduction)
   speaker: Nunney
-  person: unregistered:Nunney
-  side: '?'
+  person: nunney
+  side: literature
   relay: false
   rh: dialectic
   quote: '"As a result, soft selection inevitably reduces or eliminates the cost of substitution. However, given directional environmental change, it is likely that hard selection will dominate the adaptive
@@ -8727,8 +8714,8 @@ arguments:
   source: branch-H
   locator: H2 q4 (Nunney 2003 Discussion (K = 10,000, u = 5e-6, M = 0.1))
   speaker: Nunney
-  person: unregistered:Nunney
-  side: '?'
+  person: nunney
+  side: literature
   relay: false
   rh: dialectic
   quote: '"This relatively large population will become extinct if the environmental change requires allelic substitution faster than about every 300 generations"'
@@ -8744,8 +8731,8 @@ arguments:
   source: branch-H
   locator: H2 q5 (Nunney 2003 Discussion)
   speaker: Nunney
-  person: unregistered:Nunney
-  side: '?'
+  person: nunney
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Unfortunately, soft selection is only important when natural selection is driven by intraspecific competition."'
@@ -8959,8 +8946,8 @@ arguments:
   source: branch-H
   locator: H6 q1 (Nesslig20 post 1 §2.1)
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"noted that selection has a limit, since it imposes a reproductive cost."'
@@ -8975,8 +8962,8 @@ arguments:
   source: branch-H
   locator: H6 q2 (Nesslig20 post 1 §2.1)
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Haldane argued that a reasonable 10% of the population can be culled per generation."'
@@ -8991,8 +8978,8 @@ arguments:
   source: branch-H
   locator: H6 q3 (Nesslig20 post 1 §2.1, PS-04)
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Haldane’s reproductive cost limit does not apply to drift, but can it account for most of the genomic differences between humans and chimps?"'
@@ -9008,8 +8995,8 @@ arguments:
   source: branch-H
   locator: H7 q1 (Keightley 2012 Abstract)
   speaker: Keightley
-  person: unregistered:Keightley
-  side: '?'
+  person: keightley
+  side: literature
   relay: false
   rh: dialectic
   quote: '"A genome-wide deleterious mutation rate of 2.2 seems higher than humans could tolerate if natural selection is “hard,” but could be tolerated if selection acts on relative fitness differences
@@ -9027,8 +9014,8 @@ arguments:
   source: branch-H
   locator: H7 q2 (Keightley 2012 Abstract)
   speaker: Keightley
-  person: unregistered:Keightley
-  side: '?'
+  person: keightley
+  side: literature
   relay: false
   rh: dialectic
   quote: '"I argue that in the foreseeable future, an accumulation of new deleterious mutations is unlikely to lead to a detectable decline in fitness of human populations."'
@@ -9043,8 +9030,8 @@ arguments:
   source: branch-H
   locator: H7 q3 (Keightley 2012 Abstract (Europe PMC copy))
   speaker: Keightley
-  person: unregistered:Keightley
-  side: '?'
+  person: keightley
+  side: literature
   relay: false
   rh: dialectic
   quote: '"Direct estimates from genome sequencing of relatives suggest that μ is about 1.1 × 10(-8), which is about twofold lower than estimates based on the human-chimp divergence. This implies that an
@@ -9298,8 +9285,8 @@ arguments:
   source: branch-ROOT
   locator: ROOT-DE q1 (Dembski Substack 2026-09-28 Vox Day Interview, para 3, DE-03)
   speaker: Dembski
-  person: unregistered:Dembski
-  side: '?'
+  person: bill-dembski
+  side: ally
   relay: false
   rh: dialectic
   quote: '"As an intelligent design proponent, I have my own arguments for thinking that evolutionary mechanisms face serious explanatory shortfalls."'
@@ -9314,8 +9301,8 @@ arguments:
   source: branch-ROOT
   locator: ROOT-DE q2 (same interview, para 63, DE-02)
   speaker: Dembski (question)
-  person: unregistered:Dembski
-  side: '?'
+  person: bill-dembski
+  side: ally
   relay: false
   rh: dialectic
   quote: '"Why does that result not bypass the fixation bottleneck MITTENS identifies?"'
@@ -9520,8 +9507,8 @@ arguments:
   source: branch-ROOT
   locator: ROOT-H q4 (same review, para 34, HO-07)
   speaker: Dembski (text about Hössjer)
-  person: unregistered:Dembski
-  side: '?'
+  person: bill-dembski
+  side: ally
   relay: false
   rh: dialectic
   quote: '"Note that his positive remarks apply to Vox Day’s main argument, not to the book as a whole."'
@@ -9536,8 +9523,8 @@ arguments:
   source: branch-ROOT
   locator: ROOT-K q1 (Keen, Natura Facit Saltum 2026-02-03, para 7, KE-01)
   speaker: Keen
-  person: unregistered:Keen
-  side: '?'
+  person: steve-keen
+  side: ally
   relay: false
   rh: dialectic
   quote: '"The reason it fails, as Vox Day and Claude Athos show in this book, is time."'
@@ -9553,8 +9540,8 @@ arguments:
   source: branch-ROOT
   locator: ROOT-K q2 (same para 7, KE-05)
   speaker: Keen
-  person: unregistered:Keen
-  side: '?'
+  person: steve-keen
+  side: ally
   relay: false
   rh: dialectic
   quote: '"is orders of magnitude greater than the age of the Universe, let alone the age of the Earth."'
@@ -9691,8 +9678,8 @@ arguments:
   source: branch-ROOT
   locator: ROOT-T q1 (Tree of Woe 2026-01-08 Why is the Probability Zero?, para 1, TI-01)
   speaker: Tree of Woe (relaying Tipler)
-  person: unregistered:Tree of Woe
-  side: '?'
+  person: tree-of-woe
+  side: ally
   relay: true
   rh: rhetoric (superlative endorsement, ledger RH-13)
   quote: '"describes it as “the most rigorous mathematical challenge to Neo-Darwinian theory ever published.”"'
@@ -9707,8 +9694,8 @@ arguments:
   source: branch-ROOT
   locator: ROOT-T q2 (Dembski Substack 2026-09-28 Vox Day Interview, para 2, TI-03)
   speaker: Dembski (relaying Tipler)
-  person: unregistered:Dembski
-  side: '?'
+  person: bill-dembski
+  side: ally
   relay: true
   rh: dialectic
   quote: '"Tipler gave it a glowing endorsement and also contributed an appendix to the book."'
@@ -10019,104 +10006,6 @@ arguments:
   arithmetic: 'n/a (R4 L1c: realistic arms lower dN/dS by 2% to 6% on all genes and 1% to 4% on the real 2005 list, scope: the audit''s in-script aligner, Cactus alignment and GENCODE v35; settled: external
     contested, fidelity misread on the strict reading (R4 L1c))'
   flag: ''
-- id: AR-b2d679
-  source: camestros-cf
-  locator: Part
-  speaker: URL date
-  person: unregistered:URL date
-  side: '?'
-  relay: false
-  rh: Bytes
-  quote: File
-  steps: sha256
-  objects: []
-  nodes: []
-  arithmetic: ''
-  flag: short-row
-- id: AR-e974aa
-  source: camestros-cf
-  locator: '[1]'
-  speaker: 2026/01/24
-  person: unregistered:2026/01/24
-  side: '?'
-  relay: false
-  rh: 368,820
-  quote: '`cf1.html`'
-  steps: 3e815b105390ab5ffcf136af9d5558ce6a0df3c359ea02c7fc024454aca72e93
-  objects: []
-  nodes: []
-  arithmetic: ''
-  flag: short-row
-- id: AR-efad26
-  source: camestros-cf
-  locator: '[2]'
-  speaker: 2026/01/25
-  person: unregistered:2026/01/25
-  side: '?'
-  relay: false
-  rh: 238,715
-  quote: '`cf2.html`'
-  steps: 5013dc0a1453f921624b2cadd690fe056458d6a3060cee76a8aff77732b82646
-  objects: []
-  nodes: []
-  arithmetic: ''
-  flag: short-row
-- id: AR-408c46
-  source: camestros-cf
-  locator: '[3]'
-  speaker: 2026/01/28
-  person: unregistered:2026/01/28
-  side: '?'
-  relay: false
-  rh: 264,805
-  quote: '`cf3.html`'
-  steps: 8f69552b17b61f69fe08095c4c91d91f5eb3254a89aece5f30defb48cba12b68
-  objects: []
-  nodes: []
-  arithmetic: ''
-  flag: short-row
-- id: AR-2e3215
-  source: camestros-cf
-  locator: '[4]'
-  speaker: 2026/01/29
-  person: unregistered:2026/01/29
-  side: '?'
-  relay: false
-  rh: 489,737
-  quote: '`cf4.html`'
-  steps: ddad42a6f4e97097749547438e399bd418022d27b878ebc1542a141c42b4299d
-  objects: []
-  nodes: []
-  arithmetic: ''
-  flag: short-row
-- id: AR-7b844c
-  source: camestros-cf
-  locator: '[5]'
-  speaker: 2026/01/29
-  person: unregistered:2026/01/29
-  side: '?'
-  relay: false
-  rh: 335,396
-  quote: '`cf5.html`'
-  steps: 11dadbfd85d9922a81a4a79586f4701b856e78a00ccd38471618268427a8e40d
-  objects: []
-  nodes: []
-  arithmetic: ''
-  flag: short-row
-- id: AR-2d8739
-  source: camestros-cf
-  locator: '[6]'
-  speaker: 2026/01/31
-  person: unregistered:2026/01/31
-  side: '?'
-  relay: false
-  rh: 278,265
-  quote: '`cf6.html`'
-  steps: 1d9c0e8c6a05b66cfbd1faf8ca1867a20fb767fdb57d8a60bcb8348000db8aa9
-  objects: []
-  nodes: []
-  arithmetic: ''
-  flag: short-row
 - id: AR-d76b94
   source: camestros-cf
   locator: cf1@p3
@@ -10669,8 +10558,8 @@ arguments:
   source: camestros-cf
   locator: cf2c#105724
   speaker: stewart
-  person: unregistered:stewart
-  side: '?'
+  person: stewart
+  side: critic
   relay: false
   rh: dialectic
   quote: '"E. coli occurs in large populations, which means that fixation, absent a population bottleneck, takes longer."'
@@ -10688,8 +10577,8 @@ arguments:
   source: camestros-cf
   locator: cf2c#105733
   speaker: Paul King
-  person: unregistered:Paul King
-  side: '?'
+  person: paul-king
+  side: critic
   relay: false
   rh: dialectic
   quote: '"There’s a well known result in population genetics that neutral mutations reach fixation at the same rate as they arrive."'
@@ -10705,8 +10594,8 @@ arguments:
   source: camestros-cf
   locator: cf2c#105742
   speaker: andrewnotwerdna
-  person: unregistered:andrewnotwerdna
-  side: '?'
+  person: andrewnotwerdna
+  side: critic
   relay: false
   rh: dialectic
   quote: '"In math .5/(v+w)+.5/(v-w) does not equal 1/v."'
@@ -11090,8 +10979,8 @@ arguments:
   source: camestros-cf
   locator: cf3c#105836
   speaker: andrewnotwerdna
-  person: unregistered:andrewnotwerdna
-  side: '?'
+  person: andrewnotwerdna
+  side: critic
   relay: false
   rh: dialectic
   quote: '"But genes become fixed faster in smaller populations – and smaller populations are where speciation happens."'
@@ -11406,8 +11295,8 @@ arguments:
   source: camestros-cf
   locator: cf4c#105875
   speaker: Owlmirror (relaying Francisco Ayala)
-  person: unregistered:Owlmirror
-  side: '?'
+  person: owlmirror
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Your reading this paragraph at this moment could not possibly occur because it has a probability of 10⁻¹⁰⁹⁸."'
@@ -11423,8 +11312,8 @@ arguments:
   source: camestros-cf
   locator: cf4c#106218
   speaker: SteveK
-  person: unregistered:SteveK
-  side: '?'
+  person: stevek
+  side: ally
   relay: false
   rh: dialectic
   quote: '"1) We ran 10,000 independent evolutionary trials (each individual lineage) 2) Each trial involved 20 million probabilistic events (fixations) 3) All 10,000 trials produced the same functional
@@ -11481,7 +11370,8 @@ arguments:
   rh: dialectic
   quote: '"No, I think independence of two events means that event A happening or not happening doesn’t change the probability of event B."'
   steps: The textbook definition; holds.
-  objects: []
+  objects:
+  - M-703
   nodes:
   - G3
   arithmetic: n/a
@@ -11774,8 +11664,8 @@ arguments:
   source: camestros-cf
   locator: cf5c#105910
   speaker: stewart
-  person: unregistered:stewart
-  side: '?'
+  person: stewart
+  side: critic
   relay: false
   rh: dialectic
   quote: '"In real life negative selection ensures that harmful mutations spread (or rather mostly don’t spread) more slowly that neutral mutations."'
@@ -11791,8 +11681,8 @@ arguments:
   source: camestros-cf
   locator: cf5c#106098
   speaker: Hunchback
-  person: unregistered:Hunchback
-  side: '?'
+  person: hunchback
+  side: ally
   relay: false
   rh: dialectic
   quote: '"The author here does not really explain where VD’s math fails, he just shotguns his book."'
@@ -20288,8 +20178,8 @@ arguments:
   source: kittens-re2
   locator: kt@title
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"KITTENS : rebuttal to Vox Day''s MITTENS 3.0 by Clauwd Meowgorithm"'
@@ -20303,8 +20193,8 @@ arguments:
   source: kittens-re2
   locator: kt@L1
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Killing Impossibility: Two Trivial Errors Nullify Shortfall."'
@@ -20320,8 +20210,8 @@ arguments:
   source: kittens-re2
   locator: kt@L7
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Using only the paper’s own numbers, this rebuttal shows that the headline shortfall factors almost exactly into two errors."'
@@ -20339,8 +20229,8 @@ arguments:
   source: kittens-re2
   locator: kt@L11
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Literature citations are from memory and should be verified before reuse." (RE-11)'
@@ -20354,8 +20244,8 @@ arguments:
   source: kittens-re2
   locator: kt@L11
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"it credits an AI system as a co-author, which I treat as irrelevant to the merits."'
@@ -20369,8 +20259,8 @@ arguments:
   source: kittens-re2
   locator: kt@L17
   speaker: Sparky_6_4 (relaying Vox Day)
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: true
   rh: dialectic
   quote: '"It describes the LTEE as the only system in which every proposed mechanism operates at once, and the measured rate as an empirical ceiling."'
@@ -20386,8 +20276,8 @@ arguments:
   source: kittens-re2
   locator: kt@L35
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The claimed shortfall is 94,000 × 11.7, or about 1.1 million."'
@@ -20402,8 +20292,8 @@ arguments:
   source: kittens-re2
   locator: kt@L35
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Once one scales the LTEE rate for the mutation supply per genome and counts SNVs as events, the achievable number (17.9 million) is about equal to the required number (17.5 million)." (RE-08)'
@@ -20421,8 +20311,8 @@ arguments:
   source: kittens-re2
   locator: kt@L35
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"I present this as an illustration, not as a proof that adaptive fixations scale linearly with mutation rate." (RE-09)'
@@ -20439,8 +20329,8 @@ arguments:
   source: kittens-re2
   locator: kt@L35
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Its point is that the “impossibility” is carried almost entirely by two choices: not scaling for mutation supply, and the way the requirement is counted."'
@@ -20459,8 +20349,8 @@ arguments:
   source: kittens-re2
   locator: kt@L39
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"So more than a third of the non-mutator throughput is just the mutation clock running."'
@@ -20477,8 +20367,8 @@ arguments:
   source: kittens-re2
   locator: kt@L39
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That is evidence that the LTEE rate is substantially mutation-limited, which contradicts the abstract’s claim that fixation is limited by sweeps rather than mutation supply."'
@@ -20497,8 +20387,8 @@ arguments:
   source: kittens-re2
   locator: kt@L39
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Indeed, the observed LTEE rate (one per 1,322 generations, or 7.6×10\^-4 per generation) is only about 1.8 times the paper’s own neutral expectation of 4.1×10\^-4."'
@@ -20513,8 +20403,8 @@ arguments:
   source: kittens-re2
   locator: kt@L39
   speaker: Sparky_6_4 (relaying Vox Day)
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: true
   rh: dialectic
   quote: '"drift alone could accomplish 4–13 neutral fixations"'
@@ -20531,8 +20421,8 @@ arguments:
   source: kittens-re2
   locator: kt@L39
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"This divides total time by the time one fixation takes, which assumes fixations occur one after another."'
@@ -20547,8 +20437,8 @@ arguments:
   source: kittens-re2
   locator: kt@L39
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The expected number of neutral fixations per generation is U, whatever N is."'
@@ -20565,8 +20455,8 @@ arguments:
   source: kittens-re2
   locator: kt@L39
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"With the paper’s own U of 38.4 and its own 252,000 generations, that is about 9.7 million neutral substitutions per lineage, against 17.5 million SNVs required."'
@@ -20583,8 +20473,8 @@ arguments:
   source: kittens-re2
   locator: kt@L39
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That is a factor of 1.8, within the known uncertainty of molecular-clock calibration (split date, ancestral generation time, mutation-rate drift; Moorjani et al. 2016), not 91,600 as stated in
@@ -20603,8 +20493,8 @@ arguments:
   source: kittens-re2
   locator: kt@L39
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"is described as built from Kimura’s fixation time, and if so it has the same structure and the same error."'
@@ -20620,8 +20510,8 @@ arguments:
   source: kittens-re2
   locator: kt@L41
   speaker: Sparky_6_4 (relaying Zach Hancock)
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: true
   rh: dialectic
   quote: '"His first pass used 76.8 per generation, a diploid-genome figure, and got about 38 million, which he compared with the 35–40 million SNVs observed."'
@@ -20639,8 +20529,8 @@ arguments:
   source: kittens-re2
   locator: kt@L41
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"With haploid single-nucleotide bookkeeping, as I use above, the expectation for both lineages is about 19 million against roughly 35 million observed."'
@@ -20656,8 +20546,8 @@ arguments:
   source: kittens-re2
   locator: kt@L41
   speaker: Sparky_6_4 (relaying Zach Hancock)
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: true
   rh: dialectic
   quote: '"so under neutrality an *E. coli* lineage fixes far less than one mutation per generation while a human lineage fixes dozens."'
@@ -20672,8 +20562,8 @@ arguments:
   source: kittens-re2
   locator: kt@L43
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The claim that k = μ holds only “assuming infinite time” is not right: the approach to steady state takes of the order of 4Ne generations, 40,000–130,000 for human Ne, comfortably inside 252,000."'
@@ -20693,8 +20583,8 @@ arguments:
   source: kittens-re2
   locator: kt@L43
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"because in a recombining genome hitchhiking is confined to the neighborhood of a sweep."'
@@ -20711,8 +20601,8 @@ arguments:
   source: kittens-re2
   locator: kt@L43
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"the neutral share of the LTEE count scales with U(E. coli) = 4.1×10\^-4, while the neutral share for humans scales with U(human) = 38.4."'
@@ -20729,8 +20619,8 @@ arguments:
   source: kittens-re2
   locator: kt@L45
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"With Ne near 3×10\^7, the paper itself notes that fixation by drift would take about 10\^8 generations, so over 60,000 generations drift fixes nothing in the LTEE."'
@@ -20747,8 +20637,8 @@ arguments:
   source: kittens-re2
   locator: kt@L45
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The statement in §1–2 that the LTEE exercises every mechanism of the evolutionary toolbox is therefore untrue for the one mechanism responsible for most of the divergence, and it is also untrue
@@ -20767,8 +20657,8 @@ arguments:
   source: kittens-re2
   locator: kt@L49
   speaker: Sparky_6_4 (relaying Vox Day)
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: true
   rh: dialectic
   quote: '"The 8.5 comes from the clone-pair average over all seven “mutator” lines (§5.1): 110, 932, 803, 978, −906, 273 and 1,153, mean 477.6, or 104.7 generations per fixation, against 893 for non-mutators."'
@@ -20786,8 +20676,8 @@ arguments:
   source: kittens-re2
   locator: kt@L51
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"**Ara+1** is an IS-element line the paper itself describes as about 5-fold, with ancestral point-mutation rates."'
@@ -20802,8 +20692,8 @@ arguments:
   source: kittens-re2
   locator: kt@L52
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"**Ara-3** has a variable mutation rate."'
@@ -20818,8 +20708,8 @@ arguments:
   source: kittens-re2
   locator: kt@L53
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"A count of fixed mutations cannot be negative; the negative value comes from the paper’s own correction" (RE-10)'
@@ -20834,8 +20724,8 @@ arguments:
   source: kittens-re2
   locator: kt@L55
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The four lines the paper lists at roughly 70–100-fold (Ara+3, Ara+6, Ara-1, Ara-4) give 932, 803, 978 and 1,153, a mean of 966.5 against 56.0 for non-mutators, which is about 17-fold (51.7 generations
@@ -20853,8 +20743,8 @@ arguments:
   source: kittens-re2
   locator: kt@L55
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"So the “sublinear” result is partly produced by the choice of what to average. It is still sublinear, but that is what one expects if fixed counts are observed after a lag."'
@@ -20870,8 +20760,8 @@ arguments:
   source: kittens-re2
   locator: kt@L55
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"the paper’s own §4.3 formula predicts roughly 1,400–2,050 neutral accumulations in a 70–100-fold line over 50,000 generations (4.1×10\^-4 × 70–100 × 50,000)."'
@@ -20887,8 +20777,8 @@ arguments:
   source: kittens-re2
   locator: kt@L55
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"A sweep bottleneck is not needed to explain it."'
@@ -20904,8 +20794,8 @@ arguments:
   source: kittens-re2
   locator: kt@L57
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"As I recall from the LTEE literature (Rozen and Lenski; Plucain et al. 2014), Ara-2 is the line with a long-stable coexistence of two ecotypes."'
@@ -20920,8 +20810,8 @@ arguments:
   source: kittens-re2
   locator: kt@L59
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"fits a power law to two points and then refutes a hypothesis, human hypermutation, that no one in the field needs"'
@@ -20938,8 +20828,8 @@ arguments:
   source: kittens-re2
   locator: kt@L63
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"At the paper’s own U of 4.1×10\^-4, a single lineage acquires about 4 new mutations per 10,000 generations."'
@@ -20957,8 +20847,8 @@ arguments:
   source: kittens-re2
   locator: kt@L65
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"A population descended from one clone, with 14 to 38 mutations at earlier timepoints, cannot lose all of them unless its dominant lineage is a minority lineage that branched before every one
@@ -20975,8 +20865,8 @@ arguments:
   source: kittens-re2
   locator: kt@L65
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"At the same timepoint, 50,000 generations, the paper’s own table (§3.3) shows 893 versus 1,359, a difference of about 52%"'
@@ -20994,8 +20884,8 @@ arguments:
   source: kittens-re2
   locator: kt@L69
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"35 million + 2 × 187 million ≈ 409 million"'
@@ -21011,8 +20901,8 @@ arguments:
   source: kittens-re2
   locator: kt@L69
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"A 100-kilobase insertion is one fixation, not 100,000."'
@@ -21027,8 +20917,8 @@ arguments:
   source: kittens-re2
   locator: kt@L69
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The correct requirement is of the order of 1.75×10\^7 SNV events per lineage plus a comparatively small number of structural events, about 12 times below the headline figure."'
@@ -21047,8 +20937,8 @@ arguments:
   source: kittens-re2
   locator: kt@L69
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Section 7.3 of the paper offers the SNV-only calculation as a “concession,” but it is a correction"'
@@ -21063,8 +20953,8 @@ arguments:
   source: kittens-re2
   locator: kt@L73
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Section 2 lists the absence of recombination as an advantage of *E. coli* (“no recombination overhead”). This is the reverse of the standard result."'
@@ -21081,8 +20971,8 @@ arguments:
   source: kittens-re2
   locator: kt@L75
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"So the LTEE rate is not a ceiling for recombining organisms; it is a measurement in the setting where interference is worst."'
@@ -21098,8 +20988,8 @@ arguments:
   source: kittens-re2
   locator: kt@L75
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"The Formula One analogy in §2 has the vehicles the wrong way around."'
@@ -21115,13 +21005,14 @@ arguments:
   source: kittens-re2
   locator: kt@L79
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"No analysis,data or references are given for the first two (“the spectrum was examined”), and the references list has no entry that supports them."'
   steps: Fidelity claim about s6; the paper text is not held here, so not checked.
-  objects: []
+  objects:
+  - M-935
   nodes:
   - E
   arithmetic: n/a
@@ -21130,8 +21021,8 @@ arguments:
   source: kittens-re2
   locator: kt@L81
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The fitness calculation in §6.4 contains an error: 3.2×10\^9 × 1.2×10\^-8 × 100 is 3,840, not 38,400."'
@@ -21148,8 +21039,8 @@ arguments:
   source: kittens-re2
   locator: kt@L85
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Kimura’s neutral theory (1968), Hill–Robertson interference (1966), and the cost of selection (Haldane 1957) are mathematical results that predate this argument by decades; they are not responses
@@ -21166,8 +21057,8 @@ arguments:
   source: kittens-re2
   locator: kt@L85
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Finally, calling the measured rate a ceiling “whatever number the LTEE produces” makes the conclusion independent of the data, which is a weakness in a paper that presents itself as an empirical
@@ -21183,8 +21074,8 @@ arguments:
   source: kittens-re2
   locator: kt@L91
   speaker: Sparky_6_4 (relaying Zach Hancock)
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: true
   rh: dialectic
   quote: '"dividing 252,000 generations by 1,400 gives 180 intervals and so assumes each mutation must arise and fix before the next can start."'
@@ -21200,8 +21091,8 @@ arguments:
   source: kittens-re2
   locator: kt@L92
   speaker: Sparky_6_4 (relaying Zach Hancock)
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: true
   rh: dialectic
   quote: '"A strictly sequential process would leave almost no polymorphism, because only one variant would be rising at a time."'
@@ -21218,8 +21109,8 @@ arguments:
   source: kittens-re2
   locator: kt@L94
   speaker: Sparky_6_4 (relaying Zach Hancock)
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: true
   rh: dialectic
   quote: '"The earlier “reproductive ceiling” is Haldane’s cost of selection."'
@@ -21235,8 +21126,8 @@ arguments:
   source: kittens-re2
   locator: kt@L98
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The number of adaptive substitutions on the human lineage is a genuine research question, and estimates are modest and contested."'
@@ -21251,8 +21142,8 @@ arguments:
   source: kittens-re2
   locator: kt@L115
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"MITTENS 3.0 uses real data, but its conclusion is carried by the scaling rather than the data."'
@@ -21271,8 +21162,8 @@ arguments:
   source: kittens-re2
   locator: kt@L115
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"the supermutation material answers a claim that no one needs to make."'
@@ -21289,8 +21180,8 @@ arguments:
   source: kittens-re2
   locator: ktc#pdta6e3
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"I''d rather not live in a hellscape where ai slop is thrown against ai slop."'
@@ -21304,8 +21195,8 @@ arguments:
   source: kittens-re2
   locator: ktc#pdtdju7
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: dialectic
   quote: '"80 to 90% of the science went straight over my head"'
@@ -21319,8 +21210,8 @@ arguments:
   source: kittens-re2
   locator: ktc#pdtdju7
   speaker: Sparky_6_4
-  person: unregistered:Sparky_6_4
-  side: '?'
+  person: sparky-6-4
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"And if any good, how did Day persuade his coauthors to come up with nonsense?"'
@@ -21334,8 +21225,8 @@ arguments:
   source: kittens-re2
   locator: ktc#pdtfksi
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"If you didn''t put effort into writing it, I''m not going to put effort into reading it. So, I rate the ''paper'' 0/10."'
@@ -21349,8 +21240,8 @@ arguments:
   source: kittens-re2
   locator: ktc#pdtfyab
   speaker: CTR0
-  person: unregistered:CTR0
-  side: '?'
+  person: ctr0
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Erika already asked this question in her own thread, without AI slop, and in fact concurrently with a youtube rebuttle on her channel."'
@@ -21364,8 +21255,8 @@ arguments:
   source: kittens-re2
   locator: ktc#pdtfcke
   speaker: CTR0
-  person: unregistered:CTR0
-  side: '?'
+  person: ctr0
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Removed, participate with effort"'
@@ -21438,8 +21329,8 @@ arguments:
   source: matev-mv1
   locator: mc1c#338963242
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The argument appears to be that since this coefficient of variation goes to zero as n increases, Fisher''s Fundamental Theorem of Natural Selection implies that the rate of increase in mean fitness
@@ -21457,8 +21348,8 @@ arguments:
   source: matev-mv1
   locator: mc1c#338963242
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"First, this coefficient of variation for the beneficial allele count of an individual is not the same thing as the additive genetic variance in fitness in the theorem that is attempted to be
@@ -21479,8 +21370,8 @@ arguments:
   source: matev-mv1
   locator: mc1c#338963242
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"While this coefficient of variation does go to zero as n increases, the variance of the beneficial allele count of an individual just increases as n increases." (RF-1)'
@@ -21495,8 +21386,8 @@ arguments:
   source: matev-mv1
   locator: mc1c#338963242
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"As far as I can see, no explanation is given for why the standard deviation with respect to the mean decreasing would cause a problem for selection when the standard deviation itself is actually
@@ -21514,8 +21405,8 @@ arguments:
   source: matev-mv1
   locator: mc1c#338963242
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"There doesn''t seem to be any argument given for why natural selection would not apply to existing variation just because the two most extreme cases are not currently exhibited."'
@@ -21530,8 +21421,8 @@ arguments:
   source: matev-mv1
   locator: mc1c#338963242
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"For example, the computation for the "fitness ratio" between the "best and worst individuals" is written in multiplicative form and then gives the numerical answer that would result from additive
@@ -21547,8 +21438,8 @@ arguments:
   source: matev-mv1
   locator: mc1c#338963242
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"This is very minor and fixable compared to the other issues, but still probably worth mentioning."'
@@ -21563,8 +21454,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#375583044
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The mistake is taking the average time for a single neutral mutation to fix and then treating that as the overall throughput."'
@@ -21580,13 +21471,14 @@ arguments:
   source: matev-mv1
   locator: mc2c#375583044
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"He makes a very similar mistake with the silly arguments in "The Khan Ceiling" chapter of his book."'
   steps: 'The book is not held (rule F: `unverifiable`). "silly" is rhetoric.'
-  objects: []
+  objects:
+  - M-706
   nodes:
   - G2
   arithmetic: n/a
@@ -21595,8 +21487,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#345248135
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"the probability that some allele from this set will eventually fix would be 2N/(2Nₑ) = N/Nₑ, which is greater than one and therefore not even a valid probability when N > Nₑ." (RF-2)'
@@ -21612,8 +21504,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#345248135
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"He is using a fixation probability of one over sixteen-billion for every single mutation under consideration, including the ones introduced in the first generation after the split." (RF-3)'
@@ -21629,8 +21521,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#345248135
   speaker: Matev (relaying Vox Day)
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: true
   rh: dialectic
   quote: '"The expected value is the average over infinite trials, it is not a guaranteed throughput. And in the real world, you don’t get infinite trials, you get precisely one run."'
@@ -21646,8 +21538,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#345248135
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"As though Dennis was somehow not aware of this or that the same flimsy objection could not be raised against any expected value figures that one might want to try to call into question, including
@@ -21665,8 +21557,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#345248135
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"This is already bad enough without considering that the last 50,000 generations were explicitly excluded here"'
@@ -21681,8 +21573,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#345248135
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Just considering the volume of neutral mutations alone that are introduced, what is the probability that only such a tiny amount become fixed? It is simple to use a binomial distribution to find
@@ -21701,8 +21593,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#340270022
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The reasoning is that 1/X1 is high (due to 1/B1 being high), so it very generous for the estimation of X2 to use the A1 value as an estimate for A2 even though A1 isn''t why 1/X1 is high." (RF-4)'
@@ -21717,8 +21609,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#340270022
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"use a binomial distribution and the numbers from the book to calculate the probability of there being 180 or fewer eventual fixations from neutral mutations alone." (RF-5)'
@@ -21736,8 +21628,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#347329000
   speaker: Matev (relaying Vox Day)
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: true
   rh: rhetoric
   quote: '"Biologists are stupid and innumerate, so even when they do the hard work required, they neither analyze it nor report it in a coherent, relevant, and meaningful manner."'
@@ -21751,8 +21643,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#347329000
   speaker: Matev (relaying Vox Day)
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: true
   rh: dialectic
   quote: '"As I pointed out in Appendix F of the first edition, the 1,600 per generation number was both a) wrong and b) garbage."'
@@ -21767,8 +21659,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#347329000
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The conclusion of Appendix F was that, although the figure was initially arrived through a series of errors, it could still be validated and would continue to be used."'
@@ -21783,8 +21675,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#347329000
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"It is the use of the bacteria rates that directly leads to the conclusion of there being an enormous "shortfall" of fixations."'
@@ -21800,8 +21692,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#347329000
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Also, a very obvious explanation for why such an improbably low number of total fixations was computed despite how many mutations were introduced is that the rate that was used was not generous
@@ -21821,8 +21713,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#347329000
   speaker: Matev (relaying Vox Day)
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: true
   rh: dialectic
   quote: '"But because I value precision and I am not a biologist, I’ve downloaded the data for all 60,000 generations of the 80,000 generations published – 40k more than Barrick utilized in the 2009 study
@@ -21840,8 +21732,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#347329000
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"There is no reason to expect a bacterial fixation number to work in the context of humans."'
@@ -21856,13 +21748,14 @@ arguments:
   source: matev-mv1
   locator: mc2c#345874325
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"He is normally very critical of what he calls "credentialism" and advocates for analyzing the arguments themselves."'
   steps: 'N-type charge: Day disowns credential arguments, then uses one (row below). Day''s "credentialism" statements are not held (rule F).'
-  objects: []
+  objects:
+  - M-909
   nodes:
   - epistemic
   arithmetic: n/a
@@ -21871,8 +21764,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#345874325
   speaker: Matev (relaying Vox Day)
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: true
   rh: rhetoric
   quote: '"A young woman who is still in school for biology and probably hasn’t even passed a single math exam at her fifth-rate university genuinely believes she is going to record a full video disproving
@@ -21887,8 +21780,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#345874325
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"I don''t know how to interpret the following other than as him admitting to repeatedly either failing or having to drop his calculus class."'
@@ -21903,8 +21796,8 @@ arguments:
   source: matev-mv1
   locator: mc2c#339796317
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"He may be expecting you to either address the arguments presented in the latest version of his book and his Zenodo papers or play his game where he asks you basic math questions to step through
@@ -21970,7 +21863,8 @@ arguments:
   quote: '"Given these premises, evolution is certain."'
   steps: 'P1 variation, P2 heredity, P3 differential reproduction (L12-L17). C: allele-frequency change ("evolution" as defined at L20). Implicit: the definition is microevolution; the step to speciation
     and to Day''s quantitative question (enough fixations in the time) is not argued here.'
-  objects: []
+  objects:
+  - M-901
   nodes:
   - ROOT
   arithmetic: n/a
@@ -21985,7 +21879,8 @@ arguments:
   rh: dialectic
   quote: '"Finally, there is no brake—no invisible wall—that arbitrarily halts adaptation after some prescribed amount of change."'
   steps: 'P: no known limit. Implicit: absence of a qualitative wall settles a rate question. Day''s argument is a rate limit (fixations per time), not a wall; the step does not touch it.'
-  objects: []
+  objects:
+  - M-901
   nodes:
   - ROOT
   arithmetic: n/a
@@ -22499,7 +22394,8 @@ arguments:
   rh: dialectic
   quote: '"Regardless, my challenge of your PZ arguments are correct--and you haven''t addressed them."'
   steps: 'P: Pew/AAAS 2009 97% (N = 2,533), 2014 98% (N = 3,748) (lookup not done). C: the PZ rebuttal stands unanswered.'
-  objects: []
+  objects:
+  - M-909
   nodes:
   - ROOT
   arithmetic: n/a (survey figures not looked up)
@@ -23420,8 +23316,8 @@ arguments:
   source: mccarthy-mc2
   locator: mc2c#375077052
   speaker: Dene Scoggins
-  person: unregistered:Dene Scoggins
-  side: '?'
+  person: dene-scoggins
+  side: ally
   relay: false
   rh: dialectic
   quote: '"For example, you seem unaware that this objection—“he incorrectly claims only one mutation can fix at a time”—reveals that you haven’t in fact read his argument, as he explicitly argues the opposite."'
@@ -23456,8 +23352,8 @@ arguments:
   source: mccarthy-mc2
   locator: mc2c#375229688
   speaker: Dene Scoggins
-  person: unregistered:Dene Scoggins
-  side: '?'
+  person: dene-scoggins
+  side: ally
   relay: false
   rh: dialectic
   quote: '"With a larger group, fixation does not equal mutation, as mutations statistically cancel each other out with multiple lines of ancestry."'
@@ -23491,8 +23387,8 @@ arguments:
   source: mccarthy-mc2
   locator: mc2c#375301394
   speaker: Dene Scoggins (relaying Vox Day)
-  person: unregistered:Dene Scoggins
-  side: '?'
+  person: dene-scoggins
+  side: ally
   relay: true
   rh: dialectic
   quote: '"The parallel fixation scenario falls short by factor of more than 100, even under the most favorable assumptions."'
@@ -23560,8 +23456,8 @@ arguments:
   source: mccarthy-mc2
   locator: mc2c#375422209
   speaker: Dene Scoggins
-  person: unregistered:Dene Scoggins
-  side: '?'
+  person: dene-scoggins
+  side: ally
   relay: false
   rh: dialectic
   quote: '"When a population grows, fixation (not mutation) approaches zero because each single mutation is more structurally isolated, more likely to reach extinction rather than fixation."'
@@ -23632,8 +23528,8 @@ arguments:
   source: mccarthy-mc2
   locator: mc2c#375583044
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The mistake is taking the average time for a single neutral mutation to fix and then treating that as the overall throughput."'
@@ -23648,8 +23544,8 @@ arguments:
   source: mccarthy-mc2
   locator: mc2c#345248135
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"the probability that some allele from this set will eventually fix would be 2N/(2Nₑ) = N/Nₑ, which is greater than one and therefore not even a valid probability when N > Nₑ."'
@@ -23668,8 +23564,8 @@ arguments:
   source: mccarthy-mc2
   locator: mc2c#340270022
   speaker: Matev
-  person: unregistered:Matev
-  side: '?'
+  person: matev
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The reasoning is that 1/X1 is high (due to 1/B1 being high), so it very generous for the estimation of X2 to use the A1 value as an estimate for A2 even though A1 isn''t why 1/X1 is high." (RF-4)'
@@ -24018,7 +23914,8 @@ arguments:
   rh: dialectic
   quote: '"I discovered and resolved the Kimura and LTEE [Long-Term Evolution Experiment] anomalies on my own after the fact."'
   steps: 'Relay of `dm1`: accurate. A process claim (rule F: not checkable).'
-  objects: []
+  objects:
+  - M-220
   nodes:
   - ROOT-EP
   arithmetic: n/a
@@ -24173,8 +24070,8 @@ arguments:
   source: myers-pm
   locator: pm1c#2313304
   speaker: imback
-  person: unregistered:imback
-  side: '?'
+  person: imback
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"I’ve lived over 2.1 billion seconds and have say 30 trillion cells. That means each cell must have developed in about 0.00007 seconds, which is impossibly fast without a god. QED!"'
@@ -24191,8 +24088,8 @@ arguments:
   source: myers-pm
   locator: pm1c#2313318
   speaker: zetopan
-  person: unregistered:zetopan
-  side: '?'
+  person: zetopan
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Every person born has about 100 mutations that neither of their parents had."'
@@ -24228,8 +24125,8 @@ arguments:
   source: myers-pm
   locator: pm1c#2313327
   speaker: drmarcushill
-  person: unregistered:drmarcushill
-  side: '?'
+  person: drmarcushill
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Hey, I’m a mathematician with a PhD!"'
@@ -24324,8 +24221,8 @@ arguments:
   source: myers-pm
   locator: pm2c#2313404
   speaker: pleasedebunkthis
-  person: unregistered:pleasedebunkthis
-  side: '?'
+  person: pleasedebunkthis
+  side: ally
   relay: false
   rh: dialectic
   quote: '"The number derived from the bacterial experiment was a measurement – it has parallel fixation baked in and any theory of genetic change you think might be operating."'
@@ -24343,8 +24240,8 @@ arguments:
   source: myers-pm
   locator: pm2c#2313404
   speaker: pleasedebunkthis
-  person: unregistered:pleasedebunkthis
-  side: '?'
+  person: pleasedebunkthis
+  side: ally
   relay: false
   rh: dialectic
   quote: '"Put to one side that taking into account effective population actually strengthens the main argument, rather than weakening it."'
@@ -24362,8 +24259,8 @@ arguments:
   source: myers-pm
   locator: pm2c#2313404
   speaker: pleasedebunkthis
-  person: unregistered:pleasedebunkthis
-  side: '?'
+  person: pleasedebunkthis
+  side: ally
   relay: false
   rh: dialectic
   quote: '"This argument was expected, actually written about IN the book and preemptively dismantled."'
@@ -24582,8 +24479,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s1.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"So having 69.3 million tickets gives you a 50% probability of winning at least once."'
@@ -24597,8 +24494,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s1.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The probability that at least 1 out of 70 million wins is [ P =0.51 ]."'
@@ -24612,8 +24509,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s1.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"His flawed reasoning commits the Texas sharpshooter fallacy."'
@@ -24629,8 +24526,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s1.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"However, these arguments omit the fact that there could have been numerous other ways of getting the same mutations fixed and/or all the other potential mutations that could have been fixed in
@@ -24649,8 +24546,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s1.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"This fallacy applies to a variety of arguments commonly made Cdesign proponentsists [not misspelled]."'
@@ -24664,8 +24561,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2
   speaker: Nesslig20 (relaying Will Duffy)
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Will Duffy claims the rate at which mutations are fixed is far to slow to account for the fixed differences we observe between humans and chimps if they diverged from each other ~6.3 million
@@ -24685,8 +24582,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Will gets the calculations very wrong, but he is just borrowing erroneous equations from someone else [see section 2.1 in PART II]."'
@@ -24700,8 +24597,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"This would not be the first instance where Will Duffy comes to a wrong conclusion simply because he is repeating an argument from someone else"'
@@ -24715,8 +24612,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Haldane argued that a reasonable 10% of the population can be culled per generation."'
@@ -24731,8 +24628,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Haldane’s reproductive cost limit does not apply to drift, but can it account for most of the genomic differences between humans and chimps?" (PS-04)'
@@ -24748,8 +24645,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"According to neutral theory, the majority of mutations are fixed (or lost) by drift, and these mutations are also mostly neutral."'
@@ -24765,8 +24662,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"For even small effective population sizes [ N_e ≥ 1,000 ],  ≤ 0.05% of all neutral mutations will be fixed and ≥ 99.95% will be lost due to drift."'
@@ -24782,8 +24679,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The fixation rate of neutral mutations per generation is the same as the genome-wide neutral mutation rate per generation [ k=µ_G ]."'
@@ -24799,8 +24696,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"What is the genome-wide mutation rate in humans? Estimates vary from 100 to 200 per generation."'
@@ -24815,8 +24712,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Let’s assume a conservative neutral mutation rate of [ μ_G = 75 ]. That means [ k = 75 ] mutations will fix per generation." (PS-01)'
@@ -24834,8 +24731,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.2
   speaker: Nesslig20 (relaying Will Duffy)
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Let’s take the value that Will Duffy used for the generation time in years [ G_T = 25 ], and for time to last common ancestor in years [ T_{LCA} = 6,300,000 ]."'
@@ -24850,8 +24747,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"So, the expected number of fixed neutral mutations that separates humans and chimps is ~37.8 million based on this rough calculation." (PS-02)'
@@ -24869,8 +24766,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That is close to the estimated 1-2% difference between the human and chimp genome due to single-nucleotide differences, corresponding to 31-62 million single-nucleotide variants (SNVs)."'
@@ -24889,8 +24786,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"since they use one (or a few) reference genomes, not all of the differences they identified between genomes are actually fixed in either the human or chimp populations." (PS-03)'
@@ -24907,8 +24804,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Most differences between humans and chimps can be accounted for by the fixation of neutral mutations."'
@@ -24926,8 +24823,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s2.2
   speaker: Nesslig20 (relaying Yoo et al. 2025)
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Our analyses dated the human–chimpanzee split between 5.5 and 6.3 million years ago (Ma; minimum to maximum estimate of divergence)"'
@@ -24946,8 +24843,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"including the instance when Casey Luskin LIED by doctoring supplementary figure III.12 in order to cover-up the within-species gap divergences"'
@@ -24963,8 +24860,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"What is relevant here is the fact that gap divergences are due to large-scale mutations such as insertions/deletions (InDels)."'
@@ -24979,8 +24876,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.1
   speaker: Nesslig20 (relaying Martin Neukamm)
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: true
   rh: dialectic
   quote: '"While one point mutation only affects one base-pair (bp), one InDel can affect many base-pairs, ranging from 10s to 10s of thousands or even 100s of thousands of bp." (PS-05)'
@@ -24996,8 +24893,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"If we calculated the divergence percentage base-by-base, then we would end up with a divergence of [ 1/60= ] 1.7% in terms of SNVs and [ 9/60= ] 15.0% in terms of gaps, but only if we used the
@@ -25014,8 +24911,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.1
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The number of SNVs does correspond to the number of point mutations very neatly."'
@@ -25030,8 +24927,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.1
   speaker: Nesslig20 (relaying Will Duffy)
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: true
   rh: dialectic
   quote: '"This exact mistake produces the erroneous 205 million mutations fixed in the human lineage in Duffy’s slide at [28:18] minutes."'
@@ -25051,8 +24948,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.2
   speaker: Nesslig20 (relaying Will Duffy)
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: true
   rh: dialectic
   quote: '"He uses a reasonable [ N_e = 10,000 ]. With this value, the average number of generations it takes to reach fixation is [ 4N_e = 4 \times 10,000 = 40,000 ] generations. That is accurate."'
@@ -25067,8 +24964,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The mistake here is that he (knowingly or not) restricts drift such that it is only fixing one mutation at a time"'
@@ -25086,8 +24983,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"When we take all the values for the generation times of each individual mutation, and averaged them out, that gives us [ 4N_e ], but that does not mean only one mutation fixes every [ 4N_e ]
@@ -25103,8 +25000,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"This average does not mean the number of cars that can go from A to B within 10 hours is limited to just 5 cars."'
@@ -25119,8 +25016,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.2
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Will Duffy has a few slides arguing against parallel fixation, but these are about the supposed limits of selection."'
@@ -25137,8 +25034,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.3
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"When we reach high generation times [ t ≥ 4N_e ], the first term [ i=1 ] alone is a decent estimator"'
@@ -25154,8 +25051,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.3
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"What these curves show is that 50.0% of the neutral mutations “destined” for fixation that appeared at [ t=0 ] will be fixed by generation [ t≈3.48N_e ≈ 34,790 ]. Around 60.6% are fixed by generation
@@ -25172,8 +25069,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.3
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"95.0% of all the mutations will be fixed by [ t≈8.19N_e ≈ 81,900 ], and 99.0% will be fixed by [ t≈11.41N_e ≈ 114,100 ], and 99.9% at [ t≈16.01N_e ≈ 160,100 ]."'
@@ -25188,8 +25085,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.4
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"From this, we can see that the lag for reaching the constant rate is exactly [ 4N_e ]."'
@@ -25206,8 +25103,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.4
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"You will approach the constant rate rather quickly."'
@@ -25226,8 +25123,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.4
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Furthermore, this “lag” does not even apply in the real world."'
@@ -25248,8 +25145,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.4
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"We can include the factor [ \theta = 4N_e \times µ_G ], which is the product of the rate at which new mutations enter the population [ 2N_e \times µ_G ] and the average time mutations spend drifting
@@ -25267,8 +25164,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20 (relaying Will Duffy)
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: true
   rh: dialectic
   quote: '"At [30:06] minutes, Will Duffy does the following calculation to argue that humans could’ve only accumulated 180 mutations since they diverged from chimps 6.3 million years ago"'
@@ -25285,8 +25182,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20 (relaying Will Duffy)
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: true
   rh: dialectic
   quote: '"It is supposedly the “selective turnover coefficient” and “corrects for overlapping generations”, but Will does not explain what it actually means, nor what the correct value is supposed to be."'
@@ -25304,8 +25201,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20 (relaying Will Duffy)
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Duffy says this is “the fastest rate of mutational fixation ever observed”, which wrong for several reasons."'
@@ -25324,8 +25221,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"I cannot find where 1,400 value comes from in this paper."'
@@ -25342,8 +25239,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That would give us [ G_f = \frac{20000}{45} ≈ 444 ] not 1,400."'
@@ -25361,8 +25258,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The rate of [ G_f = 1,400 ] is certainly NOT the fastest ever observed."'
@@ -25381,8 +25278,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"This is actually close the the observed mutation rate in bacteria."'
@@ -25400,8 +25297,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"In contrast, the human genome is much larger [ L = 3,200,000,000 ] and the per nucleotide mutation rate is also much higher [ µ_S > 1 \times 10^{-8} ], giving us a genome-wide mutation rate of
@@ -25418,8 +25315,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Let’s use a realistic value of ‘generations per fixation’ [ G_f ] for humans, which is [ \frac{1}{k} = \frac{1}{µ_G} = 1/75 = 0.013 ]."'
@@ -25439,8 +25336,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s3.5
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"37.8 million fixed neutral mutational differences between humans and chimps. The same number I calculated previously [section 2.2]."'
@@ -25457,8 +25354,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1@s4
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"I have seen the feature length film with @GutsickGibbon and @talkpopgen doing a thorough breakdown of Vox’s nonsense and shenanigans."'
@@ -25472,8 +25369,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1#p2
   speaker: Mercer
-  person: unregistered:Mercer
-  side: '?'
+  person: mercer
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"selection and drift are acting far more on existing variation, which in humans (the only species IDcreationists care about) outnumbers new mutations a million to one."'
@@ -25490,8 +25387,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1#p2
   speaker: Mercer
-  person: unregistered:Mercer
-  side: '?'
+  person: mercer
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"IOW, the idea of a population waiting for mutations is simply silly."'
@@ -25505,8 +25402,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1#p3
   speaker: Nesslig20
-  person: unregistered:Nesslig20
-  side: '?'
+  person: nesslig20
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Already covered in section [3.4]."'
@@ -25521,8 +25418,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1#p4
   speaker: Mercer
-  person: unregistered:Mercer
-  side: '?'
+  person: mercer
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"IDcreationist propaganda capitalizes (likely unwittingly) on the common lay misunderstanding that evolution doesn’t occur without a new mutation happening."'
@@ -25538,8 +25435,8 @@ arguments:
   source: nesslig20-ps1
   locator: ps1#p5
   speaker: Rumraket
-  person: unregistered:Rumraket
-  side: '?'
+  person: rumraket
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Ahh but Will had an expert mathematician teach him population genetics in a month. Checkmate."'
@@ -26436,7 +26333,8 @@ arguments:
   rh: dialectic
   quote: '"Now I am only aware of three people with doctorates who have "vetted" Day''s work, and they are all associates of the Discovery Institute" (RE-12)'
   steps: 'P: the known doctoral endorsers number three, all DI-associated. No names (rule F: `unverifiable`). Bears on authority, not on the maths. The scare quotes on "vetted" are rhetoric.'
-  objects: []
+  objects:
+  - M-909
   nodes:
   - epistemic
   arithmetic: '3 against "more than 10": a count, no arithmetic.'
@@ -26467,7 +26365,8 @@ arguments:
   quote: '"If you have a bachelors, masters, or doctorate and have reviewed any of Day''s work please leave a comment outlining your favorite blunder and your credentials."'
   steps: 'Method: pair each credential with a named error. The named error is checkable; the credential is not (self-reported). This page scores the errors and ignores the credentials (same standard as
     for Day''s L9).'
-  objects: []
+  objects:
+  - M-909
   nodes:
   - epistemic
   arithmetic: n/a
@@ -26523,8 +26422,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd8up6t
   speaker: oscardssmith
-  person: unregistered:oscardssmith
-  side: '?'
+  person: oscardssmith
+  side: critic
   relay: false
   rh: dialectic
   quote: '"My favorite error of Day''s is that he writes down the odds for genetic drift to fix a gene, but forgets to multiply by the number of mutations per generation (roughly 65 mutations per person)."'
@@ -26544,8 +26443,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd8up6t
   speaker: oscardssmith
-  person: unregistered:oscardssmith
-  side: '?'
+  person: oscardssmith
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Simply doing the multiplication by population size * 65 completely refutes his claim that the amount of genetic differences between humans and chimps is implausible (even ignoring natural selection)."'
@@ -26561,8 +26460,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdb4bcu
   speaker: oscardssmith
-  person: unregistered:oscardssmith
-  side: '?'
+  person: oscardssmith
+  side: critic
   relay: false
   rh: dialectic
   quote: '"He''s saying that every generation one person passes on exactly one (neutral) mutation to their offspring."'
@@ -26577,8 +26476,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd8us8a
   speaker: Sinaticus_Apologia
-  person: unregistered:Sinaticus_Apologia
-  side: '?'
+  person: sinaticus-apologia
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Fixations do not wait in line for the previous fixation to finish."'
@@ -26594,8 +26493,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd8us8a
   speaker: Sinaticus_Apologia
-  person: unregistered:Sinaticus_Apologia
-  side: '?'
+  person: sinaticus-apologia
+  side: critic
   relay: false
   rh: dialectic
   quote: '"In a diploid population, roughly 2Nu new neutral mutations arise at each **site** this results in his math being VERY WRONG by SEVERAL orders of MAGNITUDE."'
@@ -26612,8 +26511,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd95zzz
   speaker: Dzugavili
-  person: unregistered:Dzugavili
-  side: '?'
+  person: dzugavili
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Because mutations do not fix in bacterial populations: outside of plasmids, that requires the total extinction of all other lineages, something that doesn''t occur in sexually reproducing eukaryotes."'
@@ -26629,8 +26528,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd96ru6
   speaker: LordUlubulu
-  person: unregistered:LordUlubulu
-  side: '?'
+  person: lordulubulu
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Even if his math were correct (which it isn''t, he can''t even get basic addition and multiplication right), it''s completely irrelevant, because bacterial reproduction and mutation =/= hominin
@@ -26651,8 +26550,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd99y5x
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Briefly, ignores how recombination combines beneficial mutations, allowing them to fix together."'
@@ -26667,8 +26566,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd99y5x
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Ignores how selective sweeps cause many fixations, mostly for neutral variation."'
@@ -26685,8 +26584,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd99y5x
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Gets the number of novel beneficial alleles in the human lineage since the human-chimp split wrong by several orders of magnitude."'
@@ -26701,8 +26600,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd99y5x
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Seems to think selection and drift can''t operate at the same time"'
@@ -26717,8 +26616,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd9e9l9
   speaker: gitgud_x
-  person: unregistered:gitgud_x
-  side: '?'
+  person: gitgud-x
+  side: critic
   relay: false
   rh: dialectic
   quote: '"On his blog, he claimed that natural selection and genetic drift are incompatible, such that when one is acting, the other cannot."'
@@ -26733,8 +26632,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd9e9l9
   speaker: gitgud_x
-  person: unregistered:gitgud_x
-  side: '?'
+  person: gitgud-x
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That is, he claimed these two effects cannot happen at the same time, while referring to a model that describes them happening at the same time."'
@@ -26749,8 +26648,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd9atcm
   speaker: evocativename (relaying Vox Day)
-  person: unregistered:evocativename
-  side: '?'
+  person: evocativename
+  side: critic
   relay: true
   rh: dialectic
   quote: '"the LTEE populations have been documented to exhibit every mechanism in the post-Darwinian polythesis"'
@@ -26765,8 +26664,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd9atcm
   speaker: evocativename
-  person: unregistered:evocativename
-  side: '?'
+  person: evocativename
+  side: critic
   relay: false
   rh: dialectic
   quote: '"My RC car has every mechanism involved in the movement of an EV, but that doesn''t mean I can calculate the acceleration of a Nissan leaf by assuming it has the same exact acceleration curve
@@ -26782,8 +26681,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd9atcm
   speaker: evocativename
-  person: unregistered:evocativename
-  side: '?'
+  person: evocativename
+  side: critic
   relay: false
   rh: dialectic
   quote: '"If anything, plated bacteria are generally under relaxed selection, so most traits will only fix by drift."'
@@ -26801,8 +26700,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd9atcm
   speaker: evocativename (relaying Vox Day)
-  person: unregistered:evocativename
-  side: '?'
+  person: evocativename
+  side: critic
   relay: true
   rh: dialectic
   quote: '"larger populations generate more beneficial mutations per generation and fix them more efficiently"'
@@ -26817,8 +26716,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd9atcm
   speaker: evocativename
-  person: unregistered:evocativename
-  side: '?'
+  person: evocativename
+  side: critic
   relay: false
   rh: dialectic
   quote: '"which ignores that the rate of fixation of an allele is inversely proportional to the effective population size."'
@@ -26836,8 +26735,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdc33e6
   speaker: evocativename
-  person: unregistered:evocativename
-  side: '?'
+  person: evocativename
+  side: critic
   relay: false
   rh: dialectic
   quote: '"I mean, it does account for that, it''s just that his numbers are GIGO (Garbage In, Garbage Out) that have almost nothing to do with the calculation he wants to perform."'
@@ -26854,8 +26753,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdc33e6
   speaker: evocativename
-  person: unregistered:evocativename
-  side: '?'
+  person: evocativename
+  side: critic
   relay: false
   rh: dialectic
   quote: '"And then there is the part where he doesn''t understand extremely basic concepts like that large populations take more generations to fix a mutation."'
@@ -26871,8 +26770,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbyeb8
   speaker: evocativename
-  person: unregistered:evocativename
-  side: '?'
+  person: evocativename
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Yes, "fixation" is not actually required - not for evolution in general (as you noted), but also not for speciation."'
@@ -26888,8 +26787,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcdvzf
   speaker: Fun-Friendship4898 (relaying Vox Day)
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Parallel fixation, the simultaneous sweeping of multiple beneficial mutations at different loci within the same population, is already accounted for in the LTEE data."'
@@ -26904,8 +26803,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcdvzf
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Using his definition, then yes, the clonal bacteria in the LTEE undergo parallel fixation."'
@@ -26920,8 +26819,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcdvzf
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: dialectic
   quote: '"In sexual creatures, mutations are not locked in, they can fix in parallel through mating, and this action simply cannot be accounted for in the LTEE data, as Vox claims."'
@@ -26937,8 +26836,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@ph44pwd
   speaker: Goldeneye0242 (relaying Vox Day)
-  person: unregistered:Goldeneye0242
-  side: '?'
+  person: goldeneye0242
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Vox posted again insisting that his rate already accounts for parallel fixation."'
@@ -26953,8 +26852,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@ph44pwd
   speaker: Goldeneye0242
-  person: unregistered:Goldeneye0242
-  side: '?'
+  person: goldeneye0242
+  side: critic
   relay: false
   rh: dialectic
   quote: '"If the 1,400 number is the number of generations per observed fixation, isn’t that already assuming parallel fixation?"'
@@ -26970,8 +26869,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@ph5g3op
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"he removed duplicates that occurred on more than one population. My guy, the duplicates still count."'
@@ -26989,8 +26888,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@ph5g3op
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"And finally, if you read his writing, the way he actually describes his math, and what the math actually shows, is serial fixation; one at a time, then the next, then the next, etc."'
@@ -27005,8 +26904,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@ph7r6cd
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"he calculated the rate at which unique mutations achieved fixation in the LTEE. Which is NOT the actual rate of fixation since he only counted a single time substitutions that occurred in more
@@ -27023,8 +26922,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbgj4h
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"I''m going to be somewhat charitable to Vox in his defense of the E. coli rate of 1 fixed mutation per 1,359 generations."'
@@ -27041,8 +26940,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbgj4h
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"He got the number by dividing the number of generations in the LTEE (60,000) by the number of fixed mutations (36.8)."'
@@ -27057,8 +26956,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbgj4h
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"He''s right: those 36.8 mutations were going to fixation in parallel in the experiment, so it isn''t a per-site fixation time."'
@@ -27073,8 +26972,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbgj4h
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"We know from popgen that the average time to fixation in a haploid is 2N generations; therefore, in the LTEE, that is an average fixation time of 60 million generations, which is vastly more
@@ -27092,8 +26991,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbgj4h
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The human/hominin effective population size is estimated to be ~10k through most of our history; therefore, the average time to fixation (4N for diploids) is 40k generations."'
@@ -27108,8 +27007,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbgj4h
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The per-individual, per-generation mutation rate (μ) is several orders of magnitude higher in humans (~70) than in E. coli (~0.001)."'
@@ -27124,8 +27023,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbgj4h
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"We know from popgen that the average rate of neutral fixations per generation (k) equals the per-individual mutation rate (k = μ)."'
@@ -27143,8 +27042,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbgj4h
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"But for generations 40k–60k, they would be fixing at ~70 per generation (based on k = μ). That''s roughly 1.4 million fixed mutations across the experiment, or 0.04 generations per fixation,
@@ -27164,8 +27063,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbgj4h
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"As the generation number approaches infinity, generations per fixation approaches 0.014 (1/70). At ~300k total generations since the human–chimp split, that accounts for the expected ~20 million
@@ -27184,8 +27083,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pddj28v
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"I should add that while he was correct that his e. coli based rate took parallel fixation into account and could be used sequentially to estimate number of fixations over time (mostly because
@@ -27202,8 +27101,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pddj28v
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"the human fixation time is within the LTEE generation number and would have resulted in substantially more fixations."'
@@ -27218,8 +27117,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdd4pxs
   speaker: oscardssmith
-  person: unregistered:oscardssmith
-  side: '?'
+  person: oscardssmith
+  side: critic
   relay: false
   rh: dialectic
   quote: '"You''re also missing the very fun part where he claims e-coli this as "the fastest possible mutation rate" (in years) and then assumes that that means it also is the fastest mutation rate in
@@ -27236,8 +27135,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pddn6mb
   speaker: Tricky_Okra8291
-  person: unregistered:Tricky_Okra8291
-  side: '?'
+  person: tricky-okra8291
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The important thing for this discussion is that both Vox and his critics agree on the number."'
@@ -27253,8 +27152,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbyv0a
   speaker: Fun-Friendship4898 (relaying Vox Day)
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Apportioned symmetrically to the human lineage this yields approximately 205 million required fixations."'
@@ -27269,8 +27168,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbyv0a
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: dialectic
   quote: '"It seems like he (or rather, his LLM), is multiplying 187Mb by 2, then adding the 35 million SNVs onto it?" (RE-14)'
@@ -27285,8 +27184,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbyv0a
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Within any given SDR, the true nucleotide difference might be tiny, like a 1-Mb inversion is a single mutational event."'
@@ -27301,8 +27200,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdbyv0a
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Or maybe a good chunk of those 35 million SNVs are already contained within those SDRs."'
@@ -27318,8 +27217,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdebkr5
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Looking at the graphs provided, over half of these human SDRs are classified as centromere and acrocentric." (RE-15)'
@@ -27336,8 +27235,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdebkr5
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: dialectic
   quote: '"So, the existence of these SDRs does not mean that there is 187Mb of changes that need to be accounted for."'
@@ -27352,13 +27251,14 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdebkr5
   speaker: Fun-Friendship4898 (relaying Yoo et al.)
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: true
   rh: dialectic
   quote: '"Human and chimpanzee speciation time from the ancestral species has been"'
   steps: 'Yoo SI section VI, quoted as "estimated between 5.6 and 6.3 mya". Not held (rule F: `unverifiable`); 3.0 uses 6.3 My (s7.1).'
-  objects: []
+  objects:
+  - M-002
   nodes:
   - A3a
   arithmetic: n/a
@@ -27367,8 +27267,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pded54t
   speaker: CrisprCSE2
-  person: unregistered:CrisprCSE2
-  side: '?'
+  person: crisprcse2
+  side: critic
   relay: false
   rh: dialectic
   quote: '"If you''re writing an essay and you move one paragraph of 10 total, that''s a structural variant."'
@@ -27383,8 +27283,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdc1m5n
   speaker: Dramatic-Society-450
-  person: unregistered:Dramatic-Society-450
-  side: '?'
+  person: dramatic-society-450
+  side: critic
   relay: false
   rh: dialectic
   quote: '"My favorite error is creating and waiting to fix mutations sequentially."'
@@ -27399,8 +27299,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcrd62
   speaker: Wrevellyn
-  person: unregistered:Wrevellyn
-  side: '?'
+  person: wrevellyn
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Section 8.2 divides the available generations by the time one neutral mutation takes to fix, as if evolution were a single-lane checkout where each mutation waits politely for the one ahead to
@@ -27416,8 +27316,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcrd62
   speaker: Wrevellyn
-  person: unregistered:Wrevellyn
-  side: '?'
+  person: wrevellyn
+  side: critic
   relay: false
   rh: dialectic
   quote: '"predicts about 9.7 million substitutions per lineage against 17.5 million SNVs. That''s a \~2× gap, not 91,600×"'
@@ -27435,8 +27335,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcrd62
   speaker: Wrevellyn
-  person: unregistered:Wrevellyn
-  side: '?'
+  person: wrevellyn
+  side: critic
   relay: false
   rh: dialectic
   quote: '"A cumulative fixation count can''t go down, yet the paper reports drops like 38 → 0 and a population with −906 fixations"'
@@ -27451,8 +27351,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcrd62
   speaker: Wrevellyn
-  person: unregistered:Wrevellyn
-  side: '?'
+  person: wrevellyn
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Credentials: Am Major AI Model"'
@@ -27466,8 +27366,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcy1fo
   speaker: Artistic-Course-1334
-  person: unregistered:Artistic-Course-1334
-  side: '?'
+  person: artistic-course-1334
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The argument seems to be that since this coefficient of variation goes to zero as n increases, Fisher''s Fundamental Theorem of Natural Selection implies that the rate of increase in mean fitness
@@ -27485,8 +27385,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcy1fo
   speaker: Artistic-Course-1334
-  person: unregistered:Artistic-Course-1334
-  side: '?'
+  person: artistic-course-1334
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Also, while it is true (but irrelevant) that the coefficient of variation goes to zero as n increases, the variance itself (which he claims that parallel fixation "destroys") increases as n increases."'
@@ -27501,8 +27401,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcy1fo
   speaker: Artistic-Course-1334 (relaying Vox Day)
-  person: unregistered:Artistic-Course-1334
-  side: '?'
+  person: artistic-course-1334
+  side: critic
   relay: true
   rh: rhetoric
   quote: '"It has not been submitted to peer review for the obvious and observable reason that I have no peers."'
@@ -27516,8 +27416,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdug1oj
   speaker: justatest90 (relaying Vox Day)
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: true
   rh: dialectic
   quote: '"The expected number of neutral hitchhikers is μ_genome × G, where μ_genome is the genome-wide mutation rate and G is the number of generations."'
@@ -27532,8 +27432,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdug1oj
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That gives about 38 new mutations per genome per generation, and 38.4 × 252,000 ≈ 9.7 million expected substitutions on the human lineage."'
@@ -27549,8 +27449,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdug1oj
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The paper''s SNV-only requirement is 17.5 million, which is roughly a factor of 2, not 5 orders of magnitude."'
@@ -27565,8 +27465,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pfh2nn2
   speaker: Pure-Dare166
-  person: unregistered:Pure-Dare166
-  side: '?'
+  person: pure-dare166
+  side: critic
   relay: false
   rh: dialectic
   quote: '"the empirical data of Incomplete Lineage Sorting (ILS) from Yoo et al. (2025) which proves millions of SNVs were pre-sorted, not serially fixed."'
@@ -27581,8 +27481,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pfh2nn2
   speaker: Pure-Dare166
-  person: unregistered:Pure-Dare166
-  side: '?'
+  person: pure-dare166
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"The “appeal to supermutation” is therefore a massive strawman of his own creation, invented solely because his broken serial model cannot handle normal evolutionary speeds."'
@@ -27597,8 +27497,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdauj94
   speaker: jbiemans
-  person: unregistered:jbiemans
-  side: '?'
+  person: jbiemans
+  side: critic
   relay: false
   rh: dialectic
   quote: '"You can''t present an "emperical fixation rate" like you can with a half life decay rate because there are too many factors."'
@@ -27614,8 +27514,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdauj94
   speaker: jbiemans
-  person: unregistered:jbiemans
-  side: '?'
+  person: jbiemans
+  side: critic
   relay: false
   rh: dialectic
   quote: '"A smaller population will have faster fixation."'
@@ -27632,8 +27532,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pddrjbs
   speaker: Scry_Games
-  person: unregistered:Scry_Games
-  side: '?'
+  person: scry-games
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"It is not calculable and any attempt to do so comes from ignorance and/or dishonesty."'
@@ -27648,13 +27548,14 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd8y24d
   speaker: theresa_richter
-  person: unregistered:theresa_richter
-  side: '?'
+  person: theresa-richter
+  side: critic
   relay: false
   rh: dialectic
   quote: '"It doesn''t matter whether someone with a doctorate in mathematics says your math ''checks out'' if your math doesn''t accurately model reality."'
   steps: 'Epistemic: internal and external verdicts are separate questions (the audit''s own three-field split). Holds; it applies to every credentialed endorsement, either side''s.'
-  objects: []
+  objects:
+  - M-909
   nodes:
   - epistemic
   arithmetic: n/a
@@ -27663,14 +27564,15 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdcflmf
   speaker: RobertByers1
-  person: unregistered:RobertByers1
-  side: '?'
+  person: robertbyers1
+  side: ally
   relay: false
   rh: dialectic
   quote: '"anyways in origin subjects its a contention on evidence so anyone sharp enough to keep up is equal to anyone. no degrees needed."'
   steps: 'Day-side (on credentials). Holds as a standard: degrees settle no step. It applies equally to the post''s call and to Day''s "math PhDs" judging population genetics (the same comment: "the only
     degrees that matter if degrees matter is evolutionary biology degrees or close").'
-  objects: []
+  objects:
+  - M-909
   nodes:
   - epistemic
   arithmetic: n/a
@@ -27679,8 +27581,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdaskeo
   speaker: Fearless_Oil5750 (relaying Karl Oehking)
-  person: unregistered:Fearless_Oil5750
-  side: '?'
+  person: fearless-oil5750
+  side: ally
   relay: true
   rh: dialectic
   quote: '"Show me which parameter in the MITTENS calculation is empirically wrong, give me the empirically supported replacement value, and show how much that changes the result."'
@@ -27698,8 +27600,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdaskeo
   speaker: Fearless_Oil5750 (relaying Karl Oehking)
-  person: unregistered:Fearless_Oil5750
-  side: '?'
+  person: fearless-oil5750
+  side: ally
   relay: true
   rh: dialectic
   quote: '"MITTENS is instead asking a different quantitative question: given an empirically observed rate at which genetic changes can become fixed in a population, how much time is required for a specified
@@ -27717,8 +27619,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdaskeo
   speaker: Fearless_Oil5750 (relaying Karl Oehking)
-  person: unregistered:Fearless_Oil5750
-  side: '?'
+  person: fearless-oil5750
+  side: ally
   relay: true
   rh: dialectic
   quote: '"A calculation requiring ten specific mutations to appear simultaneously would indeed be vulnerable to the cumulative-selection objection. But that is not the same as calculating ten successive
@@ -27734,8 +27636,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdaskeo
   speaker: Fearless_Oil5750 (relaying Karl Oehking)
-  person: unregistered:Fearless_Oil5750
-  side: '?'
+  person: fearless-oil5750
+  side: ally
   relay: true
   rh: dialectic
   quote: '"If it ignores recombination, demonstrate how much recombination changes the result."'
@@ -27751,8 +27653,8 @@ arguments:
   source: reddit-gg3
   locator: gg3@pdaskeo
   speaker: Fearless_Oil5750 (relaying Karl Oehking)
-  person: unregistered:Fearless_Oil5750
-  side: '?'
+  person: fearless-oil5750
+  side: ally
   relay: true
   rh: dialectic
   quote: '"The Law of Large Numbers does not mean that sufficiently large populations make arbitrarily slow evolutionary processes fast enough."'
@@ -27767,13 +27669,14 @@ arguments:
   source: reddit-gg3
   locator: gg3@pd9qqg4
   speaker: Fearless_Oil5750 (relaying ChatGPT)
-  person: unregistered:Fearless_Oil5750
-  side: '?'
+  person: fearless-oil5750
+  side: ally
   relay: true
   rh: dialectic
   quote: '"it uses ridicule, appeals to credentials, and frames the exercise as collecting evidence that Day’s mathematics is wrong."'
   steps: A critic-side commenter's AI-written critique of the post's rhetoric; removed by a moderator for copy-pasted AI (gg3@pdadp1y). Accurate as a description of L15, L17, L21.
-  objects: []
+  objects:
+  - M-909
   nodes:
   - epistemic
   arithmetic: n/a
@@ -27782,8 +27685,8 @@ arguments:
   source: reddit-re1
   locator: re1@title
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"New anti-evolution "paper" today from Vox Day"'
@@ -27797,8 +27700,8 @@ arguments:
   source: reddit-re1
   locator: re1@L1
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"today (September 28, 2026) Vox Day has "published" on Zenodo a paper entitled "MITTENS 3.0 The Mathematical Impossibility of the Post-Darwinian Polythesis.""'
@@ -27812,13 +27715,14 @@ arguments:
   source: reddit-re1
   locator: re1@L3
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Zenodo is NOT peer-reviewed; it is a repository, not a publisher."'
   steps: 'P: a DOI is not review. True of Zenodo. Bears on authority, not on the maths.'
-  objects: []
+  objects:
+  - M-909
   nodes:
   - epistemic
   arithmetic: n/a
@@ -27827,8 +27731,8 @@ arguments:
   source: reddit-re1
   locator: re1@L5
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Also note Day lists himself, Athos (AI), and Claude (AI) as the authors."'
@@ -27842,8 +27746,8 @@ arguments:
   source: reddit-re1
   locator: re1@L5
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"as he is so quick to dismiss arguments with FALSE accusations of AI authorship"'
@@ -27857,8 +27761,8 @@ arguments:
   source: reddit-re1
   locator: re1@L7
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their millionfold “shortfall” comes from comparing unlike quantities in genuine bacterial and ape-genome research."'
@@ -27876,8 +27780,8 @@ arguments:
   source: reddit-re1
   locator: re1@L9
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their human rate, 1.2 × 10⁻⁸ per base across 3.2 billion bases, is about 38.4 mutations per haploid genome per generation—roughly 94,000 times more."'
@@ -27893,8 +27797,8 @@ arguments:
   source: reddit-re1
   locator: re1@L9
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"These are mutation inputs, not fixations."'
@@ -27912,8 +27816,8 @@ arguments:
   source: reddit-re1
   locator: re1@L9
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"They show why a bacterial per-genome count is no universal speed limit for primates."'
@@ -27930,8 +27834,8 @@ arguments:
   source: reddit-re1
   locator: re1@L11
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The paper says that because one neutral mutation may take tens of thousands of generations to fix by drift, the human lineage has time for only 4–13 neutral fixations."'
@@ -27947,8 +27851,8 @@ arguments:
   source: reddit-re1
   locator: re1@L11
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That assumes the entire genome waits for one mutation to finish before another starts." (RE-01)'
@@ -27964,8 +27868,8 @@ arguments:
   source: reddit-re1
   locator: re1@L11
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"At each neutral site in a diploid population, about 2Nμ new mutations arise per generation and each has roughly a 1/(2N) chance to fix."'
@@ -27981,8 +27885,8 @@ arguments:
   source: reddit-re1
   locator: re1@L11
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The long-term substitution rate is thus μ per site per generation, with changes at millions of sites proceeding concurrently."'
@@ -27998,8 +27902,8 @@ arguments:
   source: reddit-re1
   locator: re1@L11
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Its estimate also uses roughly 2Ne rather than the diploid 4Ne, but that cannot save the argument."'
@@ -28016,8 +27920,8 @@ arguments:
   source: reddit-re1
   locator: re1@L13
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"For scale, its human mutation rate yields about 38 substitutions per lineage per generation at equilibrium if every site were neutral, or about 9.7 million over its proposed 252,000 generations."
@@ -28036,8 +27940,8 @@ arguments:
   source: reddit-re1
   locator: re1@L13
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That is an illustration, not a prediction: many sites are constrained, while observed differences tend to accumulate where changes can persist."'
@@ -28052,8 +27956,8 @@ arguments:
   source: reddit-re1
   locator: re1@L13
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Historical rates and generation times varied, and some present-day differences predate the species split."'
@@ -28070,8 +27974,8 @@ arguments:
   source: reddit-re1
   locator: re1@L13
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"It exposes the absurdity of 4–13 changes genome-wide."'
@@ -28087,8 +27991,8 @@ arguments:
   source: reddit-re1
   locator: re1@L13
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Dismissing k = μ as a “static identity” requiring “infinite time” does not help."'
@@ -28105,8 +28009,8 @@ arguments:
   source: reddit-re1
   locator: re1@L15
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Nor did Yoo and colleagues find 205 million changes proven fixed on the human branch."'
@@ -28122,8 +28026,8 @@ arguments:
   source: reddit-re1
   locator: re1@L15
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their stated quantities do not add to 410 million without an additional component they do not explain."'
@@ -28138,8 +28042,8 @@ arguments:
   source: reddit-re1
   locator: re1@L15
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"bases affected by a rearrangement are not separate mutation events: one structural change can affect millions of bases." (RE-05)'
@@ -28154,8 +28058,8 @@ arguments:
   source: reddit-re1
   locator: re1@L15
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The 1,140 inversions span several ape species, not just humans and chimps."'
@@ -28171,8 +28075,8 @@ arguments:
   source: reddit-re1
   locator: re1@L15
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Reference differences are not necessarily fixed within both species, and ancestral variation defeats an automatic 50–50 split."'
@@ -28188,8 +28092,8 @@ arguments:
   source: reddit-re1
   locator: re1@L17
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The Long-Term Evolution Experiment supplies no universal ceiling either."'
@@ -28204,8 +28108,8 @@ arguments:
   source: reddit-re1
   locator: re1@L17
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"It follows largely nonrecombining bacteria descended from one clone, repeatedly transferred into the same glucose-limited environment." (RE-07)'
@@ -28221,8 +28125,8 @@ arguments:
   source: reddit-re1
   locator: re1@L17
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Recombination can combine beneficial variants and reduce the clonal interference that limits these bacteria."'
@@ -28237,8 +28141,8 @@ arguments:
   source: reddit-re1
   locator: re1@L17
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Short bacterial generation time adds nothing to a limit expressed per generation."'
@@ -28253,8 +28157,8 @@ arguments:
   source: reddit-re1
   locator: re1@L17
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"They assert that the bacterial result is the fastest possible rate without establishing it."'
@@ -28269,8 +28173,8 @@ arguments:
   source: reddit-re1
   locator: re1@L19
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their two methods examine the same 12 populations and yield 56 versus 36.8 fixations per non-mutator population at 50,000 generations—a 52% disagreement."'
@@ -28287,8 +28191,8 @@ arguments:
   source: reddit-re1
   locator: re1@L19
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"They call this “cross-validation” while explaining it as two-clone overcounting."'
@@ -28303,8 +28207,8 @@ arguments:
   source: reddit-re1
   locator: re1@L19
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their correction formula then produces minus 906 “true fixations” in Ara−2." (RE-03)'
@@ -28320,8 +28224,8 @@ arguments:
   source: reddit-re1
   locator: re1@L19
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The estimator fails there, yet they include that value in their mutator average and describe the population as having “zero fixations.”"'
@@ -28338,8 +28242,8 @@ arguments:
   source: reddit-re1
   locator: re1@L19
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"An arithmetic artifact becomes a biological catastrophe."'
@@ -28354,8 +28258,8 @@ arguments:
   source: reddit-re1
   locator: re1@L21
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The other method calls mutations at 95% frequency “fixed.” But the remaining 5% can spread and replace it."'
@@ -28371,8 +28275,8 @@ arguments:
   source: reddit-re1
   locator: re1@L21
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their Ara+5 count drops from 38 such mutations at 30,000 generations to zero at 60,000." (RE-04)'
@@ -28388,8 +28292,8 @@ arguments:
   source: reddit-re1
   locator: re1@L21
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"In a closed, clonal population, a truly fixed mutation is inherited by later sweeps; it cannot simply be displaced."'
@@ -28405,8 +28309,8 @@ arguments:
   source: reddit-re1
   locator: re1@L21
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The published trajectories and their undisclosed reanalysis code need scrutiny before assigning the drop to lineage turnover or data handling."'
@@ -28421,8 +28325,8 @@ arguments:
   source: reddit-re1
   locator: re1@L23
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"New above-95% counts per 10,000 generations run 12.6, 8.8, 12.0, −3.8, 7.2 and 8.6."'
@@ -28438,8 +28342,8 @@ arguments:
   source: reddit-re1
   locator: re1@L23
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Comparing the first and last values of this fluctuating series does not establish a sustained decline, let alone a ceiling for primates."'
@@ -28456,8 +28360,8 @@ arguments:
   source: reddit-re1
   locator: re1@L23
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"In §4.3, they multiply a bacterial genome-wide mutation rate by 50,000, call the result 20.5 neutral hitchhikers, and subtract it it from observed changes."'
@@ -28475,8 +28379,8 @@ arguments:
   source: reddit-re1
   locator: re1@L23
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"An expected input cannot label 20.5 observed variants neutral, nor is the total rate necessarily the neutral rate."'
@@ -28492,8 +28396,8 @@ arguments:
   source: reddit-re1
   locator: re1@L23
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their use of a genome-wide rate here makes their supposed 4–13-fixation limit for humans all the more glaring."'
@@ -28510,8 +28414,8 @@ arguments:
   source: reddit-re1
   locator: re1@L25
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Their “supermutation” discussion addresses a problem their own faulty calculation creates."'
@@ -28528,8 +28432,8 @@ arguments:
   source: reddit-re1
   locator: re1@L25
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Section 6.4 also makes a tenfold arithmetic mistake: 3.2 billion × 1.2 × 10⁻⁸ × 100 is 3,840 mutations per haploid genome, not 38,400." (RE-02)'
@@ -28546,8 +28450,8 @@ arguments:
   source: reddit-re1
   locator: re1@L25
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Counting both genome copies and assuming 10% deleterious gives 768, not their 3,840."'
@@ -28563,8 +28467,8 @@ arguments:
   source: reddit-re1
   locator: re1@L25
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"A hundredfold mutation increase might well be harmful, but their fitness predictions additionally assume particular deleterious fractions, effects and dominance."'
@@ -28579,8 +28483,8 @@ arguments:
   source: reddit-re1
   locator: re1@L25
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Present-day repair genes and mutation rates cannot prove ancestral rates never changed."'
@@ -28596,13 +28500,14 @@ arguments:
   source: reddit-re1
   locator: re1@L25
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Documented shifts in particular human mutation types also undercut the claim of an unchanging spectrum, without implying any enormous rate increase."'
   steps: 'Uncited (rule F: "documented" with no source).'
-  objects: []
+  objects:
+  - M-935
   nodes:
   - E
   arithmetic: n/a
@@ -28611,8 +28516,8 @@ arguments:
   source: reddit-re1
   locator: re1@L27
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Even the paper’s “SNV-only” concession compares 17.5 million supposedly fixed human-branch differences with its bacterial per-genome count, so its 91,600-fold shortage inherits the same errors."'
@@ -28629,8 +28534,8 @@ arguments:
   source: reddit-re1
   locator: re1@L27
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Its supposedly independent human fixation rate in §8.6 comes from the authors’ own book and repeats the same fixation-time mistake."'
@@ -28647,8 +28552,8 @@ arguments:
   source: reddit-re1
   locator: re1@L27
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Nor should the illustrative 9.7 million above be treated as a precise estimate leaving a precisely 1.8-fold gap"'
@@ -28664,8 +28569,8 @@ arguments:
   source: reddit-re1
   locator: re1@L29
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Drift, recombination, hitchhiking and clonal interference are established evolutionary mechanisms, not an ad hoc “polythesis.”"'
@@ -28680,8 +28585,8 @@ arguments:
   source: reddit-re1
   locator: re1@L29
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Its immense ratios depend above all on confusing how long one mutation takes to fix with how many sites can change concurrently."'
@@ -28699,8 +28604,8 @@ arguments:
   source: reddit-re1
   locator: re1@L29
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"They also count affected bases as independent fixations, treat 95% frequency as fixation and impose a bacterial per-genome count as a universal limit."'
@@ -28719,8 +28624,8 @@ arguments:
   source: reddit-re1
   locator: re1@L29
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"The authors declare the math settled without establishing any of those premises."'
@@ -28734,8 +28639,8 @@ arguments:
   source: reddit-re1
   locator: re1@pco2kdp
   speaker: Sinaticus_Apologia
-  person: unregistered:Sinaticus_Apologia
-  side: '?'
+  person: sinaticus-apologia
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Paper is now gone it would seem."'
@@ -28749,8 +28654,8 @@ arguments:
   source: reddit-re1
   locator: re1@pco3ud3
   speaker: jnpha
-  person: unregistered:jnpha
-  side: '?'
+  person: jnpha
+  side: unknown
   relay: false
   rh: dialectic
   quote: '"It''s there but OP''s (OP''s AI actually) markdown messed up the hyperlinking."'
@@ -28764,8 +28669,8 @@ arguments:
   source: reddit-re1
   locator: re1@pco5vxo
   speaker: Dumb-and-Dumber
-  person: unregistered:Dumb-and-Dumber
-  side: '?'
+  person: dumb-and-dumber
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Link corrected, AI assistance disclosed."'
@@ -28779,8 +28684,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcopjeu
   speaker: Dzugavili
-  person: unregistered:Dzugavili
-  side: '?'
+  person: dzugavili
+  side: critic
   relay: false
   rh: dialectic
   quote: '"No, I''m pretty sure he listed Claude as Claude Athos."'
@@ -28794,8 +28699,8 @@ arguments:
   source: reddit-re1
   locator: re1@pco74v0
   speaker: HappiestIguana
-  person: unregistered:HappiestIguana
-  side: '?'
+  person: happiest-iguana
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Ah yes, a typical woman''s pregnancy lasts for 9 months and humanity has only existed for ~200.000 years. Therefore the total human population cannot be higher than 266.666 people"'
@@ -28812,8 +28717,8 @@ arguments:
   source: reddit-re1
   locator: re1@pco3uce
   speaker: Curious_Passion5167
-  person: unregistered:Curious_Passion5167
-  side: '?'
+  person: curious-passion5167
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Parallel mutations and recombination seem to always be ignored in such instances."'
@@ -28832,8 +28737,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcokvri
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Parallel mutations, recombination, and then how they''re deriving the 205 million fixations that need to be accounted for."'
@@ -28850,8 +28755,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcokvri
   speaker: Fun-Friendship4898
-  person: unregistered:Fun-Friendship4898
-  side: '?'
+  person: fun-friendship4898
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"The lack of sources in a scientific "paper" makes me go insane."'
@@ -28865,8 +28770,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcoh58g
   speaker: -zero-joke-
-  person: unregistered:-zero-joke-
-  side: '?'
+  person: zero-joke
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Both the cat-cougar and chimp-human divergence were around 7 million years and I think they have a similar amount of SNVs"'
@@ -28882,8 +28787,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcovtvf
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Beale ignores recombination, ignores that multiple beneficial mutations can fix simultaneously due to recombination plus selection"'
@@ -28901,8 +28806,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcovtvf
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"ignores that neutral mutations fix at approximately the mutation rate" (RE-13)'
@@ -28919,8 +28824,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcovtvf
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"ignores that selective sweeps result in the fixation of many loci at once, most of them neutral"'
@@ -28937,8 +28842,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcovtvf
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: dialectic
   quote: '"ignores that most of the divergence that''s occurred in both humans and chimps since our common ancestor is neutral"'
@@ -28955,8 +28860,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcovtvf
   speaker: DarwinZDF42
-  person: unregistered:DarwinZDF42
-  side: '?'
+  person: darwinzdf42
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Beale is one of the biggest fucking losers on the internet."'
@@ -28969,8 +28874,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90 (relaying Vox Day)
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: true
   rh: dialectic
   quote: '"The human Ne of 10,000–33,000 yields a neutral drift fixation time of 20,000–66,000 generations (500,000–1,650,000 years) per neutral fixation"'
@@ -28987,8 +28892,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That figure is how long one neutral mutation takes to drift to fixation. It doesn''t limit how many can be in progress at once."'
@@ -29003,8 +28908,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Kimura showed the resulting substitution rate equals the mutation rate, k = μ, independent of population size."'
@@ -29019,8 +28924,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"A bank that writes a 30-year mortgage every day doesn''t close one loan every 30 years. After 30 years, it closes one every day."'
@@ -29037,8 +28942,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"Further, at the point of divergence from CHLCA, the ancestral population was already in process of fixing or eliminating mutations." (RE-18)'
@@ -29057,8 +28962,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: rhetoric
   quote: '"Therefore, it''s more like a bank that starts with an already full portfolio of 11,000 loans going back 30 years"'
@@ -29073,8 +28978,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90 (relaying Vox Day)
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: true
   rh: dialectic
   quote: '"This is mathematically correct as a static identity assuming constant population size, non-overlapping generations, and infinite time."'
@@ -29089,8 +28994,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"It needs the elapsed time to be long compared with the fixation time." (RE-16)'
@@ -29107,8 +29012,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The mean neutral fixation time in a diploid population is also about 4Ne generations (Kimura & Ohta 1969), not the 2Ne figure Beale uses in 8.2. That gives 40,000–132,000 generations, still well
@@ -29126,8 +29031,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90 (relaying Vox Day)
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: true
   rh: dialectic
   quote: '"The expected number of neutral hitchhikers is μ_genome × G, where μ_genome is the genome-wide mutation rate and G is the number of generations."'
@@ -29143,8 +29048,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"That gives about 38 new mutations per genome per generation, and 38.4 × 252,000 ≈ 9.7 million expected substitutions on the human lineage."'
@@ -29160,8 +29065,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The gap is under a factor of two (much of which is solved with the CHLCA point above), not a factor of 91,600." (RE-17)'
@@ -29181,8 +29086,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The paper lists "No recombination overhead" as an advantage for the LTEE. This is simply wrong."'
@@ -29198,8 +29103,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"In a recombining diploid population, unlinked sites fix (basically?) independently."'
@@ -29214,8 +29119,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"The LTEE rate is a ceiling for asexual bacteria, not for humans."'
@@ -29231,8 +29136,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcug1j0
   speaker: justatest90
-  person: unregistered:justatest90
-  side: '?'
+  person: justatest90
+  side: critic
   relay: false
   rh: dialectic
   quote: '"With k = μ applied correctly, the million-fold gap goes away."'
@@ -29252,8 +29157,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcoxbu5
   speaker: twizzjewink (relaying Vox Day)
-  person: unregistered:twizzjewink
-  side: '?'
+  person: twizzjewink
+  side: ally
   relay: true
   rh: rhetoric
   quote: '"The math is settled. The Post-Darwinian Polythesis of evolution by natural selection et al is mathematically impossible"'
@@ -29297,8 +29202,8 @@ arguments:
   source: reddit-re1
   locator: re1@pcr8ulc
   speaker: ursisterstoy
-  person: unregistered:ursisterstoy
-  side: '?'
+  person: ursisterstoy
+  side: critic
   relay: false
   rh: dialectic
   quote: '"they ignore the occurrence of simultaneous mutations and large population sizes for large scale, multi-species change."'

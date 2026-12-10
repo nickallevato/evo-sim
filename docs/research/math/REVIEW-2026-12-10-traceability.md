@@ -127,3 +127,34 @@ The owner then defined the target, verbatim: "to me rooted is: a paper with expe
 - 9 source-map rows are malformed (7 in `camestros-cf.md`, 2 in `branch-E.md`).
 
 They are listed in `ARGUMENTS.md` and are mapping fixes for the math team's first cards.
+
+## Addendum 2: map-only passes done (owner: "can you map it but not calc it?")
+Four Sonnet passes ran one at a time under brief `owner-D44-map-passes`. Each wrote only an annotation file, merged by `apply_annotations.py` (validated, lint-gated) and checked with a seeded spot check of 8 entries or links. Nothing was computed.
+
+| Measure | Start of D-44 | After the map passes |
+|---|---|---|
+| Objects citing no published paper (R0) | 107 | 45 (mostly identities and arithmetic of Day's figures, family "none") |
+| Objects citing a paper held in full (R2) | 43 | 94 |
+| Objects with a script-backed check at object level (T3+) | 17 | 73 (58 stochastic) |
+| Link gaps (a check nearby, not yet read) | 110 | 2; 214 nearby checks read and rejected with a reason (`evidence_rejected`) |
+| Objects with no recorded search | 158 | 73 |
+| Objects with no parameter links (where required) | 134 | 55 |
+| Arguments with a math object | 1,622 of 1,744 | 1,645 of 1,737 (7 provenance-table rows were never arguments) |
+| Speakers not in people.yaml / malformed rows | 94 / 9 | 0 / 0 (9 ids changed with the fixed rows) |
+| Objects meeting the standard | 2 | 3 of 162 (M-934, M-935 added from pass 3) |
+
+**What is left is calculation, for the math team:**
+- reproduce 132 (records asserting the papers' equations);
+- sim 14;
+- settle 25 (open or blocked objects).
+
+**Mapping work still open:**
+- search 73 (objects in no family);
+- variables 55, of which most need new `parameters.yaml` keys (listed in `variables_missing`);
+- papers 46;
+- 31 dialectic arguments with no object. Seven of the pass 3 proposals (NEW-3-01..03, 05..07, 09: document form, AI authorship, attribution fidelity, declared competence, demarcation, whether a critique engages the maths, slips) are not mathematical, so they were not added as math objects. Owner question: map them as non-math (fidelity or rhetoric) categories, or leave them unmapped?
+
+**Side calls recorded by pass 3 for the owner's eye:**
+- keruru is marked `critic`; bib-critics says "adjacent (ally who retracted)".
+- twizzjewink, Fearless_Oil5750, Hunchback and RobertByers1 are marked `ally` from row content.
+- jnpha is marked `unknown`.

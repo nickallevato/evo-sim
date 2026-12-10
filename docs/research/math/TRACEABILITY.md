@@ -7,27 +7,27 @@ Heuristics: an input is a *study* input when its cite names a dated author, a `p
 
 | Tier | Meaning | Objects | Nodes (best of objects and claim-file checks) |
 |---|---|---|---|
-| T0 | mapped only (open/blocked) | 23 | 6 |
+| T0 | mapped only (open/blocked) | 25 | 6 |
 | T1 | record, speaker inputs only | 34 | 25 |
 | T2 | record rooted in a study/parameter | 30 | 13 |
 | T3 | computed R4 check linked | 15 | 26 |
 | T4 | stochastic simulation linked | 58 | 164 |
-| | total | 160 | 234 |
+| | total | 162 | 234 |
 
 Rooting in published work (owner, D-44: a paper with the maths, a paper with experiments or data, and a search for other related research):
 
 | Rooting | Meaning | Objects |
 |---|---|---|
-| R0 | cites no published paper | 43 |
+| R0 | cites no published paper | 45 |
 | R1 | cites papers, none held in full text | 23 |
 | R2 | cites at least one paper held in full text | 94 |
 | R3 | `literature:` complete: maths paper (and experiment paper for quantities) held, record reproduces it, search recorded | 0 |
 
-Gaps against the standard (an object can have several): reproduce 130, search 71, variables 53, papers 44, settle 23, sim 14, link 2. Objects meeting the standard: 3 of 160.
+Gaps against the standard (an object can have several): reproduce 132, search 73, variables 55, papers 46, settle 25, sim 14, link 2. Objects meeting the standard: 3 of 162.
 
 
 Load-bearing nodes: 33; by tier T3 3, T4 30.
-Objects with `variables:` filled: 81 of 160. Objects with an object-level computed-check link: 77.
+Objects with `variables:` filled: 81 of 162. Objects with an object-level computed-check link: 77.
 Parameters: 66 entries, 29 verified; literature (non-speaker) entries unverified: 11.
 R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 checks with no object-level link: 16. R4 write-ups linked nowhere (no object, no claim file): 9.
 
@@ -260,6 +260,8 @@ R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 chec
 | M-931 | identity | derivation | resolved | T1 | R2 | T1 | search | 0/4/2/0 |  | CSAC2005*, Yoo2025* | G2e, G2, ROOT-DE, ROOT-EP, B5 |
 | M-932 | identity | derivation | resolved | T1 | R2 | T1 | search | 0/6/2/0 |  | Barrick2009, Tenaillon2016* | A, A2, A2a, A2d, A3c, B6 |
 | M-933 | model-choice | lookup | open | T0 | R0 | T4+R3 | settle, papers, reproduce, search, variables, sim | 0/0/0/0 |  |  |  |
+| M-934 | empirical | lookup | open | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  |  |
+| M-935 | empirical | lookup | open | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  | E |
 
 ## Computed R4 checks with no object-level link
 
