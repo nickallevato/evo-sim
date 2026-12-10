@@ -21,7 +21,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 OBJ = ROOT / "docs/research/math/objects.yaml"
-ALLOWED = {"family", "variables", "variables_missing", "evidence", "evidence_loc", "required_tier", "required_reason", "literature"}
+ALLOWED = {"family", "variables", "variables_missing", "evidence", "evidence_loc", "evidence_rejected", "required_tier", "required_reason", "literature"}
 LIT = {"math", "experiment", "related", "candidates", "search"}
 
 

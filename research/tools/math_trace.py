@@ -159,7 +159,8 @@ def build():
         orows[oid] = dict(id=oid, kind=o["kind"], res=o["resolution"], status=o["status"], used_by=o.get("used_by") or [],
                           record=bool(rec), sha_ok=sha_ok, inputs=dict(cls), evidence=ev, tier=tier,
                           variables=len(o.get("variables") or []), blocked_on=(o.get("blocked_on") or "")[:80],
-                          papers=papers, papers_held=held, rooting=rooting, required=req, gaps=gaps)
+                          papers=papers, papers_held=held, rooting=rooting, required=req, gaps=gaps,
+                          rejected=sorted((o.get("evidence_rejected") or {}).keys()))
     nrows = []
     for n in nodes:
         cf = ROOT / n["claim_file"] if n.get("claim_file") else None
@@ -173,7 +174,7 @@ def build():
                           r4=refs, open_objs=[r["id"] for r in mine if r["status"] != "resolved"]))
     for r in orows.values():
         near = {x for n in nrows if n["id"] in r["used_by"] for x in n["r4"] if r4[x]["scripts"]}
-        if r["tier"] < 3 and near and r["required"] != "none":
+        if r["tier"] < 3 and near and r["required"] != "none" and not r.get("rejected"):
             r["gaps"].insert(0, "link")
             r["near"] = sorted(near)
     params = load_yaml(ROOT / "docs/research/parameters.yaml")

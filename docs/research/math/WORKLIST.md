@@ -14,11 +14,11 @@ Cards: 157; load-bearing: 62; needing CPU: 24.
 | [M-103](worklist/M-103.md) | A2e, ROOT, A | reproduce | M |
 | [M-106](worklist/M-106.md) | H, H5, H8 | reproduce | M |
 | [M-107](worklist/M-107.md) | C2, C2a | papers, reproduce, search | M |
-| [M-112](worklist/M-112.md) | B, B2 | link, papers, reproduce, sim | L (CPU) |
+| [M-112](worklist/M-112.md) | B, B2 | papers, reproduce, sim | L (CPU) |
 | [M-113](worklist/M-113.md) | B7 | reproduce | M |
 | [M-115](worklist/M-115.md) | F, F1, F1a, A | papers, reproduce | M |
-| [M-122](worklist/M-122.md) | A2e | link, settle, reproduce, variables | M |
-| [M-123](worklist/M-123.md) | A2e | link, reproduce, variables | M |
+| [M-122](worklist/M-122.md) | A2e | settle, reproduce, variables | M |
+| [M-123](worklist/M-123.md) | A2e | reproduce, variables | M |
 | [M-201](worklist/M-201.md) | B1 | reproduce | M |
 | [M-202](worklist/M-202.md) | B1, B6, B1c | reproduce, search | M |
 | [M-203](worklist/M-203.md) | B1, F | reproduce | M |
@@ -29,9 +29,9 @@ Cards: 157; load-bearing: 62; needing CPU: 24.
 | [M-210](worklist/M-210.md) | B3 | reproduce | M |
 | [M-214](worklist/M-214.md) | H1 | reproduce | M |
 | [M-215](worklist/M-215.md) | B3 | reproduce | M |
-| [M-216](worklist/M-216.md) | B3g | link, papers, reproduce, variables, sim | L (CPU) |
+| [M-216](worklist/M-216.md) | B3g | papers, reproduce, variables, sim | L (CPU) |
 | [M-217](worklist/M-217.md) | H1 | reproduce | M |
-| [M-218](worklist/M-218.md) | H1, H8 | link, papers, reproduce, search, variables | M |
+| [M-218](worklist/M-218.md) | H1, H8 | papers, reproduce, search, variables | M |
 | [M-219](worklist/M-219.md) | B6, B4a | reproduce | M |
 | [M-304](worklist/M-304.md) | C2 | reproduce | M |
 | [M-503](worklist/M-503.md) | E5, E6 | link, settle, reproduce | M |
@@ -71,49 +71,49 @@ Cards: 157; load-bearing: 62; needing CPU: 24.
 | [M-932](worklist/M-932.md) | A, B6 | link, search | S |
 | [M-002](worklist/M-002.md) |  | reproduce | M |
 | [M-003](worklist/M-003.md) |  | reproduce | M |
-| [M-004](worklist/M-004.md) |  | link, settle, reproduce | M |
-| [M-005](worklist/M-005.md) |  | link, reproduce | M |
-| [M-007](worklist/M-007.md) |  | link, search | S |
+| [M-004](worklist/M-004.md) |  | settle, reproduce | M |
+| [M-005](worklist/M-005.md) |  | reproduce | M |
+| [M-007](worklist/M-007.md) |  | search | S |
 | [M-009](worklist/M-009.md) |  | reproduce | M |
 | [M-010](worklist/M-010.md) |  | reproduce | M |
 | [M-011](worklist/M-011.md) |  | reproduce, search | M |
 | [M-012](worklist/M-012.md) |  | papers, reproduce | M |
 | [M-014](worklist/M-014.md) |  | reproduce | M |
-| [M-015](worklist/M-015.md) |  | link, search | S |
+| [M-015](worklist/M-015.md) |  | search | S |
 | [M-016](worklist/M-016.md) |  | search | S |
 | [M-017](worklist/M-017.md) |  | search | S |
 | [M-018](worklist/M-018.md) |  | reproduce, search, variables | M |
 | [M-019](worklist/M-019.md) |  | reproduce, search, variables, sim | L (CPU) |
-| [M-101](worklist/M-101.md) |  | link, papers, reproduce, search, variables | M |
+| [M-101](worklist/M-101.md) |  | papers, reproduce, search, variables | M |
 | [M-102](worklist/M-102.md) |  | search | S |
 | [M-104](worklist/M-104.md) |  | reproduce | M |
 | [M-105](worklist/M-105.md) |  | papers, reproduce, sim | L (CPU) |
 | [M-108](worklist/M-108.md) |  | reproduce | M |
-| [M-109](worklist/M-109.md) |  | link, papers, reproduce, search, sim | L (CPU) |
-| [M-110](worklist/M-110.md) |  | link, papers, reproduce, search | M |
-| [M-114](worklist/M-114.md) |  | link, reproduce, search | M |
+| [M-109](worklist/M-109.md) |  | papers, reproduce, search, sim | L (CPU) |
+| [M-110](worklist/M-110.md) |  | papers, reproduce, search | M |
+| [M-114](worklist/M-114.md) |  | reproduce, search | M |
 | [M-116](worklist/M-116.md) |  | reproduce, variables | M |
-| [M-117](worklist/M-117.md) |  | link, settle, papers, reproduce, search, variables | M |
+| [M-117](worklist/M-117.md) |  | settle, papers, reproduce, search, variables | M |
 | [M-118](worklist/M-118.md) |  | settle | M |
-| [M-119](worklist/M-119.md) |  | link, reproduce | M |
-| [M-120](worklist/M-120.md) |  | link, reproduce, sim | L (CPU) |
+| [M-119](worklist/M-119.md) |  | reproduce | M |
+| [M-120](worklist/M-120.md) |  | reproduce, sim | L (CPU) |
 | [M-121](worklist/M-121.md) |  | papers, reproduce, search | M |
 | [M-124](worklist/M-124.md) |  | settle, reproduce, variables | M |
 | [M-125](worklist/M-125.md) |  | papers, reproduce, search, variables | M |
 | [M-126](worklist/M-126.md) |  | papers, reproduce, variables, sim | L (CPU) |
 | [M-204](worklist/M-204.md) |  | reproduce, variables | M |
 | [M-208](worklist/M-208.md) |  | reproduce, variables | M |
-| [M-211](worklist/M-211.md) |  | link, papers, reproduce, search | M |
+| [M-211](worklist/M-211.md) |  | papers, reproduce, search | M |
 | [M-212](worklist/M-212.md) |  | reproduce | M |
-| [M-213](worklist/M-213.md) |  | link, search | S |
+| [M-213](worklist/M-213.md) |  | search | S |
 | [M-220](worklist/M-220.md) |  | reproduce, search, variables | M |
 | [M-222](worklist/M-222.md) |  | reproduce | M |
 | [M-223](worklist/M-223.md) |  | reproduce, variables | M |
 | [M-301](worklist/M-301.md) |  | settle, reproduce, variables | M |
 | [M-302](worklist/M-302.md) |  | reproduce | M |
 | [M-303](worklist/M-303.md) |  | reproduce | M |
-| [M-305](worklist/M-305.md) |  | link, papers, reproduce, search | M |
-| [M-306](worklist/M-306.md) |  | link, settle, papers, reproduce, search | M |
+| [M-305](worklist/M-305.md) |  | papers, reproduce, search | M |
+| [M-306](worklist/M-306.md) |  | settle, papers, reproduce, search | M |
 | [M-307](worklist/M-307.md) |  | reproduce, search | M |
 | [M-308](worklist/M-308.md) |  | reproduce, search, variables | M |
 | [M-401](worklist/M-401.md) |  | link, search | S |
