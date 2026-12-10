@@ -1,0 +1,507 @@
+# Pass 2b (D-44, map only): evidence links for objects M-4xx to M-9xx with gap `link`.
+# Nothing computed. A check is linked only where its write-up computes or simulates the object's own statement
+# (grep of the R4 file for the object's quantity; heading and line range recorded). Locators are line numbers in
+# research/checks/results/<id>.md as of 2026-12-10. R4-X1-*, R4-RHclose* and R4-Q93close are never linked; they are
+# listed under evidence_rejected with the reason "rule/scoring note". evidence_rejected lists every near check that was
+# read and not linked, with a short reason. Links to checks not on the objinfo near list say so in their locator.
+M-401:
+  evidence_rejected:
+    R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity
+M-402:
+  evidence_rejected:
+    R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity
+M-403:
+  evidence_rejected:
+    R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity
+M-409:
+  evidence_rejected:
+    R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity
+M-411:
+  evidence_rejected:
+    R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-415:
+  evidence_rejected:
+    R4-D1-spike: RNA/DMS landscape spike (alternatives per change); does not compute this object's quantity
+M-503:
+  evidence:
+  - R4-E5E6
+  - R4-E5-external
+  - R4-L6
+  evidence_loc:
+    R4-E5E6: '''Results'' table l.12-20 and ''What this does and does not settle'' l.27-29: recounts the LTEE fixation count under four rules (snapshot 227 / 45.4 / G_f 1,322; naive 95% first crossing 364 / 824; strict 189 / 1,587; within-lineage 574 / 523), per-population disagreement (Ara+5 0 vs 14, Ara-5 60 vs 9); the clone-pair ''-906'' formula was not recomputed'
+    R4-E5-external: '''Result (REGISTERED, as printed)'' l.15-30 and ''Predictions scorecard'' l.52-74: recomputes Ara-2 F95 = 708 and D_min = 480.5 (against -906) and shows Ara+5 has no sample within 500 generations of 60K (last 57,500, F95 14); tests whether the ''-906'' and ''Ara+5 = 0 at 60K'' cells are estimator artefacts'
+    R4-L6: '''Results'' table l.17-41: recount of the >= 95% snapshot counts 10K-60K for all twelve populations from Good 2017 trajectories against the HMM ''fixed'' counts; 28 of 29 comparable Day cells match, Ara+5 has no sample near 60K (l.35); tests the snapshot counting rule'
+  evidence_rejected:
+    R4-F2-A: simulation, not a count of LTEE fixations under a rule
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-505:
+  evidence:
+  - R4-E5E6
+  - R4-F2-A
+  evidence_loc:
+    R4-E5E6: '''Results'' l.12-22: mutators (7) strict 5,307 over 424,500 generations = 80 gen/fix against non-mutator strict 1,587 (the 19.7x inputs) and snapshot 1,322; arithmetic of the inputs to R, the exponent itself is not fitted here'
+    R4-F2-A: '''A-sim / LTEE scaling results'' l.35-56: simulated supply response of the asexual LTEE-calibrated class process, 100x supply gives 2.9-4.8x (exponent a = 0.23-0.34) against Day''s 8.5-17x; tests sublinearity of fixation rate in mutation supply and its transfer'
+  evidence_rejected:
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-601:
+  evidence:
+  - R4-F1b
+  - R4-F3a
+  evidence_loc:
+    R4-F1b: '''Results'' l.13-23: measured mean latency W_hat 847 / 850 / 844 generations against the diffusion value 847 at N = 1000, s = 0.01 (Ne scaled); the in-transit time of fixing alleles, measured not formula'
+    R4-F3a: '''Results against predictions'' l.9-18, rows P3 and P5: recomputes (2/s) ln(2Ne) = 19,807 at s = 0.001, Ne = 1e4 and the stochastic asymptote (2/s)(ln 4Ns + gamma) = 8,532, Day overstating it 2.32x'
+  evidence_rejected:
+    R4-F1a: uses the latency formula as a window unit and checks the engine's Kimura rate; does not test the formula or the stochastic mean
+    R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-602:
+  evidence:
+  - R4-F1a
+  - R4-F1b
+  - R4-F3a
+  evidence_loc:
+    R4-F1a: '''Method'' l.9-12 and ''Results'' l.14-21: tests the serial division W / latency (7 at any supply) against supply-set counts (7.1, 71.9, 702 at k = 1, 10, 100) with Day''s latency formula 1,520 at the scaled inputs (19,807 at his scale); the divisor use is the object'
+    R4-F1b: '''Results'' l.13-23 and ''What this does and does not settle'' l.25-29: measured in-transit count (333, 17.1, 0.98 against serial cap 24.8): the window / latency cap is violated where supply exceeds one per latency (the object''s divisor use)'
+    R4-F3a: '''Results against predictions'' l.14 (P3): recomputes (2/s) ln(2Ne) = 19,807 at s = 0.001, Ne = 1e4 (not on the objinfo near list; added because it recomputes the 19,807 itself)'
+M-603:
+  evidence:
+  - R4-F3a
+  evidence_loc:
+    R4-F3a: 'Whole write-up, ''Results against predictions'' l.9-18 and ''Proposed verdicts'' l.20-24: greps the Zeng 2021 text for numeric mean-s sentences (6 found, all in a negative-selection context, none a measured beneficial mean), recomputes 19,807 and the crossover Ne 4,559; tests the attribution of s = 0.001'
+  evidence_rejected:
+    R4-F1a: uses s = 0.001 only as a scaled 4Ns = 40 input; does not test the Zeng attribution
+    R4-F1b: uses s = 0.01 scaled input; does not test the Zeng attribution
+M-604:
+  evidence:
+  - R4-F2-A
+  - R4-H2-hard
+  - R4-G1
+  - R4-GAPS-04-07-02
+  evidence_loc:
+    R4-F2-A: '''F2 results'' l.10-26 and ''F2 interpretation'' l.27-33: R_int by supply and recombination mode; free recombination keeps R_int = 0.975 at 272 active-zone loci, above the claimed ~230 cap; 1.5 M map gives 0.57 at 208 loci'
+    R4-H2-hard: '''Results'' table l.14-23 and Findings 1 l.25: with free recombination and hard selection k_obs = lam up to about 260 simultaneous open loci (lam = 0.4, 256 open, k = 0.397); ''nothing saturates near 230 concurrent sweeps'''
+    R4-G1: 'Headline l.43 and section 5 ''Mechanism, dilution'' l.177-243 (table l.185): ''no cap appears near 230''; fitness-dilution at 230 concurrent loci is 0.85x (add_excl) or 0.83x (add_incl), best/mean fitness 1.33 at 230 loci'
+    R4-GAPS-04-07-02: '''1. GAP-04: Weissman & Barton finite-map limit'' l.50-247 (headline l.52-74, F2 grid vs W&B l.101-120, ''Concurrency (POST HOC)'' l.191-203): W&B soft-selection ceiling at R/2 is 33-72x higher than 230 at s = 0.01; reaches only with the supply of l.159-190'
+  evidence_rejected:
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-605:
+  evidence:
+  - R4-F2-A
+  evidence_loc:
+    R4-F2-A: '''Model and scaling'' l.4-9 and ''F2 results'' l.10-26: defines R_int = (fixations per generation) / (2N U_b u(s)) with u = wf.kimura_u and measures it (1.05 free recombination at low supply, 0.975 at 2N U_b = 32), i.e. tests the rate = supply x u relation with no time term (weak: u is an input, not derived; flagged uncertain)'
+  evidence_rejected:
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-701:
+  evidence:
+  - R4-G1
+  evidence_loc:
+    R4-G1: '''2. Arithmetic'' l.71-82: SD = 198.12, CV = 0.252%, the paper''s 1,474 = 2 z SD with z = 3.719 (1,473.6), the ''14.7x'' as 1,474 x 0.01 = 14.74 or 1,474 x ln 1.01 = 14.667; (1.01)^1474 = 2.34e6 so the printed equation is wrong'
+  evidence_rejected:
+    R4-F2-A: interference scaling at 2N U_b <= 32; does not compute the binomial count differential
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-702:
+  evidence:
+  - R4-G1
+  evidence_loc:
+    R4-G1: 'Headline l.32 and ''2. Arithmetic'' l.76, section 5 l.207 and l.243: CV of the beneficial-allele count falls as 1/sqrt(n) (Day correct), absolute variance grows; under multiplicative fitness the per-locus response does not fall with n (l.279)'
+  evidence_rejected:
+    R4-F2-A: interference scaling at 2N U_b <= 32; does not compute CV against variance
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-703:
+  evidence:
+  - R4-G1
+  evidence_loc:
+    R4-G1: '''2. Arithmetic (part A)'' l.71-75: log10 0.02^(2e7) = -33,979,400.1 (printed 10^-34,000,000), log10 0.5^157,000 = -47,261.7, log10 (1/20,000)^(2e7) = -86,020,599.9 and both lineages -172,041,200'
+  evidence_rejected:
+    R4-D1-spike: RNA/DMS landscape spike; does not compute p^n
+M-704:
+  evidence:
+  - R4-G1
+  evidence_loc:
+    R4-G1: '''3. Specific vs any (part B)'' l.95-110: P_any = P(Binomial(M, p) >= n), transition at M50 = n/p; McCarthy inputs M = 4.5e11, p = 5e-5, n = 2e7 lie 527 SD below the mean so P_any is about 1 (l.109); specific horn l.145'
+  evidence_rejected:
+    R4-D1-spike: RNA/DMS landscape spike; does not compute specific-vs-any
+M-706:
+  evidence:
+  - R4-G1
+  - R4-F1a
+  - R4-F1b
+  evidence_loc:
+    R4-G1: '''4. Is multiplying probabilities valid'' l.158-176 (''Rate vs product (G1)'' l.176) and ''Adjudication'' l.259-300: E[K] = sum p_i is rate x time; p^k is the price of a specified set; with free recombination K is Poisson-like (dispersion 1.03)'
+    R4-F1a: '''Results'' l.14-21 and ''What this does and does not settle'' l.23-26: serial reading (count = window / latency = 7 at any supply) against the aggregate throughput reading (rate x window = 7, 70, 700); the two coincide only at k = 1 (not on the objinfo near list; added)'
+    R4-F1b: '''Results'' l.13-23 and l.25-29: measured in-transit count 333 / 17 / 0.98 against a serial cap of 24.8 generations; shows overlap in 26% of generations even at the serial boundary (not on the objinfo near list; added)'
+  evidence_rejected:
+    R4-G2c: tests standing variation under a serial model, not the serial vs aggregate count readings
+    R4-RHclose-critics: rule/scoring note
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-707:
+  evidence:
+  - R4-G1
+  evidence_loc:
+    R4-G1: '''2. Arithmetic'' l.92 (''Gd''): 230 / 0.02 = 11,500 and the total 7.84e6 = 157,000 / 0.02 = 7.85e6 for ''any'' 157,000 fixations; section 3 table l.101-103'
+M-708:
+  evidence:
+  - R4-G1
+  - R4-GAPS-04-07-02
+  evidence_loc:
+    R4-G1: '''2. Arithmetic'' l.85-86: t_transit = (2/s) ln 9 = 439.44, (300,000/440) x 230 = 156,818, and 230 equals target x t_transit / T to 0.01% (back-solved)'
+    R4-GAPS-04-07-02: '''1.7 Concurrency (POST HOC)'' l.191-203 and ''Gc as a cap / as a number'' l.201-202: W&B gives no ceiling near 230, but 230 is of the same order as the concurrency implied by K_a = 1e5 (s = 0.01) or 1e4 (s = 0.001)'
+  evidence_rejected:
+    R4-F2-A: tests whether a cap exists (M-604), not the arithmetic of the 230 derivation
+    R4-H2-hard: tests whether a cap exists (M-604), not the arithmetic of the 230 derivation
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-709:
+  evidence_rejected:
+    R4-X1-verdict-rule: rule/scoring note
+M-710:
+  evidence:
+  - R4-E5E6
+  evidence_loc:
+    R4-E5E6: '''Results'' l.10-22: Ara+2 snapshot 64 vs strict 66 (Table 1 sums reproduce; 66 fixations in 60,500 generations); the 14 events and the 5.3 neutral per selective fixation are not tested (not on the objinfo near list; flagged uncertain)'
+  evidence_rejected:
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-711:
+  evidence:
+  - R4-P1
+  - R4-GAP06
+  evidence_loc:
+    R4-P1: 'Result table row Q91 l.59 (Block E): 180; 0.0000878%; 1,138,889 recomputed from 252,000 / 1,400 and 205e6 / 180, printed 1,139,000 (not on the objinfo near list; added)'
+    R4-GAP06: '''Results'' table l.11-28: F_max = N_gen / G_f at G_f 1,322 = 190.6 over 252,000 generations and the shortfall on 205 M (not on the objinfo near list; the 1,400 / 180 leg is in P1 Q91)'
+  evidence_rejected:
+    R4-G1: does not compute 252,000 / 1,400 = 180 or the 1,138,889 shortfall
+M-712:
+  evidence:
+  - R4-G2c
+  evidence_loc:
+    R4-G2c: '''Results'' l.8-14 (table), ''Post hoc: diagnosis and rerun'' and ''A_long'' tables: neutral heterozygosity Hn stays at 0.97-1.02 of control at 0.6 to 228 concurrent sweeps with free recombination; a strictly serial model keeps almost no variation by construction (l.20-21)'
+  evidence_rejected:
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-713:
+  evidence:
+  - R4-F2-A
+  - R4-A2e
+  evidence_loc:
+    R4-F2-A: '''A-sim / LTEE scaling results'' l.35-56 and ''A interpretation'' l.51-56: supply response of G_f = 1/k (100x supply gives 2.9-4.8x, 94,000x gives 23-216x; free recombination exponent 1): tests whether G_f is a supply-free throughput that transfers to humans'
+    R4-A2e: '''Headline'' l.11-19 and ''Results against the pre-registered predictions'' l.21-47: per-generation human F = rate x G_f from a coupled LTEE / human simulation with supply scaling kappa 1 to 93,659, tests the transfer of G_f (not on the objinfo near list; added)'
+  evidence_rejected:
+    R4-GAP05: slightly deleterious fixations under a sourced DFE; does not compute this object
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-H-C2: derives d; does not test the absence of mu, Ne and s terms or the transfer of G_f
+    R4-H3-human: human-scale cost model (R, D, U, linkage); does not compute this object's statement
+    R4-H8: Haldane 1/300 in its own regime; does not compute this object
+    R4-HF: soft/truncation/epistasis rate limits and GAP-05; does not compute this object
+    R4-L2: sourced hardness h for humans; does not compute this object
+    R4-RHclose-critics: rule/scoring note
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-801:
+  evidence:
+  - R4-H-C2
+  - R4-H2-hard
+  - R4-H3-human
+  - R4-H8
+  evidence_loc:
+    R4-H-C2: '''H: cost of selection (a) Haldane''s 300, reproduced'' l.7-12 and ''(c) Day''s cost figures'' l.50-56: 30 / 0.10 = 300, D = 30 needs p0 = 9e-14 (haploid) or 3e-7 (diploid); standing variation p0 1e-2 to 1e-6 gives diploid D 9.2-27.8; Term 3 implies budget s_max = 1.0 against Haldane 0.10'
+    R4-H2-hard: '''Results'' l.14-23, Findings 2-3 l.26-27 and ''Verdict on Day''s residual claim'' l.32-34: hard-selection multilocus simulation, realised death 2-3% at lam = 1/300 (D about 7, not 30), cap on substitution rate = ln R / D, not a fixed 10%'
+    R4-H3-human: '''Headline'' l.7-20 and section 1 ''Analytic results'' l.159-225: Haldane''s cost as a hard-selection persistence limit; sustainable rate phi (ln R - U) / D, structure confirmed (shared budget) but the 10% parameter replaced by ln R; l.19 restates 300 and 487'
+    R4-H8: 'Sections 3 ''Main results'' l.26-44 and 5 ''Interpretation'' l.85-93: 1/300 in Haldane''s own regime (R 1.05-3, D measured), lam50 against a D = 30 rescale; tests whether 300 generations per substitution holds under hard and two soft arms'
+  evidence_rejected:
+    R4-FM: mesa replication on the T2T alignment; does not compute this object
+    R4-FMnull: neutral-null calibration of the '80 times more variable' statement; does not compute this object
+    R4-GAP05: slightly deleterious fixations under a sourced DFE; does not compute this object
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-HF: soft/truncation rate limits (M-803 side); does not recompute 30 N deaths or 10%
+    R4-L2: hardness h; does not recompute the 300
+    R4-P1: exact-rational recheck of printed block-E figures; does not compute this object
+M-802:
+  evidence:
+  - R4-H-C2
+  - R4-H3-human
+  - R4-P1
+  evidence_loc:
+    R4-H-C2: '''(a)'' l.7-12 and ''(c)'' l.50-56: 146,250 / 300 = 487.5 (paper truncates to 487), 146,250 effective generations; over 450,000 generations Haldane 1,500, Haldane + d 675'
+    R4-H3-human: '''Headline'' l.19-20, section 1 l.180 and table l.400: Day''s 487 = 1/667 per nominal generation corresponds to R about 1.02-1.05 in the mean-field formula for D = 15-30; R needed at 146,250 effective generations'
+    R4-P1: 'Result table rows Q48, Q49 l.56: 487.5 against the printed 487, 1,200 (not on the objinfo near list; added)'
+  evidence_rejected:
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-H2-hard: no d factor or 146,250 effective generations
+    R4-H8: Haldane regime interval at D = 30; no d-adjusted 487 or 41,068-fold shortfall
+    R4-HF: soft/truncation rate limits; no d-adjusted 487
+    R4-L2: hardness h; no d-adjusted 487
+M-803:
+  evidence:
+  - R4-H-C2
+  - R4-H2-hard
+  - R4-H3-human
+  - R4-H8
+  - R4-HF
+  - R4-L2
+  evidence_loc:
+    R4-H-C2: '''(b) Individual-based hard vs soft selection'' l.13-49: reconstruction of Nunney 2003 (T50 against M, R = 2.2 reaches hard T50 170 against Nunney''s about 300); soft selection did not remove the cost at equal mutation supply (l.46); ''M undetermined for humans'' l.47'
+    R4-H2-hard: '''Results'' table l.14-23 and Findings 1-3 l.25-27: hard persistence limit ln R / D and soft vs hard convergence within about 15% (Validation l.8-12), D = ln M-type scaling'
+    R4-H3-human: 'l.33, l.53 and l.125 (Nunney quote table): finite supply raises D to about 15 + 1/M at M <= 0.03 (40-160), M = 0.01 even R = 2 sustains only about 1/430; the M-dependence figures the object cites are this check''s'
+    R4-H8: 'Section 3 l.26-44: ''softJ: all 15 cells 0/3 failures'' (l.44) and the hard arm lam50 table: hard vs soft arms of the cost-of-selection budget'
+    R4-HF: '''HF-a: soft-selection rate limit'' l.60-102: soft-selection and truncation sustain lam_max of 0.8-1.6+ at R >= 1.111 (>= 217x the hard cap), mix h = 0.1 gives 1.7-4.7x; tests whether soft selection removes the cap'
+    R4-L2: '''Result in one line'' l.5-14 and ''Results (REGISTERED)'' l.64-172: sourced hardness h for humans (route (a) 0.125-0.256, route (b) 0.284-0.641, disjoint); bears on whether the cost budget applies (hard share) rather than computing the budget (flagged uncertain)'
+  evidence_rejected:
+    R4-GAP05: deleterious fixations under a DFE; not the cost-of-selection budget
+M-804:
+  evidence:
+  - R4-H-C2
+  - R4-H2-hard
+  - R4-H3-human
+  evidence_loc:
+    R4-H-C2: '''(d) Keightley U = 2.2'' l.57-62: hard selection with U = 2.2 extinct at Fmax 4-20, persists at Fmax 30 with N/K 0.174 (predicted 0.188), threshold 2 e^U = 18.1 offspring per female; soft persists at every Fmax; Keightley''s 20 offspring consistent'
+    R4-H2-hard: 'Findings 6 ''Keightley load (hard)'' l.30: dead fraction 1 - e^-U (U = 0.35 about 31%, N/K 0.69; U = 2.2 N/K 0.10-0.11); U = 2.2 extinct at R = 5 and 10, persists at R = 20 / 50; combined condition lam D + U < ln R'
+    R4-H3-human: '''Headline'' table rows ''hard / hard, amino-acid class only (U = 0.35)'' and ''whole genome (U = 2.2)'' l.30-35, and l.421, l.474: U = 2.2 rules out every R < 9; supports Keightley''s conclusion that the load is not hard'
+  evidence_rejected:
+    R4-GAP05: fixed slightly deleterious load along one lineage; not the U load under hard selection
+M-805:
+  evidence:
+  - R4-H-C2
+  - R4-H8
+  evidence_loc:
+    R4-H-C2: '''(c) Day''s cost figures'' l.55 and ''Suggested updates'' l.106: Hossjer''s ''perhaps more in line with equation (3)'' 15,800 is 10.5x Haldane''s own 1,500 over 450,000 generations (1,500 / 675 with d); it comes from a mutation-rate scaling, not a cost computation'
+    R4-H8: 'Section 5 l.88 and l.96, and Review resolution l.151: simulates whether Hossjer''s 0.0351 (= 15,800 / 450,000) is payable under hard selection (reachable from R about 2-2.7); the cost step itself stays uncomputed (internal non-sequitur)'
+  evidence_rejected:
+    R4-GAP05: deleterious fixations (HO-11 side); not eq. 2.2-4
+    R4-H3-human: general cost model; does not recompute Hossjer's eqs 2.2-4
+    R4-HF: soft/truncation rate limits; does not recompute Hossjer's eqs 2.2-4
+    R4-L2: hardness h; does not recompute Hossjer's eqs 2.2-4
+M-808:
+  evidence:
+  - R4-H-C2
+  - R4-HF
+  evidence_loc:
+    R4-H-C2: '''(c) Day''s cost figures'' l.51-53: 0.45 / (2 ln 6600) = 8.25e-12 per site, 0.0256 per genome per generation (one per 39.1), 6,652 over 260,000 generations; correction: 17.1x Haldane + d, not 7.7x; implied D = 2 ln(2Ne) = 17.6 against budget 1.0'
+    R4-HF: '''HF-b: truncation and synergistic epistasis vs Term 3'' l.103-135 (table l.124-128) and l.175: simulates Term 3 (lam_T3 = ln R / (2 ln 2K)) as a rate bound; truncation exceeds it >= 22-231x, synergy stays within it; holds in-model for hard selection and h = 0.3 (l.390)'
+  evidence_rejected:
+    R4-H3-human: general cost model; Term 3 not recomputed
+    R4-H8: Haldane regime in-model; Term 3 formula not recomputed
+    R4-L2: Term 3 appears only as a comparison value (l.188-190) in the hardness h analysis
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-901:
+  evidence_rejected:
+    R4-FM: tests one mechanism (mesa excess), not F_M(T) < F_req for every M in S
+    R4-FMnull: tests the '80 times' overdispersion statement, not F_M(T) for every mechanism
+    R4-GAPS-04-07-02: tests interference, event counts and sweep scans, not the universal over mechanisms
+    R4-H3-human: tests hard selection only (one mechanism), not the universal
+M-903:
+  evidence:
+  - R4-FM
+  evidence_loc:
+    R4-FM: '''Against the predictions'' row P6 FM5 l.55 and ''Reading'' l.64: some human-lineage mesa exceeds 840 (Haldane) and 191 (MITTENS) substitutions at 100 kb, equally true of the chimp lineage (H 32, C 29, ratio 0.91): Day''s sentence is literally true and non-discriminating'
+  evidence_rejected:
+    R4-FMnull: tests the '80 times' overdispersion statement, not the mesa vs two ceilings comparison
+M-904:
+  evidence:
+  - R4-FM
+  evidence_loc:
+    R4-FM: '''Reading'' l.66-67 (FM10, FM7) and ''Mirror test'' l.144-168: tests the step from the mesa pattern to ''neither selection nor drift''; the autosomal human-specific mesa signal is contradicted on alignable sequence (FM10 external contested, leaning critic); the sigillation hypothesis itself is not tested'
+  evidence_rejected:
+    R4-FMnull: tests the '80 times' premise (FM3), not the mesa-to-mechanism step or sigillation (l.596 notes FM10 unchanged)
+M-905:
+  evidence:
+  - R4-L1
+  - R4-L1b
+  - R4-L1c
+  evidence_loc:
+    R4-L1: '''Results'' table l.22-39 and ''Interpretation'' l.103-111: pooled dN/dS 0.271 (23,183 genes), 0.207 (one2one), 0.447 (non-one2one), single-difference codon nonsynonymous share 45.8% against Day''s 71.6%, 32 filter stacks give 0.23-0.28; no stack reproduces 0.80'
+    R4-L1b: '''Results'' table l.29-42, ''Band'' l.70-80: T2T hs1 vs mPanTro3, pooled dN/dS 0.271 (ALL, 19,310 genes), 0.238 (one2one), 0.209 (synteny-passing), nonsynonymous share 44.9%; band CRITIC (Day''s 0.80 not reproduced by any variant)'
+    R4-L1c: '''Target'' l.11-20, ''Results'' l.39-277 and ''Bands and readings'' l.278-310: tests Day''s protein-guided alignment explanation (excluded codons enriched for nonsynonymous change) on the L1b codons, with a synthetic transfer table (l.384-493); band CRITIC on every registered rule'
+M-907:
+  evidence_rejected:
+    R4-L1: computes dN/dS values (0.27, 0.21) and scores Day's step from his own text (rule N, l.110, l.173); does not compute what the ratio measures about selection strength
+M-912:
+  evidence_rejected:
+    R4-B1c-B4a: forward Wright-Fisher with drift and ancestral polymorphism (d = 2 mu T + theta_anc); no JC69 saturation formula (3L/4)[1 - (1 - 4 kappa/3)^(2 floor(t/tau))]
+    R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; no JC69 divergence
+    R4-RHclose-critics: rule/scoring note
+M-913:
+  evidence_rejected:
+    R4-B1c-B4a: human-scale ancestral Ne; no bacterial L = 4.6e6, kappa = 1e-10, 15 h inputs
+M-914:
+  evidence_rejected:
+    R4-G1: recomputes only 50,000 / 2.2 = 22,727 (l.93); not the supply, p_fix, lag-basis or E. coli arithmetic of MC-1
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-915:
+  evidence_rejected:
+    R4-B9: relaxed-load extinction arithmetic; does not compute this object
+    R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic
+    R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic
+    R4-GAP07t: T2T event counts; does not recompute this object's speaker arithmetic
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-L1: human-chimp dN/dS on two gene sets; does not compute this object
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-916:
+  evidence_rejected:
+    R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects
+    R4-E5-external: Ara-2 / Ara+5 cells only; not the KITTENS arithmetic
+    R4-E5E6: G_f under counting rules; does not recompute KITTENS 4.1e-4 x 50,000 or the mutator exponents
+    R4-F2-A: simulation; does not recompute KITTENS neutral-clock, mutator-exponent or event-count arithmetic
+    R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic
+    R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic
+    R4-GAP07t: T2T event counts; does not recompute this object's speaker arithmetic
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+    R4-XT: fwdpy11 cross-tool replication of k vs mu; does not compute this object
+M-917:
+  evidence_rejected:
+    R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects
+    R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; does not compute this object
+    R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic
+    R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic
+    R4-GAP07t: T2T event counts; does not recompute this object's speaker arithmetic
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-RHclose-critics: rule/scoring note
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+    R4-XT: fwdpy11 cross-tool replication of k vs mu; does not compute this object
+M-919:
+  evidence_rejected:
+    R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects
+    R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; does not compute this object
+    R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic
+    R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic
+    R4-GAP07t: T2T event counts; does not recompute this object's speaker arithmetic
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-RHclose-critics: rule/scoring note
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-920:
+  evidence_rejected:
+    R4-H-C2: Haldane 300, d derivation, Day's cost figures; does not compute this object
+M-921:
+  evidence_rejected:
+    R4-B1c-B4a: no HAL-length L = 3,054,815,472 Cambridge Rate Equation tables
+    R4-B3b-C1: no HAL-length Cambridge Rate Equation tables
+    R4-RHclose-critics: rule/scoring note
+M-922:
+  evidence:
+  - R4-GAP07b-alignment
+  - R4-GAP07t
+  evidence_loc:
+    R4-GAP07b-alignment: '''0. Headline'' l.7-20 (events, SNV 37.77 M, indel 4.30 M), ''6. Base pairs next to events'' l.170-233 and ''10. Caveats'' l.282-293 (item 3 ''unaligned is a statement about the assemblies, not a measurement of difference''): composition of human-chimp difference on the UCSC hg38/panTro6 net; Day''s HAL eight-ape figures (38.76 M / 66.3 M / 191 M) are not recomputed (flagged uncertain)'
+    R4-GAP07t: '''Results'' l.16-24 and l.35, l.89: composition on the T2T ape alignment (hs1 / mPanTro3): SNV columns 42.87 M, indel events 5.40 M, 80.3 M hs1 bp with no chimp row; not Day''s HAL alignment (flagged uncertain)'
+  evidence_rejected:
+    R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects
+    R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-923:
+  evidence_rejected:
+    R4-B1c-B4a: takes mu = 1.2e-8 as an input; does not compare Rimmer's 2e-8 with Kong 1.2e-8 and Nachman-Crowell 2.5e-8
+M-924:
+  evidence_rejected:
+    R4-B1c-B4a: human-chimp divergence; no LTEE bacterial kappa L n = 9.2 mutation check
+M-925:
+  evidence_rejected:
+    R4-F1b: in-transit count at scaled inputs; does not recompute the slide's 4Ne = 40,000 generations or 2,000 vs 19,807
+    R4-H3-human: cost model; does not recompute the slide's 4Ne x 20 y = 800,000 y or 2,000 vs 19,807
+M-926:
+  evidence_rejected:
+    R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity
+    R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic
+    R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-H-C2: Haldane 300, d derivation, Day's cost figures; does not compute this object
+    R4-H2-hard: hard-selection multilocus treadmill; does not compute this object
+    R4-H3-human: human-scale cost model (R, D, U, linkage); does not compute this object's statement
+    R4-H8: Haldane 1/300 in its own regime; does not compute this object
+    R4-HF: soft/truncation/epistasis rate limits and GAP-05; does not compute this object
+    R4-L2: sourced hardness h for humans; does not compute this object
+    R4-P1: exact-rational recheck of printed block-E figures; does not compute this object
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-927:
+  evidence_rejected:
+    R4-A2e: human adaptive-rate coupling simulation; does not recompute this object's speaker arithmetic
+    R4-A2e-alpha: human adaptive-rate coupling simulation (alpha variant); does not recompute this object's speaker arithmetic
+    R4-B9: relaxed-load extinction arithmetic; does not compute this object
+    R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-H-C2: Haldane 300, d derivation, Day's cost figures; does not compute this object
+    R4-L1: human-chimp dN/dS on two gene sets; does not compute this object
+    R4-L3: does not recompute this object's speaker arithmetic
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-928:
+  evidence_rejected:
+    R4-A2e: human adaptive-rate coupling simulation; does not recompute this object's speaker arithmetic
+    R4-A2e-alpha: human adaptive-rate coupling simulation (alpha variant); does not recompute this object's speaker arithmetic
+    R4-B2: does not recompute this object's speaker arithmetic
+    R4-B9: relaxed-load extinction arithmetic; does not compute this object
+    R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity
+    R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic
+    R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-L1: human-chimp dN/dS on two gene sets; does not compute this object
+    R4-L3: does not recompute this object's speaker arithmetic
+    R4-RHclose: rule/scoring note
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-929:
+  evidence:
+  - R4-E5E6
+  evidence_loc:
+    R4-E5E6: '''Results'' l.21: the snapshot series by timepoint reproduces 12.6, 21.4, 33.4, 29.6, 36.8, 45.4 (the non-mutator averages whose differences give the post''s increments); the increments and gen/fix figures are not themselves printed'
+  evidence_rejected:
+    R4-A2e: human adaptive-rate coupling simulation; does not recompute this object's speaker arithmetic
+    R4-A2e-alpha: human adaptive-rate coupling simulation (alpha variant); does not recompute this object's speaker arithmetic
+    R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects
+    R4-E5-external: Ara-2 and Ara+5 estimator cells only; does not compute this object
+    R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity
+    R4-G1: Bernoulli Barrier / p^n check; does not compute this object
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-L3: does not recompute this object's speaker arithmetic
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+    R4-XT: fwdpy11 cross-tool replication of k vs mu; does not compute this object
+M-930:
+  evidence_rejected:
+    R4-A2e: human adaptive-rate coupling simulation; does not recompute this object's speaker arithmetic
+    R4-A2e-alpha: human adaptive-rate coupling simulation (alpha variant); does not recompute this object's speaker arithmetic
+    R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects
+    R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; does not compute this object
+    R4-E5E6: reports G_f as 60,000 / mean (1,322 for 45.4); does not compute Tricky_Okra's 60,000 / 36.8 = 1,630 or the 2N = 6e7 drift time
+    R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity
+    R4-G1: Bernoulli Barrier / p^n check; does not compute this object
+    R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
+    R4-L3: does not recompute this object's speaker arithmetic
+    R4-P1: exact-rational recheck of printed block-E figures; does not compute this object
+    R4-RHclose-critics: rule/scoring note
+    R4-X1-rescore: rule/scoring note
+    R4-X1-verdict-rule: rule/scoring note
+M-931:
+  evidence_rejected:
+    R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects
+    R4-B3b-C1: overlapping-generation k = mu and aDNA ascertainment; does not compute this object
+    R4-G1: Bernoulli Barrier / p^n check; does not compute this object
+    R4-RHclose-critics: rule/scoring note
+M-932:
+  evidence_rejected:
+    R4-B1c-B4a: Ne histories and two-lineage divergence with ancestral polymorphism (forward simulation); not the JC69 / Rimmer / HAL objects
+    R4-F2-A: F2 interference and A-sim supply scaling; does not compute this object's quantity
+    R4-G1: Bernoulli Barrier / p^n check; does not compute this object
+    R4-GAP07b-alignment: hg38/panTro6 event counts; does not recompute this object's speaker arithmetic
+    R4-GAP07c: polymorphism-corrected ratio on own counts; does not recompute this object's speaker arithmetic
+    R4-GAPS-04-07-02: GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object
