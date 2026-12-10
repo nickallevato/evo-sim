@@ -4,6 +4,7 @@ Usage (repo root, local, seconds):
   research/.venv/bin/python -I research/tools/arg_map.py index            # write docs/research/math/arguments.yaml + ARGUMENTS.md
   research/.venv/bin/python -I research/tools/arg_map.py show  <ref>      # trace: argument -> steps -> objects -> records/checks/papers -> node verdicts
   research/.venv/bin/python -I research/tools/arg_map.py test  <ref> [--run]
+  research/.venv/bin/python -I research/tools/arg_map.py objinfo [M-2 | M-205 ...] [--gap link]   # compact object view for mapping agents
   research/.venv/bin/python -I research/tools/arg_map.py cards            # write docs/research/math/worklist/M-NNN.md, one work card per object short of standard
 
 <ref> is an argument id (AR-xxxxxx), a math object (M-205), a hierarchy node (B2b), or a person key from
@@ -240,6 +241,21 @@ def main(argv):
     for d in (yaml.safe_load((ROOT / "docs/research/argmap/defeaters.yaml").read_text()) or []):
         defe.setdefault(d.get("target"), []).append(d["id"])
     cmd = argv[0]
+    if cmd == "objinfo":  # compact view for mapping agents: objinfo M-001 M-205 ... | objinfo M-1 (prefix) | objinfo --gap link
+        objs = {o["id"]: o for o in yaml.safe_load((MATH / "objects.yaml").read_text())["objects"]}
+        want = argv[1:]
+        gap = want[want.index("--gap") + 1] if "--gap" in want else None
+        pre = [w for w in want if not w.startswith("--") and w != gap]
+        for oid, r in sorted(orows.items()):
+            if pre and not any(oid.startswith(w) for w in pre):
+                continue
+            if gap and gap not in r["gaps"]:
+                continue
+            o = objs[oid]
+            print(f"{oid} | {o['kind']}/{o['resolution']}/{o['status']} | used_by {','.join(r['used_by'])} | req {r['required']} | gaps {','.join(r['gaps'])}")
+            print(f"  S: {o['statement'][:260]}")
+            print(f"  papers: {','.join(r['papers']) or '-'} | near checks: {','.join(r.get('near', [])) or '-'} | linked: {','.join(r['evidence']) or '-'}")
+        return 0
     if cmd == "index":
         dup, gone = write_index(rows, orows, nrows)
         print(f"{len(rows)} arguments, {sum(1 for r in rows if r['objects'])} with maths; duplicates {len(dup)}; gone {len(gone)}")
