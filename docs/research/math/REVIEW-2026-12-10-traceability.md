@@ -1,0 +1,100 @@
+# Math traceability review (2026-12-10)
+
+Owner request (D-44): review the maths and check that every claim's maths rests on studies we hold maths files for and have simulated. The deliverable is this report and an updated framework: planning and mapping only, **no new maths and no CPU**. Everything below was counted read-only from the files of record at `cf9e0b0` using the new tool `research/tools/math_trace.py` (0.7 s, 26 MB, local). The per-object and per-node matrix is in [`TRACEABILITY.md`](TRACEABILITY.md), which is generated. The standard and the new schema fields are in [`README.md`](README.md) under "Traceability standard". The plan is in [`REMAINING.md`](REMAINING.md), and the deferred simulation queue is in [`compute-manifest.md`](compute-manifest.md) part 2.
+
+## Short answer
+**No: not all the maths is rooted in studies and simulated. It should not all be simulated, but much more of it should be linked than is now.**
+- **Coverage is complete.** All 234 claim nodes map to at least one of 160 math objects, and every resolved object has a record (`.py` + `.json`). All 121 records exist, their sha256 matches, and every one has asserts.
+- **The thread from records to studies is thin.**
+  - 0 of 160 objects fill `variables:`, so no object is machine-linked to `parameters.yaml`.
+  - 37 of 66 parameter entries are `verified: false`. That includes 11 literature inputs the critics' side and the audit lean on: pedigree μ (Kong 2012), Keightley 2012, modern human Ne, Takahata 1995, Charlesworth 2009, Frankham Ne/N, Haldane 1957, ancestral Ne (Yoo 2025), and others.
+- **The thread from records to simulations is mostly not recorded at object level.**
+  - Only 14 objects point at an R4 check. 52 computed R4 checks (scripts plus outputs) are linked to no object. The link exists only through claim-file prose, which is node level and imprecise.
+  - 9 R4 files are linked nowhere. All of them are rule, criterion or scoring notes, not orphaned simulations.
+- **Load-bearing nodes are in good shape at node level.** 32 of 33 load-bearing nodes have a computed check named in their claim file (26 stochastic). ROOT is the exception, at T2: it is a roll-up and waits for P4.
+- **43 settled external verdicts sit below T3**, with no computed check either at object level or in the claim file. By side: Day 20, literature 8, critic 8, ally 7. Most are correctly terminal; see "Which ones actually need a simulation".
+
+## Tiers (defined in README)
+| Tier | Meaning | Objects | Nodes |
+|---|---|---|---|
+| T0 | mapped only (open or blocked) | 23 | 6 |
+| T1 | record; inputs cite only the speakers' text | 46 | 31 |
+| T2 | record with at least one study or parameter input | 74 | 46 |
+| T3 | linked computed R4 check | 4 | 32 |
+| T4 | linked stochastic simulation (or the record simulates) | 13 | 119 |
+
+A node takes the best tier of its objects and of the checks named in its claim file. **Node-level T3/T4 overstates.** A claim file can name a check that covers a sibling's maths, or a scoring note (the X1 files name scripts). The object-level column is the honest one: only 17 of 160 objects are T3+.
+
+## Findings
+| # | Finding | Severity | Affects |
+|---|---|---|---|
+| TR-1 | `variables:` is empty on all 160 objects. The README schema has it, but no pass ever filled it. The study → parameter → object chain cannot be checked by tool. | major (framework) | all |
+| TR-2 | 37/66 parameters are unverified. 26 are speaker figures (fidelity work, partly done in claim files). **11 are literature inputs** (list in TRACEABILITY.md). Checks have run on them for two months. | major | both sides; most B, C, H checks |
+| TR-3 | 52 computed R4 checks have no object-level link. Objects say `resolution: derivation` while the simulation that bears on them sits in a claim file. Examples: M-601/M-602 (sweep latency) vs R4-F1a/F1b; M-801/M-808 (Haldane budget, term 3) vs R4-H-C2, H2-hard, H8, HF; M-209/M-210 vs R4-B3b-C1. | major (framework) | 44 objects with a computed check near them |
+| TR-4 | 79 of 121 records have no input citing a study, a parameter key or an R4 result. For identities and arithmetic of stated numbers that is correct. For 10 formula, 4 model-choice and 9 inference records at T1, it means the record reproduces the speaker's arithmetic but not the model's validity. | moderate | M-212, M-216, M-120, M-205, M-221, M-913 and others (TRACEABILITY.md) |
+| TR-5 | Five objects are open (M-921, M-922, M-923, M-924, M-933), four on load-bearing B4a/B5. They arrived through the weekly digests after X-MATHRESOLVE closed at 0 open. `exit_gap.py` does not count objects (REMAINING.md said it would once P1 merged), so it reports "0 workable" while derivation and lookup work exists. | major (process) | B4a, B5 |
+| TR-6 | 18 objects are blocked (owner fetches 11, outside 4, X-VARLIST 3). Unchanged since 2026-11-26. | known | E6, B3, A2e |
+| TR-7 | REMAINING.md was dated 2026-10-31 (stale counts, P1 shown as not started though it closed 2026-11-26). Updated here. | minor | — |
+| TR-8 | The compute-manifest cost of M-301 is still 0 in `objects.yaml`, against the script's own ≤12 CPU-h (manifest §3 flagged it). | minor | M-301 |
+| TR-9 | Some objects carry simulated numbers in their statement without a check link: M-606 ("simulated SD 2.105"), M-507 (exact chain). The tier tool cannot see them, so the provenance is unclear. | minor | M-606, M-507 |
+
+## Which ones actually need a simulation
+The owner's goal ("rooted in studies ... and simulated") is applied per kind, not blanket. A simulation cannot test an identity, and a simulation of an uncited input proves only the input (rule F, ST-05). The standard (README) sets a **required tier** per object:
+- **identity**, and arithmetic of a speaker's stated numbers → **T1** is terminal (record).
+- **parameter**, **empirical** → **T2** is terminal: a verified `parameters.yaml` key, or a data-check record citing the study.
+- **formula**, **model-choice**, **inference** that make a population-genetic dynamic claim (a time, rate, probability or capacity under drift and selection), and that a verdict leans on → **T4**: a stochastic simulation cross-checks the analytic result inside the range of the claim.
+- **rhetoric** → none.
+
+On that standard, the 43 below-T3 settled verdicts sort into three groups:
+1. **Correctly terminal (no sim): about 25.**
+   - The D branch: Eden, Ulam, Spetner, Wistar arithmetic (M-406, M-409, M-410, M-412) and landscape facts (M-415, M-416). The simulation would be fixed by the audit's choice of landscape (manifest §4). These need literature lookups.
+   - Dating, A1a/A1b (M-002): a literature lookup.
+   - The FM, ROOT-H and ROOT-K endorsement and inference items (M-909, M-910, M-904).
+   - What they lack is T2: verified literature inputs, not simulation.
+2. **Link only: about 12.** A computed check probably covers the object, but the link is not recorded. Example: B3e/B3f/B3i via M-209, which `R4-B3b-C1` likely tests. The P6a link pass confirms or rejects each one.
+3. **New simulation needed when CPU frees up: 10 objects** (compute-manifest part 2). These are dynamic claims with no computed check anywhere near:
+   - M-105: fixation time with overlapping generations and d;
+   - M-208: k = μ transient after a size change;
+   - M-126: gene flow against the pace of fixation;
+   - M-507: Cannings jackpot (exact chain, no sim);
+   - M-216: sweepstakes P(fix);
+   - M-120: selection visibility vs N;
+   - M-205: census ceiling via Vk;
+   - M-212: per-lineage neutral count;
+   - M-217: N/Ne clock recalibration;
+   - M-606: the simulated SD has no check link. Re-anchor or link it.
+   They group onto three engines that already exist in `research/checks/`, so the CPU cost is runs, not new code.
+   - The open X-VARLIST residuals M-505, M-604, M-506 and M-301 are already in manifest part 1 (about 26 CPU-h, plus M-301's ≤12).
+
+## Balance check (hard rule 1)
+Node tiers by side, T3+ / below:
+- Day 92/38
+- critic 39/23
+- literature 16/11
+- ally 4/11
+
+Allies are least grounded: their claims rest on endorsements and roll-ups. Critics are proportionally less simulated than Day (63% vs 71% T3+). The **11 unverified literature parameters are mostly critics'-side and consensus inputs** (pedigree μ, Ne, Ne/N, Haldane 1957). The audit has not checked the critics' numbers as hard as Day's: Day's figures go through fidelity checks in claim files. The plan puts the literature-parameter verification first for that reason.
+
+## Plan (summary; full table in REMAINING.md)
+Phases P6a–P6e are token work with zero CPU. P6f is deferred CPU.
+| Phase | What | Who | CPU |
+|---|---|---|---|
+| P6a | **Link pass:** add `evidence: [R4-…]` to objects. Each link is confirmed by reading the R4 section that tests the object's statement, not inferred from a claim file. 52 checks → about 60 objects. | Sonnet, seeded spot check (D-38) | 0 |
+| P6b | **Variables pass:** fill `variables:` with `parameters.yaml` keys. Add keys for the inputs the manifest lists as missing (U_b, beneficial DFE, chromosome count, panel constants, E2's Ne 500 / T 5,000). | Sonnet | 0 |
+| P6c | **Verify the 11 literature parameters** against raw text (verbatim quote and locator, rule 2). Owner fetch only where not held. | Sonnet lookup, Opus spot check | 0 |
+| P6d | **Set `required_tier`** on every object under the standard. The tool then reports the gap object by object. | Opus, one pass | 0 |
+| P6e | **Settle the 5 open objects** (M-921..924, M-933): derivations and lookups, local seconds. Make `exit_gap.py` count open objects (ROADMAP tie-in, REMAINING "process"). | Opus design, Sonnet lookup; lead | trivial local |
+| P6f | **Simulation campaign (deferred):** manifest part 1 (4 objects), then part 2 (10 objects, 3 engines). Each design is pre-registered before any run. Nothing is registered by this review. | Opus design; operator runs | ~26 + ≤12 + part 2 est. ≤40 CPU-h, all unmeasured |
+
+**What this changes for exit:** `X-VARLIST` (the R5 sensitivity table, which becomes the simulator's variable list) needs P6b. Without `variables:` filled, the variable list has no machine-checked source. So P6a–P6d are on the path to R5, not housekeeping.
+
+## Owner decisions this review needs
+1. Approve P6a–P6e as on-gap work under a new item `X-TRACE` (proposed text in REMAINING.md), or keep them under `owner`/D-44.
+2. Approve the required-tier standard (README). It is a rule change: it defines when a verdict counts as "rooted".
+3. When CPU frees up: run order for P6f (recommended: M-301 first, already registered; then the shared M-505/M-604 engine; then part 2).
+
+## Limits of this review
+- Tiering is heuristic: regexes on input cites and on scripts (rules at the top of TRACEABILITY.md). Some T1/T2 calls will move in P6a and P6d.
+- Node-level links overstate (see "Tiers").
+- No record was re-run (no CPU). Integrity was checked by sha256 and assert presence only. "Settled" means the record exists, not that it was re-executed today.
+- No source was fetched.

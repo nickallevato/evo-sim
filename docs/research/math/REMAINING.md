@@ -1,37 +1,51 @@
-# What is left: the map (2026-10-31)
+# What is left: the map (2026-12-10)
 
-Mapped, not done. **Measured** means counted from the files of record today. **Projected** means extrapolated from the branch A pilot (`pilot/RESULT-sonnet-deref.md`) and labelled as such. Update this file whenever a phase finishes.
+Mapped, not done. Counts are measured from the files of record at `cf9e0b0` by `math_map.py` and `math_trace.py`. Update this file whenever a phase finishes. The 2026-10-31 version is in git (`git log -- docs/research/math/REMAINING.md`).
 
 ## Where we are (measured)
-| Measure | 10-09 | 10-10 | 10-11 | 10-13 | 10-31 |
-|---|---|---|---|---|---|
-| Nodes | 217 | 225 | 232 | 234 | 234 |
-| Pending verdict fields | 145 | 109 | 111 | 111 | **111** |
-| Load-bearing nodes open (of 33) | 14 | 14 | 14 | 14 | **14** |
+| Measure | 10-31 | 11-26 | 12-10 |
+|---|---|---|---|
+| Hierarchy nodes | 234 | 234 | 234 |
+| Nodes mapped to at least one object | partial | 234 | 234 |
+| Math objects | 42 (branch A) | 138 | 160 |
+| Objects resolved / blocked / open | — | 120 / 18 / 0 | 137 / 18 / **5** |
+| Records (`.py` + `.json`, sha256 ok) | — | 104 | 121 |
+| Objects with `variables:` filled | — | 0 | **0** |
+| Objects with an object-level computed-check link | — | — | **14** (52 computed R4 checks unlinked) |
+| Parameters verified / total | — | — | 29 / 66 (11 literature entries unverified) |
+| Load-bearing nodes at T3+ (node level) | — | — | 32 of 33 (ROOT at T2, roll-up) |
 
-- Pending fields: 52 internal, 49 external, 10 fidelity.
-- By side: 54 Day, 15 critic, 7 ally, 6 literature. Most of this is because Day makes more claims. Check balance at exit.
-- Node status: 122 `extracted` (never checked), 41 `checked`, 70 `reviewed`.
-- The last team commit was 2026-10-19.
-- **There is no schedule, so "behind" can only be a rate:** the count has not moved since 2026-10-11.
+Tier counts and the full matrix: `TRACEABILITY.md`. Findings: `REVIEW-2026-12-10-traceability.md`.
 
-## The phases
+## Phases
+P1 (map backfill, X-MATHMAP) and P2 (settle derivations and lookups, X-MATHRESOLVE) closed on 2026-11-26. Since then the weekly digests have added 22 objects, 5 of them still open.
+
 | # | Phase | Size | Who | CPU | Blocked by |
 |---|---|---|---|---|---|
-| P1 | **Backfill the math map**: deref branches B, C, D, E, F, G, H and ROOT (191 nodes), then one merge pass per branch | about 0.45M Sonnet tokens plus 8 merge passes (projected) | Sonnet `deref-source`; Opus merge or spot check (seeded 8 per branch) | none | — |
-| P1b | Deref the new and unmapped sources: vid02 (pilot done, merge it); *Probability Zero* 2nd edition | one per source | Sonnet | none | **owner** (book text) |
-| P2 | **Settle the derivation and lookup objects** (pure maths and sourced numbers) | projected about 60-90 open objects (branch A: 14 of 42) | Opus designs, Sonnet looks up; combined review | none (local seconds) | some `outside` (branch A: 5) |
-| P3 | **Compute manifest**: each simulation or regression object pre-registered, smoke-measured, then run as one campaign | branch A: 2 objects, about 310 CPU-h unmeasured (M-003 LTEE-to-recombining transfer, M-040 sweep-scan power). Projected 10-15 objects and 1,000-3,000 CPU-h in all | Opus designs; operator runs | na-workhorse (11 cores, about 260 CPU-h/day), builder for overflow, dh01 small | — |
-| P4 | Roll-ups: ROOT, ROOT-M, ROOT-FM from settled objects | 3 nodes | Opus plus three reviews | none | P2, P3 |
-| P5 | R5: the sensitivity table, which becomes the simulator variable list; criticality pass; exit | — | Opus | small | P4 |
+| P1 | Map backfill | done 2026-11-26 | — | — | — |
+| P1b | Deref new sources (weekly digest, D-39); vid02 merge; *PZ* 2nd ed. | ongoing | Sonnet | none | owner (vid02 captions, book text) |
+| P2 | Settle derivations and lookups | done 2026-11-26 (0 open then) | — | — | — |
+| **P6a** | **Link pass.** Add `evidence:` to every object that an R4 check computes or simulates. Each link needs a located R4 section that tests the object's statement. A claim-file mention is not enough. Start with the 44 objects that have a computed check nearby (TRACEABILITY.md). | 52 checks, about 60 objects | Sonnet; seeded spot check, 8 links | 0 | — |
+| **P6b** | **Variables pass.** Fill `variables:` with `parameters.yaml` keys. Add the missing keys named in compute-manifest part 1: U_b, beneficial DFE, 100x mutator multiplier, chromosome count, hard-selection R, panel constants, E2's Ne 500 / T 5,000 / K / mu_b. | 160 objects | Sonnet | 0 | — |
+| **P6c** | **Verify the 11 literature parameters** against raw text (verbatim quote and locator): Kong 2012, Keightley 2012, Ne_modern_human, Yoo 2025 ancestral Ne, Takahata 1995, Charlesworth 2009, Frankham 1995, Haldane 1957, LTEE gens/day, old Ne placeholder (retire it), common-citation mutations per genome. Day's 26 unverified figures follow, cross-referenced to the fidelity checks already in claim files. | 11 + 26 entries | Sonnet lookup; Opus spot check | 0 | owner, only for texts not held (Frankham 1995 known not retrievable) |
+| **P6d** | **Required-tier pass.** Set `required_tier:` on every object under the README standard. Then `math_trace.py` lists objects short of their tier. That list replaces the hand-picked part 2 queue. | 160 objects | Opus, one pass | 0 | owner approval of the standard (D-44 Q2) |
+| **P6e** | **Settle the 5 open objects** (M-921 and M-922: derivation; M-923, M-924, M-933: lookup). Teach `exit_gap.py` to count open objects as gap items so digest-added maths cannot sit invisible again (TR-5). | 5 objects + 1 tool change | Opus design, Sonnet lookup; lead for the tool | trivial local | — |
+| P3 / **P6f** | **Simulation campaign (deferred: no CPU now).** Part 1: M-301 (registered 1c6e983, launch only), M-505 + M-604 (shared engine), M-506. Part 2: the cross-check queue (compute-manifest part 2), refreshed by P6d. Each design is pre-registered before any run. | 4 + about 10 objects | Opus designs; operator runs | about 26 + ≤12 + ≤40 CPU-h, unmeasured | CPU availability (owner, 2026-12-10) |
+| P4 | Roll-ups: ROOT, ROOT-M, ROOT-FM | 3 nodes | Opus | none | P6f part 1; B5 aggregation rule (owner) |
+| P5 | R5: sensitivity table = simulator variable list (X-VARLIST); criticality pass; exit | — | Opus | small | P4, **P6b** (the variable list needs `variables:` filled) |
 
-**Reading it:** compute is not the constraint. Even the projected high end of P3 is about 12 days on na-workhorse alone, and less with builder. The constraint is P1 and P2: turning words into objects and settling the cheap ones. That is token work, and the pilot shows Sonnet can do most of it.
+**Order with no CPU:** P6e, then P6c, P6a, P6b and P6d. P6c comes early for balance: the unverified literature inputs are mostly critics' and consensus numbers (review, "Balance check"). P6a and P6b can run back to back but not in parallel, because both edit `objects.yaml` (one agent per shared file). P6d comes last because it reads P6a's links.
 
-## Known blockers that only the owner can clear
-- *Probability Zero* 2nd edition text. The critics used a 1st-edition ePub (vid02 00:32:25); the audit may not.
-- Paywalled papers (ROADMAP D4).
-- Publication holds (B-R20/B-R21).
-- FM10 internal waits on Day releasing his method (outside, not the owner).
+**Proposed gap item** (needs the owner's yes, D-44 Q1), for `gap-blockers.yaml`:
+```yaml
+- id: X-TRACE
+  blocker: none
+  next: "P6a-P6e of docs/research/math/REMAINING.md: object-level evidence links, variables, literature parameter verification, required_tier, the 5 open objects. Done when math_trace.py reports no object short of its required tier except those queued in compute-manifest part 2 or blocked with a reason."
+```
 
-## How this ties to the team process
-The exit gap (`research/tools/exit_gap.py`) stays the gate. Once P1 is merged, `objects.yaml` becomes the list `exit_gap.py` counts: an item is closed when its objects are resolved and its claim fields are set. Until then the gap counts nodes.
+## Known blockers only the owner can clear
+- *Probability Zero* 2nd edition text; vid02 captions re-fetch (O-7).
+- Owner fetches for 11 blocked objects (M-117, M-118, M-122, M-124, M-206, M-417, M-503, M-504, M-505's data leg, M-710, M-911), carried on the E6 / X-GAPS owner card.
+- Paywalled papers (ROADMAP D4); publication holds (B-R20/B-R21).
+- FM10 internal waits on Day releasing his method (outside).
+- CPU for P6f.

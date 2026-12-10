@@ -100,3 +100,28 @@ So compute here closes objects for X-MATHRESOLVE and refines fields on nodes tha
 | M-413 | no | no: cite R4-D15.md | 0 | — | — |
 
 Shared engine: M-505 and M-604 both use `wf_f2.py` / `f2_fwdpy11.py`. One host smoke can measure both if the two design tasks run back to back.
+
+# Part 2: simulation cross-checks for settled objects (2026-12-10, D-44; planning only)
+
+Written by the traceability review (`REVIEW-2026-12-10-traceability.md`). **Nothing here is designed, registered or run, and no CPU is spent now** (owner, 2026-12-10). The rows are objects whose maths is a population-genetic dynamic claim. Each is resolved today by an analytic record (T1/T2) with no computed check anywhere near it at object or node level. The README standard asks T4 of them. P6d (`required_tier`) will regenerate this list from `math_trace.py`, and this hand-picked list is only its seed. Each row becomes its own `design-check` task only when CPU frees up. The task shows both sides' bands reachable before registration (ST-05), and a uncited-input row is dropped to `required_tier: T2` instead (rule F).
+
+| Object | Claim maths | Verdict nodes | Engine (existing script) | What the simulation would show | Est. CPU-h (unmeasured) |
+|---|---|---|---|---|---|
+| M-105 | fixation time with overlapping generations: discrete time / d = 0.80 | A4c | age-structured WF (new arm on `beneficial_fix_time.py`) | whether dividing by d matches a Moran/Leslie model's fixation time at the stated s, Ne | 1 |
+| M-120 | selection visibility \|s\| > 1/(2Ne) vs N | A4g | single-locus WF (`baseline_textbook.py`) | P(fix)/neutral ratio across Ne 1e4-1e7 at fixed s | 0.5 |
+| M-205 | census ceiling N < (Vk+2)G/16 | B, B2, B1d, B2b (B, B2 load-bearing) | WF with offspring variance Vk (`b3_N_vs_Ne.py`) | realised Ne and k vs mu at the stated Vk, G | 1 |
+| M-208 | k = mu transient after a size change | B1b | coalescent/WF with a size step (`b1_start_state.py`) | k(t)/mu over 0-8 Ne after the step | 1 |
+| M-212 | per-lineage expected neutral fixations | B3e, B5a-c | neutral WF/coalescent (`b1_start_state.py`) | count distribution vs the product formula over the stated window | 1 |
+| M-216 | sweepstakes: P(fix) = 1/(2N) vs x0 under reproductive covariance | B3g, B7c, E4 (B3g load-bearing) | Cannings / Lambda-coalescent arm | P(fix) as covariance goes from 0 to the stated levels | 2 |
+| M-217 | clock recalibration t = t_clock x 2 / (N/Ne terms) | B4, B4b, B4c, H1 (H1 load-bearing) | neutral WF with N != Ne (`b3_N_vs_Ne.py`) | substitution rate vs N/Ne, testing eq. 7 directly | 1 |
+| M-126 | gene flow as a hindrance to fixation | (new_claim) | island-model WF (new) | species-wide fixation time vs m, demes, s | 4 |
+| M-507 | Cannings jackpot t/4Ne excess (exact chain) | E4, F6 | Cannings simulation (same as M-216) | stochastic check of the exact-chain 14.9-28.8% | 0.5 |
+| M-606 | SD of the neutral fixation time 0.538 x 4Ne ("simulated SD 2.105") | F5 | neutral WF | link the existing simulation or rerun it; provenance gap TR-9 | 0.2 |
+
+Engines: four rows share the `b3_N_vs_Ne.py` / `b1_start_state.py` neutral WF, and two share a Cannings arm. Only M-126 needs a new model. The total is about 12 CPU-h unmeasured. With part 1 (about 26 + ≤12) the deferred campaign is about 50 CPU-h, about 5 hours of wall time on na-workhorse at 11 cores.
+
+**Excluded on purpose (terminal below T4):**
+- D-branch arithmetic (M-406, M-409, M-410, M-412) and landscape facts (M-415, M-416). A simulation would be fixed by the audit's choice of landscape (§4 above). They need literature lookups (T2).
+- Identities, and arithmetic of stated figures.
+- The inference and endorsement items M-904, M-909 and M-910.
+- Objects with a computed check nearby: they go to the P6a link pass first, and only those the pass rejects come here.
