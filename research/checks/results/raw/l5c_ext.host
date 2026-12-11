@@ -1,0 +1,11 @@
+na-workhorse.allevato.io
+Fri Dec 11 06:50:05 PM UTC 2026
+ 11:50:05 up 1 day,  9:22,  3 users,  load average: 6.80, 6.53, 6.48
+Mem:           14872        6543        4191          15        4502        8328
+L5c post hoc extension, plan 5650e2c, W 3
+efe8c0f862d7556c29f9c945c52194c4  research/checks/l5c_ph2_stage2.py
+0f801f2f11a3c1ca467a0f76936998a3  research/checks/l5b_ph2_weak_s.py
+592baec774b9ae24fe32e5e70be1b19d  research/checks/l5_c1a_randsnp.py
+89607a4b09cb2df0c71ed467047bcd02  research/checks/l5_adna_power.py
+58f236b7d3d623a7719b4ccc497d5ad0  research/checks/results/raw/l5c_ext/l5c_plan.json
+ABORTED 2026-12-11T19:10:50Z by the lead: superseded by the post hoc two-date-bound rerun of all 38 cells (dc15167, raw/l5c_fix); 1 of 13 extension cells had finished; outputs not used.

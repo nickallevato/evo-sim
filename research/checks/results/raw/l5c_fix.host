@@ -1,0 +1,10 @@
+na-workhorse.allevato.io
+Fri Dec 11 07:10:59 PM UTC 2026
+ 12:10:59 up 1 day,  9:43,  3 users,  load average: 9.32, 9.46, 8.78
+Mem:           14872        6522        4115          16        4599        8350
+L5c post hoc two-date-bound rerun, script dc15167, all 38 cells W 3
+dad4329808e939e348df6777a5209c11  research/checks/l5c_ph2_stage2.py
+0f801f2f11a3c1ca467a0f76936998a3  research/checks/l5b_ph2_weak_s.py
+592baec774b9ae24fe32e5e70be1b19d  research/checks/l5_c1a_randsnp.py
+89607a4b09cb2df0c71ed467047bcd02  research/checks/l5_adna_power.py
+9d5617ead24494da4cbd1a9f5d449b49  research/checks/results/raw/l5c_fix/l5c_plan.json

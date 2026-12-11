@@ -1,0 +1,4 @@
+tables 7.9s
+done {"cell": "Gravel_gy20_standing_s0.001", "wall": 705.8, "secs": {"pass1": 330.01, "pcb": 2.88, "pass2": 324.51, "sim": 6.72, "win": 6.7, "values": 6.46, "total": 705.8}, "rss_mb": 740.6, "snp_gens": 59132472, "checks": {"replay_meta": true, "path": true, "links": true}}
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-8dzu7ct3', '/mp-84q6yh07', '/mp-_os1uwv8', '/mp-rho0s57a', '/mp-7z3mnizr', '/mp-rpvuf25o'}
+  warnings.warn(
