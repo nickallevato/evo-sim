@@ -26,13 +26,13 @@ Limits of this table, all of which apply to every row:
 
 | Label | Checks |
 |---|---|
-| blind | 15 |
+| blind | 19 |
 | criterion-only | 5 |
 | reproduction | 4 |
 | single-commit | 18 |
-| unknown | 20 |
+| unknown | 22 |
 | registered, not run | 0 |
-| **total** | **62** |
+| **total** | **68** |
 
 ## Table
 
@@ -102,6 +102,12 @@ Limits of this table, all of which apply to every row:
 | L5 | low (registered as three) | `l5_adna_power.py` | `0e6da82` | `f99d925` | 143311 | 143302 |  | blind | ran with two post hoc launch fixes and the selftest V3 miss already seen (MA-25); review tier cut from three to one after registration (QUEUE.md) |
 | L1c | load-bearing | `l1c_alignment_method.py` | `536b19b` | `90b32ba` | 84214 | 84214 |  | blind | script amended before the run (0e0e840) after a selftest miniature showed one transfer outcome; the Day-side transfer hit is 'not blind' (R4-L1c.md) |
 | FMnull | load-bearing | `fm_mesa_null.py` | `48241c7` | `29245a8` | 83613 | 83613 |  | blind | docstring A10: P4 and P5 "informed, not predictive" |
+| L5-C1a | low | `l5_c1a_randsnp.py` | `1c6e983` | `5b615ca` | 5037091 | 3460141 | `5b615ca` | blind |  |
+| F8a | low | `f8a_m505_m604.py` | `2e902fa` | `7827def` | 0 |  | `1064d28` | unknown | hand note (MA-34, 2026-12-11): registered in a worktree; the main run started 2 min 15 s before the registration commit reached any remote (f8a_main.host); the smoke ran on worktree-only commits (O-31 open) |
+| F8b | low | `f8b_m506_reachability.py` | `836ab5c` | `d76be26` | 10 |  | `5bf6337` | unknown | hand note (MA-34, 2026-12-11): script and output were pushed together, so no push-before-launch is shown (O-31 open) |
+| F8c | low | `f8c_m105_overlap_sweep.py` | `bd1ff93` | `c3338be` | 3332 | 3331 | `de6d067` | blind |  |
+| F8d | low | `f8d_m126_island.py` | `adb7838` | `e00bf70` | 326 | 325 | `c0f99c1` | blind |  |
+| F8e | low | `f8e_m505_dfe.py` | `33f744e` | `6837319` | 11777 | 11776 | `6a5e5cf` | blind | hand note (MA-34, 2026-12-11): smoke-informed PE1 and PE3 (predictions were set after the smoke run) |
 
 ## Reading the table
 

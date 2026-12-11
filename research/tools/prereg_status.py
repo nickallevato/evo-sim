@@ -88,6 +88,12 @@ CHECKS = [
     ("L5", "low (registered as three)", "l5_adna_power.py", None, ["l5*"], None),
     ("L1c", "load-bearing", "l1c_alignment_method.py", None, ["l1c_alignment*", "l1c.*", "l1c_main*"], None),
     ("FMnull", "load-bearing", "fm_mesa_null.py", None, ["fm_mesa_null*", "fmnull*"], None),
+    ("L5-C1a", "low", "l5_c1a_randsnp.py", "R4-L5-C1a.md", ["l5_c1a*"], None),
+    ("F8a", "low", "f8a_m505_m604.py", "R4-F8a.md", ["f8a_main*", "f8a_analys*"], None),
+    ("F8b", "low", "f8b_m506_reachability.py", "R4-F8b.md", ["f8b_m506*"], None),
+    ("F8c", "low", "f8c_m105_overlap_sweep.py", "R4-F8c.md", ["f8c_m105*"], None),
+    ("F8d", "low", "f8d_m126_island.py", "R4-F8d.md", ["f8d_m126*"], None),
+    ("F8e", "low", "f8e_m505_dfe.py", "R4-F8e.md", ["f8e_main*", "f8e_chain*", "f8e_analys*", "f8e_compare*", "f8e_gate*"], None),
 ]
 
 # Labels git cannot give.  Each entry: label, evidence (file and words).
@@ -115,6 +121,9 @@ NOTES = {
     "HF ph (post hoc scoring)": "added 2026-10-13 (MA-25); host record gives launch as 11:53 -06:00 only (push to the second not shown to precede it) and the smoke run probed ph-type cells before the commit time (about 2 min); registered post hoc as 5c30ed9; 455 CPU-hours",
     "L1c": "script amended before the run (0e0e840) after a selftest miniature showed one transfer outcome; the Day-side transfer hit is 'not blind' (R4-L1c.md)",
     "L5": "ran with two post hoc launch fixes and the selftest V3 miss already seen (MA-25); review tier cut from three to one after registration (QUEUE.md)",
+    "F8a": "hand note (MA-34, 2026-12-11): registered in a worktree; the main run started 2 min 15 s before the registration commit reached any remote (f8a_main.host); the smoke ran on worktree-only commits (O-31 open)",
+    "F8b": "hand note (MA-34, 2026-12-11): script and output were pushed together, so no push-before-launch is shown (O-31 open)",
+    "F8e": "hand note (MA-34, 2026-12-11): smoke-informed PE1 and PE3 (predictions were set after the smoke run)",
 }
 
 
