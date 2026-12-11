@@ -1,0 +1,10 @@
+# Brief: L5c fix pass, phase 1: post hoc code fix for the two-date bound (analyst, skill fix-pass)
+
+Lead, 2026-12-11, D-52 (stop 00:54 UTC). Review `REVIEW-R4-L5c-combined.md` (3103a15): BLOCKER C-1, MAJORs C-2, C-3 (+ steelman MAJORs).
+**Lead rulings (once):**
+- **C-1 accepted.** U_B (Rd-S) and PCB use only the 6,500 BP frequency, but Day's Neolithic sample pools both dates (54% from 7,500 BP). Fix the bound to sum over both dates exactly as L5b s3 does (the code already computes f7, sA[7], Vw[7]). This is a POST HOC change made after results were seen: one separate commit labelled "post hoc (not blind)", with a docstring note (what was seen, what changes, what each side expects). Nothing else changes: cells, seeds, mdraw, bands, predictions, readings, V-checks. Make V-cond test the corrected bound too.
+- Also in the same commit, fix nothing else; C-2 (the code's x3 cost factor vs the registered formula) is recorded, not fixed (no gate rerun is planned: the rerun uses a fixed plan of all 38 cells).
+- Add a `rerun` path if needed so `main` can write to a new OUT dir (e.g. `research/checks/results/raw/l5c_fix/`) with a plan of all 38 cells, W 3, mdraw 1200; per-link values are not stored, so a full rerun is required.
+**Smoke:** `localsmoke` must pass (one local process <500 MB, <1 min), including V-cond against the corrected bound.
+**Deliverable (phase 1 only):** the post hoc commit of `research/checks/l5c_ph2_stage2.py` (+ the fixed plan json under `research/checks/results/raw/l5c_fix/l5c_plan.json`), pushed. Do NOT launch on hosts (lead launches on na-workhorse after the running extension ends). Do NOT write the fix-pass resolution yet (phase 2 after the rerun). Report ≤300 words: commit, what changed (diff summary), smoke result, expected cost.
+RAM: one process, no browsers. Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn` (one final block, no blank lines between).
