@@ -478,6 +478,61 @@ table.rm{border-collapse:collapse;font-size:.88rem} table.rm th,table.rm td{bord
 </section>
 
 <section>
+  <h2>Traceability: how well each side's arguments are rooted</h2>
+  <p>Every math object (a formula, parameter, inference or empirical claim that an argument rests on) is graded on two axes. <b>Computation tier</b>: T0 mapped only, T1 a record with asserts, T2 the record has an input from a study or a verified parameter, T3 an R4 check with a script is linked, T4 the check or record is stochastic. <b>Rooting</b> (owner definition, 2026-12-10: a paper with experiments and math, and whatever other research exists with math on the argument): R0 cites no paper, R1 cites papers, none held in full, R2 a cited paper is held in full, R3 the literature is complete and the record reproduces the paper's equation or table. Each object has a required level by its kind; "short of required" counts objects with at least one open gap. An object that several people use is counted once per row.</p>
+  <table class="rm">
+    <thead><tr><th scope="col">Side</th><th scope="col">Objects</th><th scope="col">T0</th><th scope="col">T1</th><th scope="col">T2</th><th scope="col">T3</th><th scope="col">T4</th><th scope="col">R0</th><th scope="col">R1</th><th scope="col">R2</th><th scope="col">R3</th><th scope="col">Short of required</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Day</th><td>138</td><td>23</td><td>20</td><td>27</td><td>14</td><td>54</td><td>34</td><td>10</td><td>93</td><td>1</td><td>133</td></tr>
+      <tr><th scope="row">Critics</th><td>106</td><td>13</td><td>23</td><td>18</td><td>11</td><td>41</td><td>35</td><td>7</td><td>63</td><td>1</td><td>100</td></tr>
+      <tr><th scope="row">Allies of Day</th><td>45</td><td>1</td><td>8</td><td>7</td><td>4</td><td>25</td><td>14</td><td>3</td><td>28</td><td>0</td><td>40</td></tr>
+      <tr><th scope="row">Literature (cited papers)</th><td>34</td><td>6</td><td>9</td><td>3</td><td>4</td><td>12</td><td>1</td><td>1</td><td>31</td><td>1</td><td>31</td></tr>
+      <tr><th scope="row">All 162 objects</th><td><b>162</b></td><td>25</td><td>34</td><td>30</td><td>15</td><td>58</td><td>45</td><td>13</td><td>103</td><td>1</td><td>156</td></tr>
+    </tbody>
+  </table>
+  <p><b>By person</b> (registered speakers with at least 5 objects; every person with an argument has a page in <span class="mono">docs/people/</span> with the same grading per statement):</p>
+  <table class="rm">
+    <thead><tr><th scope="col">Person</th><th scope="col">Objects</th><th scope="col">T0</th><th scope="col">T1</th><th scope="col">T2</th><th scope="col">T3</th><th scope="col">T4</th><th scope="col">R0</th><th scope="col">R1</th><th scope="col">R2</th><th scope="col">R3</th><th scope="col">Short of required</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Vox Day <span class="mono">(day)</span></th><td>138</td><td>23</td><td>20</td><td>27</td><td>14</td><td>54</td><td>34</td><td>10</td><td>93</td><td>1</td><td>133</td></tr>
+      <tr><th scope="row">Zach Hancock <span class="mono">(critic)</span></th><td>45</td><td>5</td><td>8</td><td>8</td><td>5</td><td>19</td><td>17</td><td>2</td><td>26</td><td>0</td><td>42</td></tr>
+      <tr><th scope="row">GG-4 panel member not named in the turn <span class="mono">(critic)</span></th><td>44</td><td>4</td><td>11</td><td>2</td><td>5</td><td>22</td><td>16</td><td>1</td><td>27</td><td>0</td><td>41</td></tr>
+      <tr><th scope="row">Camestros Felapton <span class="mono">(critic)</span></th><td>37</td><td>4</td><td>6</td><td>2</td><td>3</td><td>22</td><td>10</td><td>3</td><td>23</td><td>1</td><td>35</td></tr>
+      <tr><th scope="row">Dennis McCarthy <span class="mono">(critic)</span></th><td>32</td><td>1</td><td>2</td><td>7</td><td>5</td><td>17</td><td>9</td><td>2</td><td>21</td><td>0</td><td>29</td></tr>
+      <tr><th scope="row">Erica <span class="mono">(critic)</span></th><td>32</td><td>3</td><td>7</td><td>4</td><td>3</td><td>15</td><td>14</td><td>2</td><td>16</td><td>0</td><td>31</td></tr>
+      <tr><th scope="row">Sparky_6_4 <span class="mono">(critic)</span></th><td>30</td><td>5</td><td>3</td><td>3</td><td>5</td><td>14</td><td>6</td><td>0</td><td>24</td><td>0</td><td>26</td></tr>
+      <tr><th scope="row">Will Duffy <span class="mono">(ally)</span></th><td>28</td><td>0</td><td>5</td><td>4</td><td>4</td><td>15</td><td>7</td><td>1</td><td>20</td><td>0</td><td>25</td></tr>
+      <tr><th scope="row">Dumb-and-Dumber <span class="mono">(critic)</span></th><td>27</td><td>5</td><td>5</td><td>3</td><td>3</td><td>11</td><td>6</td><td>1</td><td>19</td><td>1</td><td>24</td></tr>
+      <tr><th scope="row">Nesslig20 <span class="mono">(critic)</span></th><td>26</td><td>2</td><td>2</td><td>6</td><td>4</td><td>12</td><td>5</td><td>1</td><td>19</td><td>1</td><td>22</td></tr>
+      <tr><th scope="row">Dr. Dan <span class="mono">(critic)</span></th><td>21</td><td>2</td><td>8</td><td>3</td><td>2</td><td>6</td><td>6</td><td>1</td><td>14</td><td>0</td><td>19</td></tr>
+      <tr><th scope="row">justatest90 <span class="mono">(critic)</span></th><td>17</td><td>1</td><td>2</td><td>1</td><td>3</td><td>10</td><td>2</td><td>0</td><td>14</td><td>1</td><td>14</td></tr>
+      <tr><th scope="row">Matev <span class="mono">(critic)</span></th><td>17</td><td>2</td><td>2</td><td>3</td><td>2</td><td>8</td><td>7</td><td>2</td><td>8</td><td>0</td><td>17</td></tr>
+      <tr><th scope="row">Grayson <span class="mono">(critic)</span></th><td>14</td><td>1</td><td>4</td><td>0</td><td>3</td><td>6</td><td>4</td><td>0</td><td>10</td><td>0</td><td>14</td></tr>
+      <tr><th scope="row">Jan Ghijselen <span class="mono">(critic)</span></th><td>14</td><td>1</td><td>3</td><td>2</td><td>0</td><td>8</td><td>6</td><td>1</td><td>7</td><td>0</td><td>12</td></tr>
+      <tr><th scope="row">P.Z. Myers <span class="mono">(critic)</span></th><td>14</td><td>0</td><td>4</td><td>2</td><td>2</td><td>6</td><td>3</td><td>1</td><td>10</td><td>0</td><td>13</td></tr>
+      <tr><th scope="row">Joe Bowers <span class="mono">(critic)</span></th><td>13</td><td>1</td><td>0</td><td>3</td><td>0</td><td>9</td><td>5</td><td>0</td><td>8</td><td>0</td><td>13</td></tr>
+      <tr><th scope="row">Ola Hössjer <span class="mono">(ally)</span></th><td>11</td><td>0</td><td>1</td><td>2</td><td>1</td><td>7</td><td>2</td><td>2</td><td>7</td><td>0</td><td>10</td></tr>
+      <tr><th scope="row">DarwinZDF42 <span class="mono">(critic)</span></th><td>10</td><td>2</td><td>2</td><td>0</td><td>1</td><td>5</td><td>1</td><td>0</td><td>9</td><td>0</td><td>9</td></tr>
+      <tr><th scope="row">Tricky_Okra8291 <span class="mono">(critic)</span></th><td>10</td><td>1</td><td>1</td><td>3</td><td>1</td><td>4</td><td>3</td><td>0</td><td>7</td><td>0</td><td>9</td></tr>
+      <tr><th scope="row">evocativename <span class="mono">(critic)</span></th><td>9</td><td>0</td><td>2</td><td>0</td><td>0</td><td>7</td><td>1</td><td>1</td><td>6</td><td>1</td><td>7</td></tr>
+      <tr><th scope="row">Paul B. Rimmer <span class="mono">(critic)</span></th><td>9</td><td>0</td><td>2</td><td>1</td><td>0</td><td>6</td><td>2</td><td>0</td><td>6</td><td>1</td><td>7</td></tr>
+      <tr><th scope="row">Dr. Maddie <span class="mono">(critic)</span></th><td>8</td><td>0</td><td>4</td><td>0</td><td>0</td><td>4</td><td>4</td><td>1</td><td>3</td><td>0</td><td>8</td></tr>
+      <tr><th scope="row">Murray Eden <span class="mono">(literature)</span></th><td>7</td><td>1</td><td>4</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>6</td><td>0</td><td>7</td></tr>
+      <tr><th scope="row">keruru <span class="mono">(critic)</span></th><td>7</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3</td><td>0</td><td>3</td><td>4</td><td>0</td><td>7</td></tr>
+      <tr><th scope="row">Fearless_Oil5750 <span class="mono">(ally)</span></th><td>6</td><td>1</td><td>1</td><td>0</td><td>1</td><td>3</td><td>2</td><td>1</td><td>3</td><td>0</td><td>6</td></tr>
+      <tr><th scope="row">Fun-Friendship4898 <span class="mono">(critic)</span></th><td>6</td><td>0</td><td>1</td><td>0</td><td>2</td><td>3</td><td>2</td><td>0</td><td>4</td><td>0</td><td>5</td></tr>
+      <tr><th scope="row">Mansfield <span class="mono">(critic)</span></th><td>6</td><td>0</td><td>1</td><td>0</td><td>1</td><td>4</td><td>1</td><td>1</td><td>3</td><td>1</td><td>4</td></tr>
+      <tr><th scope="row">oscardssmith <span class="mono">(critic)</span></th><td>6</td><td>0</td><td>1</td><td>2</td><td>1</td><td>2</td><td>2</td><td>0</td><td>4</td><td>0</td><td>6</td></tr>
+      <tr><th scope="row">Bill Dembski <span class="mono">(ally)</span></th><td>5</td><td>0</td><td>2</td><td>0</td><td>0</td><td>3</td><td>1</td><td>1</td><td>3</td><td>0</td><td>3</td></tr>
+      <tr><th scope="row">Dene Scoggins <span class="mono">(ally)</span></th><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>5</td><td>3</td><td>0</td><td>2</td><td>0</td><td>5</td></tr>
+      <tr><th scope="row">Wrevellyn <span class="mono">(critic)</span></th><td>5</td><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td><td>1</td><td>0</td><td>4</td><td>0</td><td>5</td></tr>
+    </tbody>
+  </table>
+  <p>Hierarchy nodes by best tier of their objects and R4 checks: T0 6, T1 25, T2 13, T3 26, T4 164 (234 nodes). Load-bearing nodes (33): T3 3, T4 30. Objects meeting their required level: 6 of 162. Open gaps (an object can have several): reproduce 129, search 73, variables 55, papers 37, settle 25, sim 14, link 2.</p>
+  <p>Read the table for both sides alike: a low tier or rooting means the audit has not yet reproduced or sourced the maths behind that argument, not that the argument is wrong; the verdicts above are unchanged. Generated by <span class="mono">research/tools/board/upd25.py</span> from <span class="mono">math_trace.py</span> (the same grading as <span class="mono">docs/research/math/TRACEABILITY.md</span>).</p>
+</section>
+
+<section>
   <h2>Roadmap: everything outstanding</h2>
   <p>One table of every open item, with source, status, blocker, next step, who and cost: <span class="mono">docs/research/ROADMAP.md</span> (120 rows in sections A to D; section E is the ordered path to R5 and the simulator phase). No dates: order and dependencies only.</p>
   <table class="rm">
@@ -538,6 +593,7 @@ table.rm{border-collapse:collapse;font-size:.88rem} table.rm th,table.rm td{bord
 </section>
 
 <footer>Canonical source: <span class="mono">docs/research/</span> in the evo-sim repo (branch <span class="mono">research</span>). Code: reviewed checks in <span class="mono">research/checks/</span>, ad hoc calculations in <span class="mono">research/checks/adhoc/</span>, raw run outputs in <span class="mono">research/checks/results/raw/</span>, and harvest, claim-generator and board scripts in <span class="mono">research/tools/</span>. Results marked "review pending" or "running" are provisional.</footer>
+<!-- upd25 applied 2026-12-10 -->
 <!-- upd24 applied 2026-10-18 -->
 <!-- upd23 applied 2026-10-13 -->
 <!-- upd22 applied 2026-10-13 -->
