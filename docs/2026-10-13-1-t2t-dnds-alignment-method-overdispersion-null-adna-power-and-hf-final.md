@@ -1,6 +1,8 @@
 # Milestone 14: dN/dS on the T2T assemblies, the alignment-method claim, a neutral null for "80 times", ancient-DNA power, and HF final
 *2026-10-13 · stage: R4 (in progress) · HF `edfe33c`, `c2ac2c3`, `06978f1`; L1b `0fe3c7f`, `5e64f0a`, `188ea43`, `098ac12`; L1c `536b19b`, `0e0e840`, `b9e83e0`, `140a69a`; L1b/L1c integration `cf03b3b`; FMnull `48241c7`, `408ba53`, `b3c0ab3`, `2802425`, `7c0e33e`; L5 `0e6da82`, `1ffdade`, `0b0431c`, `cb5ed16`; refresh `10bdee6`; criticality pass vii `20bcecf`; catch-up items `db2d16d`, `e03f516`, `3f881b0`, `44cf0c5`*
 
+> **Update (2026-12-11):** C1a's sign, untested below, was tested by L5-C1a ([milestone 15](2026-12-11-1-human-map-cap-mutator-dfe-gene-flow-overlap-and-panel-sign.md)). Against a random SNP panel the 1240k panel gives fewer events on the blog statistic (rho 0.21 to 0.72 at s >= 0.03), but the band is SENSITIVE and the comparator failed validation, so nothing moved: C1a external stays `contested`, C1 `supported`. On Day's Z50 the panel can give more events (post hoc). The L5 table's "effectively 0" at s <= 0.01 is L5's formula; under L5-C1a's Day-favourable two-point bracket, Z50 at Day's s = 1e-3 carries about 1.4 to 25 expected events (PH-2, outside that check's licence, not yet ruled on).
+
 This milestone covers everything since [milestone 13](2026-10-11-1-dnds-ten-of-twelve-410m-and-alpha.md).
 
 **What a reader most needs first.**
