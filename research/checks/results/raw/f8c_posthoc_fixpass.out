@@ -1,0 +1,29 @@
+POST HOC (F8c fix pass). Inputs: raw/f8c_m105.json; wf.diffusion_cond_fix_time
+Day's base (2/s) ln(2 Ne s) = 14648.16; 18,310 / 14,648 = 1.2500
+
+[C1/C5] R1 on the stated base (1 - d) and on the corrected base (1/d - 1)
+  Day's stated d 0.80: stated base 20.0%; corrected base 25.0%
+  audit's d 0.7890: stated base 21.1%; corrected base 26.7%
+
+[C2/C3] 14,648 x rho, and how far Day's 18,310 lies from it
+  per-generation (V3_B100_2Ns3) rho_C=1.0005: 14,655 gen; 18,310 exceeds it by 24.9% (corrected base), 20.0% (stated base)
+  per-generation (V3_B100_2Ns3) rho_obs=0.9791: 14,342 gen; 18,310 exceeds it by 27.7% (corrected base), 21.7% (stated base)
+  hazard (V1_B100_2Ns3) rho_C=1.1038: 16,168 gen; 18,310 exceeds it by 13.3% (corrected base), 11.7% (stated base)
+  hazard (V1_B100_2Ns3) rho_obs=1.0926: 16,004 gen; 18,310 exceeds it by 14.4% (corrected base), 12.6% (stated base)
+
+[D1/K4] V1 cells against rho = 1 (Ne scaling alone, s as given)
+  V1_B100_2Ns3: rho_obs 1.0926; z vs 1 = 5.5; outside 5% of 1: True
+  V1_B100_2Ns30: rho_obs 1.2153; z vs 1 = 24.8; outside 5% of 1: True
+  V1_B1000_2Ns300: rho_obs 1.2413; z vs 1 = 29.6; outside 5% of 1: True
+  s_gen / s = 0.7783 (2Ns 3), 0.7784 (2Ns 30/300); audit d 0.7890; (s_gen/s)/d = 0.9864; deterministic limit s/s_gen = 1.2847 vs 1/d 1.2674
+
+[D2/D3] hazard cells at strong selection against 1/d (non-discriminating, no prediction)
+  V1_B100_2Ns30: rho_obs 1.2153; 1/d / rho_obs = 1.0429; 20 x rho_obs = 24.3 gen
+  V1_B1000_2Ns300: rho_obs 1.2413; 1/d / rho_obs = 1.0210; 20 x rho_obs = 24.8 gen
+  20 x deterministic limit = 25.7 gen
+
+[C4] neutral conditional time from one copy (E2, N0 cell)
+  t_fix / (4 Ne_hat) = 1.0224 against Day's 1/d = 1.2500 (40,000 -> 50,000); 40,000 x ratio = 40,896
+
+[C6] Kimura-Ohta conditional time, Ne 1e4, p = 1/2N
+  genic s 1.5e-4: 28,898.1 gen (1.97 x 14,648); s as homozygote coeff (genic s/2): 35,857.2
