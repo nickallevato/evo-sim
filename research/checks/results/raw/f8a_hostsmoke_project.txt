@@ -1,0 +1,9 @@
+projection: 148 tasks, CPU 42.5 h, wall 10.6 h on 4 procs, max peak RSS 1104 MB (x4 = 4417 MB); fits: False
+  S1|line36.8|M2000|MU1024: 1.9167 CPU-s/gen
+  S1|line36.8|M2000|MU512: 0.8376 CPU-s/gen
+  D|line36.8|M2000|MU320: 0.4548 CPU-s/gen
+  S3|line36.8|M5000|MU64: 0.3903 CPU-s/gen
+  S1|line36.8|M2000|MU128: 0.2710 CPU-s/gen
+  D|line1.5|M2000|MU320: 0.2495 CPU-s/gen
+  S1|line36.8|M2000|MU64: 0.1377 CPU-s/gen
+  S2|line1.5|M2000|MU64: 0.0867 CPU-s/gen

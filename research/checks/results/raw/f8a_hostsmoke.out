@@ -1,0 +1,101 @@
+VM {"VM": true, "rows": [["line36.8", 0.01, 0.00978, 0.009900663346622374], ["line36.8", 0.1, 0.091605, 0.09063462346100909], ["line36.8", 0.5, 0.31604, 0.31606027941427883], ["g23-between", null, 0.499645, 0.5], ["g23-within", 0.1, 0.090765, 0.09063462346100909]]}
+hostsmoke: 45 tasks, nproc 4, start 2026-12-10T17:39:41-0700
+done H|free|lam0.8|R100 rep 0 cpu 6.4 s rss 32 MB
+done H|line1.5|lam0.8|R100 rep 0 cpu 8.8 s rss 34 MB
+done H|free|lam0.4|R10 rep 0 cpu 5.5 s rss 31 MB
+done H|line36.8|lam0.8|R100 rep 0 cpu 22.3 s rss 34 MB
+done H|g23|lam0.8|R100 rep 0 cpu 23.0 s rss 34 MB
+done H|g23|lam0.8|R100 rep 1 cpu 23.5 s rss 35 MB
+done H|free|lam0.4|R10 rep 1 cpu 5.2 s rss 31 MB
+done H|free|lam0.4|R20 rep 0 cpu 5.2 s rss 31 MB
+done H|line36.8|lam0.4|R10 rep 0 cpu 18.9 s rss 33 MB
+done H|line36.8|lam0.4|R20 rep 0 cpu 19.1 s rss 34 MB
+done H|g23|lam0.4|R10 rep 0 cpu 20.4 s rss 35 MB
+done H|line1.5|lam0.4|R10 rep 0 cpu 5.0 s rss 32 MB
+done H|g23|lam0.4|R20 rep 0 cpu 20.2 s rss 34 MB
+done H|line1.5|lam0.4|R20 rep 0 cpu 5.4 s rss 33 MB
+done H|free|lam0.2|R10 rep 0 cpu 2.5 s rss 31 MB
+done H|free|lam0.2|R10 rep 1 cpu 3.1 s rss 31 MB
+done VH|free|lam0.4|R10 rep 0 cpu 5.5 s rss 32 MB
+done VH|free|lam0.4|R10 rep 1 cpu 5.1 s rss 32 MB
+done VH|free|lam0.2|R10 rep 0 cpu 3.3 s rss 32 MB
+done H|line1.5|lam0.2|R10 rep 0 cpu 3.5 s rss 32 MB
+done VH|free|lam0.2|R10 rep 1 cpu 4.1 s rss 32 MB
+done H|line36.8|lam0.2|R10 rep 0 cpu 16.7 s rss 32 MB
+done H|g23|lam0.2|R10 rep 0 cpu 18.6 s rss 32 MB
+done D|line36.8|M2000|MU320 rep 0 cpu 995.1 s rss 397 MB
+done S1|line36.8|M2000|MU512 rep 0 cpu 2093.9 s rss 677 MB
+done D|line36.8|M2000|MU320 rep 1 cpu 1137.1 s rss 379 MB
+done D|line1.5|M2000|MU320 rep 0 cpu 623.7 s rss 284 MB
+done S3|line36.8|M5000|MU64 rep 0 cpu 928.0 s rss 381 MB
+done S3|line36.8|M5000|MU64 rep 1 cpu 975.7 s rss 379 MB
+done S1|line36.8|M2000|MU128 rep 0 cpu 677.5 s rss 240 MB
+done S2|line1.5|M2000|MU64 rep 0 cpu 216.6 s rss 154 MB
+done S1|line36.8|M2000|MU64 rep 0 cpu 344.3 s rss 176 MB
+done S1|line36.8|M2000|MU32 rep 0 cpu 190.0 s rss 105 MB
+done D|line36.8|M2000|MU32 rep 0 cpu 188.2 s rss 101 MB
+done D|line1.5|M2000|MU32 rep 0 cpu 99.2 s rss 78 MB
+done D|line1.5|M2000|MU3.2 rep 0 cpu 14.9 s rss 32 MB
+done D|line36.8|M2000|MU3.2 rep 0 cpu 57.3 s rss 38 MB
+done D|line1.5|M2000|MU0.32 rep 0 cpu 4.6 s rss 26 MB
+done D|line36.8|M2000|MU0.32 rep 0 cpu 37.1 s rss 29 MB
+done D|clonal|M2000|MU32 rep 0 cpu 6.5 s rss 26 MB
+done D|clonal|M2000|MU3.2 rep 0 cpu 1.5 s rss 24 MB
+done D|clonal|M2000|MU0.32 rep 0 cpu 0.9 s rss 24 MB
+done D|clonal|M2000|MU320 rep 0 cpu 40.7 s rss 41 MB
+done S1|line36.8|M2000|MU1024 rep 1 cpu 4769.3 s rss 1104 MB
+done S1|line36.8|M2000|MU1024 rep 0 cpu 4791.7 s rss 1093 MB
+hostsmoke finished in 5119 s
+| cell | n | rate | SE | k0 | R_int | SE | n_mid | n_active | ext | CPU-s/rep | peak MB |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| D|clonal|M2000|MU0.32 | 1 | 0.008 | nan | 0.006281 | 1.274 | nan | 1 | 1 | 0 | 1 | 24 |
+| D|clonal|M2000|MU3.2 | 1 | 0.008 | nan | 0.06281 | 0.127 | nan | 9 | 9 | 0 | 1 | 24 |
+| D|clonal|M2000|MU32 | 1 | 0.064 | nan | 0.6281 | 0.102 | nan | 12 | 12 | 0 | 7 | 26 |
+| D|clonal|M2000|MU320 | 1 | 0.37 | nan | 6.281 | 0.059 | nan | 62 | 62 | 0 | 41 | 41 |
+| D|line1.5|M2000|MU0.32 | 1 | 0.004 | nan | 0.006281 | 0.637 | nan | 1 | 1 | 0 | 5 | 26 |
+| D|line1.5|M2000|MU3.2 | 1 | 0.058 | nan | 0.06281 | 0.923 | nan | 26 | 26 | 0 | 15 | 32 |
+| D|line1.5|M2000|MU32 | 1 | 0.316 | nan | 0.6281 | 0.503 | nan | 113 | 113 | 0 | 99 | 78 |
+| D|line1.5|M2000|MU320 | 1 | 1.098 | nan | 6.281 | 0.175 | nan | 333 | 333 | 0 | 624 | 284 |
+| D|line36.8|M2000|MU0.32 | 1 | 0 | nan | 0.006281 | 0.000 | nan | 2 | 2 | 0 | 37 | 29 |
+| D|line36.8|M2000|MU3.2 | 1 | 0.066 | nan | 0.06281 | 1.051 | nan | 24 | 24 | 0 | 57 | 38 |
+| D|line36.8|M2000|MU32 | 1 | 0.572 | nan | 0.6281 | 0.911 | nan | 219 | 219 | 0 | 188 | 101 |
+| D|line36.8|M2000|MU320 | 2 | 3.559 | 0.007 | 6.281 | 0.567 | 0.001 | 1240 | 1240 | 0 | 1066 | 397 |
+| H|free|lam0.2|R10 | 2 | 0.167 | 0.009 | 0.2 | 0.835 | 0.045 | 67 | 160 | 0 | 3 | 31 |
+| H|free|lam0.4|R10 | 2 | 0.408 | 0.01 | 0.4 | 1.020 | 0.025 | 122 | 257 | 0 | 5 | 31 |
+| H|free|lam0.4|R20 | 1 | 0.402 | nan | 0.4 | 1.005 | nan | 115 | 252 | 0 | 5 | 31 |
+| H|free|lam0.8|R100 | 1 | 0.746 | nan | 0.8 | 0.932 | nan | 163 | 332 | 0 | 6 | 32 |
+| H|g23|lam0.2|R10 | 1 | 0.146 | nan | 0.2 | 0.730 | nan | 62 | 146 | 0 | 19 | 32 |
+| H|g23|lam0.4|R10 | 1 | 0.392 | nan | 0.4 | 0.980 | nan | 124 | 268 | 0 | 20 | 35 |
+| H|g23|lam0.4|R20 | 1 | 0.356 | nan | 0.4 | 0.890 | nan | 114 | 244 | 0 | 20 | 34 |
+| H|g23|lam0.8|R100 | 2 | 0.776 | 0.042 | 0.8 | 0.970 | 0.052 | 165 | 342 | 0 | 23 | 35 |
+| H|line1.5|lam0.2|R10 | 1 | 0.154 | nan | 0.2 | 0.770 | nan | 63 | 159 | 0 | 4 | 32 |
+| H|line1.5|lam0.4|R10 | 1 | 0.35 | nan | 0.4 | 0.875 | nan | 98 | 235 | 0 | 5 | 32 |
+| H|line1.5|lam0.4|R20 | 1 | 0.422 | nan | 0.4 | 1.055 | nan | 106 | 262 | 0 | 5 | 33 |
+| H|line1.5|lam0.8|R100 | 1 | 0.776 | nan | 0.8 | 0.970 | nan | 153 | 337 | 0 | 9 | 34 |
+| H|line36.8|lam0.2|R10 | 1 | 0.16 | nan | 0.2 | 0.800 | nan | 61 | 145 | 0 | 17 | 32 |
+| H|line36.8|lam0.4|R10 | 1 | 0.344 | nan | 0.4 | 0.860 | nan | 115 | 248 | 0 | 19 | 33 |
+| H|line36.8|lam0.4|R20 | 1 | 0.38 | nan | 0.4 | 0.950 | nan | 123 | 263 | 0 | 19 | 34 |
+| H|line36.8|lam0.8|R100 | 1 | 0.874 | nan | 0.8 | 1.093 | nan | 171 | 345 | 0 | 22 | 34 |
+| S1|line36.8|M2000|MU1024 | 2 | 8.689 | 0.059 | 20.28 | 0.429 | 0.003 | 4777 | 4777 | 0 | 4781 | 1104 |
+| S1|line36.8|M2000|MU128 | 1 | 2.144 | nan | 2.535 | 0.846 | nan | 1040 | 1040 | 0 | 677 | 240 |
+| S1|line36.8|M2000|MU32 | 1 | 0.592 | nan | 0.6336 | 0.934 | nan | 255 | 255 | 0 | 190 | 105 |
+| S1|line36.8|M2000|MU512 | 1 | 5.766 | nan | 10.14 | 0.569 | nan | 3030 | 3030 | 0 | 2094 | 677 |
+| S1|line36.8|M2000|MU64 | 1 | 1.156 | nan | 1.267 | 0.912 | nan | 543 | 543 | 0 | 344 | 176 |
+| S2|line1.5|M2000|MU64 | 1 | 0.58 | nan | 1.267 | 0.458 | nan | 278 | 278 | 0 | 217 | 154 |
+| S3|line36.8|M5000|MU64 | 2 | 1.155 | 0.037 | 1.267 | 0.911 | 0.029 | 532 | 532 | 0 | 952 | 381 |
+| VH|free|lam0.2|R10 | 2 | 0.165 | 0.007 | 0.2 | 0.825 | 0.035 | nan | 156 | 0 | 4 | 32 |
+| VH|free|lam0.4|R10 | 2 | 0.358 | 0.008 | 0.4 | 0.895 | 0.020 | nan | 253 | 0 | 5 | 32 |
+
+VM (mask vs Haldane): True [['line36.8', 0.01, 0.00978, 0.009900663346622374], ['line36.8', 0.1, 0.091605, 0.09063462346100909], ['line36.8', 0.5, 0.31604, 0.31606027941427883], ['g23-between', None, 0.499645, 0.5], ['g23-within', 0.1, 0.090765, 0.09063462346100909]]
+VH (hard_map_run free vs H2.run): False [('lam0.2 R10 k', np.float64(-0.17541160386140614)), ('lam0.4 R10 k', np.float64(-3.904344047215158))] [('lam0.2 R10 n_open', np.float64(-0.6631998609872699)), ('lam0.4 R10 n_open', np.float64(-1.3720381227298653))]
+
+Exponents a (ratio):
+  line36.8 0.32->32: a = nan +- nan (ratio nanx)
+  line36.8 3.2->320: a = 0.866 +- nan (ratio 53.9x)
+  line1.5 0.32->32: a = 0.949 +- nan (ratio 79.0x)
+  line1.5 3.2->320: a = 0.639 +- nan (ratio 18.9x)
+  clonal 0.32->32: a = 0.452 +- nan (ratio 8.0x)
+  clonal 3.2->320: a = 0.833 +- nan (ratio 46.2x)
+
+BANDS: M-604 soft S-X (n_mid* = 4776.75); M-604 hard engine invalid (VH failed); M-505 A-M unresolved
+PREDICTIONS: P1=hit P2=hit P3=hit P4=hit P5=miss P6=miss P7=hit P7b=hit P8=miss P9=miss P10=hit
