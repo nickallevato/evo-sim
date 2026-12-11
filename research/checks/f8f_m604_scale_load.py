@@ -313,7 +313,13 @@ NPROC_MAX, COST_MARGIN, RSS_MARGIN, WALL_MAX_H = 6, 1.3, 1.25, 5.0
 # for Arm S only, because CPU time on na-workhorse is free (owner: compute pace not a constraint) and every
 # registered cell then runs.  Arm L is unchanged (its gate passed at drop level 1 under the 5.0 h cap and is
 # running).  Nothing else changes: same cells, drop order, nproc rule, margins, seeds, bands and predictions.
-WALL_MAX_H_ARM = {"S": 15.5, "L": WALL_MAX_H}
+WALL_MAX_H_ARM = {"S": 15.5, "L": 15.5}  # L lifted post hoc 2026-12-11 (see below)
+# POST HOC (lead, 2026-12-11 ~18:00 UTC, after Arm L main and analyse at drop level 1 were collected and its
+# write-up R4-F8f-L.md (b6ab2f9) was read): the write-up flagged that the two arms' gate overruns were handled
+# differently (Arm S cap lifted, Arm L pair dropped).  For symmetry the lead lifts Arm L's cap to 15.5 h too, so
+# the gate re-run selects drop level 0 and `main L auto` runs only the dropped N 1e4 pair (done tasks are skipped).
+# This is NOT blind: Arm L's N 1000 results were seen.  The N 1e4 pair is reported as a post hoc extension;
+# no Arm L band or prediction already scored is re-scored on it.
 RSS_BUDGET = {"S": 8000.0, "L": 6000.0}
 DROP = {"S": [["S|S10|line36.8|M20000|MU1024"], ["S|S03|line36.8|M20000|MU16"], ["S|S10|line36.8|M20000|MU8"]],
         "L": ["N10000", "sv0.5"]}

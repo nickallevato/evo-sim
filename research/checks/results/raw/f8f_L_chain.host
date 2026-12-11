@@ -15,3 +15,4 @@ ed95940b71c40bb9bc2d8af20c71898c  f8f_L_chain.out
 6fd72696884eb9d2684a034c77d4cb71  f8f_L_gate.json
 9735ae40ede0ddd244b54c7ce9bdc654  f8f_L_hostsmoke.jsonl
 c38d9af448b52106a9fe0a8a9af87a39  f8f_L_analysis_hostsmoke.json
+correction 2026-12-11T17:16Z (lead): the 'finished' line above is wrong: Arm L main started 2026-12-11T15:24:58Z and ran 5802 s, so analyse finished about 17:01:40Z (file mtimes shown in -0700 on the workstation). md5s above unchanged.
