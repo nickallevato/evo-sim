@@ -1,0 +1,38 @@
+== bands per s (8 main cells; rule C on the bound)
+  s=0.001  Rd-S base CRITIC       sens {'h': 'MIXED', 'gy20': 'MIXED', 'w': 'CRITIC', 'panel': 'CRITIC'} -> SENSITIVE; Rd-P CRITIC; Rd-F CRITIC; S*_TB ['v66|Z50']; max TB_S* 0.8929
+  s=0.003  Rd-S base MIXED        sens {'h': 'MIXED', 'gy20': 'MIXED', 'w': 'MIXED', 'panel': 'MIXED'} -> robust; Rd-P MIXED; Rd-F CRITIC; S*_TB ['v66|Z50']; max TB_S* 204.5
+  s=0.01   Rd-S base NOT-EXCLUDED sens {'h': 'NOT-EXCLUDED', 'gy20': 'NOT-EXCLUDED', 'w': 'NOT-EXCLUDED', 'panel': 'NOT-EXCLUDED'} -> robust; Rd-P MIXED; Rd-F NOT-EXCLUDED; S*_TB ['v66|Z50']; max TB_S* 4.234e+07
+
+== validations in analyse
+  V-formula (E_L5 <= TB_cell everywhere): PASS
+
+== PH-2 and bracket figures against TB (main cells)
+  PH-2 const1e4  bracket 1.428 TB 0.002819 -> EXCLUDED (ratio 506)
+  PH-2 Gravel    bracket 3.148 TB 3.69e-10 -> EXCLUDED (ratio 8.53e+09)
+  PH-2 Gazave    bracket 1.663 TB 0.02429 -> EXCLUDED (ratio 68.4)
+  PH-2 Nelson    bracket 24.71 TB 4.807e-45 -> EXCLUDED (ratio 5.14e+45)
+  B10 blog bracket / TB, 16 main cells at s <= 3e-3: min 7.9e+10 max 6.17e+94; excluded 16 of 16
+  C1a (e) R_tp vs TB_R, hard s <= 3e-3: excluded 21 of 24
+
+== overlap
+  s=0.001 {'cell': 'Gazave hard', 'cand': 'v66|Z50', 'k_star': 2, 'links_per_snp': 18.59032369093864}
+  s=0.003 {'cell': 'Gazave hard', 'cand': 'v66|Z50', 'k_star': 1, 'links_per_snp': 22.7212054305039}
+  s=0.01 {'cell': 'Gazave hard', 'cand': 'v66|Z50', 'k_star': 1, 'links_per_snp': 34.93331459820562}
+
+== predictions
+  A1 regimes 2+3 >= 90% (8 scored): hit
+  A2 base CRITIC at 1e-3 and 3e-3: miss
+  A3 SENSITIVE at 1e-3 via (h) or (gy20): hit
+  A4 not CRITIC at 1e-2: hit
+  A5 PH-2 and B10 brackets excluded by >= 10x: hit
+  A6 S*_TB = Z50 v66 in every main cell at s <= 3e-3: hit
+  A7 TB_P <= 1e-2 at s = 1e-3: hit
+  A8 R_tp excluded in every hard main cell at s <= 3e-3: miss
+  Day-side prediction: miss
+  Critic-side prediction: miss
+
+== proposed moves (section 5; stage 1 moves no value)
+  R-a: keeps its value; not settled by the bound; stage 2
+  R-b: keeps its value; not settled at s = [0.001, 0.003, 0.01]; stage 2
+  Readings Rd-S / Rd-P / Rd-F agree at each s: {0.001: True, 0.003: False, 0.01: False}
+  C external field, C1, C1a: no move.

@@ -1,0 +1,40 @@
+V-keys: PASS
+  V-rep const1e4: 1.4279 vs printed 1.428
+  V-rep Gravel: 3.1484 vs printed 3.148
+  V-rep Gazave: 1.6625 vs printed 1.663
+  V-rep Nelson: 24.713 vs printed 24.71
+V-rep: PASS
+  V-MC u0=0.3 z=0.05: empirical 0.2359 bound 0.9512 ok
+  V-MC u0=0.3 z=0.10: empirical 0.1522 bound 0.8187 ok
+  V-MC u0=0.3 z=0.15: empirical 0.0841 bound 0.6376 ok
+  V-MC u0=0.3 z=0.20: empirical 0.04185 bound 0.4493 ok
+  V-MC u0=0.5 z=0.05: empirical 0.2142 bound 0.9512 ok
+  V-MC u0=0.5 z=0.10: empirical 0.1087 bound 0.8187 ok
+  V-MC u0=0.5 z=0.15: empirical 0.0424 bound 0.6376 ok
+  V-MC u0=0.5 z=0.20: empirical 0.008775 bound 0.4493 ok
+V-MC: PASS
+  V-neutral const1e4       v62|Z50   L5 neutral 0 <= bound 7.69e-07 ok
+  V-neutral const1e4       v66|Z50   L5 neutral 0 <= bound 0.000116 ok
+  V-neutral const1e4       blog|B10  L5 neutral 0 <= bound 1.02e-20 ok
+  V-neutral Gravel         v62|Z50   L5 neutral 0 <= bound 4.11e-15 ok
+  V-neutral Gravel         v66|Z50   L5 neutral 0 <= bound 1.09e-09 ok
+  V-neutral Gravel         blog|B10  L5 neutral 0 <= bound 4.29e-37 ok
+  V-neutral Gazave         v62|Z50   L5 neutral 0 <= bound 8.64e-06 ok
+  V-neutral Gazave         v66|Z50   L5 neutral 0 <= bound 0.00055 ok
+  V-neutral Gazave         blog|B10  L5 neutral 0 <= bound 1.39e-18 ok
+  V-neutral Nelson         v62|Z50   L5 neutral 0 <= bound 2.25e-56 ok
+  V-neutral Nelson         v66|Z50   L5 neutral 0 <= bound 3.29e-27 ok
+  V-neutral Nelson         blog|B10  L5 neutral 0 <= bound 6.04e-104 ok
+  V-neutral const1e4_gy20  v62|Z50   L5 neutral 0 <= bound 9.6e-05 ok
+  V-neutral const1e4_gy20  v66|Z50   L5 neutral 0 <= bound 0.00324 ok
+  V-neutral const1e4_gy20  blog|B10  L5 neutral 0 <= bound 1.92e-16 ok
+  V-neutral Gravel_gy20    v62|Z50   L5 neutral 0 <= bound 6.2e-12 ok
+  V-neutral Gravel_gy20    v66|Z50   L5 neutral 0 <= bound 7.32e-08 ok
+  V-neutral Gravel_gy20    blog|B10  L5 neutral 0 <= bound 6.95e-31 ok
+V-neutral: PASS
+V-mono: PASS
+  V-copy hard s=0.003: n_kept 685 ok
+  V-copy standing s=0.003: n_kept 1012 ok
+V-copy: PASS
+GATE PASS (10.9s)
+gate 209932KB 11.54s

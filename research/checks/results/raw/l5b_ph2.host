@@ -1,0 +1,9 @@
+host: na-garage.allevato.io (workstation; registered as local-only arithmetic, <500 MB, <1 min)
+Fri Dec 11 03:32:47 PM UTC 2026
+commit 7f56d86 (L5b registration)
+gate 11.5 s 210 MB exit 0; main 19.4 s 203 MB exit 0; analyse exit 0
+0f801f2f11a3c1ca467a0f76936998a3  research/checks/l5b_ph2_weak_s.py
+00dbb06c14165842615bcb92e2a450b7  research/checks/results/raw/l5b_ph2/l5b_ph2_main.json
+48c81b7a14557f5f60b1386dfaf2421b  research/checks/results/raw/l5b_ph2_analysis.txt
+88fdc6ac9ab4f3f1ef9d8b7f62cd3377  research/checks/results/raw/l5b_ph2_gate.out
+721f42aefcaaf0a0885b039df51051bf  research/checks/results/raw/l5b_ph2_main.out
