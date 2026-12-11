@@ -1,0 +1,8 @@
+# Alias registry for argument ids (research/tools/arg_map.py index appends; append-only, never edit or delete an entry).
+# An id is a hash of (source map, locator, quote); correcting a locator or quote changes it. old -> new keeps old citations resolvable.
+aliases:
+  - old: AR-d8da96
+    new: AR-0e4fdd
+    date: '2026-12-10'
+    source: evo005
+    reason: 'locator corrected (same source map and quote): evo005@LNone -> evo005@after ''And all of this is before taking overlapping generations into account.'' (backfilled from git 1d11257)'

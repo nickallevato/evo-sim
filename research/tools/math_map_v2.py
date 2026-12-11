@@ -587,6 +587,7 @@ function startRouting(go){
   window.addEventListener('hashchange', function(){ var h = decodeURIComponent(location.hash.slice(1)); if (h) go(h); });
   document.addEventListener('click', function(e){ var g = e.target.closest('[data-go]'); if (!g || e.ctrlKey || e.metaKey) return; e.preventDefault(); navigate(g.dataset.go); });
 }
+function canonId(id){ var al = (D.meta && D.meta.aliases) || {}; if (al[id]) { id = al[id]; history.replaceState(null, '', location.pathname + location.search + '#' + id); } return id; }
 function known(id){ return !!(N[id] || O[id] || A[id] || (id.indexOf('P-') === 0 && P[id.slice(2)])); }
 
 /* ---------- pan / zoom for a transformed world element ---------- */
@@ -868,6 +869,7 @@ function expandTo(id){ var n = N[id]; if (!n) { var u = O[id] && primaryNode(id)
   var x = N[id].p, b = N[id].b; while (N[x] && N[x].b === b) { open[x] = true; if (x === 'ROOT' || x === b) break; x = N[x].p; } }
 /* ---- routing ---- */
 function go(id){
+  id = canonId(id);
   if (!known(id)) return;
   if (A[id]) { tr = id; trObj = A[id][7][0] || null; var ab = branchOf(id); if (ab && BR[ab] && ab !== cur) { cur = ab; brnav(); } trQ = ''; tAll = false; showTab('trace'); return; }
   if (id.indexOf('P-') === 0) { sel = id; panelOpt = {}; fillPanel(id); if (tab === 'map') highlight(); return; }
@@ -1192,6 +1194,7 @@ function fillPanel(id, keep){ panel.innerHTML = '<button class="x" aria-label="C
 function openPanel(id){ sel = id; panelOpt = {}; fillPanel(id); applyFocus(); }
 function closePanel(){ sel = null; hlq = null; panel.classList.remove('on'); applyFocus(); }
 function go(id){
+  id = canonId(id);
   if (!known(id)) return;
   showPeople(false);
   if (id.indexOf('P-') === 0) { endTour(); sel = id; hlq = null; panelOpt = {}; fillPanel(id); applyFocus(); return; }

@@ -81,7 +81,15 @@ def collect():
     for a in args:
         arglist.append([a["id"], a["speaker"], a["side"], a["rh"], trunc(a["quote"]), a["source"], a["locator"],
                         [x for x in a["objects"] if x in oids], [x for x in a["nodes"] if x in nids]])
+    import arg_map  # alias registry: old #AR-id deep links redirect to the current id
+    live = {a["id"] for a in args}
+    aliases = {}
+    for old in arg_map.load_aliases():
+        new, _ = arg_map.canon(old)
+        if new in live and new != old:
+            aliases[old] = new
     return nodes, objects, arglist, dict(
+        aliases=aliases,
         unresolved_arg_nodes=sorted({x for a in args for x in a["nodes"] if x not in nids}),
         n_args=len(args), r4=len(r4))
 
@@ -479,6 +487,7 @@ function bind(){
 }
 function fromHash(){
   var h=decodeURIComponent(location.hash.replace(/^#/,''));if(!h)return;
+  var al=(D.meta&&D.meta.aliases)||{};if(al[h]){h=al[h];history.replaceState(null,'','#'+h)}
   if(byId[h])return void select(h,{nohash:true});
   if(arg[h]){var a=arg[h];var t=a[7][0]||a[8][0];if(t)select(t,{nohash:true})}
 }

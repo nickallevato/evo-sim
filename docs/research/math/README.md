@@ -111,3 +111,5 @@ Every mapped argument (one row of a source map: a located verbatim statement, it
 - `cards` writes one work card per object short of the standard.
 
 Cite an argument as `AR-xxxxxx` in claim files, reviews and posts. A row edit changes its id, and `index` reports ids that disappeared.
+
+Ids are never renumbered. A row edit (a corrected locator or quote) changes the hash, so `index` also keeps `arg-aliases.yaml` (committed, append-only: old id, new id, date, source, reason). When an id disappears and exactly one new row has the same source map and quote (or the same source map and locator), `index` appends the mapping itself and prints it; an id with no unique match is only reported. `show <old id>` follows the aliases and says so, and an old `#AR-xxxxxx` deep link in `tree.html`, `notebook.html` and `ledger.html` redirects to the current id. Example: `AR-d8da96` (evo005@LNone) is now `AR-0e4fdd`. Never edit or delete an alias entry; cite the current id in new text.
