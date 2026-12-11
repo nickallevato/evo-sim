@@ -3,6 +3,8 @@
 
 > **Update (2026-10-13):** three sections below are changed by [milestone 14](2026-10-13-1-t2t-dnds-alignment-method-overdispersion-null-adna-power-and-hf-final.md). **L1:** the T2T rerun (L1b) gives 0.271 on all genes and 0.238 on one2one genes with bases paired by alignment column, so the complete-extraction route is closed for that alignment and annotation; a naive position-by-position extraction reads 0.853, a candidate error class credited to neither side, and the inference that mispairing must sit in most genes is withdrawn (13.7% of genes carry it). Day's alignment-method explanation (new claim DN6, L1c) is external `contested`, fidelity `misread`, both reading-dependent. **HF** is final: no verdict value changed. **A2e** external moved to `contradicted`, scoped to the any-effect-size count, on the Uricchio full text (2026-10-11).
 
+> **Update (2026-12-11):** A2e external went back to `pending` on 2026-10-13 (owner decision D-21: one review where three were required), not a finding that `contradicted` was wrong. L3's asymptotic-MK run (2026-11-01) gave P = -0.0200, interval [-0.0743, 48.9101], band B5, licensed value `contested`, and moved nothing. A2e fidelity is now `unverifiable`, pending the owner's approval. See [milestone 15b](2026-12-11-2-catch-up-reviews-81-to-98-and-weekly-refreshes.md).
+
 This milestone covers what was done since [milestone 12](2026-10-10-12-mesas-replicated-median-25-and-k-to-64000.md):
 - **A2e-alpha:** published alpha estimates against the roughly 191 adaptive-substitution threshold in A2e;
 - **GAP-06 and GAP-07t:** Yoo 2025's mutation rate and generation times through Day's numbers; the divergence-event count on the T2T ape alignment;
