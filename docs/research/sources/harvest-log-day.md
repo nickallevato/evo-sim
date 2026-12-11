@@ -368,3 +368,6 @@ Purpose: the owner asked what "Triveritas" is and whether it can be applied to t
 
 ## Refresh 2026-10-13 (checked about 19:00-19:40 UTC, Day side; cut-off of last pass 2026-10-12 about 15:40 UTC)
 voxday.net feed (4 new evolution-tagged posts 10-13, one off topic "Nations are People"), re-fetch of "The Fourth Mechanism" (body identical to the 10-12 copy) and "The Method is the Conclusion" (one edited sentence, typo fix), Zenodo "Day, Vox" pages 1-2 (39 records, no new id; record 22903977 retitled and file replaced, modified 2026-10-13 15:07 UTC; the new PDF adds a closed-form F(T) = exp(-pi^2 Ne / T) and "Day and Athos (2026b)"), Substack archives (Sigma Game, AI Central, McCarthy, keruru, Dembski, Tree of Woe, Veriphysics: nothing on evolution), Bluesky search "Vox Day" (no dN/dS content). Held raw text used for Q279-Q280 (Drift Deathmarch). Pitfall: the Method post's `updated` stamp (15:23:03 UTC 10-12) is after the earlier fetch; the only text change is "As it turns out, discovered that" to "What we discovered is that". Details: `refresh-2026-10-13.md`.
+
+## Refresh 2026-12-11
+Feed, `/tag/evolution/`, four new posts (12-09 to 12-10), Zenodo p1 fetched; no evolution post, 39 Zenodo records unchanged. No quotes or bib rows added. See `refresh-2026-12-11.md`.
