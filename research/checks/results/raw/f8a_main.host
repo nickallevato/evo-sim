@@ -14,3 +14,4 @@ collected 2026-12-11T11:57Z md5:
 a09a08f20d92bc739a7a65566f9cded8  f8a_main_p2.out
 a65effd1e858a77ee1cc4b2afa9d4725  f8a_analysis.json
 02799c85c0b863e33947cf51e7219dbd  f8a_analyse.txt
+correction 2026-12-11T12:03Z (lead): f8a_main.jsonl has 150 lines = 2 phase headers + 148 tasks; the 'finished' line above (and commit 273a1cb message) said 149 tasks + header in error. md5s above unchanged.
