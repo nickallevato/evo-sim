@@ -48,6 +48,12 @@ P1 (map backfill, X-MATHMAP) and P2 (settle derivations and lookups, X-MATHRESOL
   next: "P6a-P6e of docs/research/math/REMAINING.md, worked as the cards in WORKLIST.md (MATH-TEAM.md): object-level evidence links, variables, rooting in published maths/experiment papers plus a recorded search, records reproducing the papers, required_tier, the 5 open objects. Done when math_trace.py reports no object short of its required tier except those queued in compute-manifest part 2 or blocked with a reason."
 ```
 
+## Added at the end of the D-50 run (2026-12-11)
+- **AR-id aliases.** `docs/research/math/arg-aliases.yaml` is the alias registry; `arg_map.py index` records new aliases automatically, and old ids resolve to the current ones.
+- **R5 sensitivity table (X-VARLIST).** It does not exist yet. When it is built, add the row "beneficial DFE mean": decisive a = 0.966 / 0.868 / 0.719 at 0.003 / 0.01 / 0.03, letters A-C / A-M / A-M (R4-F8e).
+- **230 cap, hard selection.** A hard-selection test of the 230 cap would need a load or finite-supply metric, not R_int (R4-F8a).
+- **Owner decisions open:** (1) whether to publish the local tags `f8a-prereg-worktree-9c10abb` and `f8a-posthoc-worktree-8d572fa`; (2) the F8b fix-pass R1 precedent proposal (`research/checks/briefs/F8b-fix-pass.md`); (3) F13 (ROADMAP section F).
+
 ## Known blockers only the owner can clear
 - *Probability Zero* 2nd edition text; vid02 captions re-fetch (O-7).
 - Owner fetches for 11 blocked objects (M-117, M-118, M-122, M-124, M-206, M-417, M-503, M-504, M-505's data leg, M-710, M-911), carried on the E6 / X-GAPS owner card.
