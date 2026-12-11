@@ -51,5 +51,7 @@ R4 A-sim (research/checks/results/R4-F2-A.md): sublinear response confirmed for 
 
 R4 X1 (research/checks/results/R4-X1-rescore.md; rule research/checks/results/R4-X1-verdict-rule.md rev 2; review #12, 2026-10-09): under the single both-sides rule this node is non-sequitur / accurate. N2d: 'not bottlenecked' is stronger than a sublinear positive response (a = 0.47-0.61); Tenaillon 96.5% verified Charitable reading tried: tried 'not solely supply-limited' (would hold): the quoted conclusion is 'not bottlenecked'; kept.
 
+R4 F8e (research/checks/results/R4-F8e.md; review #103, 2026-12-11; registered f8e_m505_dfe.py 33f744e, post hoc relative to F8a, whose own write-up is in progress): in the audit's model (N = 1000, s_max 0.1, exponential beneficial DFE, 36.8 M recombining line) the decisive exponent a is 0.966 / 0.868 / 0.719 at DFE mean 0.003 / 0.01 / 0.03 (bands A-C / A-M / A-M); the DFE mean is an unsourced audit input, so F8a's M-505 band is conditional on it (Block R R-SENS-003). Day side: his 8-17x band is reached with a 1.5 M map at mean 0.03 (11.5x), and the cell matched to his scaled selection (mean 0.01, N s = 10) is A-M. Critic side: the critic band is reached only at mean 0.003, which has more drift than Day's case; the direction (smaller effects, less sublinear) is not attributed to recombination (clonal controls show about 70% of it). No human value of a is settled. **No verdict field moves** (registration s5).
+
 ## Simulator variables implied
 - Fixation rate vs supply curve for asexual vs recombining populations (output of A-sim).

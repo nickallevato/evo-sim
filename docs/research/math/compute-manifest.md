@@ -162,3 +162,5 @@ Collect: `rsync -a 'na-workhorse:projects/evo-sim/research/checks/results/raw/f8
 - **M-217:** `required_tier: T2+R3` is already set. The dynamic premise of eq. 7 (rate scales with N/Ne) is refuted by `b3_N_vs_Ne.py` P3. Link pass.
 - **M-507:** the exact chain (`e4_relictation_chain.py`, R4 E) reproduces all 27 table cells to 0.00042. A Monte Carlo of the same chain is strictly weaker than solving it exactly.
 - **M-606:** the simulation exists: `baseline_textbook.py` B0.2, seed 20261007, `raw/baseline_textbook.out` lines 3 and 6 (SD t_fix/N = 2.105 with 3,957 fixed, 2.108 with 984 fixed). Linking it closes the provenance gap TR-9. The 2% gap to 2.154 is discreteness, which the exact Wright-Fisher chain (2N + 1 states) gives by arithmetic.
+
+- **M-505 DFE-mean arm (F8e): done 2026-12-11.** Registered `f8e_m505_dfe.py` (33f744e) ran on builder, 6 workers, 16.0 CPU-h; write-up `R4-F8e.md` (review #103, fix pass 2b86193). Decisive a 0.966 / 0.868 / 0.719 at mean 0.003 / 0.01 / 0.03, bands A-C / A-M / A-M; Block R R-SENS-003. No verdict field moves; M-505 stays blocked.

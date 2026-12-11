@@ -1547,8 +1547,8 @@ objects:
     experiment: [Good2017, Tenaillon2016, Barrick2009]
     candidates: ['Gerrish and Lenski 1998, Genetica 102/103:127 (literature-candidates.md §8, S)', 'Weissman and Barton 2012, PLoS Genet 8:e1002740 (§8, S; the sexual-vertebrate transfer leg)', 'Sniegowski, Gerrish, Lenski 1997, Nature 387:703 (§9, S)']
     search: literature-candidates.md §8 (2026-12-10)
-  evidence: [R4-E5E6, R4-F2-A]
-  evidence_loc: {R4-E5E6: '''Results'' l.12-22: mutators (7) strict 5,307 over 424,500 generations = 80 gen/fix against non-mutator strict 1,587 (the 19.7x inputs) and snapshot 1,322; arithmetic of the inputs to R, the exponent itself is not fitted here', R4-F2-A: '''A-sim / LTEE scaling results'' l.35-56: simulated supply response of the asexual LTEE-calibrated class process, 100x supply gives 2.9-4.8x (exponent a = 0.23-0.34) against Day''s 8.5-17x; tests sublinearity of fixation rate in mutation supply and its transfer'}
+  evidence: [R4-E5E6, R4-F2-A, R4-F8e]
+  evidence_loc: {R4-F8e: '''Results'' and ''Block R'' (f8e_m505_dfe.py, 33f744e; post hoc relative to F8a): beneficial DFE mean is an unsourced audit input; decisive a = 0.966 / 0.868 / 0.719 at mean 0.003 / 0.01 / 0.03 (A-C / A-M / A-M), direction E-C, not attributed to recombination; Block R R-SENS-003: F8a''s M-505 band is conditional on the DFE mean. No human value of a settled; status unchanged', R4-E5E6: '''Results'' l.12-22: mutators (7) strict 5,307 over 424,500 generations = 80 gen/fix against non-mutator strict 1,587 (the 19.7x inputs) and snapshot 1,322; arithmetic of the inputs to R, the exponent itself is not fitted here', R4-F2-A: '''A-sim / LTEE scaling results'' l.35-56: simulated supply response of the asexual LTEE-calibrated class process, 100x supply gives 2.9-4.8x (exponent a = 0.23-0.34) against Day''s 8.5-17x; tests sublinearity of fixation rate in mutation supply and its transfer'}
   evidence_rejected: {R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-506
   kind: formula
