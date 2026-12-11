@@ -1,0 +1,10 @@
+builder.allevato.io
+Fri Dec 11 06:53:50 UTC 2026
+ 01:53:50 up 3 days, 20:17,  1 user,  load average: 0.00, 0.01, 0.53
+Mem:            7939         682        6403           0        1177        7257
+commit 33f744e (F8e registration); chain hostsmoke 6 -> gate -> main auto -> analyse
+eafb38ee5509a7bedadff7d8b6218852  research/checks/f8e_m505_dfe.py
+a772c6d81c40a240972cc49ef91f9f6c  research/checks/f8a_m505_m604.py
+a5f41748832793109eba360eb93b4530  research/checks/wf_f2.py
+fd3967f5d7eecc5c30f133c6e4235597  research/checks/wf.py
+6c9f320f15a401b5a5b25c46a6b09136  research/checks/h2_hard_selection_multilocus.py
