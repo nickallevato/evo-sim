@@ -1,6 +1,6 @@
 ---
 name: close-batch
-description: Close an evo-sim batch after its checks are integrated: source refresh, criticality pass, milestone post, bookkeeping, board patch and republish, merge to master.
+description: Close an evo-sim batch after its checks are integrated: source refresh, milestone post (criticality pass only on the R5 draft, D-38, D-65), bookkeeping, board patch and republish, merge to master.
 ---
 # Close a batch
 
