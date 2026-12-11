@@ -1,4 +1,6 @@
 # Readability and attribution pass (D-48 task T2, 2026-12-10): eli12 and eli15 rewritten for their level; "Day says" / "Critics say" kept only for positions the files of record attribute, audit findings labelled "The audit found".
+# Spot check after T2 (seed 49 + M-910, M-914; 7 objects): eli12 at level 7/7; attribution right 7/7; eli15 stands alone 4/7
+# (M-606, M-910, M-914 eli15 read as ELI21 fragments, e.g. "That is about 2.7 orders..." with no antecedent) -> eli15 follow-up pending.
 # Four-level plain-language explanations for the 162 math objects (owner request D-47, 2026-12-10).
 # Written only from docs/research/math/objects.yaml and the records/M-NNN.py docstrings named in `basis`.
 # Levels: eli5 <= 2, eli12 <= 3, eli15 <= 4, eli21 <= 5 sentences. Both sides are stated at every level
