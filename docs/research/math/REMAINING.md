@@ -52,7 +52,7 @@ P1 (map backfill, X-MATHMAP) and P2 (settle derivations and lookups, X-MATHRESOL
 - **AR-id aliases.** `docs/research/math/arg-aliases.yaml` is the alias registry; `arg_map.py index` records new aliases automatically, and old ids resolve to the current ones.
 - **R5 sensitivity table (X-VARLIST).** It does not exist yet. When it is built, add the row "beneficial DFE mean": decisive a = 0.966 / 0.868 / 0.719 at 0.003 / 0.01 / 0.03, letters A-C / A-M / A-M (R4-F8e).
 - **230 cap, hard selection.** A hard-selection test of the 230 cap would need a load or finite-supply metric, not R_int (R4-F8a).
-- **Owner decisions open:** (1) whether to publish the local tags `f8a-prereg-worktree-9c10abb` and `f8a-posthoc-worktree-8d572fa`; (2) the F8b fix-pass R1 precedent proposal (`research/checks/briefs/F8b-fix-pass.md`); (3) F13 (ROADMAP section F).
+- **Owner decisions open:** (1) ~~whether to publish the local tags `f8a-prereg-worktree-9c10abb` and `f8a-posthoc-worktree-8d572fa`~~ done 2026-12-11 (owner: "Yes"; pushed to origin); (2) the F8b fix-pass R1 precedent proposal (`research/checks/briefs/F8b-fix-pass.md`); (3) F13 (ROADMAP section F).
 
 ## Known blockers only the owner can clear
 - *Probability Zero* 2nd edition text; vid02 captions re-fetch (O-7).
