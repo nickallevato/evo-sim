@@ -120,7 +120,7 @@ The Q93 RH tag became reading-dependent with value `dialectic` (an RH tag, not a
 - **B3 internal** (B3-internal): no rule aggregates an umbrella's quotes.
 - **B internal's scoped `holds`** (B-R11 to B-R19): held, not integrated.
 
-For current totals see [milestone 15](2026-12-11-1-human-map-cap-mutator-dfe-gene-flow-overlap-and-panel-sign.md) and `docs/HANDOFF.md`. The tallies right after the revert were: internal 132 holds, 18 non-sequitur, 2 arithmetic error, 52 pending; external 34 supported, 116 contested, 17 contradicted, 6 untestable, 48 pending (`RESULTS.md`). Against milestone 14's totals line these differ by more than the two reverted fields (internal holds +1, external contested +1, pending unchanged in both columns); this post did not trace the difference and does not recount.
+For current totals see [milestone 15](2026-12-11-1-human-map-cap-mutator-dfe-gene-flow-overlap-and-panel-sign.md) and `docs/HANDOFF.md`. The tallies right after the revert were: internal 132 holds, 18 non-sequitur, 2 arithmetic error, 52 pending; external 34 supported, 116 contested, 17 contradicted, 6 untestable, 48 pending (`RESULTS.md`). Against milestone 14's totals line these differ by more than the two reverted fields (internal holds +1, external contested +1, pending unchanged in both columns); the difference was traced afterwards (2026-12-11): it is one claim, B1e, whose internal `holds` and external `contested` were set by the B2f integration (`1d0bf6c`) before the revert; see `RESULTS.md`.
 
 ## Who this helps
 | Result | Helps Day | Helps the critics |

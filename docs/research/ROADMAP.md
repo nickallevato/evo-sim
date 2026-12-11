@@ -120,6 +120,7 @@ Source: [`criticality/README.md`](criticality/README.md) findings table and [`ME
 | B68 | Proposal (o): a minimum spot-check sample for math-map work (the larger of 15 items or 5%) and a commit stamp on public ELI text. Moves no verdict | MA-39 | proposal | Owner (new process machinery, OPERATING-PROCESS "Do not") | Draft | agent, then owner | tokens S |
 | B69 | Bring documents in step with practice: agents at once, items in flight, load-bearing-node rule, criticality-pass cadence, gap-trailer share, board sections. **Board sections done 2026-12-11 (upd27).** Rest: edit AGENTS.md and OPERATING-PROCESS.md after the owner answers O-30 and O-32 | MA-40; MA-30; MA-20 | needs owner | O-30, O-32 | Owner answers, then edit | agent | tokens S |
 | B70 | MA-37 drift fixes (A4c attribution, stale F8e text in E6, E7, A5b, A5d, C1a hard-s note, 5.5x) | MA-37 | done | None | Done 2026-12-11 | agent | none |
+| B71 | PH-2 (R4-L5-C1a, post hoc): under the bracket, Day's Z50 zero at s = 1e-3 carries about 1.4-25 expected events, against L5's ~0. Bears on L5's low-s band; needs its own pre-registered check (design-check), not a ruling. Day side: a zero count at s = 1e-3 may not be the clean zero his argument needs if the expected count is above 1. Critic side: L5's near-zero expectation at low s may be too low, which would weaken the critics' use of L5 | R4-L5-C1a; L5 | open | None | design-check, then pre-register | analyst | tokens M |
 
 ---
 
