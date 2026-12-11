@@ -1,4 +1,5 @@
 # D-49 F5 proposals: parameters.yaml entries for the inputs listed in `variables_missing:` (docs/research/math/VARIABLES.md, part B).
+# Lead spot check: Tenaillon2016 quotes (96.5%; Ara+1 31.8% vs 12.3%) found verbatim in the held text, 2/2. Entries not yet merged into parameters.yaml.
 # NOT merged: the lead merges. Nothing here edits parameters.yaml or objects.yaml. Every proposed entry is `verified: false`.
 # status: propose-new-key (value and source as written in the object or its source ids), derived-or-existing (a derived
 # value, or one that duplicates an existing parameters.yaml key: use that key), not-a-single-numeric-input (a structure,
