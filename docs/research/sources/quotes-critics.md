@@ -1059,3 +1059,28 @@ Filed for `docs/research/math/described.yaml` from held raw copies (gitignored `
   > "I said some of your expressions made you sound like a fanatical amateur and fantasist. Because I thought you weren’t one. But as it turns out, you actually are one."
   - note: label applied to vox-day. Day blog 'The Irrelevance of EES' (RF-18 post), repost of Hilbert's comment; 2026-10-09. relayed by Day (rule U)
   - local copy: `sources/raw/refresh-2026-10-09b/day-post-2026-10-09-the-irrelevance-of-ees/page.html` (sha256 eb95a166533bfa6d08a55c6e7be7edf218f1867f4a029a76404f00ac0a67d4d4)
+
+## RF4: Refresh 2026-12-11b (critic-venue walk, window 2026-10-14 to 2026-12-11)
+All seven quotes machine-checked (`quote in text`, whitespace normalised) against the held copies below, 2026-12-11. Peaceful Science topic 18133 (Nesslig20, "Response to Will Duffy | PART III - Labor Sisyphius"): `sources/raw/refresh-2026-12-11b/ps-18133/t.json` (sha256 6b1ff760a87bc5a1103a4468b8263c0973e0adfd2641188480528daa79419b41); topic closed 2026-11-18. Reddit via Arctic Shift: `sources/raw/refresh-2026-12-11b/ad-vox/r2.json` (sha256 b4165e50bf9b8e21bdcad8af5fa09355061d87c187c13f924c05c493fd293553), `selftext` field.
+
+- **RF-20** | Peaceful Science topic 18133, post 1 (2026-11-10 17:36 UTC), section "1. Factor “d”", author Nesslig20 | branch d (selective turnover coefficient) | tag: dialectic
+  > "Will should not be surprised to see people not understanding what factor d is supposed to be, since, in the previous live stream, he did not even bother to explain what it is."
+  - note: critic-side complaint that Duffy's presentation did not define d; targets presentation, not the value. Nesslig20 also states Duffy gave no d for humans or chimps. Day-side answer is in Probability Zero (Duffy's stated view, relayed by Nesslig20 in the same section: "I think it’s because people did not read probability zero"; RELAY of Duffy, rule U).
+- **RF-21** | Peaceful Science topic 18133, post 1, Nesslig20 on Duffy's [37:49] reply | branch A3x / divergent-site restriction | tag: rhetoric with dialectical core
+  > "It’s the weirdest instance of the Texas Sharpshooter fallacy I have ever seen."
+  - note: device: fallacy label. Dialectical core: restricting the neutral prediction to the 1.09% of sites that are divergent defines the target after the fact. NEW MATH ARGUMENT for deref-source (see RF-22).
+- **RF-22** | Peaceful Science topic 18133, post 1, Duffy at [37:49] as transcribed by Nesslig20 | branch A3x | RELAY of Duffy (rule U), Day-side
+  > "Zach is using circular reasoning in assuming the neutral prediction of 35 million differences all fall perfectly into the divergent sites. In reality, divergent sites are only 1.09% of the genome."
+  - note: Nesslig20 transcribes Duffy's proportional-target reply (15,482,800 × (35,000,000 / 3,200,000,000) = 169,344 in the same section). Not scored here; the figure comes from a transcript of a livestream.
+- **RF-23** | Peaceful Science topic 18133, post 2 (2026-11-10 23:09 UTC), author John_Harshman | branch parameters (event count) | tag: dialectic
+  > "I believe 35 million is the number of point mutations by which a given human and a given chimp will differ (which is of course somewhat more than the number of fixations)."
+  - note: Nesslig20 then marks a CORRECTION in post 1 accepting this reading of Duffy's 35 million (post 3: "I see. Noted.").
+- **RF-24** | Peaceful Science topic 18133, post 1, section "5. MITTENS is a waiting-time problem argument", Nesslig20 | branch MITTENS framing | tag: dialectic
+  > "MITTENS is indeed a waiting-time problem argument."
+  - note: Nesslig20's reply to Duffy's [42:01 - 42:40] statement that MITTENS "is not a waiting time problem" (RELAY, not quoted here). Both sides' readings of "waiting time" differ; a labelling dispute, with the mutation-rate dependence claimed by Nesslig20 in the next sentences.
+- **RF-25** | Reddit r/DebateEvolution post 1y11440 "Again Vox day?" (2026-11-20, OkHoneydew6808), selftext | branch parallel fixation (cars on a road) | tag: dialectic
+  > "I could not grasp the problems with Will's cars on a road model from last session, which seems to take into account parallel fixation."
+  - note: the poster then argues bacterial fixation (clonal) differs from fixation under recombination. A question, not a settled critic argument.
+- **RF-26** | Reddit r/DebateEvolution post 1ybt23t "Re: VD" (2026-12-03, Square_Ring3208), selftext | branch ROOT (genetic fallacy) | tag: dialectic
+  > "Any supported scientific truth can withstand an individual being cast aside."
+  - note: argument about Day's person rather than the numbers; the poster flags a possible fallacy in the next sentence.

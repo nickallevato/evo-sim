@@ -194,3 +194,9 @@ pending capture, item 5 of the "next" list in this file).
   within-genome heterogeneity argument at t=02:15:08.
 
 Raw copies by host: see [raw-holdings-2026-12-11.md](raw-holdings-2026-12-11.md) (B67).
+
+## Refresh 2026-12-11b (critic-venue walk since 2026-10-14; MA-46, brief critic-venue-walk-2026-12-11)
+- Pharyngula feed (25 items, 2026-11-27 to 12-11) and Camestros feed (10 items, 11-26 to 12-10): no MITTENS, Probability Zero or Dembski. Camestros: two Vox Day mentions, both about Sad Puppies politics (off topic). The feeds do not reach back to 10-14. Pharyngula search `?s=MITTENS`: newest hit is "Vox Day's amazing ego, and Bill Dembski don't care" (2026-10-02, already held as PZ-04). Camestros search returned 429.
+- Peaceful Science: DNS resolved (it had failed 10-07 and 10-09). `latest.json` and the site search "Vox Day after:2026-10-14": one hit, topic 18133 (Nesslig20 PART III), filed as RF-20..24. Topic 18107 (2026-10-20, "Budinsky & Nailor") is off topic by title. PS-1/PS-2 (topics 18094/18095) were already held.
+- Reddit: Arctic Shift worked on retry (first calls 422 "Timeout"); queries `Vox` (3 posts since 10-14), `MITTENS` (0). `waiting time` (0 posts); `Probability Zero` and `Dembski` timed out after 3 tries each; PullPush returned empty data for `Vox` and `MITTENS` (lags). Reddit coverage therefore partial.
+- Bluesky (api.bsky.app, 40 latest per query): reaches back only to 2026-12-08; all hits are other uses of the words. Not usable for the gap.
