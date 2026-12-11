@@ -1,6 +1,8 @@
 """Generate docs/research/hierarchy/*.md Mermaid diagrams from hierarchy.yaml (THROWAWAY tooling)."""
-import os, re, yaml, collections
+import os, re, sys, yaml, collections
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+sys.path.insert(0, os.path.join(ROOT, "research", "checks"))
+from lint_research import FIELDS, verdict_label, scope_text   # scope travels with the value (EVO-83 MAJOR-7)
 nodes = yaml.safe_load(open(os.path.join(ROOT, "docs/research/hierarchy.yaml")))["nodes"]
 out = os.path.join(ROOT, "docs/research/hierarchy"); os.makedirs(out, exist_ok=True)
 STYLE = {"day": "fill:#fde2c8,stroke:#b45309", "ally": "fill:#fef3c7,stroke:#a16207",
@@ -9,9 +11,18 @@ ARROW = {"supports": "-->|supports|", "attacks": "-.->|attacks|", "revises": "==
          "supersedes": "==>|supersedes|", "depends-on": "-->|depends-on|"}
 sid = lambda i: "n_" + re.sub(r"\W", "_", str(i))
 def label(n):
-    v = n.get("verdicts") or {}
+    v = {k: verdict_label(n, k) or (n.get("verdicts") or {}).get(k) for k in FIELDS}
     t = str(n.get("title", ""))[:60].replace('"', "'")
-    return f'{n["id"]}: {t}<br/><small>{n.get("side")} · int:{v.get("internal")} · fid:{v.get("fidelity")} · ext:{v.get("external")}</small>'
+    return f'{n["id"]}: {t}<br/><small>{n.get("side")} · int:{v["internal"]} · fid:{v["fidelity"]} · ext:{v["external"]}</small>'
+def scope_rows(ns):
+    """One row per scoped field on the page: the ruled verdict_scope line printed beside its value."""
+    rows = [(str(n["id"]), k, verdict_label(n, k), scope_text(n, k)) for n in ns for k in FIELDS if scope_text(n, k)]
+    if not rows:
+        return ""
+    out = ["", "## Scoped values", "", "A value marked `(scoped)` above holds only within this ruled scope (`verdict_scope`); it is never read bare.", "",
+           "| Claim | Field | Value | Scope (verbatim) |", "|---|---|---|---|"]
+    out += [f"| {i} | {k} | {v} | {s.replace('|', '/')} |" for i, k, v, s in rows]
+    return "\n".join(out) + "\n"
 by_branch = collections.defaultdict(list)
 for n in nodes:
     b = str(n.get("branch") or str(n["id"])[0])
@@ -39,7 +50,7 @@ for b, ns in sorted(by_branch.items()):
         lines.append(f'  {sid(t)}(["{t} (other branch)"])')
     lines.append("```")
     fn = f"branch-{b}.md"
-    open(os.path.join(out, fn), "w").write(f"# Branch {b}\n\n" + "\n".join(lines) + "\n")
+    open(os.path.join(out, fn), "w").write(f"# Branch {b}\n\n" + "\n".join(lines) + "\n" + scope_rows(ns))
     index.append(f"| [{b}]({fn}) | {len(ns)} | {', '.join(sorted(str(n['id']) for n in ns if n.get('load_bearing')))} |")
 open(os.path.join(out, "README.md"), "w").write("\n".join(index) + "\n")
 print("wrote", len(by_branch), "branch diagrams")

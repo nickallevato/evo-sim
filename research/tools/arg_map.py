@@ -223,6 +223,8 @@ def show(sel, orows, nrows, defe):
             if n in nmap:
                 v = nmap[n]["v"]
                 print(f"  node {n}: internal {v.get('internal')}, fidelity {v.get('fidelity')}, external {v.get('external')}; defeaters {', '.join(defe.get(n, [])) or '-'}")
+                for k, t in (nmap[n].get("vs") or {}).items():
+                    print(f"    scope ({k}): {t}")
 
 
 def test(sel, orows, run, only=None):

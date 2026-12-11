@@ -38,6 +38,50 @@ SCOPE_RE = re.compile(r"SCOPED|scoped to|conditional on|reading-dependent|only u
 NO_SCOPE_RE = re.compile(r"^\s*none\b\s*[:\-]", re.I)
 # A field whose current value is one of these has no verdict to scope and nothing to publish.
 NO_VALUE = {"pending", "n/a"}
+VOCAB = {"internal": V_INT, "fidelity": V_FID, "external": V_EXT}
+# Qualifiers a scope line may carry on the value itself (EVO-74 MAJOR-2: A2e's lean and
+# certainty travel with the value). The lean must name a word of the field's own vocabulary,
+# so reading labels such as "S-U leaning critic" (F2, Gc) are not taken as a lean on the value.
+LEAN_RE = re.compile(r"\bleaning (?:to(?:wards?)? )?([a-z-]+)", re.I)
+CERT_RE = re.compile(r"\b(very[- ]low|low|moderate|high)[- ]certainty\b", re.I)
+
+
+def verdict_value(rec, field):
+    """First word of rec's verdict on `field` ('' if absent). rec: claim front matter or a
+    hierarchy.yaml node (both carry `verdicts` and, where ruled, `verdict_scope`)."""
+    v = (rec.get("verdicts") or {}).get(field)
+    return str(v).split()[0] if v else ""
+
+
+def scope_text(rec, field):
+    """The ruled scope on rec's current value of `field`, whitespace-normalised, or None: no
+    entry, a `none:` entry (B-R22/B-R27), or a current value that is `pending` / `n/a`."""
+    if verdict_value(rec, field) in NO_VALUE | {""}:
+        return None
+    t = (rec.get("verdict_scope") or {}).get(field)
+    if not isinstance(t, str) or not t.strip() or NO_SCOPE_RE.match(t):
+        return None
+    return re.sub(r"\s+", " ", t.strip())
+
+
+def verdict_label(rec, field, qualifiers=True):
+    """The value as every reader must show it (EVO-83 MAJOR-7/8): bare when unscoped, else
+    '<value> (scoped)'; with qualifiers, '<value> (scoped, leaning <word>, <level> certainty)'
+    where the scope line states them. Tallies use qualifiers=False, so a scoped value is
+    counted under its own key '<value> (scoped)' and never adds to the bare count."""
+    val, s = verdict_value(rec, field), scope_text(rec, field)
+    if s is None:
+        return val
+    q = ["scoped"]
+    if qualifiers:
+        lean = next((m.group(1).lower() for m in LEAN_RE.finditer(s)
+                     if m.group(1).lower() in VOCAB.get(field, set()) - NO_VALUE - {val}), None)
+        if lean:
+            q.append("leaning " + lean)
+        c = CERT_RE.search(s)
+        if c:
+            q.append(c.group(1).lower().replace(" ", "-") + " certainty")
+    return f"{val} ({', '.join(q)})"
 
 
 def verdict_comments(raw):
@@ -143,8 +187,9 @@ def main():
     by_side = collections.Counter(fm.get("side") for fm in claims.values())
     verdict_counts = collections.Counter()
     for fm in claims.values():
-        for k, val in (fm.get("verdicts") or {}).items():
-            verdict_counts[(k, str(val).split()[0])] += 1
+        for k in (fm.get("verdicts") or {}):
+            # a scoped value is its own key, '<value> (scoped)' (EVO-83 MAJOR-8), never bare
+            verdict_counts[(k, verdict_label(fm, k, qualifiers=False))] += 1
     print(f"claims: {len(claims)}  by side: {dict(by_side)}")
     print(f"hierarchy nodes without claim file: {len(missing)} {missing[:20]}")
     print("verdicts:", ", ".join(f"{k}:{v}={n}" for (k, v), n in sorted(verdict_counts.items())))

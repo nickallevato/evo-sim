@@ -11,7 +11,13 @@ import glob
 import random
 import re
 
+import os
+import sys
+
 import yaml
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "checks"))
+from lint_research import verdict_label  # noqa: E402  (EVO-83 MAJOR-7/8: scoped values counted apart)
 
 SEED = 20261012
 CITED = re.compile(r"R4[ -][A-Za-z0-9]|results/R4-|[Rr]eview #\d")
@@ -47,14 +53,18 @@ def main():
     rows = load()
     print("claim files:", len(rows))
     v = lambda r, k: str(r["fm"]["verdicts"][k])
+    # tallies: a scoped value is its own key '<value> (scoped)' (EVO-83 MAJOR-8). The seeded
+    # samples below keep drawing on the bare value, so the dated passes still reproduce.
+    lab = lambda r, k: verdict_label(r["fm"], k, qualifiers=False)
     print("\ninternal by side:")
-    c = collections.Counter((r["fm"]["side"], v(r, "internal")) for r in rows)
+    c = collections.Counter((r["fm"]["side"], lab(r, "internal")) for r in rows)
     for k in sorted(c):
         print("  ", k, c[k])
-    ext = collections.Counter(v(r, "external") for r in rows)
+    ext = collections.Counter(lab(r, "external") for r in rows)
     print("\nexternal:", dict(ext))
     dec = sum(n for k, n in ext.items() if k not in ("pending", "n/a"))
-    print("decided external (not pending, not n/a):", dec, " contested share: %.0f%%" % (100 * ext["contested"] / dec))
+    print("decided external (not pending, not n/a):", dec, " contested share: %.0f%% (bare), %.0f%% (incl. scoped)"
+          % (100 * ext["contested"] / dec, 100 * (ext["contested"] + ext["contested (scoped)"]) / dec))
     print("status:", dict(collections.Counter(r["fm"]["status"] for r in rows)))
 
     H = [r for r in rows if v(r, "internal").startswith("holds")]
@@ -71,7 +81,7 @@ def main():
             print("    %-9s %-10s %s" % (r["fm"]["id"], r["fm"]["side"], r["file"]))
 
     ids = sorted(r["fm"]["id"] for r in rows if v(r, "external") == "contested")
-    print("\ncontested:", len(ids), " seed:", SEED)
+    print("\ncontested:", len(ids), " seed:", SEED, " of which scoped:", [i for i in ids if "(scoped)" in lab(next(r for r in rows if r["fm"]["id"] == i), "external")])
     print("sample of 20:", sorted(random.Random(SEED).sample(ids, 20)))
     dec2 = [r for r in rows if v(r, "external") in ("supported", "contradicted")]
     print("\ndecided supported/contradicted:", len(dec2), dict(collections.Counter(r["fm"]["side"] for r in dec2)))

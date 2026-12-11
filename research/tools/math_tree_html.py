@@ -54,7 +54,11 @@ def collect():
             "id": n["id"], "t": n["title"], "s": n["side"], "b": n["branch"], "p": n["parent"],
             "lb": bool(n.get("load_bearing")), "src": n.get("sourcing"), "st": n.get("status"),
             "v": [n["verdicts"].get("internal"), n["verdicts"].get("fidelity"), n["verdicts"].get("external")],
-            "vs": n.get("verdict_scope") or None, "cf": n.get("claim_file"),
+            # ruled scopes only (no `none:` entry, nothing on pending/n/a), and the qualifier each
+            # scoped value is shown with, '(scoped, leaning ..., ... certainty)' (EVO-83 MAJOR-7, EVO-74 MAJOR-2)
+            "vs": r["vs"] or None,
+            "vq": [(str(r["v"][k] or "").split(" ", 1) + [""])[1] for k in ("internal", "fidelity", "external")],
+            "cf": n.get("claim_file"),
             "ed": [[e["type"], e["target"]] for e in n.get("edges") or []],
             "tier": r["tier"], "ot": r["obj_tier"], "ct": r["claim_tier"], "r4": r["r4"], "oo": r["open_objs"],
         })
@@ -329,7 +333,7 @@ function panelNode(n){
   if(n.virt)return h+'<h3>Objects</h3><p>'+(kids[n.id]||[]).map(function(c){return link(c)}).join(' ')+'</p>';
   h+='<table>'+row('side',esc(n.s))+row('branch',esc(n.b))+row('load-bearing',n.lb?'yes':'no')+row('status',esc(n.st))+row('sourcing',esc(n.src))+
    row('parent',n.p&&byId[n.p]?link(n.p):esc(n.p))+row('tier (best of objects / claim file)','T'+n.tier+' (T'+n.ot+' / T'+n.ct+')')+'</table>';
-  h+='<h3>Verdicts</h3><table>'+VK.map(function(k,i){return row(k,vb(i,n.v[i]))}).join('')+'</table>';
+  h+='<h3>Verdicts</h3><table>'+VK.map(function(k,i){return row(k,vb(i,n.v[i])+(n.vq&&n.vq[i]?' '+esc(n.vq[i]):''))}).join('')+'</table>';
   if(n.vs){h+='<h3>Verdict scope (recorded)</h3>'+Object.keys(n.vs).map(function(k){return '<p><b>'+esc(k)+':</b> '+esc(n.vs[k])+'</p>'}).join('')}
   var ks=(kids[n.id]||[]).filter(function(c){return kind[c]==='n'});
   if(ks.length)h+='<h3>Children ('+ks.length+')</h3><p>'+ks.map(function(c){return link(c)}).join(' ')+'</p>';

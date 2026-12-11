@@ -319,9 +319,10 @@ var VW = {
 function vinfo(w){ var v = VW[w] || ['non','?',{12:String(w)}]; return {cls:v[0], g:v[1], txt: LV >= 15 ? String(w) : L(v[2])}; }
 function verdictRow(n, compact){
   if (!n.v || !n.v.length) return '';
-  return '<div class="vrow' + (compact ? ' compact' : '') + '">' + n.v.map(function(w, i){ var v = vinfo(w);
-    return '<span class="vchip ' + v.cls + '" title="' + esc(L(VQ[i]) + ': ' + w) + '"><i aria-hidden="true">' + v.g + '</i>' +
-      (compact ? '' : '<em>' + esc(L(VQ[i])) + '</em>') + '<b>' + esc(v.txt) + '</b></span>'; }).join('') + '</div>';
+  // a scoped value carries its qualifier, '(scoped, leaning ..., ... certainty)', wherever it is shown (EVO-83 MAJOR-7, EVO-74 MAJOR-2)
+  return '<div class="vrow' + (compact ? ' compact' : '') + '">' + n.v.map(function(w, i){ var v = vinfo(w), q = (n.vq && n.vq[i]) ? ' ' + n.vq[i] : '';
+    return '<span class="vchip ' + v.cls + '" title="' + esc(L(VQ[i]) + ': ' + w + q) + '"><i aria-hidden="true">' + v.g + (q ? '*' : '') + '</i>' +
+      (compact ? '' : '<em>' + esc(L(VQ[i])) + '</em>') + '<b>' + esc(v.txt + q) + '</b></span>'; }).join('') + '</div>';
 }
 var TIER = {
   5:['Not checked yet','Worked out on paper','Worked out, using a real measured number','Tested in one of our checks','Tested with a computer simulation'],
@@ -509,7 +510,7 @@ function panelHTML(id, opt){
     h += '<p class="kick">' + esc((LV >= 15 ? n.id + ' · ' : '') + sideShort(n.s) + ' ' + (LV === 5 ? 'idea' : 'claim') + (n.lb ? (LV >= 15 ? ' · load-bearing' : ' · important to the argument') : '') + (LV >= 15 ? ' · ' + branchLabel(n.b) : '')) + '</p>';
     h += '<h2>' + esc(headline(id, 220)) + '</h2>' + exBlock(id, 220);
     h += '<h3>' + (LV === 5 ? 'What the checkers found' : LV === 12 ? 'Recorded verdicts' : 'Verdicts (claim file)') + '</h3>' + verdictRow(n);
-    if (LV >= 15 && n.vs) h += '<p class="ex2">Verdict scope: ' + esc(S(n.vs)) + '</p>';
+    if (n.vs) h += '<p class="ex2">Verdict scope (a scoped value holds only within it): ' + esc(S(n.vs)) + '</p>';
     if (LV >= 15 && n.r4.length) h += '<h3>R4 checks</h3><p>' + n.r4.map(function(r){ return '<code>' + esc(r) + '</code>'; }).join(' ') + '</p>';
     var ob = D.objects.filter(function(x){ return x.ub.indexOf(id) >= 0; });
     if (ob.length) h += '<h3>' + (LV === 5 ? 'The maths underneath' : 'Math objects') + ' · ' + ob.length + '</h3><ul class="olist">' + ob.map(function(x){ return objLink(x.id); }).join('') + '</ul>';
@@ -1256,12 +1257,12 @@ function buildTour(){
        15:'Pick another branch at the top; every claim, quote, object and person has a deep link. The field notebook follows any argument from quote to verdict.', 21:'Deep links: #<node>, #M-nnn, #AR-xxxxxx, #P-<key>; same ids in notebook.html and tree.html.'}});
   return steps;
 }
-function nodeStep(id){ var n = N[id], vv = n.v.map(function(w){ return vinfo(w).txt; }).join(' / ');
+function nodeStep(id){ var n = N[id], vv = n.v.map(function(w, i){ return vinfo(w).txt + (n.vq && n.vq[i] ? ' ' + n.vq[i] : ''); }).join(' / ');
   return {focus:[id], node:id, h:{5:headline(id, 80), 12:sideShort(n.s) + ': ' + headline(id, 90), 15:id + ' · ' + cut(n.t, 90), 21:id + ' · ' + cut(n.t, 120)},
     t:null}; }
 function objStep(id){ return {focus:[id], h:{5:headline(id, 80), 12:headline(id, 90), 15:id + ' · ' + cut(O[id].st, 90), 21:id + ' · T' + O[id].tier + ' R' + O[id].root}, t:null}; }
 function stepText(s){ if (s.t) return esc(L(s.t)); var id = s.focus[0];
-  if (N[id]) { var vv = N[id].v.map(function(w, i){ return L(VQ[i]) + ' ' + vinfo(w).txt; }).join(' · ');
+  if (N[id]) { var vv = N[id].v.map(function(w, i){ return L(VQ[i]) + ' ' + vinfo(w).txt + (N[id].vq && N[id].vq[i] ? ' ' + N[id].vq[i] : ''); }).join(' · ');
     return esc(cut(expl(id), LV === 21 ? 700 : 420)) + pendTag(id) + '<br><small style="opacity:.8">' + esc(vv) + '</small>'; }
   return esc(cut(expl(id), LV === 21 ? 700 : 420)) + pendTag(id); }
 function showStep(i){

@@ -26,6 +26,9 @@ from pathlib import Path
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "checks"))
+from lint_research import FIELDS, verdict_label, scope_text  # noqa: E402  (scope travels with the value, EVO-83 MAJOR-7)
+
 ROOT = Path(__file__).resolve().parents[2]
 MATH = ROOT / "docs/research/math"
 RES = ROOT / "research/checks/results"
@@ -169,7 +172,9 @@ def build():
         mine = [orows[o["id"]] for o in objs if n["id"] in (o.get("used_by") or [])]
         otier = max((r["tier"] for r in mine), default=0)
         ctier = 4 if any(r4[x]["stochastic"] for x in refs) else 3 if any(r4[x]["scripts"] for x in refs) else 0
-        nrows.append(dict(id=n["id"], side=n["side"], lb=bool(n.get("load_bearing")), v=n["verdicts"],
+        nrows.append(dict(id=n["id"], side=n["side"], lb=bool(n.get("load_bearing")),
+                          v={k: verdict_label(n, k) or (n.get("verdicts") or {}).get(k) for k in FIELDS},
+                          vs={k: scope_text(n, k) for k in FIELDS if scope_text(n, k)},
                           objs=[r["id"] for r in mine], obj_tier=otier, claim_tier=ctier, tier=max(otier, ctier),
                           r4=refs, open_objs=[r["id"] for r in mine if r["status"] != "resolved"]))
     for r in orows.values():
@@ -231,12 +236,17 @@ def render(orows, nrows, prow, r4, orphans, obj_unlinked):
     L += ["## Settled external verdicts below T3 (rooted only in text or a record)", "",
           "| Node | LB | Side | External | Tier | Objects |", "|---|---|---|---|---|---|"]
     for r in nrows:
-        if r["v"].get("external") in ("supported", "contested", "contradicted") and r["tier"] < 3:
+        if str(r["v"].get("external")).split()[0] in ("supported", "contested", "contradicted") and r["tier"] < 3:
             L.append(f"| {r['id']} | {'yes' if r['lb'] else ''} | {r['side']} | {r['v']['external']} | T{r['tier']} | {', '.join(r['objs'])} |")
     L += ["", "## Load-bearing nodes", "", "| Node | Int | Fid | Ext | Tier (obj / claim) | Open objects | Checks named in claim file |", "|---|---|---|---|---|---|---|"]
     for r in lb:
         v = r["v"]
         L.append(f"| {r['id']} | {v.get('internal')} | {v.get('fidelity')} | {v.get('external')} | T{r['tier']} (T{r['obj_tier']} / T{r['claim_tier']}) | {', '.join(r['open_objs'])} | {', '.join(r['r4'][:6])} |")
+    shown = {r["id"] for r in lb} | {r["id"] for r in nrows if str(r["v"].get("external")).split()[0] in ("supported", "contested", "contradicted") and r["tier"] < 3}
+    sc = [(r["id"], k, r["v"][k], t) for r in nrows if r["id"] in shown for k, t in r["vs"].items()]
+    if sc:
+        L += ["", "## Scoped values in the tables above", "", "A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed here verbatim; it is never read bare.", "",
+              "| Node | Field | Value | Scope |", "|---|---|---|---|"] + [f"| {i} | {k} | {v} | {t.replace('|', '/')} |" for i, k, v, t in sc]
     L += ["", "## Objects", "", "| Object | Kind | Resolution | Status | Tier | Rooting | Required | Gaps | Inputs (study/speaker/other/uncited) | Object-level checks | Papers (held in full marked *) | Used by |", "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in orows.values():
         i = r["inputs"]

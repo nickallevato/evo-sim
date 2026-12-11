@@ -149,23 +149,27 @@ _layout = {
     "fidelity": [("accurate", "accurate", ACC), ("partial", "partial", "#eab308"), ("misread", "misread", DAY), ("unverifiable", "unverifiable", "#525252"), ("pending", "pending", "#3f3f46")],
     "external": [("supported", "supported", ACC), ("contested", "contested", "#eab308"), ("contradicted", "contradicted", DAY), ("untestable", "untestable", NEU), ("pending", "pending", "#525252")],
 }
-tallies = {f: [(label, live.get((f, val), 0), c) for label, val, c in segs] for f, segs in _layout.items()}
-_drawn = {(f, v) for f, segs in _layout.items() for _, v, _ in segs} | {(f, "n/a") for f in _layout}
+# A scoped value is its own lint key '<value> (scoped)' (EVO-83 MAJOR-8) and its own hatched
+# segment beside the bare one: it never adds to the bare count.
+_layout = {f: [s for label, val, c in segs for s in ((label, val, c, None), (label + " (scoped)", val + " (scoped)", c, "////"))]
+           for f, segs in _layout.items()}
+tallies = {f: [(label, live.get((f, val), 0), c, h) for label, val, c, h in segs] for f, segs in _layout.items()}
+_drawn = {(f, v) for f, segs in _layout.items() for _, v, _, _ in segs} | {(f, "n/a") for f in _layout}
 _extra = sorted(set(live) - _drawn)
 if _extra:
     raise SystemExit(f"readme_figs: lint reports verdict values the figure does not draw: {_extra}")
 fig, ax = plt.subplots(figsize=(7.2, 2.6))
 for i, (k, segs) in enumerate(tallies.items()):
     left = 0
-    for name, n, c in segs:
-        ax.barh(i, n, left=left, color=c, height=0.6)
-        if n >= 20:
+    for name, n, c, h in segs:
+        ax.barh(i, n, left=left, color=c, height=0.6, hatch=h, edgecolor="white" if h else None, linewidth=0)
+        if n >= 20 and not h:
             ax.text(left + n / 2, i, f"{name}\n{n}", ha="center", va="center", fontsize=7.5, color="white")
         elif n >= 5:
             ax.text(left + n / 2, i, str(n), ha="center", va="center", fontsize=7.5, color="white")
         left += n
 ax.set_yticks(range(3)); ax.set_yticklabels(list(tallies)); ax.invert_yaxis()
-ax.set_xlabel("claim verdicts (all sides; n/a omitted)")
+ax.set_xlabel("claim verdicts (all sides; n/a omitted; hatched = scoped value, counted separately)")
 ax.set_title("Scorecard · three verdicts per claim, both sides", color=INK, fontsize=11)
 save(fig, "verdicts.svg")
 # ---------------------------------------------------------------------------

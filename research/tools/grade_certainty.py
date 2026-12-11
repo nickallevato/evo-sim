@@ -15,7 +15,12 @@ import random
 import re
 import sys
 
+import os
+
 import yaml
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "checks"))
+from lint_research import verdict_label  # noqa: E402  (EVO-83 MAJOR-7, EVO-74 MAJOR-2)
 
 SEED = 2026101206          # criticality pass vi
 TRIAL_SEED = 20261012      # proposal (c)'s seed (method_audit_stats.py)
@@ -35,7 +40,9 @@ def load():
             continue
         fm = yaml.safe_load(open(f, encoding="utf-8").read().split("---", 2)[1])
         rows[str(fm["id"])] = {"side": fm["side"], "lb": bool(fm.get("load_bearing")),
-                               "ext": str(fm["verdicts"]["external"]), "status": fm["status"], "file": f}
+                               "ext": str(fm["verdicts"]["external"]), "status": fm["status"], "file": f,
+                               # shown with its scope qualifier; "ext" stays bare so the seeded draws reproduce
+                               "ext_l": verdict_label(fm, "external")}
     return rows
 
 
@@ -62,7 +69,7 @@ def sample():
     dec = decided(rows)
     lb = sorted(k for k, r in dec.items() if r["lb"])
     print("claim files:", len(rows), " decided external:", len(dec), " on load-bearing nodes:", len(lb))
-    print("load-bearing:", ", ".join("%s(%s)" % (k, dec[k]["ext"]) for k in lb))
+    print("load-bearing:", ", ".join("%s(%s)" % (k, dec[k]["ext_l"]) for k in lb))
     frame = collections.Counter((r["ext"], r["side"]) for r in dec.values() if not r["lb"])
     print("frame (not load-bearing):", sum(frame.values()))
     for k in sorted(frame):
@@ -75,7 +82,7 @@ def sample():
     for k, verdict, side in extra:
         print("   %-8s %-13s %s" % (k, verdict, side))
     ids = forced + [k for k, _, _ in extra]
-    print("sample of", len(ids), "by verdict:", dict(collections.Counter(dec[k]["ext"] for k in ids)),
+    print("sample of", len(ids), "by verdict:", dict(collections.Counter(dec[k]["ext"] + (" (scoped)" if dec[k]["ext_l"] != dec[k]["ext"] else "") for k in ids)),
           "by party:", dict(collections.Counter(dec[k]["side"] for k in ids)))
 
 
