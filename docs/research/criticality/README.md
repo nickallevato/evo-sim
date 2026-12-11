@@ -156,6 +156,50 @@ Status key: **remediated** = the fix that changes no rule, vocabulary or verdict
 - Held back: proposals n (mirror-move test), m' (RD precedence) and o (spot-check sample size).
 - New open owner questions, written in the audit file for the lead to copy into `DECISIONS.md`: O-30 (concurrency and items in flight after D-50), O-31 (whether worktree registrations must be pushed before launch), O-32 (criticality cadence).
 
+## Findings of the 2026-12-11 catch-up method audit (pass ix: reviews #81 to #98, the O-5 work, refreshes 2026-10-14 to 2026-12-09)
+
+*Added 2026-12-11. File: [`METHOD-AUDIT-2026-12-11b.md`](METHOD-AUDIT-2026-12-11b.md). Scope: commits `cb5ed16..cf9e0b0`, limited to the nine checks Q93close, B2f, VID-01-score, L2, B1e-Q2, L3, A2e-fidelity, B3-internal and E5-external, the D-21 revert with its six reviews, the lead's rulings and six ruling checks, and the eleven weekly refreshes. Reviewer: a fresh same-model instance, not blind, not the integrator. No verdict, rule or claim changed.*
+
+**Sound.**
+- All five script md5s match their host records.
+- Registrations reached a remote before launch wherever that can be checked.
+- The review log's 0 BLOCKER and 48 MAJOR, and the post's 9-to-4 error count, both reproduce.
+- Rulings came before fix passes in five of the six checks with a ruled conflict.
+- 12 of the 18 review briefs are in git.
+- RD took the most defensible reading on Q93 and B1e, in Day's favour both times.
+
+**The six verdict moves.** Each traces to a band, a reading table or an owner decision. By direction:
+- The two against Day (A2e fidelity, E5 external) are on load-bearing nodes and each moved on one review.
+- The four for Day are the two procedural D-21 reverts and B1e and Ge internal, none of them load-bearing.
+
+| ID | Severity | Finding (short) | Status | Who | Concordance |
+|---|---|---|---|---|---|
+| MA-41 | MAJOR | D-21 was decided on a misstated premise (both reverted values were against Day). The lead, not the owner, ruled that it stands. Its three-review condition was met on 10-13 and later superseded by D-40, yet B and A2e external have no route back; A2e waits on O-17, which has no row | needs owner | owner (O-33); agent for the O-5 row and O-17 | new; relates to MA-03 |
+| MA-42 | MAJOR | Checks of lead rulings overturned 3 of 6 rulings, each of which had erred against Day. D-38 dropped the checks without stating this record. All 3 rulings since went over the Day section, unchecked | needs owner | owner (O-34) | repeats MA-21, MA-35. Proposal p |
+| MA-43 | MAJOR | A2e fidelity (load-bearing) was set to `unverifiable` on the less charitable reading of Day's reference list. This went against the correctness MAJOR and the A2 Barrick precedent; the field is marked not reading-dependent; it was integrated "pending owner approval", and that stage was then dropped by an unrecorded owner decision | proposal | agent, then owner (O-35) | repeats MA-33, MA-22, AS-04. Proposal q |
+| MA-44 | MAJOR | 16 reviews and ruling checks are missing from the `REVIEW.md` log, 11 of them misfiled. At least 3 BLOCKERs live only there. FMnull-S4 has a Day steelman and no critic section | open | agent | new |
+| MA-45 | MAJOR | Day outcomes unreachable or capped: E5 `contradicted`, L3 B6 capped at a lean, B1e-Q2 Q1 bands identities. Critic side: one instance (VID Q2) | open | agent (design) | repeats MA-31, MA-32, ST-05, MA-24. Proposal r |
+| MA-46 | MINOR | Refreshes walked Day's venues 11 of 11 times and the critics' watch-list venues 0 of 11. Day's 199,336,636 concession is unrecorded | open | agent | repeats AR-05, AR-06, AS-09 |
+| MA-47 | MINOR | None of the nine checks has a PREREG-STATUS row. Q93close has no host record and B3-internal no registration | open | agent | repeats MA-34, MA-25 |
+| MA-48 | MINOR | On B1e-Q2, rulings came 4 days after the fix pass (D-24 order), and the lead's 9f863fd silently reverted that fix pass | open | agent | repeats MA-35 |
+| MA-49 | MINOR | Three drifts in ten sampled edits: A2e fidelity approval status, the O-5 row premise, the R5-draft E5 row | open | agent | repeats MA-37, MA-28 |
+| MA-50 | MINOR | Five triggers for a criticality pass passed by; no board patch for 53 days while two load-bearing fields moved | needs owner | owner (O-32) | repeats MA-40, MA-30, MA-20 |
+| MA-51 | MINOR | The error count leaves out the ruling-check catches (12 to 5 with them). E5's Day prediction was registered at an outcome it declared unreachable | open | agent | repeats MA-36, MA-29, MA-06 |
+
+**Counts (11 findings).**
+- By severity: MAJOR 5, MINOR 6.
+- By status: needs owner 3 (MA-41, MA-42, MA-50), proposal 1 (MA-43), open 7.
+- None is closed.
+
+**Concordance.**
+- New: 2 (MA-41, MA-44). Repeats with new evidence: 9.
+- Closed: none. The briefs part of MA-21 and MA-35 is remediated in part.
+- Disagreement in part:
+  - With pass viii's "reviews correct the lead in both directions": the ruling checks corrected only toward Day.
+  - With the catch-up post's "not a verdict error" for the D-21 premise.
+- Held back: proposals p (ruling checks for load-bearing governing readings), q (RD for citation readings; would move A2e fidelity to `pending`) and r (reachable side predictions; tallies only).
+- New open owner questions, written in the audit file for the lead to copy into `DECISIONS.md`: O-33 (B and A2e external after D-21), O-34 (restore ruling checks), O-35 (A2e fidelity approval, and the 2026-11-26 decision).
+
 ## The Triveritas critique: what it is and what it found
 
 **What it is.** Day's own critique system, published with the listed co-author "Claude Athos" in February and March 2026: "The Triveritas holds that a claim merits warranted assent if and only if it satisfies three jointly necessary conditions: logical validity (L), mathematical coherence (M), and empirical anchoring (E)." (Q203, [`quotes-day.md`](../sources/quotes-day.md)). He uses it to pass or fail theories, papers and other people's arguments, first as three pass/fail tests and later as 0 to 100 scores. Each leg exists in three versions in his texts, with three different pass marks (50, 60, 90).
