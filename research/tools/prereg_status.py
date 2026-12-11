@@ -90,6 +90,7 @@ CHECKS = [
     ("FMnull", "load-bearing", "fm_mesa_null.py", None, ["fm_mesa_null*", "fmnull*"], None),
     ("L5-C1a", "low", "l5_c1a_randsnp.py", "R4-L5-C1a.md", ["l5_c1a*"], None),
     ("F8a", "low", "f8a_m505_m604.py", "R4-F8a.md", ["f8a_main*", "f8a_analys*"], None),
+    ("L5b", "low", "l5b_ph2_weak_s.py", "R4-L5b.md", ["l5b_ph2*"], None),
     ("F8b", "low", "f8b_m506_reachability.py", "R4-F8b.md", ["f8b_m506*"], None),
     ("F8c", "low", "f8c_m105_overlap_sweep.py", "R4-F8c.md", ["f8c_m105*"], None),
     ("F8d", "low", "f8d_m126_island.py", "R4-F8d.md", ["f8d_m126*"], None),
@@ -122,6 +123,7 @@ NOTES = {
     "L1c": "script amended before the run (0e0e840) after a selftest miniature showed one transfer outcome; the Day-side transfer hit is 'not blind' (R4-L1c.md)",
     "L5": "ran with two post hoc launch fixes and the selftest V3 miss already seen (MA-25); review tier cut from three to one after registration (QUEUE.md)",
     "F8a": "hand note (MA-34, 2026-12-11): registered in a worktree; the main run started 2 min 15 s before the registration commit reached any remote (f8a_main.host); the smoke ran on worktree-only commits (O-31 open)",
+    "L5b": "hand note (R4-L5b, C-5, 2026-12-11): A1 blind; A2 to A8 and both side predictions criterion-only (scored on TB, whose basis failed, C-1)",
     "F8b": "hand note (MA-34, 2026-12-11): script and output were pushed together, so no push-before-launch is shown (O-31 open)",
     "F8e": "hand note (MA-34, 2026-12-11): smoke-informed PE1 and PE3 (predictions were set after the smoke run)",
 }

@@ -4045,6 +4045,22 @@
   fate_date:
   fate_locator: "Reviewed (#102), fix-passed (0f017db) and integrated 2026-12-11; no verdict field moves (C1a external contested, C1 supported; Readings row (iv) pending)"
 
+- id: L-audit-l5b-2026
+  label: "Audit L5b (PH-2 stage 1): at weak s the single-link trajectory bound is not valid for counts summed over kept sweeps, so the bracket's 1.4 to 25 expected Z50 events at s = 1e-3 is neither excluded nor shown; stage 1 inconclusive and no verdict field moves"
+  side: audit
+  kind: reply
+  date: 2026-12-11
+  claim_ids: [C]
+  locator: "research/checks/results/R4-L5b.md"
+  quote: "Stage 1 is **inconclusive** at every s."
+  parents:
+    - {id: L-audit-l5c1a-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#105), fix-passed (2e92382) and integrated 2026-12-11; no verdict field moves (C external contested; R-a, R-b contradicted (scoped), not settled by stage 1)"
+
 - id: L-audit-q93close-2026
   label: "Audit Q93close: Q93 tag depends on the reading; dialectic on the 7,000-year-window and the N_e / 2 My readings, false at every N with no window"
   side: audit

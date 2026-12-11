@@ -54,7 +54,7 @@ P1 (map backfill, X-MATHMAP) and P2 (settle derivations and lookups, X-MATHRESOL
 - **230 cap, hard selection.** A hard-selection test of the 230 cap would need a load or finite-supply metric, not R_int (R4-F8a).
 - **Owner decisions open:** (1) ~~whether to publish the local tags `f8a-prereg-worktree-9c10abb` and `f8a-posthoc-worktree-8d572fa`~~ done 2026-12-11 (owner: "Yes"; pushed to origin); (2) the F8b fix-pass R1 precedent proposal (`research/checks/briefs/F8b-fix-pass.md`); (3) F13 (ROADMAP section F).
 
-- **PH-2 (R4-L5-C1a, post hoc): under the bracket, Day's Z50 zero at s = 1e-3 carries about 1.4-25 expected events, against L5's ~0. Bears on L5's low-s band; needs its own pre-registered check (design-check), not a ruling.** Day's stake: if the expected count is above 1, his zero is a rare draw rather than a clean prediction, which can cut either way for his case. Critics' stake: L5's ~0 expectation, which they lean on at low s, may be too low under the bracket. ROADMAP B71.
+- **PH-2 (R4-L5-C1a, post hoc): under the bracket, Day's Z50 zero at s = 1e-3 carries about 1.4-25 expected events, against L5's ~0. Bears on L5's low-s band; needs its own pre-registered check (design-check), not a ruling.** Day's stake: if the expected count is above 1, his zero is a rare draw rather than a clean prediction, which can cut either way for his case. Critics' stake: L5's ~0 expectation, which they lean on at low s, may be too low under the bracket. ROADMAP B71: open; L5b stage 1 inconclusive (bound invalid under conditioning); stage 2 design pending with a new validation (R4 L5b, 2026-12-11).
 
 ## Known blockers only the owner can clear
 - *Probability Zero* 2nd edition text; vid02 captions re-fetch (O-7).

@@ -1072,8 +1072,8 @@ objects:
     math: [KimuraOhta1969, Kimura1983]
     related: [MathiesonTerhorst2022, Mathieson2015]
     search: literature-candidates.md §13 (2026-12-10)
-  evidence: [R4-B3b-C1, R4-L5]
-  evidence_loc: {R4-B3b-C1: '''C1 / C1a / C6'' l.35-54: exact neutral WF chain at Ne = 1e4, 280 generations: 50-90% starts expected 0.04 (v62) and 0.11 (v66), observed 1 and 3; equals expectation at Ne about 7,000; blog-style < 10% to > 90% event about 1e-48', R4-L5: '''5. Results: mainstream model (ii) and neutral model (i)'' l.190-217: neutral drift expectation for Z50, Z10, B10 is 0 and for M10 is 0.0196 (v62) / 0.83 (v66) at constant Ne 1e4'}
+  evidence: [R4-B3b-C1, R4-L5, R4-L5b]
+  evidence_loc: {R4-B3b-C1: '''C1 / C1a / C6'' l.35-54: exact neutral WF chain at Ne = 1e4, 280 generations: 50-90% starts expected 0.04 (v62) and 0.11 (v66), observed 1 and 3; equals expectation at Ne about 7,000; blog-style < 10% to > 90% event about 1e-48', R4-L5: '''5. Results: mainstream model (ii) and neutral model (i)'' l.190-217: neutral drift expectation for Z50, Z10, B10 is 0 and for M10 is 0.0196 (v62) / 0.83 (v66) at constant Ne 1e4', R4-L5b: '''Result in brief'' 1, 5 (l5b_ph2_weak_s.py 7f56d86; fix pass 2e92382): stage 1 at weak s inconclusive; the single-link bound is not valid for kept-sweep counts, so PH-2 (1.4 to 25 expected Z50 events at s = 1e-3) stays open; status of this object unchanged'}
 - id: M-304
   kind: model-choice
   statement: 'Identifiability of d: trajectory fits identify the product s x d (logit gain s d G), not d, so (i) three-locus convergence on d = 0.45 moves as 1/s (+/-25% on s gives 0.36 / 0.56), (ii) the

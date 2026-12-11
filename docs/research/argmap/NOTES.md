@@ -330,6 +330,8 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-F8a-combined | audit | review #104, combined (D-40) review of F8a | results/REVIEW-R4-F8a-combined.md (2026-12-11) |
 | chk:L5-C1a | audit | L5-C1a: random-SNP comparator for C1a's sign (M-301, reading (iv)); band CRITIC, SENSITIVE (D2 vs R, rho 0.21-0.72 at s >= 0.03), V-iw FAILED so comparator not validated; no verdict field moves | RESULTS §L5-C1a; results/R4-L5-C1a.md (added 2026-12-11) |
 | rev:R4-L5-C1a-combined | audit | review #102, combined (D-40) review of L5-C1a | results/REVIEW-R4-L5-C1a-combined.md (2026-12-11) |
+| chk:L5b | audit | L5b: PH-2 stage 1 (weak-s Z50 zero); inconclusive, trajectory bound not valid for kept-sweep counts (review C-1 BLOCKER accepted); no verdict field moves | results/R4-L5b.md (2026-12-11) |
+| rev:R4-L5b-combined | audit | review #105, combined (D-40) review of L5b | results/REVIEW-R4-L5b-combined.md (2026-12-11) |
 | rev:R4-RHclose-combined | audit | review #62, combined (RHclose); low-stakes tier | results/REVIEW-R4-RHclose-combined.md (2026-10-11) |
 | rev:R4-RHclose-critics-combined | audit | review #63, combined (RHclose-critics); low-stakes tier | results/REVIEW-R4-RHclose-critics-combined.md (2026-10-11) |
 | rev:R4-A2e-uricchio-combined | audit | review #64, combined (A2e-alpha Uricchio addendum); low-stakes tier | results/REVIEW-R4-A2e-uricchio-combined.md (2026-10-11) |
@@ -406,6 +408,9 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## L5-C1a: M-301 random-SNP comparator (reviewed #102, fix-passed 0f017db, integrated 2026-12-11; no verdict field moves)
 `results/R4-L5-C1a.md`; registered `l5_c1a_randsnp.py` (1c6e983). Registry: chk:L5-C1a, rev:R4-L5-C1a-combined (review #102). Lineage L-audit-l5c1a-2026. No new claim, so no mini-form; no defeater, because the write-up and the fix-pass rulings license none (band SENSITIVE and V-iw failed: C1a external stays `contested`, C1 `supported`; both readings of "such bias" are recorded in the C1a Readings table).
+
+## L5b: PH-2 stage 1 (reviewed #105, fix-passed 2e92382, integrated 2026-12-11; no verdict field moves)
+`results/R4-L5b.md`; registered `l5b_ph2_weak_s.py` (7f56d86). Registry: chk:L5b, rev:R4-L5b-combined (review #105). Lineage L-audit-l5b-2026. No new claim, so no mini-form; no defeater, because the write-up and the fix-pass rulings license none (C-1: the trajectory bound is not valid for kept-sweep counts, so stage 1 is inconclusive and R-a, R-b stay `contradicted` (scoped) with "not settled by stage 1").
 
 ## F8e: M-505 DFE-mean sensitivity (reviewed #103, fix-passed 2b86193, integrated 2026-12-11; no verdict field moves)
 `results/R4-F8e.md`; registered `f8e_m505_dfe.py` (33f744e). Registry: chk:F8e, rev:R4-F8e-combined (review #103). Lineage L-audit-f8e-2026. No new claim, so no mini-form; no defeater, because "Proposed" in the write-up licenses none (registration s5: no verdict moves; Block R R-SENS-003 qualifies F8a's band only).
