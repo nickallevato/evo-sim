@@ -1,0 +1,32 @@
+e6_strict_posthoc (POST HOC) host=na-garage.allevato.io utc=2026-12-11T21:28:19.329923+00:00
+wrapper md5 942e55ff0995e68f643024875a1a9c18; registered script md5 2156b5720258d83566990f016a273e28 (unchanged)
+sha256: all 12 haplotype files match (9 registered, 3 from this fetch)
+V0 shape: pass
+V1 header recount: m1 pass, m2 pass, m4 pass, m5 pass, m6 pass, p1 pass, p3 pass, p5 pass, p6 pass, p2 pass, p4 pass, m3 pass
+
+pop  Ara     S1   S2  Table1  diff    S3    W1    W2  T1-within  FM_final  n_mut  last_time
+p2   Ara+2     66    66     66    +0     66     0     0         0        0    174     60500
+p4   Ara+4     73    73     73    +0     73     0     0         0        0    201     60000
+p5   Ara+5     14    14     14    +0    119   105   105       105       57    202     57500
+m5   Ara-5      9     9      9    +0    182   173   173       173       81    406     60500
+m6   Ara-6     27    27     27    +0    134   107   107       107       59    221     60000
+p1   Ara+1     55    98     98    +0    148    50    50        50       43    466     60000
+p3   Ara+3    593  1572   1572    +0   2019   447   447       447      979   6102     60000
+p6   Ara+6   1601  1601   1601    +0   3357  1756  1756      1756      654  10134     63500
+m1   Ara-1    268   268    268    +0   1960  1692  1692      1692      937   4597     60500
+m2   Ara-2     94    94     94    +0   1910  1816  1816      1816      875   3488     60000
+m3   Ara-3    796   796    796    +0    796     0     0         0        0   3255     60500
+m4   Ara-4    878   878    878    +0   1898  1020  1020      1020      410   4872     60000
+S1: T=4474 (target 5496) N5=189 (target 189) dev=0.1860 all-exact=False band C
+S2: T=5496 (target 5496) N5=189 (target 189) dev=0.0000 all-exact=True band A
+S3 = 12662; W1 = 7166; W2 = 7166 (Table 1 within 7166); PASS rows = 34118; sum of last times = 723000
+
+THE THREE FORMER STAND-INS (haplotype FB at final vs registered well-mixed F vs Table 1)
+  p2 Ara+2: haplotype 66, well-mixed 66, Table 1 66, W1 0, W2 0
+  p4 Ara+4: haplotype 73, well-mixed 73, Table 1 73, W1 0, W2 0
+  m3 Ara-3: haplotype 796, well-mixed 796, Table 1 796, W1 0, W2 0
+
+PREDICTIONS (post hoc, from the docstring)
+Day (three match Table 1, W = 0, 12-pop band A): hit
+Critic (any of the three differs from Table 1): miss
+Audit: V1 pass for the three: hit; haplotype = well-mixed in all three: hit; W1=W2=0: hit; band A: hit; S1 4474: hit; S3 12662: hit
