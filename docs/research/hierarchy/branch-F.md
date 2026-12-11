@@ -13,7 +13,7 @@ flowchart TD
   n_F1 --> n_F
   n_F1 -.->|attacks| n_F
   n_F1 -.->|attacks| n_B2d
-  n_F1a["F1a: Day: LTEE G_f is a throughput measurement; yet the Q&A divid<br/><small>day · int:non-sequitur · fid:n/a · ext:pending</small>"]
+  n_F1a["F1a: Day: LTEE G_f is a throughput measurement; yet the Q&A divid<br/><small>day · int:non-sequitur · fid:n/a · ext:contested (scoped, leaning contradicted, very-low certainty)</small>"]
   style n_F1a fill:#fde2c8,stroke:#b45309,stroke-width:3px
   n_F1a --> n_F1
   n_F1a -.->|attacks| n_F1
@@ -67,4 +67,5 @@ A value marked `(scoped)` above holds only within this ruled scope (`verdict_sco
 
 | Claim | Field | Value | Scope (verbatim) |
 |---|---|---|---|
+| F1a | external | contested (scoped, leaning contradicted, very-low certainty) | contested, leaning contradicted, for the per-generation any-effect-size, coding-only adaptive count on the human lineage against the 19,800-divisor cap (R-cap; K2): bias-corrected relays clear the cap 3T/19,807 = 38.17 by 27.9x (Uricchio lower HPD on N2; 6.1x at the narrowest stacked sensitivity, T = 325,000), the audit's own aMK (L3) puts the point below it (band B5); composite route post hoc; very-low certainty (M0), a reproduction |
 | F2 | external | contested (scoped) | Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote's own words, gives S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested; value unchanged |

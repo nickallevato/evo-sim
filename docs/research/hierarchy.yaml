@@ -3101,7 +3101,12 @@ nodes:
   verdicts:
     internal: non-sequitur
     fidelity: n/a
-    external: pending
+    external: contested
+  verdict_scope:
+    external: 'contested, leaning contradicted, for the per-generation any-effect-size, coding-only adaptive count on the human lineage against
+      the 19,800-divisor cap (R-cap; K2): bias-corrected relays clear the cap 3T/19,807 = 38.17 by 27.9x (Uricchio lower HPD on N2; 6.1x at the
+      narrowest stacked sensitivity, T = 325,000), the audit''s own aMK (L3) puts the point below it (band B5); composite route post hoc; very-low
+      certainty (M0), a reproduction'
   claim_file: docs/research/claims/F1a-day-reply-throughput-and-serial-use-19800.md
 - id: F1b
   title: 'McCarthy: mutations do not increase in frequency one at a time; the expected count has no queue'

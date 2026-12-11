@@ -715,6 +715,7 @@ flowchart RL
   chk_B0_4["chk:B0.4: beneficial fixation time"]:::audit
   chk_F1["chk:F1: latency vs throughput"]:::audit
   chk_F1a["chk:F1a: serial use of the latency-derived 19,800 against parallel sw…"]:::audit
+  chk_F1a_ext["chk:F1a-ext: F1a external integrated: `contested`, leaning contradicted (…"]:::audit
   chk_F1b["chk:F1b: in-transit fixation count measured directly (latency vs thro…"]:::audit
   chk_F2["chk:F2: multi-locus interference"]:::audit
   chk_F3a["chk:F3a: Zeng et al. 2021 s = 0.001: quotes, fidelity scan, latency a…"]:::audit
@@ -740,6 +741,7 @@ flowchart RL
   A5b -.->|"undermines · partly"| F1a
   chk_R2_arith -.->|"undermines · upheld"| F1a
   chk_F1a ==>|"undercuts · upheld"| F1a
+  chk_F1a_ext ==>|"undercuts · partly"| F1a
   chk_R2_fidelity -.->|"undermines · upheld"| F3a
   chk_F3a -.->|"undermines · upheld"| F3a
 ```
@@ -1168,7 +1170,7 @@ flowchart RL
 
 ## Other: objections to audit checks and unregistered items (part 3)
 
-Objections to chk:D15, chk:F1, chk:F1b, chk:F2, chk:F3a, chk:FM, chk:FMnull, chk:G2c, chk:GAP02, chk:GAP04, chk:GAP05.
+Objections to chk:D15, chk:F1, chk:F1a-ext, chk:F1b, chk:F2, chk:F3a, chk:FM, chk:FMnull, chk:G2c, chk:GAP02, chk:GAP04, chk:GAP05.
 
 ```mermaid
 flowchart RL
@@ -1177,9 +1179,11 @@ flowchart RL
   classDef critic fill:#3b82f622,stroke:#3b82f6,stroke-width:2px
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
+  F1a["F1a: Day: LTEE G_f is a throughput measurement; yet the Q&A divid…"]:::day
   ROOT_FM["ROOT-FM: Day, 'The Fourth Mechanism': substitution density along the …"]:::day
   chk_D15["chk:D15: Hössjer's regulatory waiting time (2021 model) swept over sp…"]:::audit
   chk_F1["chk:F1: latency vs throughput"]:::audit
+  chk_F1a_ext["chk:F1a-ext: F1a external integrated: `contested`, leaning contradicted (…"]:::audit
   chk_F1b["chk:F1b: in-transit fixation count measured directly (latency vs thro…"]:::audit
   chk_F2["chk:F2: multi-locus interference"]:::audit
   chk_F3a["chk:F3a: Zeng et al. 2021 s = 0.001: quotes, fidelity scan, latency a…"]:::audit
@@ -1214,6 +1218,7 @@ flowchart RL
   rev_R4_D15_steelman_day ==>|"undercuts · upheld"| chk_D15
   rev_R4_D15_steelman_critic ==>|"undercuts · upheld"| chk_D15
   rev_review_3 ==>|"undercuts · upheld"| chk_F1
+  F1a ==>|"undercuts · partly"| chk_F1a_ext
   rev_R4_F1b_combined ==>|"undercuts · upheld"| chk_F1b
   rev_R4_correctness ==>|"undercuts · upheld"| chk_F2
   rev_R4_steelman_day ==>|"undercuts · upheld"| chk_F2
@@ -1434,7 +1439,7 @@ This uses grounded semantics (Dung 1995): an argument is *accepted* when every a
 | day (102) | 39 / 61 / 2 | 70 / 32 / 0 | 44 / 57 / 1 |
 | ally (13) | 2 / 11 / 0 | 10 / 3 / 0 | 5 / 8 / 0 |
 | critic (64) | 37 / 26 / 1 | 62 / 2 / 0 | 46 / 18 / 0 |
-| audit (177) | 115 / 60 / 2 | 117 / 60 / 0 | 116 / 60 / 1 |
+| audit (178) | 116 / 60 / 2 | 118 / 60 / 0 | 117 / 60 / 1 |
 
 **Support is not modelled by Dung's framework.** A claim can be *accepted* (no surviving direct objection) while claims it rests on are rejected. The last column lists those rejected supports (lenient reading), so read both together. ROOT, for instance, draws few direct objections; most objections target its supports.
 
@@ -1671,6 +1676,7 @@ Load-bearing claims are in **bold**.
 | chk:E5E6 | audit | accepted | accepted | accepted | – |
 | chk:F1 | audit | rejected | rejected | rejected | – |
 | chk:F1a | audit | accepted | accepted | accepted | – |
+| chk:F1a-ext | audit | accepted | accepted | accepted | – |
 | chk:F1b | audit | rejected | rejected | rejected | – |
 | chk:F2 | audit | rejected | rejected | rejected | – |
 | chk:F3a | audit | rejected | rejected | rejected | – |

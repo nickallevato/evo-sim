@@ -6634,3 +6634,31 @@
   counter: [d504]
   note: 'Day-side. Granted: the step down follows a rule written before A-R5. Not granted: that L3 excludes the critics'' side (the bootstrap interval spans the flip several times over; aMK underestimates).'
   hierarchy_edge: false
+
+- id: d506
+  attacker: chk:F1a-ext
+  target: F1a
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-F1a-external.md (sections 2, 3, 7 critic side); claims/F1a-day-reply-throughput-and-serial-use-19800.md (R4 F1a-external)
+  audit_status: partly
+  audit_basis: 'against "dividing by the 19,800 latency gives the maximum achievable fixations" (cap 3T/19,807 = 38.17 at T = 252,000): every bias-corrected estimate held (Uricchio 2019 lower 95% HPD alpha 0.096, 1,065 on N2; non-VIP 998; Boyko lower CL 599 and 299) sits 6.1x to 27.9x above the cap; band C fails only if at least 83.6% of the thinnest row is model artefact; the interference route that would make the width about 1 is closed on held results; so the lean is toward contradicted'
+  counter: [d507]
+  note: 'Critic-side. Stored `contested`, leaning contradicted, very-low certainty (GRADE M0), the same as A2e; the lean travels in verdict_scope. "Comparison fails too" is not carried (1.22x at the thinnest row). Composite route post hoc.'
+  hierarchy_edge: false
+
+- id: d507
+  attacker: F1a
+  target: chk:F1a-ext
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-F1a-external.md (sections 3, 7 Day side, 10 MAJOR-1); research/checks/results/R4-L3.md (section 6)
+  audit_status: partly
+  audit_basis: 'against "the relays clear the cap": the audit''s own asymptotic-MK point is P = -0.0200 [-0.0743, 48.9101] (band B5, M2 against the cap), at or below zero; both single-row proposals (P-1, P-2) were rejected as second rankings, and the composite step down by L3''s registered rule keeps the field off contradicted; under R-cap, the most defensible reading of quotes 2, 3 and 5, a count below the cap never contradicts it; Gaya-Vidal 22.2 / 37.9 are below the cap (a null, set aside); the relays are model-based, very-low certainty (M0), a reproduction'
+  counter: [d506]
+  note: 'Day-side. Granted: the step down follows a rule written before the review. Not granted: that L3 excludes the critics'' side (its interval spans the cap; aMK underestimates, HM7). The route is post hoc; the criterion foresaw one governing row.'
+  hierarchy_edge: false

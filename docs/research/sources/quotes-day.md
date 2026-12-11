@@ -2705,3 +2705,31 @@ Passages cited by claim C's Readings table (the s = 0.01 illustration and the se
 - tag (rule RH): dialectic
 - quote: "Even granting the most extreme documented selection coefficient of s = 0.19 (the upper bound of the 95% confidence interval for lactase persistence; Gerbault et al. 2009), the constraint on parallel fixation tightens rather than loosens."
 - note: Upper end of the 0.014-0.19 range in claim C's R-d row.
+
+### Q346 The LTEE 1,322 gen/fix is a total throughput measurement (blog 2026-10-01; claim F1a quote 1)
+- source: `B2026-10-01-the-education-of-a-population-geneticist` (blog post dated 2026-10-01); URL: https://voxday.net/2026/10/01/the-education-of-a-population-geneticist/
+- locator: ¶17 of extracted text (line 18 of the held text; sha256 4601506d...); filed 2026-12-11 (F1a-external integration)
+- tag (rule RH): dialectic
+- quote: "The MITTENS calculation does not assume sequential fixation. The LTEE rate of 1,322 gen/fix is a total throughput measurement"
+- note: Claim F1a quote 1. Verbatim match in the held text.
+
+### Q347 Dividing total generations by per-fixation time 'is also a throughput calculation' (blog 2026-10-01; claim F1a quote 2)
+- source: `B2026-10-01-the-education-of-a-population-geneticist` (blog post dated 2026-10-01); URL as Q346
+- locator: ¶18 of extracted text (line 19 of the held text); filed 2026-12-11
+- tag (rule RH): dialectic
+- quote: "The Probability Zero derivation at s = 0.001 does compute a per-fixation time, but dividing total generations by per-fixation time to get maximum achievable fixations is not an assumption of sequential processing. It is also a throughput calculation"
+- note: Claim F1a quote 2. Verbatim match in the held text.
+
+### Q348 'It probably won’t escape your attention that 19,800 > 1,600' (Q&A; claim F1a quote 4)
+- source: `B2026-01-19-probability-zero-qa` (blog post dated 2026-01-19); URL: https://voxday.net/2026/01/19/probability-zero-qa/
+- locator: ¶6 of extracted text (line 12 of the held text; sha256 64cb286a...); filed 2026-12-11
+- tag (rule RH): dialectic
+- quote: "It probably won’t escape your attention that 19,800 > 1,600. So using the 1,600 generations rate was extremely generous to the Modern Synthesis model."
+- note: Claim F1a quote 4. Verbatim match in the held text (curly apostrophe as in the source).
+
+### Q349 'The six-fixation figure (now seven at updated parameters)' (blog 2026-10-01; claim F1a quote 5)
+- source: `B2026-10-01-the-education-of-a-population-geneticist` (blog post dated 2026-10-01); URL as Q346
+- locator: ¶24 of extracted text (line 25 of the held text); filed 2026-12-11
+- tag (rule RH): dialectic
+- quote: "The six-fixation figure (now seven at updated parameters) comes from the beneficial fixation time at s = 0.001, not from neutral drift."
+- note: Claim F1a quote 5. Verbatim match in the held text.
