@@ -1,0 +1,28 @@
+f8c M-105: 10 cells, workers=3, mode=hostsmoke
+  done cal_B20: n=4 n_fix=0 censored=4 cpu=0.2s rss=52MB
+  done cal_B100: n=4 n_fix=0 censored=4 cpu=0.2s rss=52MB
+  done cal_B1000: n=4 n_fix=0 censored=4 cpu=0.3s rss=52MB
+  done N0_B20: n=200000 n_fix=0 censored=1978 cpu=151.4s rss=54MB
+  done V1_B100_2Ns3: n=200000 n_fix=0 censored=2025 cpu=166.5s rss=54MB
+  done V1_B100_2Ns30: n=200000 n_fix=0 censored=3944 cpu=189.0s rss=54MB
+  done V3_B100_2Ns3: n=200000 n_fix=0 censored=2009 cpu=181.9s rss=54MB
+  done V3_B100_2Ns30: n=200000 n_fix=0 censored=4453 cpu=202.0s rss=54MB
+  done V1_B1000_2Ns300: n=200000 n_fix=0 censored=3944 cpu=245.2s rss=54MB
+  done V3_B1000_2Ns300: n=200000 n_fix=0 censored=4418 cpu=224.0s rss=54MB
+life table e0=32.0: T=29.7087 y, Day d=0.7890 (1/d=1.2674), Vk=2.0715
+E1 B=20: Ne_hat=nan +- nan (N_eq_pred 143.4; ratio nan) censored=4 -> FAIL
+E1 B=100: Ne_hat=nan +- nan (N_eq_pred 717.1; ratio nan) censored=4 -> FAIL
+E1 B=1000: Ne_hat=nan +- nan (N_eq_pred 7170.8; ratio nan) censored=4 -> FAIL
+E2 N0: P_fix x B T = 0.0000 (z=+nan); t_fix/(4 Ne_hat) = nan (n_fix 0, censored 1978) -> FAIL
+engine bands: FAIL (cell bands provisional, no verdict move)
+V1_B100_2Ns3: too few fixations (0)
+V1_B100_2Ns30: too few fixations (0)
+V3_B100_2Ns3: too few fixations (0)
+V3_B100_2Ns30: too few fixations (0)
+V1_B1000_2Ns300: too few fixations (0)
+V3_B1000_2Ns300: too few fixations (0)
+A3 (V3 all C, rho in [0.95,1.07]): miss
+A4 (V1 2Ns3 C, rho in [1.03,1.17]): miss
+A5 (V1 2Ns30/300 ND-consistent): miss
+Day-side prediction (D in V3 cells and V1 2Ns3): bands []
+wall 572.9s; total cpu 1360.7s
