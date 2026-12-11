@@ -725,3 +725,5 @@ Both objects come from December 2026 material in the repository; their content i
 5. Waples 1989 and Jorde and Ryman 2007 for M-307.
 6. Harris and Pritchard 2017 and Wielgoss 2011 for M-935.
 7. Milo 2013, Whitman 1998 and Bar-On 2018 for M-402's biosphere inputs.
+
+_Lead spot check (2026-12-11, seed 53): 4 DOIs resolved on Crossref with matching title, year and volume/pages (Kryazhimskiy-Plotkin 2008, Harris-Pritchard 2017, Fournier 2023, Yoo 2025): 4/4._
