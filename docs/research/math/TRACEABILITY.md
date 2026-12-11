@@ -29,7 +29,7 @@ Gaps against the standard (an object can have several): reproduce 130, search 75
 Load-bearing nodes: 33; by tier T3 2, T4 31.
 Objects with `variables:` filled: 81 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 77; computed (name a script): 72; stochastic: 46. Computed R4 checks with no object-level link: 17. R4 write-ups linked nowhere (no object, no claim file): 10.
+R4 write-ups: 77; computed (name a script): 72; stochastic: 46. Computed R4 checks with no object-level link: 17. R4 write-ups linked nowhere (no object, no claim file): 9.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -84,7 +84,7 @@ R4 write-ups: 77; computed (name a script): 72; stochastic: 46. Computed R4 chec
 | F | holds | partial | contested | T4 (T4 / T4) |  | R4-F2-A, R4-X1-rescore, R4-X1-verdict-rule |
 | F1 | holds | n/a | contested | T4 (T4 / T4) |  | R4-F1b |
 | F1a | non-sequitur | n/a | pending | T4 (T4 / T4) |  | R4-F1b, R4-F1a |
-| F2 | holds | n/a | contested | T4 (T0 / T4) | M-604 | R4-F2-A, R4-H2-hard, R4-GAPS-04-07-02, R4-F8a |
+| F2 | holds | n/a | contested | T4 (T0 / T4) | M-604 | R4-F2-A, R4-H2-hard, R4-GAPS-04-07-02, R4-F8a, R4-F8f-L |
 | F3a | holds | misread | contested | T3 (T3 / T3) |  | R4-F3a |
 | FM10 | pending | n/a | contested | T4 (T4 / T4) |  | R4-FM, R4-FMnull |
 | H | holds | partial | contested | T4 (T4 / T4) |  | R4-H-C2, R4-H2-hard, R4-GAPS-04-07-02, R4-H3-human, R4-H8, R4-HF |

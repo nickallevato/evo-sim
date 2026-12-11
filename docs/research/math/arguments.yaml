@@ -30107,6 +30107,240 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+- id: AR-82bc1a
+  source: reddit-rf27-rf28
+  locator: rf27@p1
+  speaker: Tricky_Okra8291
+  person: tricky-okra8291
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"In the E. coli experiment the population started clonally (no mutations) so the cars should all be starting at the starting line."'
+  steps: 'P: Duffy''s picture puts every car (mutation) on the road already, which is standing variation. P: the LTEE was founded from one clone (Day s2 l.82: "all founded from the same ancestral clone
+    (REL606)"). C: the LTEE count includes an empty-start lag that the picture leaves out. Implicit: the lag lowers the observed early fixation count against a steady state, so a G_f taken over 60,000 generations
+    is not a steady-state rate. Day-side (M-103): standing variation cannot cut fixation time once selection acts, and the clonal start is one of the LTEE''s advantages, not a handicap.'
+  objects:
+  - M-103
+  - M-115
+  nodes:
+  - F1
+  - G1
+  - A2e
+  arithmetic: n/a
+  flag: ''
+- id: AR-c554bc
+  source: reddit-rf27-rf28
+  locator: rf27@p2
+  speaker: Tricky_Okra8291
+  person: tricky-okra8291
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Vox acknowledges in mittens 3.0 that it should have taken 30 million generations for mutations to start fixing in the e. coli experiment based on the large population size." (RF-27)'
+  steps: 'Relay of Day''s s8.2 (Q136); fidelity partial (table above). P: LTEE Ne ≈ 3e7. P: neutral drift fixation time is of order Ne generations (Day: "2Ne"). C: drift fixation takes tens of millions
+    of generations in the LTEE. candidate (Day''s text, Q136): Day''s formula gives 2Ne = 6e7 = 60 million, while his words say 30 million. The commenter copies the words. Under R1 this is a slip (the conclusion
+    does not move).'
+  objects:
+  - M-203
+  - M-916
+  - M-930
+  nodes:
+  - E7
+  - A2e
+  arithmetic: 2 × 3e7 = 6e7 (Day prints "6 × 10⁷ ... — 30 million"; 3e7 is Ne); 6e7 / 60,000 = 1,000; 3e7 / 60,000 = 500 (M-930 holds 2N = 6e7, 1,000x the elapsed time).
+  flag: ''
+- id: AR-f45bc6
+  source: reddit-rf27-rf28
+  locator: rf27@p2
+  speaker: Tricky_Okra8291
+  person: tricky-okra8291
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"The experiment only ran for 60k generations so it was basically impossible that any mutations reached fixation due to drift in that time."'
+  steps: 'P: drift time of about 3e7-6e7 generations, against 60,000 elapsed. C: almost no drift fixations in the LTEE. Holds, and agrees with Day (l.596: "The drift channel is not slow. It is off."). A
+    shared premise, not a point of dispute.'
+  objects:
+  - M-203
+  - M-930
+  nodes:
+  - E7
+  - A2e
+  arithmetic: '60,000 / 6e7 = 0.001 of the mean time (the probability that a single neutral fixation completes within 60,000 generations is far smaller still: M-203 short-time tail).'
+  flag: ''
+- id: AR-616555
+  source: reddit-rf27-rf28
+  locator: rf27@p2
+  speaker: Tricky_Okra8291
+  person: tricky-okra8291
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Of course you wouldn''t have any cars finish and any rates you calculated from the number of finished cars would basically be worthless."'
+  steps: 'P: drift completes almost nothing in 60,000 generations. I: so rates computed from LTEE fixation counts are worthless. Reading-dependent. Reading 1 (literal: no LTEE fixations to count): candidate
+    non-sequitur against the cited material. The LTEE recorded fixations (Day s4.1: 45.4 per non-mutator population at 60,000 generations; the commenter''s own earlier comment, gg3@pdbgj4h, discusses 36.8
+    and concedes they are aggregate). They fixed by beneficial sweeps and hitchhiking, whose time is of order (2/s) ln(2Ns), not 2N. The analogy''s 100-mile course is the neutral drift time only. Reading
+    2 (more defensible): the LTEE count measures sweep throughput, not neutral drift, so it says nothing about the neutral share of human divergence, which accrues at k = μ. That is the standing critic
+    position on M-006 and M-212. Day-side (s8.2 l.583-590): the LTEE total already includes about 20 neutral hitchhikers, and removing them leaves the ratio unchanged.'
+  objects:
+  - M-006
+  - M-103
+  - M-212
+  - M-930
+  nodes:
+  - A2e
+  - E6
+  - B5
+  arithmetic: n/a
+  flag: ''
+- id: AR-98880c
+  source: reddit-rf27-rf28
+  locator: rf27@p3
+  speaker: Tricky_Okra8291
+  person: tricky-okra8291
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Human populations are much smaller and thus fix faster (their cars are faster)."'
+  steps: 'P1 (same paragraph): humans did not start clonally (standing variation). P2: smaller Ne gives a shorter neutral drift time. C: the LTEE''s slow drift does not carry over to humans. P2 holds for
+    drift latency (4Ne for diploids, M-203). candidate (on the implicit step from latency to count): the neutral substitution rate is μ whatever N is (M-209), so a shorter transit does not raise the count;
+    the count argument is M-212. For beneficial alleles P_fix ≈ 2s does not depend on N, while supply scales with N (M-930), so "smaller fixes faster" is not general. Day-side: s2 l.136-138 counts the large
+    LTEE Ne as an advantage, for beneficial supply.'
+  objects:
+  - M-103
+  - M-203
+  - M-209
+  - M-930
+  nodes:
+  - A2e
+  - B5
+  - B1
+  arithmetic: n/a
+  flag: ''
+- id: AR-a2cefc
+  source: reddit-rf27-rf28
+  locator: rf27@p3
+  speaker: Tricky_Okra8291
+  person: tricky-okra8291
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Vox acknowledges in mittens 3.0 that it is 20k-60k generations rather than 30 million." (RF-27)'
+  steps: 'Relay of Day''s s8.2 (Q137); fidelity partial (66,000 printed, not 60,000). Next sentence: "Several orders of magnitude faster." candidate (Day''s text, already in M-916): for diploid humans the
+    conditional mean neutral fixation time is 4Ne = 40,000-132,000 (M-203), so Day''s 2Ne halves it. Separately, the serial reading behind Day''s "4–13 neutral fixations" is disputed (k = μ gives 9.68M
+    per lineage, M-212, M-916).'
+  objects:
+  - M-203
+  - M-916
+  nodes:
+  - B1
+  - A2e
+  arithmetic: 'Day: 2 × 10,000 = 20,000; 2 × 33,000 = 66,000 (reproduces); × 25 y = 500,000 and 1,650,000 (reproduces); 252,000 / 66,000 = 3.82 and 252,000 / 20,000 = 12.6 ("4–13", reproduces). Commenter''s
+    60k is 9.1% under 66,000. "Several orders": 3e7 / 66,000 = 455 to 3e7 / 20,000 = 1,500 on the printed words (10^2.66-10^3.18); 6e7 / 66,000 = 909 to 6e7 / 20,000 = 3,000 on Day''s formula (10^2.96-10^3.48).
+    About three orders either way.'
+  flag: ''
+- id: AR-794981
+  source: reddit-rf27-rf28
+  locator: rf27@p4
+  speaker: Tricky_Okra8291
+  person: tricky-okra8291
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"How vox can claim in mittens 3.0 that e. Coli should fix faster than humans while reporting the wildly different time to fixations"'
+  steps: 'A rule-N charge (inconsistency within Day''s own material). P1: Day s2 counts the large LTEE Ne as an advantage that "accelerates the fixation process" (fidelity accurate). P2: Day s8.2 gives
+    a drift time of 30M generations for the LTEE against 20,000-66,000 for humans. C: the two contradict each other. candidate (against the charge): in Day''s terms they are about different channels. s2
+    is about beneficial mutations (supply scales with N, P_fix ≈ 2s), s8.2 about neutral drift, and s8.2 says the LTEE''s neutral fixations are hitchhikers. Critic-side strength: Day''s best-case claim
+    (s2: "every evolutionary mechanism, running simultaneously, at maximum speed") covers all fixations. For neutral substitution the LTEE is the slow case on Day''s own numbers (2Ne far above 60,000; genome
+    supply 4.1e-4 against 38.4, M-006). So the LTEE as a ceiling on a count that includes neutral sites needs the transfer argument (M-006, M-103), and that point stands.'
+  objects:
+  - M-006
+  - M-103
+  - M-930
+  nodes:
+  - A2e
+  arithmetic: n/a
+  flag: ''
+- id: AR-8f108a
+  source: reddit-rf27-rf28
+  locator: rf27@p4
+  speaker: Tricky_Okra8291
+  person: tricky-okra8291
+  side: critic
+  relay: false
+  rh: rhetoric
+  quote: '"is pure stupidity or dishonesty."'
+  steps: 'Device: motive dilemma (two motives offered, no third); audience: r/DebateEvolution readers; function: discredit the author rather than the step. Dialectical core: the previous row. Answer, aimed
+    at the move: Day''s two passages describe different channels (beneficial supply against neutral drift), and the open question is whether a beneficial-sweep ceiling bounds a count that is mostly neutral
+    (M-006). That is a question about the method, not about motive.'
+  objects:
+  - M-221
+  nodes: []
+  arithmetic: n/a
+  flag: ''
+- id: AR-10f04e
+  source: reddit-rf27-rf28
+  locator: rf28@p1
+  speaker: Sweary_Biochemist
+  person: sweary-biochemist
+  side: unknown
+  relay: false
+  rh: dialectic
+  quote: '"Completely neutral mutations should be free to fix or be lost independently of each other, yes. This is the case in both sexual *and* asexual populations." (RF-28)'
+  steps: 'Answers RF-25 (rd25@p6). P: a neutral allele fixes with probability equal to its starting frequency (1/N for a new mutation), whatever other alleles do. C: this holds in both mating systems. Reading-dependent.
+    Reading 1 (more defensible; rate): each neutral mutation''s fixation probability is 1/N with or without linkage or recombination, so k = μ in both. This holds (M-209), and it is the point M-936 asks
+    about. Reading 2 (statistical independence of fates): candidate. In an asexual population two neutral mutations that arise in different individuals cannot both fix (fixation of one makes its carrier
+    the common ancestor, rd25@p4), and two on the same background share one fate, so their fates are correlated, not independent. Under free recombination, unlinked loci are nearly independent. The rate
+    is unchanged under both readings.'
+  objects:
+  - M-209
+  - M-936
+  nodes:
+  - A2e
+  - B5
+  arithmetic: n/a
+  flag: ''
+- id: AR-f1c1b6
+  source: reddit-rf27-rf28
+  locator: rf28@p2
+  speaker: Sweary_Biochemist
+  person: sweary-biochemist
+  side: unknown
+  relay: false
+  rh: dialectic
+  quote: '"In sexual populations, they can also mix, but this has no bearing on fixation probably if they remain entirely neutral."'
+  steps: 'Read "probably" as "probability". P: for a neutral allele, P_fix equals its frequency, a martingale property that recombination does not change. C: recombination leaves neutral fixation probability
+    unchanged. Holds (M-209). It answers the implicit premise of rd25@p6 the same way the M-936 note does.'
+  objects:
+  - M-209
+  - M-936
+  nodes:
+  - A2e
+  - B5
+  arithmetic: n/a
+  flag: ''
+- id: AR-52bad9
+  source: reddit-rf27-rf28
+  locator: rf28@p2
+  speaker: Sweary_Biochemist
+  person: sweary-biochemist
+  side: unknown
+  relay: false
+  rh: dialectic
+  quote: '"Sex does allow epistatic effects to emerge, though, and for multiple beneficial mutations to spread throughout the population simultaneously."'
+  steps: 'P (implicit): recombination brings together beneficial mutations from different lineages (Fisher-Muller), which reduces clonal interference. C: sexual populations can carry parallel beneficial
+    sweeps. The epistasis clause is uncited and unquantified (rule F; Day''s s8.3 treats epistasis as already in the LTEE throughput). This is a live two-sided disagreement. Day s2 l.128-131 counts recombination
+    as an overhead ("breaks linkage, separating beneficial mutations from one another"), and the commenter counts it as a gain. Mapped on the sweep-capacity object (M-604: R_int near 1 under free recombination,
+    falling with linkage; open) and on transfer (M-103).'
+  objects:
+  - M-103
+  - M-505
+  - M-604
+  nodes:
+  - A2e
+  - F2
+  arithmetic: n/a
+  flag: ''
 - id: AR-a1dfb4
   source: smokescreen
   locator: smokescreen@L12
