@@ -1,0 +1,7 @@
+VM {"VM": true, "rows": [["line36.8", 0.01, 0.00978, 0.009900663346622374], ["line36.8", 0.1, 0.091605, 0.09063462346100909], ["line36.8", 0.5, 0.31604, 0.31606027941427883], ["g23-between", null, 0.499645, 0.5], ["g23-within", 0.1, 0.090765, 0.09063462346100909]]}
+main: 4 tasks, nproc 2, start 2026-12-11T00:28:34-0700
+done S1|line36.8|M2000|MU1024 rep 1 cpu 9211.3 s rss 1078 MB
+done S1|line36.8|M2000|MU1024 rep 0 cpu 9243.8 s rss 1098 MB
+done S1|line36.8|M2000|MU1024 rep 2 cpu 6125.3 s rss 1121 MB
+done S1|line36.8|M2000|MU1024 rep 3 cpu 6114.9 s rss 1111 MB
+main finished in 15681 s

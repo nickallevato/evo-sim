@@ -1,0 +1,16 @@
+na-workhorse.allevato.io
+Fri Dec 11 02:06:27 AM UTC 2026
+commits 9c10abb (pre-registration), 8d572fa (post hoc pre-run phase split); phase 1: 4 workers, phase 2: 2 workers; cmd: sh research/checks/results/raw/f8a_main_queue.sh
+ 19:06:27 up 16:39,  2 users,  load average: 7.95, 10.59, 12.04
+a772c6d81c40a240972cc49ef91f9f6c  research/checks/f8a_m505_m604.py
+a5f41748832793109eba360eb93b4530  research/checks/wf_f2.py
+fd3967f5d7eecc5c30f133c6e4235597  research/checks/wf.py
+6c9f320f15a401b5a5b25c46a6b09136  research/checks/h2_hard_selection_multilocus.py
+c8e5ffed63f6f1b638d49fc86c91accd  research/checks/results/raw/f8a_main_queue.sh
+finished: 2026-12-11T11:49:56Z (na-workhorse; 149 tasks + header, analyse done)
+collected 2026-12-11T11:57Z md5:
+6696ff85ae1c3f4ba39a3d19f7eae24d  f8a_main.jsonl
+05ad5e77edd3c2241e0dadd9f07939ef  f8a_main.out
+a09a08f20d92bc739a7a65566f9cded8  f8a_main_p2.out
+a65effd1e858a77ee1cc4b2afa9d4725  f8a_analysis.json
+02799c85c0b863e33947cf51e7219dbd  f8a_analyse.txt
