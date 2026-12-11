@@ -1,0 +1,10 @@
+# Brief: E6 clone fix pass (analyst, skill fix-pass)
+
+Lead, 2026-12-11. Review `REVIEW-R4-E6-clone-combined.md` (9466d9e; 0/3/6/10). Write-up `R4-E6-clone.md` (77af0bd).
+**Lead rulings (once):**
+1. **DS-1 accepted.** Report, labelled post hoc (reviewer's computation), that Day's 4,119 reproduces per mutation (DP >= 1) once the 669 Ara+1/Ara+3 promotions are excluded: 4,027 confirmed vs his 4,025, split 68/16/8 vs 67/15/12. Registered F-C stands; the fidelity ledger line must say "registered readings do not reproduce; a post hoc per-mutation reading excluding promotions does, within 2" (favours Day). The promotions are outside Day's validation and untestable by the clones (MINOR).
+2. **CS-1:** the m2 zero-read blocks (possible deletions) and the K0-floor D variant (y = 0.819, band B in 2 of 8) are a post hoc evidence sensitivity, not a reading of a quoted statement; RD is not used to pick evidence variants (same as F1a ruling 8dbc76e). Field stays as registered; the sensitivity goes verbatim into the scope text. No `reading-dependent:` comment.
+3. **CS-2 accepted.** The presence test could hardly fail (98.4% of calls at pooled frequency >= 0.9 at 50,000); the scope text must say the discriminating evidence is the minor-clone test in Ara-6, Ara+6, Ara-2 (35.9% of calls). Proposed external value: `supported`, scoped to that.
+4. CR-4: the join swap is Day's slip (both clones carry the IS150 insertion, lack the indel); slip-ledger candidate; R1: no count change. C5 "not concentrated" fails for m4 (34/92, p = 0.0016): record. Fix "52-162" -> "52-243". MA-31: the registered C scope text lacks y-failure wording — record as the audit's own registration gap.
+Answer every MINOR and NOTE by id in a "Review resolution" section. No new computation beyond arithmetic on held json (one local process <500 MB, <1 min). Allowed path: `R4-E6-clone.md` only. Commit explicit paths; push origin research. Report ≤300 words.
+Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn` — all three in ONE block after a blank line.
