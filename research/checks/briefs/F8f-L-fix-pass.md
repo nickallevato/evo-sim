@@ -1,0 +1,10 @@
+# Brief: F8f Arm L fix pass (analyst, skill fix-pass)
+
+Lead, 2026-12-11, D-52. Review `REVIEW-R4-F8f-L-combined.md` (5c8b4df): 0 BLOCKER, MAJOR K1 and D1, MINORs K2-K5, D2-D3, C1-C3, one locator.
+**Lead rulings (once):**
+- **K1:** handled by the lead (see `raw/f8f_L_chain.host` K1 note): files of record are 2909ac4's; the extension's outputs will be saved under `f8f_L_ext_*` names. State this in Files; the extension is post hoc (3e0079b, not blind) and not part of any score.
+- **D1 accepted, applied symmetrically.** The reach runs previewed both L-N and S61's H6-D before registration. Neither outcome moves F2/Gc on its own: the L-N "toward `contradicted`" move is recorded as licensed by s6 at low severity but **held** (not proposed for integration) until Arm S is written up, and the F2/Gc decision is taken once for F8f as a whole; H6-D likewise gets its comment. Say this plainly in Proposed and in the claim-comment text you draft.
+- **The engine finding** (throughput = demand at the capacity rung, 0.94-1.02 in all 13 series; realised N 0.58-1.00 of cap; VL0 tests only the K branch): record it as a limit of what Arm L tests — capacity (load), not throughput interference — in "What this does and does not settle" and under the audit's own errors if the registration claimed more.
+- D2/D3 (Day side), C1-C3 (critic side), K2-K5, the locator: accept and apply as the review states; credit corrections go both ways as the review rules.
+**Deliverable:** `research/checks/results/R4-F8f-L.md` edits + "Review resolution" answering every MAJOR and MINOR by id. Post hoc computation only if needed, as `research/checks/f8f_L_posthoc_fixpass.py` committed before it runs (stdlib, reads 2909ac4 raw only; one process <500 MB, <1 min), output `raw/f8f_L_posthoc_fixpass.json`. Allowed paths: those three. Do not touch math-map files or l5c files. Commit explicit paths; push origin research. Report ≤300 words.
+Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn` (one block, last paragraph).
