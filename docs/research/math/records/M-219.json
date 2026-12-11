@@ -1,8 +1,8 @@
 {
   "id": "M-219",
-  "date": "2026-11-26",
+  "date": "2026-12-10",
   "script": "docs/research/math/records/M-219.py",
-  "script_sha256": "fd2c9c4508f7cafe4d96c064ba560994cad23ab2bac462345a86a0cee41a167d",
+  "script_sha256": "07f585ebf089f77bf54d179d9666b906f320d8e3f0060e8415a008f51587339c",
   "object": "M-219",
   "inputs": [
     {
@@ -82,5 +82,58 @@
       "fixed_max": 0.0106
     }
   },
-  "notes": "1.44M and 0.35% reproduce. 'Less than half of 2.4M' is false (0.6), and against IR's own per-lineage removal (1.2M) the ancestral term is larger, reversing the stated sign. With Ne = 1e4, D = 0.65% against 1.23% observed (a fit needs 12.3 My); with Yoo's ancestral Ne, 1.24-1.56%."
+  "notes": "1.44M and 0.35% reproduce. 'Less than half of 2.4M' is false (0.6), and against IR's own per-lineage removal (1.2M) the ancestral term is larger, reversing the stated sign. With Ne = 1e4, D = 0.65% against 1.23% observed (a fit needs 12.3 My); with Yoo's ancestral Ne, 1.24-1.56%.",
+  "reproduces": {
+    "papers": {
+      "Hobolth2007": "sources/raw/refresh-2026-10-12c-lit/PMC1802818/a.xml, sha256 a2a55208...69144c3f",
+      "CSAC2005": "sources/raw/sources/txt/CSAC2005.txt, sha256 0b5abab3...883080d7e3"
+    },
+    "theta_pairwise_eq_2_theta_HC": {
+      "locator": "Hobolth 2007, Materials and Methods, Coal-HMM: T_HC exponential with mean theta_HC = 2 N_HC mu",
+      "pairwise_over_4Nmu": 1.0
+    },
+    "hobolth_N_HC": {
+      "locator": "Hobolth 2007 Abstract (65,000 +- 30,000); Introduction (2-10 times N_H = 10,000)",
+      "N_HC_over_day_1e4": {
+        "central": 6.5,
+        "range": [
+          3.5,
+          9.5
+        ]
+      },
+      "intro_range_over_1e4": [
+        2,
+        10
+      ],
+      "anc_sites_at_mu_1.2e-8_L_3e9": {
+        "35000": 5040000.0,
+        "65000": 9360000.0,
+        "95000": 13680000.0
+      }
+    },
+    "csac_t1_t2": {
+      "locator": "CSAC 2005 p.71 (Genome-wide rates): t1 ~6-7 My, t2 ~1-2 My",
+      "ancestral_share_t2_over_t1_plus_t2": [
+        0.125,
+        0.25
+      ],
+      "anc_events_of_35M": [
+        4375000.0,
+        8750000.0
+      ],
+      "day_1.44M_share_of_35M": 0.0411429
+    },
+    "csac_rates": {
+      "locator": "CSAC 2005 p.69 (main findings), p.71 (Genome-wide rates), p.73 (Insertions and deletions: ~35 million substitution events)",
+      "total": 0.0123,
+      "polymorphism_share": [
+        0.14,
+        0.22
+      ],
+      "fixed_from_14pct": 0.010578,
+      "bp_implied_by_35M_at_1.23pct": 2845530000.0,
+      "events_on_2.4Gb_at_1.23pct": 29520000.0
+    }
+  },
+  "reproduce_notes": "Hobolth's coalescent gives the object's theta exactly: two lineages each carry the ancestral coalescence time, mean 2 N mu in mutation units, so the pairwise term is 4 N mu. CSAC's own t1/t2 split puts the ancestral share of divergence at 12.5-25%; Day's 1.44M is 4.1% of 35M (3-6x below CSAC's range), and Hobolth's N_HC of 65,000 (35,000-95,000) is 6.5x (3.5-9.5x) Day's 1e4. Critic side: both papers say the ancestral term is several times Day's. Day side: against his 410M total (indels included) CSAC's range is 4.4-8.8M, 1.1-2.1%, still small; Hobolth also reports a younger split (4.1 My) than CSAC's 6-7 My, and the papers' parameters are not mutually calibrated. CSAC's 14-22% 'polymorphism' corrects for present-day within-species coalescence, not for the ancestral t2 term: the 1.06% 'fixed' still contains ancestral sorting, so the record's D < fixed_max < obs bracket is not a test of theta_anc. 1.23% x 2.4 Gb = 29.5M, not 35M; 35M implies 2.85 Gb (the paper does not state the base of the 35M)."
 }

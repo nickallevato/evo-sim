@@ -2,7 +2,7 @@
   "id": "M-801",
   "date": "2026-11-26",
   "script": "docs/research/math/records/M-801.py",
-  "script_sha256": "6962f81cf43e46c992ccc0032b63892215d49655600f0a345dc551cf3ccc3dd5",
+  "script_sha256": "b60211b47f9af27e93610da4eb5a64673dcdb80f0cbeaf83ed116f0df70b96e1",
   "object": "M-801",
   "inputs": [
     {
@@ -59,7 +59,7 @@
       "generations": 300
     },
     "M_eq_2Ku": {
-      "locator": "Abstract p.185; Discussion p.193",
+      "locator": "Abstract p.185; Discussion pp.192-193",
       "K_50000_u_5e-6": 0.5,
       "K_10000_u_5e-6": 0.1,
       "K_1e5_u_5e-6": 1.0,

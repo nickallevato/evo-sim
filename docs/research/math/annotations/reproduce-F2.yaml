@@ -9,4 +9,14 @@ M-801:
     candidates: ['Van Valen 1963, Am Nat 97:185 (literature-candidates.md §7, F)', 'Felsenstein 1971, Am Nat 105:1 (§7, F)', 'Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (§7, F)']
     search: literature-candidates.md §7 (2026-12-10)
     reproduces:
-      Nunney2003: "Eq. 1 C1 = -2 ln(p0) and Eq. 2 C = n C1 (p.186); the 30N -> 300N -> 300 generations chain (p.186); M = 2Ku with the Abstract and Discussion examples (p.185, p.193); Table 1 fixed and per-locus costs, single-locus C0 + C1 and 'about 70' at M = 0.25 (p.190, p.192) -> records/M-801.py section 'reproduce'. Haldane1957 not held: its own equations are not reproduced, only as Nunney relays them."
+      Nunney2003: "Eq. 1 C1 = -2 ln(p0) and Eq. 2 C = n C1 (p.186); the 30N -> 300N -> 300 generations chain (p.186); M = 2Ku with the Abstract and Discussion examples (p.185, pp.192-193); Table 1 fixed and per-locus costs, single-locus C0 + C1 and 'about 70' at M = 0.25 (p.190, p.192) -> records/M-801.py section 'reproduce'. Haldane1957 not held: its own equations are not reproduced, only as Nunney relays them."
+M-219:
+  literature:
+    math: [Hobolth2007]
+    experiment: [CSAC2005]
+    related: [PradoMartinez2013]
+    candidates: ['Nei and Li 1979, PNAS 76:5269 (literature-candidates.md §6, M)', 'Takahata and Nei 1985, Genetics 110:325 (§6, M)', 'Edwards and Beerli 2000, Evolution 54:1839 (§6, M)']
+    search: 'literature-candidates.md §6 (2026-12-10): the 2 mu T + theta form was searched and not found in a result'
+    reproduces:
+      Hobolth2007: "Materials and Methods, Coal-HMM: ancestral coalescence time exponential with mean theta_HC = 2 N_HC mu, so the pairwise ancestral term is 2 theta_HC = 4 N mu (the object's theta); Abstract N_HC 65,000 +- 30,000 and Introduction '2-10 times N_H = 10,000' set against Day's Ne = 1e4 -> records/M-219.py section 'reproduce'. Hobolth2007 moves from related to math: it is the held paper that states the coalescent form."
+      CSAC2005: "p.71 Genome-wide rates: divergence time = t1 + t2 (t1 6-7 My, t2 1-2 My) -> ancestral share 0.125-0.25; 1.23% total, polymorphism 14-22%, fixed 1.06% or less (1.23 x 0.86 = 1.058); p.73 ~35 million substitution events; p.71 ~2.4 Gb high-quality sequence -> records/M-219.py section 'reproduce'."

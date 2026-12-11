@@ -232,7 +232,7 @@ finish({
         "Eq2": {"locator": "p.186, Eq. 2: C = n C1", "haldane_generations_n_loci": "300 n"},
         "chain": {"locator": "p.186: 'about 30N genetic deaths' ... 'total mortality of 300N' ... 'one substitution per 300 generations'",
                   "genetic_deaths_per_N": 30, "total_deaths_per_N": 300, "deaths_per_generation_max_per_N": 1, "generations": 300},
-        "M_eq_2Ku": {"locator": "Abstract p.185; Discussion p.193", "K_50000_u_5e-6": 0.5, "K_10000_u_5e-6": 0.1,
+        "M_eq_2Ku": {"locator": "Abstract p.185; Discussion pp.192-193", "K_50000_u_5e-6": 0.5, "K_10000_u_5e-6": 0.1,
                      "K_1e5_u_5e-6": 1.0, "K_10000_extinct_if_faster_than_generations": 300},
         "table1_single_locus_C0_plus_C1": {"locator": "Table 1 p.190 (K = 5000, 500; R = 10); 'about 70' p.192",
                                            "K5000": {str(k): v for k, v in single[5000].items()},
