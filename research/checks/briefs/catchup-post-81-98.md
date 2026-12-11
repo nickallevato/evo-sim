@@ -1,0 +1,7 @@
+# Brief: catch-up milestone post for reviews #81-#98 (analyst, skill milestone-post)
+
+Lead, 2026-12-11, owner "Do more". The 2026-12-11 post (81fc03d) notes that reviews #81-#98 (Q93close, B2f, VID-01-score, L2, B1e-Q2, L3, A2e-fidelity, B3-internal, E5-external, and others in that range) and the weekly refreshes 2026-10-14..2026-12-09 have no post.
+**Deliverable:** `docs/2026-12-11-2-<slug>.md`: a shorter catch-up post, from the files of record only (REVIEW.md entries #81-#98, their R4 write-ups' summaries and "Who this helps", claim-file verdict fields that moved, `sources/refresh-*.md` for those dates). Per check: what was tested, result, verdict moves (with R1 / RD notes), credit to both sides. A table of verdict moves in the window. Note same-model reviewers, no peer review. Link from the 2026-12-11-1 post's one-line gap note (edit that line only). Update notes on older posts only where a number they state changed.
+**Token budget:** grep REVIEW.md by entry number; read only the summary sections of each write-up.
+**Not:** no claim/verdict edits, no board. Do not touch `research/checks/f8f_m604_scale_load.py`. Commit explicit paths; push origin research and origin research:master. RAM: one local process, no browsers. Report ≤300 words.
+Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn` (one block).
