@@ -13101,9 +13101,9 @@ arguments:
   nodes: []
   arithmetic: 'Reproduces: 12/10,000 = 0.0012. Source not checked here.'
   flag: ''
-- id: AR-d8da96
+- id: AR-0e4fdd
   source: evo005
-  locator: evo005@LNone
+  locator: evo005@after 'And all of this is before taking overlapping generations into account.'
   speaker: Vox Day
   person: vox-day
   side: day

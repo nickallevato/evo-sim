@@ -322,6 +322,8 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-F8d-combined | audit | review #99, combined (D-40) review of F8d | results/REVIEW-R4-F8d-combined.md (2026-12-11) |
 | chk:F8b | audit | F8b: reachability bound for M-506; max completion probability at s < 0.01, K_new >= 10 is 3.64e-05, critic band unreachable, no simulation registered; no verdict field moves | RESULTS §F8b; results/R4-F8b.md (added 2026-12-10) |
 | rev:R4-F8b-combined | audit | review #100, combined (D-40) review of F8b | results/REVIEW-R4-F8b-combined.md (2026-12-10) |
+| chk:F8c | audit | F8c: age-structured WF for M-105; per-generation s band C (rho_obs 0.979-1.011), hazard s at Day's 2Ns 3 band C (1.0926 against 1.2674), "/ d" moves 18,310 by 20.0% under R1; no verdict field moves | RESULTS §F8c; results/R4-F8c.md (added 2026-12-11) |
+| rev:R4-F8c-combined | audit | review #101, combined (D-40) review of F8c | results/REVIEW-R4-F8c-combined.md (2026-12-11) |
 | rev:R4-RHclose-combined | audit | review #62, combined (RHclose); low-stakes tier | results/REVIEW-R4-RHclose-combined.md (2026-10-11) |
 | rev:R4-RHclose-critics-combined | audit | review #63, combined (RHclose-critics); low-stakes tier | results/REVIEW-R4-RHclose-critics-combined.md (2026-10-11) |
 | rev:R4-A2e-uricchio-combined | audit | review #64, combined (A2e-alpha Uricchio addendum); low-stakes tier | results/REVIEW-R4-A2e-uricchio-combined.md (2026-10-11) |
@@ -392,3 +394,6 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## F8b: M-506 reachability of serial sweeps (reviewed #100, fix-passed 738e54b, integrated 2026-12-10; no verdict field moves)
 `results/R4-F8b.md`; registered `f8b_m506_reachability.py` (836ab5c). Registry: chk:F8b, rev:R4-F8b-combined (review #100). Lineage L-audit-f8b-2026. No new claim, so no mini-form; no defeater, because the write-up licenses none (E2 verdicts unmoved; the in-model result is scoped to E2's inputs, and the waiting-time omission is a slip-ledger entry, S-F8b-1).
+
+## F8c: M-105 overlap fixation time (reviewed #101, fix-passed 5aef84f, integrated 2026-12-11; no verdict field moves)
+`results/R4-F8c.md`; registered `f8c_m105_overlap_sweep.py` (bd1ff93). Registry: chk:F8c, rev:R4-F8c-combined (review #101). Lineage L-audit-f8c-2026. No new claim, so no mini-form; no defeater, because the write-up and the fix-pass ruling license none (A4c verdicts unmoved; both readings of s are recorded in the claim's Readings table and slips S-F8c-1/2).

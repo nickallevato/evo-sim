@@ -4224,3 +4224,19 @@
   fate: alive
   fate_date:
   fate_locator: "Reviewed (#100), fix-passed (738e54b) and integrated 2026-12-10; no verdict field moves"
+
+- id: L-audit-f8c-2026
+  label: "Audit F8c (M-105): in an age-structured WF model, per-generation s gives the discrete diffusion time (dividing by d overstates 25-29%), hazard s at Day's 2Ns 3 gives 1.09 against 1.27; on Day's stated 0.80 the step moves 18,310 by 20.0%; no verdict field moves"
+  side: audit
+  kind: reply
+  date: 2026-12-11
+  claim_ids: [A4c]
+  locator: "research/checks/results/R4-F8c.md"
+  quote: "Incorporating d means the 14,648-generation fixation time at the empirical s for N_e = 10,000 becomes roughly 18,310 generations."
+  parents:
+    - {id: L-audit-f8b-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#101), fix-passed (5aef84f) and integrated 2026-12-11; no verdict field moves"

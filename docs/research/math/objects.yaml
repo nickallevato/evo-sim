@@ -150,6 +150,9 @@ objects:
   family: 2
   variables: [selection.turnover_d_day_2025_10, population.Ne_modern_human]
   variables_missing: [s = 1.5e-4 (derived from M-104), Ne 1e5 and 1e6 scenarios]
+  evidence: [R4-F8c]
+  evidence_loc: {R4-F8c: '''Scorecard'' and ''Verdict moves'' (f8c_m105_overlap_sweep.py, bd1ff93; raw c3338be): age-structured haploid Wright-Fisher on the Siler e0 = 32 table, tier T4. Per-generation s (V3 x3): band C, rho_obs 0.979-1.011, dividing by d overstates by 25-29% (corrected base); hazard-scale s (V1 2Ns 3, Day''s case): band C, rho_obs 1.0926 against Day''s 1.2674 (overstates 16.0%); V1 2Ns 30 and 300 non-discriminating (1.215, 1.241 against 1.267). Registered Day-side band D in V3 not reached'}
+  # reading-dependent: s in "the empirical s" has two readings. Field reading (evo005 sentence): per-generation s (Day derives it from Tataru's N_e s about 12 divided by N_e = 10,000, weighted to 1.5e-4), band C, "/ d" not needed; on Day's stated 0.80 dropping "/ d" moves 18,310 by 20.0% (21.1% at the audit's d 0.789), under R1's 25%. Recorded beside it: hazard-scale s (the scale of Day's book, R4-H-C2), band C at 2Ns 3; the overlap factor belongs on s (d x s, s_gen/s = 0.986 d), "/ d" on the time overstates by 16.0%. Same band on both; no A4c field moves. Slip entries S-F8c-1 and S-F8c-2. Scope: haploid clonal model, Ne_hat calibrated in the same model, transfer to Ne 1e4 by diffusion scaling at fixed 2Ns; Day's 28,898 diffusion time at 2Ns 3 is a post hoc pointer to M-103 / M-601, not resolved here.
   literature:
     math: [KimuraOhta1969, Kimura1962]
     candidates: ['Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M; the (2/s) ln(2N-1) form, not ln(2Ns), in a lecture note)', 'Waxman 2011, Genetics 188:907 (§2, M)', 'Uecker and Hermisson 2011, Genetics 188:915 (§2, M)', 'Otto and Whitlock 1997, Genetics 146:723 (§2, S)']
