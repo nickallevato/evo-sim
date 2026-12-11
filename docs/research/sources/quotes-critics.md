@@ -1084,3 +1084,11 @@ All seven quotes machine-checked (`quote in text`, whitespace normalised) agains
 - **RF-26** | Reddit r/DebateEvolution post 1ybt23t "Re: VD" (2026-12-03, Square_Ring3208), selftext | branch ROOT (genetic fallacy) | tag: dialectic
   > "Any supported scientific truth can withstand an individual being cast aside."
   - note: argument about Day's person rather than the numbers; the poster flags a possible fallacy in the next sentence.
+
+- **RF-27** | Reddit r/DebateEvolution comment 19sx9j37q80o2 on post 1y11440 (2026-11-20 13:53 UTC), author Tricky_Okra8291; raw `sources/raw/refresh-2026-12-11c/rd1/c.json` (Arctic Shift comments tree; sha256 in refresh-2026-12-11b.md backfill) | branch MITTENS framing / generations to fixation (Day's versions, E. coli vs humans) | tag: dialectic
+  > "Vox acknowledges in mittens 3.0 that it should have taken 30 million generations for mutations to start fixing in the e. coli experiment based on the large population size."
+  > "Vox acknowledges in mittens 3.0 that it is 20k-60k generations rather than 30 million."
+  - note: a commenter's paraphrase of Day's MITTENS 3.0; not checked against the Day text here (rule 2: do not record numbers from a summarizer unchecked). Routed to deref-source as a claim about Day, to be tested against the held MITTENS text.
+- **RF-28** | same thread, comment 19sx4y08isuhv (2026-11-20 12:10 UTC), author Sweary_Biochemist | branch parallel fixation | tag: dialectic
+  > "Completely neutral mutations should be free to fix or be lost independently of each other, yes. This is the case in both sexual *and* asexual populations."
+  - note: answers RF-25 (the poster's clonal-versus-recombining distinction); a standard population-genetics statement for neutral alleles, no scoring.
