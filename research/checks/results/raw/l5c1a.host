@@ -6,3 +6,7 @@ host change disclosed before the main run: builder (8 vCPU, 7 GB) instead of na-
 e2264383685e644c3b6656dc10666963  research/checks/c1c_call_depth_replacement.py
 c3b3c41f750be89fa369fb4358ee24f8  research/checks/c1e_holocene_trajectories.py
 83feb6956b569ba7806aec7990af22ca  research/checks/results/c1c_depth_table.json
+finished Fri Dec 11 06:14:46 UTC 2026 ; collected Fri Dec 11 06:15:05 AM UTC 2026. md5 of outputs (npz arrays kept on workstation and builder, not committed, 30 MB):
+c71ea6bdce94a7243d4d48c00fe22262  research/checks/results/raw/l5c1a.out
+40f12207d6a67a6814f00aaa3bc097ef  research/checks/results/raw/l5c1a_analysis.txt
+1c283be002c59f2b6316a9762184e4a1  combined md5 of the 84 npz md5 lines

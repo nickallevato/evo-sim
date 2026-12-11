@@ -1,0 +1,690 @@
+tasks loaded: 90 of 90
+V-rep: PASS (8748 numbers compared, 0 mismatches; tasks 90 of 90)
+constants: cR=0.09311 phi=0.923 c2=0.8464 sum_seg_w=0.003962 per bp; b_tail=0.7803; uniform share=0.000369
+
+== V-iw: D2_iw (comparator draws) against L5's D2 (reproduced)
+  neutral const1e4       N100 v62: D2_iw 1.378e+04  L5 1.348e+04  ratio 1.022 ok
+  neutral Gravel         N100 v62: D2_iw 6694  L5 6513  ratio 1.028 ok
+  neutral Gazave         N100 v62: D2_iw 1.458e+04  L5 1.495e+04  ratio 0.976 ok
+  neutral Nelson         N100 v62: D2_iw 1044  L5 1029  ratio 1.014 ok
+  neutral const1e4_gy20  N100 v62: D2_iw 1.683e+04  L5 1.67e+04  ratio 1.008 ok
+  neutral Gravel_gy20    N100 v62: D2_iw 7924  L5 7995  ratio 0.991 ok
+  hard     s=0.05  const1e4  blog/B10: ratio 0.851 ok
+  hard     s=0.1   const1e4  blog/B10: ratio 1.001 ok
+  standing s=0.05  const1e4  blog/B10: ratio 1.379 FAIL
+  standing s=0.1   const1e4  blog/B10: ratio 0.849 ok
+  hard     s=0.05  Gravel    blog/B10: ratio 1.201 ok
+  hard     s=0.1   Gravel    blog/B10: ratio 1.005 ok
+  standing s=0.05  Gravel    blog/B10: ratio 0.787 FAIL
+  standing s=0.1   Gravel    blog/B10: ratio 1.037 ok
+  hard     s=0.05  Gazave    blog/B10: ratio 0.942 ok
+  hard     s=0.1   Gazave    blog/B10: ratio 1.019 ok
+  standing s=0.05  Gazave    blog/B10: ratio 0.504 FAIL
+  standing s=0.1   Gazave    blog/B10: ratio 1.026 ok
+  hard     s=0.05  Nelson    blog/B10: ratio 1.120 ok
+  hard     s=0.1   Nelson    blog/B10: ratio 1.097 ok
+  standing s=0.05  Nelson    blog/B10: ratio 1.462 FAIL
+  standing s=0.1   Nelson    blog/B10: ratio 1.018 ok
+V-iw: FAIL (comparator not validated: band moves nothing)
+
+== THE BAND: reading (iv), Rd-1: D2_iw vs R, S*  (D2 vs R, gy (25,))
+  hard     s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gazave         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.01   const1e4       v66/Z50   E_num=0          E_den=1.235e-21  rho=0        [nan, nan] -
+  hard     s=0.01   Gravel         v66/Z50   E_num=0          E_den=3.604e-39  rho=0        [nan, nan] -
+  hard     s=0.01   Gazave         v66/Z50   E_num=2.82e-43   E_den=2.831e-32  rho=9.96e-12 [nan, nan] -
+  hard     s=0.01   Nelson         v66/Z50   E_num=0          E_den=1.308e-44  rho=0        [nan, nan] -
+  hard     s=0.02   const1e4       v66/Z50   E_num=3.949e-17  E_den=1.071e-06  rho=3.687e-11 [nan, nan] -
+  hard     s=0.02   Gravel         v66/Z50   E_num=1.76e-19   E_den=7.749e-10  rho=2.271e-10 [nan, nan] -
+  hard     s=0.02   Gazave         v66/Z50   E_num=1.548e-13  E_den=4.698e-08  rho=3.296e-06 [nan, nan] -
+  hard     s=0.02   Nelson         v66/Z50   E_num=5.392e-16  E_den=9.707e-14  rho=0.005555 [nan, nan] -
+  hard     s=0.03   const1e4       blog/B10  E_num=3.473e-06  E_den=9.597      rho=3.619e-07 [0, 1.222e-06] DOWN
+  hard     s=0.03   Gravel         v66/Z50   E_num=1.012e-05  E_den=0.01878    rho=0.0005388 [nan, nan] -
+  hard     s=0.03   Gazave         blog/B10  E_num=0          E_den=21.45      rho=0        [0, 0] DOWN
+  hard     s=0.03   Nelson         blog/B10  E_num=0.4222     E_den=12.88      rho=0.03278  [0, 0.1076] DOWN
+  hard     s=0.05   const1e4       blog/B10  E_num=270.7      E_den=999.5      rho=0.2708   [0.1762, 0.3808] DOWN
+  hard     s=0.05   Gravel         blog/B10  E_num=412.6      E_den=995.1      rho=0.4146   [0.2622, 0.5706] DOWN
+  hard     s=0.05   Gazave         blog/B10  E_num=655.9      E_den=1385       rho=0.4736   [0.3024, 0.6608] DOWN
+  hard     s=0.05   Nelson         blog/B10  E_num=848.2      E_den=2095       rho=0.4048   [0.2669, 0.5498] DOWN
+  hard     s=0.1    const1e4       blog/B10  E_num=3285       E_den=4566       rho=0.7195   [0.6305, 0.8201] DOWN
+  hard     s=0.1    Gravel         blog/B10  E_num=3408       E_den=5263       rho=0.6476   [0.5616, 0.7361] DOWN
+  hard     s=0.1    Gazave         blog/B10  E_num=4577       E_den=6503       rho=0.7038   [0.6239, 0.7936] DOWN
+  hard     s=0.1    Nelson         blog/B10  E_num=4888       E_den=6762       rho=0.7229   [0.631, 0.818] DOWN
+  standing s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  const1e4       v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.01   const1e4       v66/Z50   E_num=5.307e-32  E_den=1.937e-32  rho=2.74     [nan, nan] -
+  standing s=0.01   Gravel         v66/Z50   E_num=1.135e-42  E_den=3.117e-34  rho=3.642e-09 [nan, nan] -
+  standing s=0.01   Gazave         v66/Z50   E_num=1.042e-30  E_den=1.901e-30  rho=0.5482   [nan, nan] -
+  standing s=0.01   Nelson         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.02   const1e4       v66/Z50   E_num=3.893e-10  E_den=5.306e-08  rho=0.007338 [nan, nan] -
+  standing s=0.02   Gravel         v66/Z50   E_num=7.779e-09  E_den=2.896e-09  rho=2.686    [nan, nan] -
+  standing s=0.02   Gazave         v66/Z50   E_num=7.392e-11  E_den=1.801e-09  rho=0.04104  [nan, nan] -
+  standing s=0.02   Nelson         v66/Z50   E_num=4.064e-14  E_den=1.814e-13  rho=0.2241   [nan, nan] -
+  standing s=0.03   const1e4       blog/B10  E_num=3.366      E_den=10.55      rho=0.3191   [0.131, 0.5852] DOWN
+  standing s=0.03   Gravel         blog/B10  E_num=1.68       E_den=7.986      rho=0.2103   [0.08989, 0.3865] DOWN
+  standing s=0.03   Gazave         blog/B10  E_num=4.407      E_den=11.49      rho=0.3837   [0.1455, 0.6515] DOWN
+  standing s=0.03   Nelson         blog/B10  E_num=2.27       E_den=7.5        rho=0.3027   [0.1168, 0.5424] DOWN
+  standing s=0.05   const1e4       blog/B10  E_num=230.8      E_den=579.1      rho=0.3985   [0.2707, 0.5371] DOWN
+  standing s=0.05   Gravel         blog/B10  E_num=200.1      E_den=557.3      rho=0.3591   [0.2339, 0.5438] DOWN
+  standing s=0.05   Gazave         blog/B10  E_num=159.8      E_den=734.8      rho=0.2175   [0.1552, 0.2935] DOWN
+  standing s=0.05   Nelson         blog/B10  E_num=749.5      E_den=1360       rho=0.5511   [0.3511, 0.7847] DOWN
+  standing s=0.1    const1e4       blog/B10  E_num=999.8      E_den=1887       rho=0.5297   [0.435, 0.6244] DOWN
+  standing s=0.1    Gravel         blog/B10  E_num=1060       E_den=2000       rho=0.53     [0.4387, 0.6208] DOWN
+  standing s=0.1    Gazave         blog/B10  E_num=1331       E_den=2345       rho=0.5676   [0.4658, 0.6847] DOWN
+  standing s=0.1    Nelson         blog/B10  E_num=1809       E_den=3467       rho=0.5218   [0.4278, 0.6178] DOWN
+  point hard     s=0.001  non-informative median rho -
+  point hard     s=0.003  non-informative median rho -
+  point hard     s=0.01   non-informative median rho -
+  point hard     s=0.02   non-informative median rho -
+  point hard     s=0.03   DOWN       median rho 3.619e-07 (range 0-0.03278)
+  point hard     s=0.05   DOWN       median rho 0.4097 (range 0.2708-0.4736)
+  point hard     s=0.1    DOWN       median rho 0.7117 (range 0.6476-0.7229)
+  point standing s=0.001  non-informative median rho -
+  point standing s=0.003  non-informative median rho -
+  point standing s=0.01   non-informative median rho -
+  point standing s=0.02   non-informative median rho -
+  point standing s=0.03   DOWN       median rho 0.3109 (range 0.2103-0.3837)
+  point standing s=0.05   DOWN       median rho 0.3788 (range 0.2175-0.5511)
+  point standing s=0.1    DOWN       median rho 0.5299 (range 0.5218-0.5676)
+  BAND: CRITIC
+
+== sensitivity (a) D3_iw vs R  (D3 vs R, gy (25,))
+  hard     s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gazave         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.01   const1e4       v66/Z50   E_num=0          E_den=1.235e-21  rho=0        [nan, nan] -
+  hard     s=0.01   Gravel         v66/Z50   E_num=0          E_den=3.604e-39  rho=0        [nan, nan] -
+  hard     s=0.01   Gazave         v66/Z50   E_num=3.981e-43  E_den=2.831e-32  rho=1.406e-11 [nan, nan] -
+  hard     s=0.01   Nelson         v66/Z50   E_num=0          E_den=1.308e-44  rho=0        [nan, nan] -
+  hard     s=0.02   const1e4       v66/Z50   E_num=6.802e-17  E_den=1.071e-06  rho=6.35e-11 [nan, nan] -
+  hard     s=0.02   Gravel         v66/Z50   E_num=1.118e-19  E_den=7.749e-10  rho=1.442e-10 [nan, nan] -
+  hard     s=0.02   Gazave         v66/Z50   E_num=1.385e-13  E_den=4.698e-08  rho=2.947e-06 [nan, nan] -
+  hard     s=0.02   Nelson         v66/Z50   E_num=3.747e-16  E_den=9.707e-14  rho=0.00386  [nan, nan] -
+  hard     s=0.03   const1e4       blog/B10  E_num=4.865e-06  E_den=9.597      rho=5.069e-07 [0, 1.667e-06] DOWN
+  hard     s=0.03   Gravel         v66/Z50   E_num=8.822e-06  E_den=0.01878    rho=0.0004698 [nan, nan] -
+  hard     s=0.03   Gazave         blog/B10  E_num=0          E_den=21.45      rho=0        [0, 0] DOWN
+  hard     s=0.03   Nelson         blog/B10  E_num=0.5663     E_den=12.88      rho=0.04397  [0, 0.1494] DOWN
+  hard     s=0.05   const1e4       blog/B10  E_num=332.5      E_den=999.5      rho=0.3327   [0.2087, 0.4622] DOWN
+  hard     s=0.05   Gravel         blog/B10  E_num=475        E_den=995.1      rho=0.4773   [0.3175, 0.652] DOWN
+  hard     s=0.05   Gazave         blog/B10  E_num=727.7      E_den=1385       rho=0.5254   [0.3599, 0.6944] DOWN
+  hard     s=0.05   Nelson         blog/B10  E_num=1128       E_den=2095       rho=0.5385   [0.3594, 0.7292] DOWN
+  hard     s=0.1    const1e4       blog/B10  E_num=3859       E_den=4566       rho=0.8451   [0.7367, 0.9462] UNRESOLVED
+  hard     s=0.1    Gravel         blog/B10  E_num=4191       E_den=5263       rho=0.7964   [0.7003, 0.8953] DOWN
+  hard     s=0.1    Gazave         blog/B10  E_num=5455       E_den=6503       rho=0.8389   [0.7392, 0.9415] UNRESOLVED
+  hard     s=0.1    Nelson         blog/B10  E_num=5574       E_den=6762       rho=0.8243   [0.7156, 0.9266] UNRESOLVED
+  standing s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  const1e4       v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.01   const1e4       v66/Z50   E_num=5.821e-32  E_den=1.937e-32  rho=3.005    [nan, nan] -
+  standing s=0.01   Gravel         v66/Z50   E_num=1.687e-42  E_den=3.117e-34  rho=5.411e-09 [nan, nan] -
+  standing s=0.01   Gazave         v66/Z50   E_num=1.06e-30   E_den=1.901e-30  rho=0.5575   [nan, nan] -
+  standing s=0.01   Nelson         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.02   const1e4       v66/Z50   E_num=3.568e-10  E_den=5.306e-08  rho=0.006724 [nan, nan] -
+  standing s=0.02   Gravel         v66/Z50   E_num=5.3e-09    E_den=2.896e-09  rho=1.83     [nan, nan] -
+  standing s=0.02   Gazave         v66/Z50   E_num=1.284e-10  E_den=1.801e-09  rho=0.07126  [nan, nan] -
+  standing s=0.02   Nelson         v66/Z50   E_num=4.995e-14  E_den=1.814e-13  rho=0.2754   [nan, nan] -
+  standing s=0.03   const1e4       blog/B10  E_num=4.387      E_den=10.55      rho=0.4158   [0.1613, 0.7194] DOWN
+  standing s=0.03   Gravel         blog/B10  E_num=1.951      E_den=7.986      rho=0.2443   [0.1088, 0.4385] DOWN
+  standing s=0.03   Gazave         blog/B10  E_num=6.539      E_den=11.49      rho=0.5693   [0.2069, 0.9858] DOWN
+  standing s=0.03   Nelson         blog/B10  E_num=3.17       E_den=7.5        rho=0.4227   [0.1557, 0.7729] DOWN
+  standing s=0.05   const1e4       blog/B10  E_num=303.4      E_den=579.1      rho=0.524    [0.3633, 0.6901] DOWN
+  standing s=0.05   Gravel         blog/B10  E_num=244        E_den=557.3      rho=0.4379   [0.3039, 0.5954] DOWN
+  standing s=0.05   Gazave         blog/B10  E_num=189.2      E_den=734.8      rho=0.2575   [0.1771, 0.3542] DOWN
+  standing s=0.05   Nelson         blog/B10  E_num=845.3      E_den=1360       rho=0.6215   [0.4377, 0.8174] DOWN
+  standing s=0.1    const1e4       blog/B10  E_num=1210       E_den=1887       rho=0.6411   [0.5381, 0.7434] DOWN
+  standing s=0.1    Gravel         blog/B10  E_num=1351       E_den=2000       rho=0.6759   [0.5642, 0.7953] DOWN
+  standing s=0.1    Gazave         blog/B10  E_num=1559       E_den=2345       rho=0.6648   [0.5525, 0.7808] DOWN
+  standing s=0.1    Nelson         blog/B10  E_num=2164       E_den=3467       rho=0.6243   [0.5306, 0.7251] DOWN
+  point hard     s=0.001  non-informative median rho -
+  point hard     s=0.003  non-informative median rho -
+  point hard     s=0.01   non-informative median rho -
+  point hard     s=0.02   non-informative median rho -
+  point hard     s=0.03   DOWN       median rho 5.069e-07 (range 0-0.04397)
+  point hard     s=0.05   DOWN       median rho 0.5014 (range 0.3327-0.5385)
+  point hard     s=0.1    MIXED      median rho 0.8316 (range 0.7964-0.8451)
+  point standing s=0.001  non-informative median rho -
+  point standing s=0.003  non-informative median rho -
+  point standing s=0.01   non-informative median rho -
+  point standing s=0.02   non-informative median rho -
+  point standing s=0.03   DOWN       median rho 0.4193 (range 0.2443-0.5693)
+  point standing s=0.05   DOWN       median rho 0.4809 (range 0.2575-0.6215)
+  point standing s=0.1    DOWN       median rho 0.653 (range 0.6243-0.6759)
+  BAND: MIXED
+
+== sensitivity (b) 20-y cells  (D2 vs R, gy (20,))
+  hard     s=0.001  const1e4_gy20  v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gravel_gy20    v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  const1e4_gy20  v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gravel_gy20    v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.01   const1e4_gy20  v66/Z50   E_num=5.192e-34  E_den=1.866e-16  rho=2.782e-18 [nan, nan] -
+  hard     s=0.01   Gravel_gy20    v66/Z50   E_num=5.198e-41  E_den=4.84e-25   rho=1.074e-16 [nan, nan] -
+  hard     s=0.02   const1e4_gy20  v66/Z50   E_num=2.846e-11  E_den=0.03886    rho=7.323e-10 [nan, nan] -
+  hard     s=0.02   Gravel_gy20    v66/Z50   E_num=3.989e-07  E_den=0.0001665  rho=0.002396 [nan, nan] -
+  hard     s=0.03   const1e4_gy20  blog/B10  E_num=28.36      E_den=256.1      rho=0.1107   [0.008264, 0.271] DOWN
+  hard     s=0.03   Gravel_gy20    blog/B10  E_num=21.84      E_den=279.8      rho=0.07804  [0.004159, 0.1817] DOWN
+  hard     s=0.05   const1e4_gy20  blog/B10  E_num=749.7      E_den=1446       rho=0.5185   [0.382, 0.6735] DOWN
+  hard     s=0.05   Gravel_gy20    blog/B10  E_num=996.3      E_den=1514       rho=0.6581   [0.499, 0.8259] DOWN
+  hard     s=0.1    const1e4_gy20  blog/B10  E_num=3839       E_den=5141       rho=0.7467   [0.6673, 0.8327] DOWN
+  hard     s=0.1    Gravel_gy20    blog/B10  E_num=4217       E_den=5707       rho=0.739    [0.6598, 0.8182] DOWN
+  standing s=0.001  const1e4_gy20  v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gravel_gy20    v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  const1e4_gy20  v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gravel_gy20    v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.01   const1e4_gy20  v66/Z50   E_num=1.197e-22  E_den=2.09e-19   rho=0.0005729 [nan, nan] -
+  standing s=0.01   Gravel_gy20    v66/Z50   E_num=8.125e-26  E_den=4.861e-26  rho=1.671    [nan, nan] -
+  standing s=0.02   const1e4_gy20  blog/B10  E_num=0.0255     E_den=0.03962    rho=0.6437   [nan, nan] -
+  standing s=0.02   Gravel_gy20    v66/Z50   E_num=0.00132    E_den=0.001134   rho=1.165    [nan, nan] -
+  standing s=0.03   const1e4_gy20  blog/B10  E_num=59.71      E_den=184.1      rho=0.3243   [0.2093, 0.47] DOWN
+  standing s=0.03   Gravel_gy20    blog/B10  E_num=52.3       E_den=218.5      rho=0.2394   [0.1532, 0.3453] DOWN
+  standing s=0.05   const1e4_gy20  blog/B10  E_num=394.7      E_den=848        rho=0.4654   [0.3508, 0.5965] DOWN
+  standing s=0.05   Gravel_gy20    blog/B10  E_num=400.3      E_den=1078       rho=0.3714   [0.2731, 0.4803] DOWN
+  standing s=0.1    const1e4_gy20  blog/B10  E_num=1261       E_den=2172       rho=0.5806   [0.4948, 0.6654] DOWN
+  standing s=0.1    Gravel_gy20    blog/B10  E_num=1414       E_den=2543       rho=0.556    [0.4813, 0.636] DOWN
+  point hard     s=0.001  non-informative median rho -
+  point hard     s=0.003  non-informative median rho -
+  point hard     s=0.01   non-informative median rho -
+  point hard     s=0.02   non-informative median rho -
+  point hard     s=0.03   DOWN       median rho 0.09438 (range 0.07804-0.1107)
+  point hard     s=0.05   DOWN       median rho 0.5883 (range 0.5185-0.6581)
+  point hard     s=0.1    DOWN       median rho 0.7428 (range 0.739-0.7467)
+  point standing s=0.001  non-informative median rho -
+  point standing s=0.003  non-informative median rho -
+  point standing s=0.01   non-informative median rho -
+  point standing s=0.02   non-informative median rho -
+  point standing s=0.03   DOWN       median rho 0.2819 (range 0.2394-0.3243)
+  point standing s=0.05   DOWN       median rho 0.4184 (range 0.3714-0.4654)
+  point standing s=0.1    DOWN       median rho 0.5683 (range 0.556-0.5806)
+  BAND: CRITIC
+
+== sensitivity (c) D2_iw vs R+  (D2 vs Rp, gy (25,))
+  hard     s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gazave         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.01   const1e4       v66/Z50   E_num=0          E_den=1.235e-21  rho=0        [nan, nan] -
+  hard     s=0.01   Gravel         v66/Z50   E_num=0          E_den=3.604e-39  rho=0        [nan, nan] -
+  hard     s=0.01   Gazave         v66/Z50   E_num=2.82e-43   E_den=2.831e-32  rho=9.96e-12 [nan, nan] -
+  hard     s=0.01   Nelson         v66/Z50   E_num=0          E_den=1.308e-44  rho=0        [nan, nan] -
+  hard     s=0.02   const1e4       v66/Z50   E_num=3.949e-17  E_den=1.071e-06  rho=3.687e-11 [nan, nan] -
+  hard     s=0.02   Gravel         v66/Z50   E_num=1.76e-19   E_den=7.749e-10  rho=2.271e-10 [nan, nan] -
+  hard     s=0.02   Gazave         v66/Z50   E_num=1.548e-13  E_den=4.698e-08  rho=3.296e-06 [nan, nan] -
+  hard     s=0.02   Nelson         v66/Z50   E_num=5.392e-16  E_den=9.707e-14  rho=0.005555 [nan, nan] -
+  hard     s=0.03   const1e4       blog/B10  E_num=3.473e-06  E_den=9.96       rho=3.487e-07 [0, 1.167e-06] DOWN
+  hard     s=0.03   Gravel         v66/Z50   E_num=1.012e-05  E_den=0.01878    rho=0.0005388 [nan, nan] -
+  hard     s=0.03   Gazave         blog/B10  E_num=0          E_den=21.45      rho=0        [0, 0] DOWN
+  hard     s=0.03   Nelson         blog/B10  E_num=0.4222     E_den=12.88      rho=0.03278  [0, 0.1052] DOWN
+  hard     s=0.05   const1e4       blog/B10  E_num=270.7      E_den=1174       rho=0.2305   [0.1482, 0.3223] DOWN
+  hard     s=0.05   Gravel         blog/B10  E_num=412.6      E_den=1261       rho=0.3271   [0.2045, 0.4577] DOWN
+  hard     s=0.05   Gazave         blog/B10  E_num=655.9      E_den=1807       rho=0.3629   [0.2254, 0.5134] DOWN
+  hard     s=0.05   Nelson         blog/B10  E_num=848.2      E_den=2641       rho=0.3212   [0.2139, 0.4365] DOWN
+  hard     s=0.1    const1e4       blog/B10  E_num=3285       E_den=5546       rho=0.5924   [0.5134, 0.6743] DOWN
+  hard     s=0.1    Gravel         blog/B10  E_num=3408       E_den=6292       rho=0.5417   [0.471, 0.6142] DOWN
+  hard     s=0.1    Gazave         blog/B10  E_num=4577       E_den=7724       rho=0.5925   [0.5179, 0.668] DOWN
+  hard     s=0.1    Nelson         blog/B10  E_num=4888       E_den=8189       rho=0.5969   [0.5201, 0.6728] DOWN
+  standing s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  const1e4       v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.01   const1e4       v66/Z50   E_num=5.307e-32  E_den=1.937e-32  rho=2.74     [nan, nan] -
+  standing s=0.01   Gravel         v66/Z50   E_num=1.135e-42  E_den=3.117e-34  rho=3.642e-09 [nan, nan] -
+  standing s=0.01   Gazave         v66/Z50   E_num=1.042e-30  E_den=1.901e-30  rho=0.5482   [nan, nan] -
+  standing s=0.01   Nelson         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.02   const1e4       v66/Z50   E_num=3.893e-10  E_den=5.306e-08  rho=0.007338 [nan, nan] -
+  standing s=0.02   Gravel         v66/Z50   E_num=7.779e-09  E_den=2.896e-09  rho=2.686    [nan, nan] -
+  standing s=0.02   Gazave         v66/Z50   E_num=7.392e-11  E_den=1.801e-09  rho=0.04104  [nan, nan] -
+  standing s=0.02   Nelson         v66/Z50   E_num=4.064e-14  E_den=1.814e-13  rho=0.2241   [nan, nan] -
+  standing s=0.03   const1e4       blog/B10  E_num=3.366      E_den=10.55      rho=0.3191   [0.1282, 0.5777] DOWN
+  standing s=0.03   Gravel         blog/B10  E_num=1.68       E_den=7.986      rho=0.2103   [0.08644, 0.3947] DOWN
+  standing s=0.03   Gazave         blog/B10  E_num=4.407      E_den=11.49      rho=0.3837   [0.1572, 0.6695] DOWN
+  standing s=0.03   Nelson         blog/B10  E_num=2.27       E_den=7.5        rho=0.3027   [0.1177, 0.5428] DOWN
+  standing s=0.05   const1e4       blog/B10  E_num=230.8      E_den=579.1      rho=0.3985   [0.2721, 0.5333] DOWN
+  standing s=0.05   Gravel         blog/B10  E_num=200.1      E_den=557.3      rho=0.3591   [0.2255, 0.5375] DOWN
+  standing s=0.05   Gazave         blog/B10  E_num=159.8      E_den=734.8      rho=0.2175   [0.1565, 0.2942] DOWN
+  standing s=0.05   Nelson         blog/B10  E_num=749.5      E_den=1360       rho=0.5511   [0.3509, 0.7888] DOWN
+  standing s=0.1    const1e4       blog/B10  E_num=999.8      E_den=1887       rho=0.5297   [0.4422, 0.6148] DOWN
+  standing s=0.1    Gravel         blog/B10  E_num=1060       E_den=2000       rho=0.53     [0.4423, 0.628] DOWN
+  standing s=0.1    Gazave         blog/B10  E_num=1331       E_den=2345       rho=0.5676   [0.4572, 0.6788] DOWN
+  standing s=0.1    Nelson         blog/B10  E_num=1809       E_den=3467       rho=0.5218   [0.4288, 0.6228] DOWN
+  point hard     s=0.001  non-informative median rho -
+  point hard     s=0.003  non-informative median rho -
+  point hard     s=0.01   non-informative median rho -
+  point hard     s=0.02   non-informative median rho -
+  point hard     s=0.03   DOWN       median rho 3.487e-07 (range 0-0.03278)
+  point hard     s=0.05   DOWN       median rho 0.3242 (range 0.2305-0.3629)
+  point hard     s=0.1    DOWN       median rho 0.5925 (range 0.5417-0.5969)
+  point standing s=0.001  non-informative median rho -
+  point standing s=0.003  non-informative median rho -
+  point standing s=0.01   non-informative median rho -
+  point standing s=0.02   non-informative median rho -
+  point standing s=0.03   DOWN       median rho 0.3109 (range 0.2103-0.3837)
+  point standing s=0.05   DOWN       median rho 0.3788 (range 0.2175-0.5511)
+  point standing s=0.1    DOWN       median rho 0.5299 (range 0.5218-0.5676)
+  BAND: CRITIC
+
+== sensitivity (d) SFS-tail bracket rho / b  (D2 vs R, gy (25,))
+  hard     s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gazave         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.01   const1e4       v66/Z50   E_num=0          E_den=1.235e-21  rho=0        [nan, nan] -
+  hard     s=0.01   Gravel         v66/Z50   E_num=0          E_den=3.604e-39  rho=0        [nan, nan] -
+  hard     s=0.01   Gazave         v66/Z50   E_num=2.82e-43   E_den=2.831e-32  rho=1.277e-11 [nan, nan] -
+  hard     s=0.01   Nelson         v66/Z50   E_num=0          E_den=1.308e-44  rho=0        [nan, nan] -
+  hard     s=0.02   const1e4       v66/Z50   E_num=3.949e-17  E_den=1.071e-06  rho=4.725e-11 [nan, nan] -
+  hard     s=0.02   Gravel         v66/Z50   E_num=1.76e-19   E_den=7.749e-10  rho=2.91e-10 [nan, nan] -
+  hard     s=0.02   Gazave         v66/Z50   E_num=1.548e-13  E_den=4.698e-08  rho=4.224e-06 [nan, nan] -
+  hard     s=0.02   Nelson         v66/Z50   E_num=5.392e-16  E_den=9.707e-14  rho=0.007119 [nan, nan] -
+  hard     s=0.03   const1e4       blog/B10  E_num=3.473e-06  E_den=9.597      rho=4.638e-07 [0, 1.566e-06] DOWN
+  hard     s=0.03   Gravel         v66/Z50   E_num=1.012e-05  E_den=0.01878    rho=0.0006905 [nan, nan] -
+  hard     s=0.03   Gazave         blog/B10  E_num=0          E_den=21.45      rho=0        [0, 0] DOWN
+  hard     s=0.03   Nelson         blog/B10  E_num=0.4222     E_den=12.88      rho=0.04201  [0, 0.1379] DOWN
+  hard     s=0.05   const1e4       blog/B10  E_num=270.7      E_den=999.5      rho=0.3471   [0.2258, 0.4881] DOWN
+  hard     s=0.05   Gravel         blog/B10  E_num=412.6      E_den=995.1      rho=0.5314   [0.336, 0.7313] DOWN
+  hard     s=0.05   Gazave         blog/B10  E_num=655.9      E_den=1385       rho=0.6069   [0.3876, 0.8469] DOWN
+  hard     s=0.05   Nelson         blog/B10  E_num=848.2      E_den=2095       rho=0.5188   [0.3421, 0.7046] DOWN
+  hard     s=0.1    const1e4       blog/B10  E_num=3285       E_den=4566       rho=0.9221   [0.8081, 1.051] FLAT
+  hard     s=0.1    Gravel         blog/B10  E_num=3408       E_den=5263       rho=0.83     [0.7197, 0.9433] UNRESOLVED
+  hard     s=0.1    Gazave         blog/B10  E_num=4577       E_den=6503       rho=0.902    [0.7995, 1.017] UNRESOLVED
+  hard     s=0.1    Nelson         blog/B10  E_num=4888       E_den=6762       rho=0.9264   [0.8086, 1.048] FLAT
+  standing s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  const1e4       v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.01   const1e4       v66/Z50   E_num=5.307e-32  E_den=1.937e-32  rho=3.511    [nan, nan] -
+  standing s=0.01   Gravel         v66/Z50   E_num=1.135e-42  E_den=3.117e-34  rho=4.667e-09 [nan, nan] -
+  standing s=0.01   Gazave         v66/Z50   E_num=1.042e-30  E_den=1.901e-30  rho=0.7025   [nan, nan] -
+  standing s=0.01   Nelson         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.02   const1e4       v66/Z50   E_num=3.893e-10  E_den=5.306e-08  rho=0.009404 [nan, nan] -
+  standing s=0.02   Gravel         v66/Z50   E_num=7.779e-09  E_den=2.896e-09  rho=3.442    [nan, nan] -
+  standing s=0.02   Gazave         v66/Z50   E_num=7.392e-11  E_den=1.801e-09  rho=0.0526   [nan, nan] -
+  standing s=0.02   Nelson         v66/Z50   E_num=4.064e-14  E_den=1.814e-13  rho=0.2872   [nan, nan] -
+  standing s=0.03   const1e4       blog/B10  E_num=3.366      E_den=10.55      rho=0.409    [0.1679, 0.7499] DOWN
+  standing s=0.03   Gravel         blog/B10  E_num=1.68       E_den=7.986      rho=0.2696   [0.1152, 0.4953] DOWN
+  standing s=0.03   Gazave         blog/B10  E_num=4.407      E_den=11.49      rho=0.4918   [0.1864, 0.835] DOWN
+  standing s=0.03   Nelson         blog/B10  E_num=2.27       E_den=7.5        rho=0.3879   [0.1497, 0.6952] DOWN
+  standing s=0.05   const1e4       blog/B10  E_num=230.8      E_den=579.1      rho=0.5107   [0.3469, 0.6883] DOWN
+  standing s=0.05   Gravel         blog/B10  E_num=200.1      E_den=557.3      rho=0.4602   [0.2997, 0.6969] DOWN
+  standing s=0.05   Gazave         blog/B10  E_num=159.8      E_den=734.8      rho=0.2788   [0.1989, 0.3761] DOWN
+  standing s=0.05   Nelson         blog/B10  E_num=749.5      E_den=1360       rho=0.7063   [0.45, 1.006] UNRESOLVED
+  standing s=0.1    const1e4       blog/B10  E_num=999.8      E_den=1887       rho=0.6789   [0.5574, 0.8002] DOWN
+  standing s=0.1    Gravel         blog/B10  E_num=1060       E_den=2000       rho=0.6792   [0.5622, 0.7957] DOWN
+  standing s=0.1    Gazave         blog/B10  E_num=1331       E_den=2345       rho=0.7275   [0.597, 0.8775] DOWN
+  standing s=0.1    Nelson         blog/B10  E_num=1809       E_den=3467       rho=0.6688   [0.5483, 0.7918] DOWN
+  point hard     s=0.001  non-informative median rho -
+  point hard     s=0.003  non-informative median rho -
+  point hard     s=0.01   non-informative median rho -
+  point hard     s=0.02   non-informative median rho -
+  point hard     s=0.03   DOWN       median rho 4.638e-07 (range 0-0.04201)
+  point hard     s=0.05   DOWN       median rho 0.5251 (range 0.3471-0.6069)
+  point hard     s=0.1    MIXED      median rho 0.9121 (range 0.83-0.9264)
+  point standing s=0.001  non-informative median rho -
+  point standing s=0.003  non-informative median rho -
+  point standing s=0.01   non-informative median rho -
+  point standing s=0.02   non-informative median rho -
+  point standing s=0.03   DOWN       median rho 0.3984 (range 0.2696-0.4918)
+  point standing s=0.05   MIXED      median rho 0.4854 (range 0.2788-0.7063)
+  point standing s=0.1    DOWN       median rho 0.6791 (range 0.6688-0.7275)
+  BAND: MIXED
+
+== sensitivity (e) two-point bracket  (D2_tp vs R_tp, gy (25,))
+  hard     s=0.001  const1e4       v62/Z50   E_num=1.428      E_den=0.6226     rho=2.293    [2.067, 2.506] UP
+  hard     s=0.001  Gravel         v62/Z50   E_num=3.148      E_den=1.317      rho=2.39     [2.127, 2.626] UP
+  hard     s=0.001  Gazave         v62/Z50   E_num=1.663      E_den=0.6947     rho=2.393    [2.111, 2.64] UP
+  hard     s=0.001  Nelson         v62/Z50   E_num=24.71      E_den=10.61      rho=2.329    [2.177, 2.473] UP
+  hard     s=0.003  const1e4       v62/Z50   E_num=3.5        E_den=1.499      rho=2.335    [2.045, 2.607] UP
+  hard     s=0.003  Gravel         v62/Z50   E_num=6.856      E_den=3.059      rho=2.241    [2.008, 2.461] UP
+  hard     s=0.003  Gazave         v66/Z50   E_num=7.216      E_den=2.816      rho=2.562    [2.366, 2.757] UP
+  hard     s=0.003  Nelson         v62/Z50   E_num=55.97      E_den=24.11      rho=2.321    [2.25, 2.391] UP
+  hard     s=0.01   const1e4       v66/Z50   E_num=1.486      E_den=6.935      rho=0.2143   [0.1572, 0.2835] DOWN
+  hard     s=0.01   Gravel         v66/Z50   E_num=1.775      E_den=11.52      rho=0.1541   [0.1138, 0.2026] DOWN
+  hard     s=0.01   Gazave         v66/Z50   E_num=2.463      E_den=9.085      rho=0.2712   [0.1883, 0.37] DOWN
+  hard     s=0.01   Nelson         v66/Z50   E_num=16.23      E_den=86.92      rho=0.1867   [0.1688, 0.2055] DOWN
+  hard     s=0.02   const1e4       v66/Z50   E_num=0.06311    E_den=7.375      rho=0.008557 [0.003477, 0.01686] DOWN
+  hard     s=0.02   Gravel         v66/Z50   E_num=0.1647     E_den=9.796      rho=0.01681  [0.008554, 0.02753] DOWN
+  hard     s=0.02   Gazave         v66/Z50   E_num=0.1306     E_den=11.07      rho=0.0118   [0.006338, 0.01902] DOWN
+  hard     s=0.02   Nelson         v66/Z50   E_num=1.181      E_den=60.19      rho=0.01963  [0.01416, 0.02572] DOWN
+  hard     s=0.03   const1e4       blog/B10  E_num=67.71      E_den=132.6      rho=0.5107   [0.434, 0.5929] DOWN
+  hard     s=0.03   Gravel         v66/Z50   E_num=0.3072     E_den=9.715      rho=0.03162  [0.02109, 0.04416] DOWN
+  hard     s=0.03   Gazave         blog/B10  E_num=141.1      E_den=236.4      rho=0.5968   [0.5087, 0.7089] DOWN
+  hard     s=0.03   Nelson         blog/B10  E_num=333.4      E_den=484        rho=0.6889   [0.6596, 0.716] DOWN
+  hard     s=0.05   const1e4       blog/B10  E_num=5638       E_den=1.068e+04  rho=0.5281   [0.4909, 0.5635] DOWN
+  hard     s=0.05   Gravel         blog/B10  E_num=6589       E_den=1.265e+04  rho=0.5207   [0.4834, 0.5587] DOWN
+  hard     s=0.05   Gazave         blog/B10  E_num=9381       E_den=1.699e+04  rho=0.5521   [0.5153, 0.5896] DOWN
+  hard     s=0.05   Nelson         blog/B10  E_num=1.357e+04  E_den=2.542e+04  rho=0.5338   [0.4977, 0.5709] DOWN
+  hard     s=0.1    const1e4       blog/B10  E_num=3.555e+04  E_den=4.971e+04  rho=0.7151   [0.6933, 0.7352] DOWN
+  hard     s=0.1    Gravel         blog/B10  E_num=3.417e+04  E_den=5.094e+04  rho=0.6708   [0.6501, 0.6922] DOWN
+  hard     s=0.1    Gazave         blog/B10  E_num=4.826e+04  E_den=6.76e+04   rho=0.7139   [0.6939, 0.7354] DOWN
+  hard     s=0.1    Nelson         blog/B10  E_num=4.566e+04  E_den=6.498e+04  rho=0.7027   [0.6813, 0.7253] DOWN
+  standing s=0.001  const1e4       v62/Z50   E_num=0.06498    E_den=0.454      rho=0.1431   [nan, nan] -
+  standing s=0.001  Gravel         v62/Z50   E_num=0.01108    E_den=0.857      rho=0.01292  [nan, nan] -
+  standing s=0.001  Gazave         v66/Z50   E_num=0.01069    E_den=0.7958     rho=0.01343  [nan, nan] -
+  standing s=0.001  Nelson         v62/Z50   E_num=0.08306    E_den=6.626      rho=0.01254  [0.007867, 0.01848] DOWN
+  standing s=0.003  const1e4       v66/Z50   E_num=0.0202     E_den=1.172      rho=0.01724  [0.007195, 0.03102] DOWN
+  standing s=0.003  Gravel         v62/Z50   E_num=0.01095    E_den=1.278      rho=0.008567 [0.002558, 0.01846] DOWN
+  standing s=0.003  Gazave         v66/Z50   E_num=0.005742   E_den=1.41       rho=0.004073 [0.001949, 0.00702] DOWN
+  standing s=0.003  Nelson         v62/Z50   E_num=0.1381     E_den=11.42      rho=0.01209  [0.006853, 0.01808] DOWN
+  standing s=0.01   const1e4       v66/Z50   E_num=0.03498    E_den=3.196      rho=0.01095  [0.003274, 0.02273] DOWN
+  standing s=0.01   Gravel         v66/Z50   E_num=0.3754     E_den=5.37       rho=0.0699   [0.01409, 0.1488] DOWN
+  standing s=0.01   Gazave         v66/Z50   E_num=0.03431    E_den=4.64       rho=0.007393 [0.001769, 0.01626] DOWN
+  standing s=0.01   Nelson         v66/Z50   E_num=1.248      E_den=50.74      rho=0.02459  [0.01304, 0.03897] DOWN
+  standing s=0.02   const1e4       v66/Z50   E_num=0.01065    E_den=1.883      rho=0.005654 [0.002428, 0.01021] DOWN
+  standing s=0.02   Gravel         v66/Z50   E_num=0.1179     E_den=3.048      rho=0.03869  [0.00531, 0.09935] DOWN
+  standing s=0.02   Gazave         v66/Z50   E_num=0.03793    E_den=3.09       rho=0.01228  [0.003844, 0.02453] DOWN
+  standing s=0.02   Nelson         v66/Z50   E_num=0.2129     E_den=14.75      rho=0.01444  [0.008898, 0.02163] DOWN
+  standing s=0.03   const1e4       blog/B10  E_num=21.54      E_den=43.31      rho=0.4974   [0.3716, 0.6556] DOWN
+  standing s=0.03   Gravel         blog/B10  E_num=27.64      E_den=54.18      rho=0.5101   [0.3938, 0.6475] DOWN
+  standing s=0.03   Gazave         blog/B10  E_num=34.48      E_den=63.63      rho=0.542    [0.4467, 0.6548] DOWN
+  standing s=0.03   Nelson         blog/B10  E_num=97.6       E_den=134.4      rho=0.726    [0.6787, 0.7741] DOWN
+  standing s=0.05   const1e4       blog/B10  E_num=2028       E_den=3473       rho=0.5839   [0.5285, 0.6437] DOWN
+  standing s=0.05   Gravel         blog/B10  E_num=2048       E_den=3969       rho=0.5161   [0.4544, 0.5809] DOWN
+  standing s=0.05   Gazave         blog/B10  E_num=2387       E_den=4888       rho=0.4883   [0.4314, 0.5475] DOWN
+  standing s=0.05   Nelson         blog/B10  E_num=4648       E_den=8007       rho=0.5805   [0.5154, 0.6516] DOWN
+  standing s=0.1    const1e4       blog/B10  E_num=9221       E_den=1.402e+04  rho=0.6579   [0.6294, 0.6881] DOWN
+  standing s=0.1    Gravel         blog/B10  E_num=1.055e+04  E_den=1.57e+04   rho=0.672    [0.6429, 0.7011] DOWN
+  standing s=0.1    Gazave         blog/B10  E_num=1.087e+04  E_den=1.672e+04  rho=0.6501   [0.6193, 0.6824] DOWN
+  standing s=0.1    Nelson         blog/B10  E_num=1.644e+04  E_den=2.522e+04  rho=0.6519   [0.6239, 0.6802] DOWN
+  point hard     s=0.001  UP         median rho 2.359 (range 2.293-2.393)
+  point hard     s=0.003  UP         median rho 2.328 (range 2.241-2.562)
+  point hard     s=0.01   DOWN       median rho 0.2005 (range 0.1541-0.2712)
+  point hard     s=0.02   DOWN       median rho 0.0143 (range 0.008557-0.01963)
+  point hard     s=0.03   DOWN       median rho 0.5538 (range 0.03162-0.6889)
+  point hard     s=0.05   DOWN       median rho 0.531 (range 0.5207-0.5521)
+  point hard     s=0.1    DOWN       median rho 0.7083 (range 0.6708-0.7151)
+  point standing s=0.001  DOWN       median rho 0.01254 (range 0.01254-0.01254)
+  point standing s=0.003  DOWN       median rho 0.01033 (range 0.004073-0.01724)
+  point standing s=0.01   DOWN       median rho 0.01777 (range 0.007393-0.0699)
+  point standing s=0.02   DOWN       median rho 0.01336 (range 0.005654-0.03869)
+  point standing s=0.03   DOWN       median rho 0.526 (range 0.4974-0.726)
+  point standing s=0.05   DOWN       median rho 0.5483 (range 0.4883-0.5839)
+  point standing s=0.1    DOWN       median rho 0.6549 (range 0.6501-0.672)
+  BAND: MIXED
+
+== reading Rd-2: D_EU vs R  (EU vs R, gy (25,))
+  hard     s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Gazave         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  hard     s=0.01   const1e4       v66/Z50   E_num=9.921e-22  E_den=1.235e-21  rho=0.8035   [nan, nan] -
+  hard     s=0.01   Gravel         v66/Z50   E_num=5.151e-39  E_den=3.604e-39  rho=1.429    [nan, nan] -
+  hard     s=0.01   Gazave         v66/Z50   E_num=3.44e-32   E_den=2.831e-32  rho=1.215    [nan, nan] -
+  hard     s=0.01   Nelson         v66/Z50   E_num=0          E_den=1.308e-44  rho=0        [nan, nan] -
+  hard     s=0.02   const1e4       v66/Z50   E_num=2.408e-07  E_den=1.071e-06  rho=0.2248   [nan, nan] -
+  hard     s=0.02   Gravel         v66/Z50   E_num=2.644e-10  E_den=7.749e-10  rho=0.3411   [nan, nan] -
+  hard     s=0.02   Gazave         v66/Z50   E_num=1.39e-08   E_den=4.698e-08  rho=0.2958   [nan, nan] -
+  hard     s=0.02   Nelson         v66/Z50   E_num=5.122e-14  E_den=9.707e-14  rho=0.5276   [nan, nan] -
+  hard     s=0.03   const1e4       blog/B10  E_num=14.31      E_den=9.597      rho=1.491    [1.401, 1.644] UP
+  hard     s=0.03   Gravel         v66/Z50   E_num=0.001897   E_den=0.01878    rho=0.101    [nan, nan] -
+  hard     s=0.03   Gazave         blog/B10  E_num=29.9       E_den=21.45      rho=1.394    [1.353, 1.436] UP
+  hard     s=0.03   Nelson         blog/B10  E_num=19.73      E_den=12.88      rho=1.532    [1.513, 1.553] UP
+  hard     s=0.05   const1e4       blog/B10  E_num=992.8      E_den=999.5      rho=0.9933   [0.9374, 1.049] FLAT
+  hard     s=0.05   Gravel         blog/B10  E_num=1043       E_den=995.1      rho=1.048    [0.9852, 1.112] FLAT
+  hard     s=0.05   Gazave         blog/B10  E_num=1592       E_den=1385       rho=1.15     [1.097, 1.206] FLAT
+  hard     s=0.05   Nelson         blog/B10  E_num=2219       E_den=2095       rho=1.059    [0.9939, 1.124] FLAT
+  hard     s=0.1    const1e4       blog/B10  E_num=4099       E_den=4566       rho=0.8977   [0.8604, 0.9342] FLAT
+  hard     s=0.1    Gravel         blog/B10  E_num=4818       E_den=5263       rho=0.9156   [0.8805, 0.9492] FLAT
+  hard     s=0.1    Gazave         blog/B10  E_num=5782       E_den=6503       rho=0.8891   [0.8517, 0.925] FLAT
+  hard     s=0.1    Nelson         blog/B10  E_num=6051       E_den=6762       rho=0.8948   [0.8623, 0.9285] FLAT
+  standing s=0.001  const1e4       v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.001  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  const1e4       v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gravel         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Gazave         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.003  Nelson         v62/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.01   const1e4       v66/Z50   E_num=2.383e-32  E_den=1.937e-32  rho=1.231    [nan, nan] -
+  standing s=0.01   Gravel         v66/Z50   E_num=3.995e-34  E_den=3.117e-34  rho=1.282    [nan, nan] -
+  standing s=0.01   Gazave         v66/Z50   E_num=2.229e-30  E_den=1.901e-30  rho=1.173    [nan, nan] -
+  standing s=0.01   Nelson         v66/Z50   E_num=0          E_den=0          rho=nan      [nan, nan] -
+  standing s=0.02   const1e4       v66/Z50   E_num=1.519e-08  E_den=5.306e-08  rho=0.2862   [nan, nan] -
+  standing s=0.02   Gravel         v66/Z50   E_num=1.028e-09  E_den=2.896e-09  rho=0.355    [nan, nan] -
+  standing s=0.02   Gazave         v66/Z50   E_num=6.04e-10   E_den=1.801e-09  rho=0.3353   [nan, nan] -
+  standing s=0.02   Nelson         v66/Z50   E_num=9.228e-14  E_den=1.814e-13  rho=0.5088   [nan, nan] -
+  standing s=0.03   const1e4       blog/B10  E_num=14.25      E_den=10.55      rho=1.351    [1.304, 1.404] UP
+  standing s=0.03   Gravel         blog/B10  E_num=11.5       E_den=7.986      rho=1.44     [1.404, 1.48] UP
+  standing s=0.03   Gazave         blog/B10  E_num=16.03      E_den=11.49      rho=1.396    [1.333, 1.46] UP
+  standing s=0.03   Nelson         blog/B10  E_num=11.53      E_den=7.5        rho=1.538    [1.512, 1.566] UP
+  standing s=0.05   const1e4       blog/B10  E_num=474.6      E_den=579.1      rho=0.8194   [0.7661, 0.8674] UNRESOLVED
+  standing s=0.05   Gravel         blog/B10  E_num=428.6      E_den=557.3      rho=0.7691   [0.7064, 0.8267] DOWN
+  standing s=0.05   Gazave         blog/B10  E_num=561.8      E_den=734.8      rho=0.7646   [0.7043, 0.8167] DOWN
+  standing s=0.05   Nelson         blog/B10  E_num=1081       E_den=1360       rho=0.7946   [0.7373, 0.8517] DOWN
+  standing s=0.1    const1e4       blog/B10  E_num=1178       E_den=1887       rho=0.6242   [0.585, 0.6625] DOWN
+  standing s=0.1    Gravel         blog/B10  E_num=1312       E_den=2000       rho=0.6561   [0.6157, 0.6907] DOWN
+  standing s=0.1    Gazave         blog/B10  E_num=1442       E_den=2345       rho=0.6151   [0.5697, 0.6604] DOWN
+  standing s=0.1    Nelson         blog/B10  E_num=2293       E_den=3467       rho=0.6614   [0.6227, 0.6972] DOWN
+  point hard     s=0.001  non-informative median rho -
+  point hard     s=0.003  non-informative median rho -
+  point hard     s=0.01   non-informative median rho -
+  point hard     s=0.02   non-informative median rho -
+  point hard     s=0.03   UP         median rho 1.491 (range 1.394-1.532)
+  point hard     s=0.05   FLAT       median rho 1.053 (range 0.9933-1.15)
+  point hard     s=0.1    FLAT       median rho 0.8963 (range 0.8891-0.9156)
+  point standing s=0.001  non-informative median rho -
+  point standing s=0.003  non-informative median rho -
+  point standing s=0.01   non-informative median rho -
+  point standing s=0.02   non-informative median rho -
+  point standing s=0.03   UP         median rho 1.418 (range 1.351-1.538)
+  point standing s=0.05   MIXED      median rho 0.7818 (range 0.7646-0.8194)
+  point standing s=0.1    DOWN       median rho 0.6401 (range 0.6151-0.6614)
+  BAND: MIXED
+
+== reading (ii) cross-check (random base pairs): rho_R0 = rho x cR / uniform = rho x 252.4
+
+== BAND (reading iv): CRITIC -> SENSITIVE (no verdict move);  sensitivities: {'D3': 'MIXED', 'gy20': 'CRITIC', 'R+': 'CRITIC', 'SFS-tail': 'MIXED', 'two-point': 'MIXED'};  Rd-2 band: MIXED;  V-iw FAIL
+== escalation clause: does not fire
+
+== per statistic, 25-y cells (sums at F_DAY; formula; D2_iw / R; two-point factor D2_tp / D2 on Z-stats)
+  hard     s=0.02  const1e4  v62/Z50 3.19e-27/4.1e-10  v62/Z10 0/0  v62/M10 3.32/24.6  v62/N100 2.8e+04/1.18e+06  v62/B10 0/0  v66/Z50 3.95e-17/1.07e-06  v66/Z10 0/3.31e-55  blog/B10 0/0 | tp v62/Z50 x5.8e+24 v66/Z50 x1.6e+15 v62/Z10 xnan blog/B10 xnan
+  hard     s=0.03  const1e4  v62/Z50 1.38e-05/0.0685  v62/Z10 4.58e-89/4.71e-31  v62/M10 59.3/148  v62/N100 3.43e+04/1.41e+06  v62/B10 1.96e-06/9.06  v66/Z50 0.00475/0.476  v66/Z10 2.77e-57/2.95e-17  blog/B10 3.47e-06/9.6 | tp v62/Z50 x9.71e+04 v66/Z50 x1.84e+03 v62/Z10 x1.07e+86 blog/B10 x1.95e+07
+  hard     s=0.05  const1e4  v62/Z50 2.27/106  v62/Z10 1.68e-07/0.237  v62/M10 1.17e+03/897  v62/N100 4.91e+04/1.83e+06  v62/B10 253/963  v66/Z50 14.3/133  v66/Z10 0.000114/0.908  blog/B10 271/999 | tp v62/Z50 x6.15e+03 v66/Z50 x1.48e+03 v62/Z10 x4.97e+05 blog/B10 x20.8
+  hard     s=0.1   const1e4  v62/Z50 683/426  v62/Z10 18.3/46.7  v62/M10 6.46e+03/3.02e+03  v62/N100 8.36e+04/2.89e+06  v62/B10 3.11e+03/4.29e+03  v66/Z50 1.11e+03/577  v66/Z10 26.6/60.4  blog/B10 3.29e+03/4.57e+03 | tp v62/Z50 x728 v66/Z50 x482 v62/Z10 x544 blog/B10 x10.8
+  standing s=0.02  const1e4  v62/Z50 7.42e-16/4.31e-16  v62/Z10 0/0  v62/M10 25/22.7  v62/N100 1.22e+04/4.56e+05  v62/B10 0/0  v66/Z50 3.89e-10/5.31e-08  v66/Z10 0/4.85e-62  blog/B10 0/0 | tp v62/Z50 x1.84e+12 v66/Z50 x2.74e+07 v62/Z10 xnan blog/B10 xnan
+  standing s=0.03  const1e4  v62/Z50 0.00304/0.178  v62/Z10 8.26e-37/1.11e-25  v62/M10 181/148  v62/N100 1.36e+04/4.9e+05  v62/B10 2.77/10.4  v66/Z50 0.0735/0.405  v66/Z10 2.55e-20/4.45e-20  blog/B10 3.37/10.5 | tp v62/Z50 x40.6 v66/Z50 x25.9 v62/Z10 x2.45e+33 blog/B10 x6.4
+  standing s=0.05  const1e4  v62/Z50 52.5/87.3  v62/Z10 0.0208/0.24  v62/M10 913/639  v62/N100 1.78e+04/6.19e+05  v62/B10 227/568  v66/Z50 73.9/115  v66/Z10 0.131/0.914  blog/B10 231/579 | tp v62/Z50 x98.5 v66/Z50 x106 v62/Z10 x1.66 blog/B10 x8.79
+  standing s=0.1   const1e4  v62/Z50 554/643  v62/Z10 73.5/272  v62/M10 2.76e+03/1.44e+03  v62/N100 2.58e+04/8.45e+05  v62/B10 949/1.81e+03  v66/Z50 672/703  v66/Z10 86/299  blog/B10 1e+03/1.89e+03 | tp v62/Z50 x260 v66/Z50 x231 v62/Z10 x38.1 blog/B10 x9.22
+  hard     s=0.02  Gravel    v62/Z50 2.16e-34/1.41e-17  v62/Z10 0/0  v62/M10 0.443/4.53  v62/N100 4.02e+04/1.77e+06  v62/B10 0/0  v66/Z50 1.76e-19/7.75e-10  v66/Z10 0/8.42e-51  blog/B10 0/0 | tp v62/Z50 x2.81e+32 v66/Z50 x9.36e+17 v62/Z10 xnan blog/B10 xnan
+  hard     s=0.03  Gravel    v62/Z50 3.79e-09/0.000919  v62/Z10 0/5.33e-33  v62/M10 40.9/82.6  v62/N100 4.52e+04/1.9e+06  v62/B10 0/9.97  v66/Z50 1.01e-05/0.0188  v66/Z10 1.34e-64/6.29e-22  blog/B10 0/12 | tp v62/Z50 x9.39e+06 v66/Z50 x3.04e+04 v62/Z10 xnan blog/B10 xnan
+  hard     s=0.05  Gravel    v62/Z50 9.12/68.6  v62/Z10 5.19e-12/0.00236  v62/M10 1.18e+03/882  v62/N100 5.86e+04/2.24e+06  v62/B10 389/948  v66/Z50 25.4/118  v66/Z10 2.21e-07/0.0967  blog/B10 413/995 | tp v62/Z50 x824 v66/Z50 x602 v62/Z10 x1.3e+09 blog/B10 x16
+  hard     s=0.1   Gravel    v62/Z50 634/391  v62/Z10 15.4/32.3  v62/M10 7.17e+03/3.3e+03  v62/N100 8.88e+04/3.06e+06  v62/B10 3.12e+03/4.94e+03  v66/Z50 966/523  v66/Z10 17.5/39.4  blog/B10 3.41e+03/5.26e+03 | tp v62/Z50 x782 v66/Z50 x561 v62/Z10 x579 blog/B10 x10
+  standing s=0.02  Gravel    v62/Z50 3.33e-14/1.18e-14  v62/Z10 0/0  v62/M10 5.19/3.9  v62/N100 1.62e+04/6.29e+05  v62/B10 0/0  v66/Z50 7.78e-09/2.9e-09  v66/Z10 0/3.97e-67  blog/B10 0/0 | tp v62/Z50 x1.06e+12 v66/Z50 x1.52e+07 v62/Z10 xnan blog/B10 xnan
+  standing s=0.03  Gravel    v62/Z50 0.000167/0.000681  v62/Z10 4.4e-51/6.17e-43  v62/M10 99.8/79.2  v62/N100 1.83e+04/6.84e+05  v62/B10 1.27/7.54  v66/Z50 0.0132/0.0161  v66/Z10 1.31e-28/4.26e-23  blog/B10 1.68/7.99 | tp v62/Z50 x42 v66/Z50 x13.6 v62/Z10 x3.21e+47 blog/B10 x16.5
+  standing s=0.05  Gravel    v62/Z50 39.1/49.7  v62/Z10 0.000278/0.00246  v62/M10 682/537  v62/N100 2.08e+04/7.23e+05  v62/B10 186/539  v66/Z50 70.1/83.6  v66/Z10 0.0235/0.109  blog/B10 200/557 | tp v62/Z50 x57.5 v66/Z50 x67.3 v62/Z10 x25.2 blog/B10 x10.2
+  standing s=0.1   Gravel    v62/Z50 619/634  v62/Z10 50.8/238  v62/M10 2.8e+03/1.5e+03  v62/N100 2.78e+04/9.33e+05  v62/B10 1.01e+03/1.94e+03  v66/Z50 737/704  v66/Z10 61.8/271  blog/B10 1.06e+03/2e+03 | tp v62/Z50 x216 v66/Z50 x200 v62/Z10 x49.5 blog/B10 x9.95
+  hard     s=0.02  Gazave    v62/Z50 2.14e-24/3.56e-15  v62/Z10 0/0  v62/M10 0.118/11.3  v62/N100 3.78e+04/1.68e+06  v62/B10 0/0  v66/Z50 1.55e-13/4.7e-08  v66/Z10 0/2.8e-54  blog/B10 0/0 | tp v62/Z50 x1.41e+22 v66/Z50 x8.43e+11 v62/Z10 xnan blog/B10 xnan
+  hard     s=0.03  Gazave    v62/Z50 2.51e-10/0.00416  v62/Z10 0/1.71e-32  v62/M10 75.1/122  v62/N100 5.48e+04/2.3e+06  v62/B10 0/19.3  v66/Z50 1.63e-05/0.0524  v66/Z10 6.64e-41/1.03e-18  blog/B10 0/21.5 | tp v62/Z50 x9.06e+07 v66/Z50 x4.27e+04 v62/Z10 xnan blog/B10 xnan
+  hard     s=0.05  Gazave    v62/Z50 4.17/60.6  v62/Z10 6.74e-15/0.00261  v62/M10 1.61e+03/1.16e+03  v62/N100 7.49e+04/2.88e+06  v62/B10 607/1.33e+03  v66/Z50 18.5/117  v66/Z10 1.03e-09/0.0935  blog/B10 656/1.39e+03 | tp v62/Z50 x1.46e+03 v66/Z50 x830 v62/Z10 x4.51e+11 blog/B10 x14.3
+  hard     s=0.1   Gazave    v62/Z50 729/404  v62/Z10 10.4/28.9  v62/M10 9.4e+03/4.31e+03  v62/N100 1.12e+05/3.9e+06  v62/B10 4.25e+03/6.11e+03  v66/Z50 1.24e+03/590  v66/Z10 15.4/43.3  blog/B10 4.58e+03/6.5e+03 | tp v62/Z50 x894 v66/Z50 x580 v62/Z10 x1.14e+03 blog/B10 x10.5
+  standing s=0.02  Gazave    v62/Z50 1.97e-16/1.63e-16  v62/Z10 0/0  v62/M10 13.2/7.93  v62/N100 1.61e+04/6.41e+05  v62/B10 0/0  v66/Z50 7.39e-11/1.8e-09  v66/Z10 0/1.25e-65  blog/B10 0/0 | tp v62/Z50 x4.06e+13 v66/Z50 x5.13e+08 v62/Z10 xnan blog/B10 xnan
+  standing s=0.03  Gazave    v62/Z50 0.000112/0.00011  v62/Z10 2.82e-40/8.07e-37  v62/M10 107/89.3  v62/N100 2.09e+04/7.5e+05  v62/B10 3.86/10.2  v66/Z50 0.0104/0.0142  v66/Z10 9.4e-25/3.35e-19  blog/B10 4.41/11.5 | tp v62/Z50 x30.9 v66/Z50 x20.6 v62/Z10 x2.73e+36 blog/B10 x7.82
+  standing s=0.05  Gazave    v62/Z50 47.6/53.7  v62/Z10 9.24e-05/0.00257  v62/M10 1e+03/723  v62/N100 2.58e+04/8.94e+05  v62/B10 158/725  v66/Z50 84.6/98.8  v66/Z10 0.048/0.0997  blog/B10 160/735 | tp v62/Z50 x43.1 v66/Z50 x59.6 v62/Z10 x302 blog/B10 x14.9
+  standing s=0.1   Gazave    v62/Z50 690/771  v62/Z10 79.1/305  v62/M10 3.27e+03/1.77e+03  v62/N100 3.22e+04/1.07e+06  v62/B10 1.25e+03/2.26e+03  v66/Z50 871/877  v66/Z10 94.4/356  blog/B10 1.33e+03/2.34e+03 | tp v62/Z50 x226 v66/Z50 x199 v62/Z10 x33.6 blog/B10 x8.16
+  hard     s=0.02  Nelson    v62/Z50 3.54e-31/1.54e-26  v62/Z10 0/0  v62/M10 0.0535/0.227  v62/N100 2.19e+05/9.79e+06  v62/B10 0/0  v66/Z50 5.39e-16/9.71e-14  v66/Z10 0/0  blog/B10 0/0 | tp v62/Z50 x1.21e+30 v66/Z50 x2.19e+15 v62/Z10 xnan blog/B10 xnan
+  hard     s=0.03  Nelson    v62/Z50 8.49e-09/9.19e-07  v62/Z10 0/4.04e-53  v62/M10 65.7/88.6  v62/N100 1.72e+05/7.16e+06  v62/B10 0/9.04  v66/Z50 3.65e-05/0.0015  v66/Z10 2.31e-43/2.43e-28  blog/B10 0.422/12.9 | tp v62/Z50 x1.31e+07 v66/Z50 x1.38e+04 v62/Z10 xnan blog/B10 x790
+  hard     s=0.05  Nelson    v62/Z50 5.39/55.4  v62/Z10 1.62e-08/0.000235  v62/M10 2.6e+03/1.79e+03  v62/N100 1.29e+05/4.89e+06  v62/B10 776/2.01e+03  v66/Z50 33.6/132  v66/Z10 3.3e-05/0.0542  blog/B10 848/2.1e+03 | tp v62/Z50 x1.1e+03 v66/Z50 x570 v62/Z10 x7.76e+05 blog/B10 x16
+  hard     s=0.1   Nelson    v62/Z50 721/451  v62/Z10 0.535/40.9  v62/M10 9.21e+03/4.34e+03  v62/N100 1.22e+05/4.24e+06  v62/B10 4.61e+03/6.36e+03  v66/Z50 1.17e+03/621  v66/Z10 4.95/55.4  blog/B10 4.89e+03/6.76e+03 | tp v62/Z50 x902 v66/Z50 x613 v62/Z10 x2.02e+04 blog/B10 x9.34
+  standing s=0.02  Nelson    v62/Z50 6.32e-25/2.43e-25  v62/Z10 0/0  v62/M10 0.254/0.221  v62/N100 8.61e+04/3.58e+06  v62/B10 0/0  v66/Z50 4.06e-14/1.81e-13  v66/Z10 0/0  blog/B10 0/0 | tp v62/Z50 x9.11e+22 v66/Z50 x5.24e+12 v62/Z10 xnan blog/B10 xnan
+  standing s=0.03  Nelson    v62/Z50 2.52e-07/7.98e-07  v62/Z10 1.94e-46/5.37e-47  v62/M10 107/83  v62/N100 7.38e+04/2.81e+06  v62/B10 1.94/4.67  v66/Z50 0.00134/0.0015  v66/Z10 2.85e-28/7.95e-29  blog/B10 2.27/7.5 | tp v62/Z50 x3.05e+06 v66/Z50 x964 v62/Z10 x7.74e+42 blog/B10 x43
+  standing s=0.05  Nelson    v62/Z50 58/67.7  v62/Z10 3.3e-05/0.000162  v62/M10 1.7e+03/1.17e+03  v62/N100 4.91e+04/1.75e+06  v62/B10 720/1.35e+03  v66/Z50 134/155  v66/Z10 0.012/0.0351  blog/B10 750/1.36e+03 | tp v62/Z50 x44.6 v66/Z50 x58.6 v62/Z10 x129 blog/B10 x6.2
+  standing s=0.1   Nelson    v62/Z50 894/960  v62/Z10 84.3/374  v62/M10 3.98e+03/2.18e+03  v62/N100 4.22e+04/1.42e+06  v62/B10 1.72e+03/3.34e+03  v66/Z50 1.11e+03/1.09e+03  v66/Z10 95.1/431  blog/B10 1.81e+03/3.47e+03 | tp v62/Z50 x237 v66/Z50 x212 v62/Z10 x44.5 blog/B10 x9.09
+
+== T1: window completions with the swept site on the panel, per completion (D2, R, R+, D2/R)
+  hard     s=0.001  const1e4       D2 0.0627  R 0.09311  R+ 0.09311  D2/R 0.673  (after-start completions 0 of 1950)
+  hard     s=0.003  const1e4       D2 0.02536  R 0.09311  R+ 0.09311  D2/R 0.272  (after-start completions 0 of 1879)
+  hard     s=0.01   const1e4       D2 0.007367  R 0.09311  R+ 0.09311  D2/R 0.0791  (after-start completions 0 of 1857)
+  hard     s=0.02   const1e4       D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1857)
+  hard     s=0.03   const1e4       D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1879)
+  hard     s=0.05   const1e4       D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1850)
+  hard     s=0.1    const1e4       D2 0  R 0.06512  R+ 0.09311  D2/R 0  (after-start completions 510 of 1697)
+  standing s=0.001  const1e4       D2 0.1647  R 0.09311  R+ 0.09311  D2/R 1.77  (after-start completions 0 of 477)
+  standing s=0.003  const1e4       D2 0.2292  R 0.09311  R+ 0.09311  D2/R 2.46  (after-start completions 0 of 972)
+  standing s=0.01   const1e4       D2 0.1764  R 0.09311  R+ 0.09311  D2/R 1.89  (after-start completions 0 of 1175)
+  standing s=0.02   const1e4       D2 0.1052  R 0.09311  R+ 0.09311  D2/R 1.13  (after-start completions 0 of 1996)
+  standing s=0.03   const1e4       D2 0.1063  R 0.09311  R+ 0.09311  D2/R 1.14  (after-start completions 0 of 2132)
+  standing s=0.05   const1e4       D2 0.09582  R 0.09311  R+ 0.09311  D2/R 1.03  (after-start completions 0 of 1949)
+  standing s=0.1    const1e4       D2 0.08937  R 0.09311  R+ 0.09311  D2/R 0.96  (after-start completions 0 of 2625)
+  hard     s=0.001  Gravel         D2 0.06097  R 0.09311  R+ 0.09311  D2/R 0.655  (after-start completions 0 of 958)
+  hard     s=0.003  Gravel         D2 0.02224  R 0.09311  R+ 0.09311  D2/R 0.239  (after-start completions 0 of 936)
+  hard     s=0.01   Gravel         D2 0.007253  R 0.09311  R+ 0.09311  D2/R 0.0779  (after-start completions 0 of 1120)
+  hard     s=0.02   Gravel         D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1253)
+  hard     s=0.03   Gravel         D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1381)
+  hard     s=0.05   Gravel         D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1483)
+  hard     s=0.1    Gravel         D2 0  R 0.07188  R+ 0.09311  D2/R 0  (after-start completions 359 of 1575)
+  standing s=0.001  Gravel         D2 0.1542  R 0.09311  R+ 0.09311  D2/R 1.66  (after-start completions 0 of 1605)
+  standing s=0.003  Gravel         D2 0.2371  R 0.09311  R+ 0.09311  D2/R 2.55  (after-start completions 0 of 525)
+  standing s=0.01   Gravel         D2 0.1856  R 0.09311  R+ 0.09311  D2/R 1.99  (after-start completions 0 of 672)
+  standing s=0.02   Gravel         D2 0.1039  R 0.09311  R+ 0.09311  D2/R 1.12  (after-start completions 0 of 1410)
+  standing s=0.03   Gravel         D2 0.1002  R 0.09311  R+ 0.09311  D2/R 1.08  (after-start completions 0 of 1585)
+  standing s=0.05   Gravel         D2 0.09768  R 0.09311  R+ 0.09311  D2/R 1.05  (after-start completions 0 of 1677)
+  standing s=0.1    Gravel         D2 0.09394  R 0.09311  R+ 0.09311  D2/R 1.01  (after-start completions 0 of 2447)
+  hard     s=0.001  Gazave         D2 0.06492  R 0.09311  R+ 0.09311  D2/R 0.697  (after-start completions 0 of 1748)
+  hard     s=0.003  Gazave         D2 0.02679  R 0.09311  R+ 0.09311  D2/R 0.288  (after-start completions 0 of 1656)
+  hard     s=0.01   Gazave         D2 0.00822  R 0.09311  R+ 0.09311  D2/R 0.0883  (after-start completions 0 of 1314)
+  hard     s=0.02   Gazave         D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1240)
+  hard     s=0.03   Gazave         D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1091)
+  hard     s=0.05   Gazave         D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1176)
+  hard     s=0.1    Gazave         D2 0  R 0.07734  R+ 0.09311  D2/R 0  (after-start completions 220 of 1299)
+  standing s=0.001  Gazave         D2 0.183  R 0.09311  R+ 0.09311  D2/R 1.97  (after-start completions 0 of 444)
+  standing s=0.003  Gazave         D2 0.2466  R 0.09311  R+ 0.09311  D2/R 2.65  (after-start completions 0 of 1019)
+  standing s=0.01   Gazave         D2 0.1837  R 0.09311  R+ 0.09311  D2/R 1.97  (after-start completions 0 of 824)
+  standing s=0.02   Gazave         D2 0.1099  R 0.09311  R+ 0.09311  D2/R 1.18  (after-start completions 0 of 1306)
+  standing s=0.03   Gazave         D2 0.09725  R 0.09311  R+ 0.09311  D2/R 1.04  (after-start completions 0 of 1348)
+  standing s=0.05   Gazave         D2 0.09676  R 0.09311  R+ 0.09311  D2/R 1.04  (after-start completions 0 of 1276)
+  standing s=0.1    Gazave         D2 0.08843  R 0.09311  R+ 0.09311  D2/R 0.95  (after-start completions 0 of 1873)
+  hard     s=0.001  Nelson         D2 0.05986  R 0.09311  R+ 0.09311  D2/R 0.643  (after-start completions 0 of 253)
+  hard     s=0.003  Nelson         D2 0.02053  R 0.09311  R+ 0.09311  D2/R 0.22  (after-start completions 0 of 1284)
+  hard     s=0.01   Nelson         D2 0.004917  R 0.09311  R+ 0.09311  D2/R 0.0528  (after-start completions 0 of 1667)
+  hard     s=0.02   Nelson         D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 1580)
+  hard     s=0.03   Nelson         D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 378)
+  hard     s=0.05   Nelson         D2 0  R 0.09311  R+ 0.09311  D2/R 0  (after-start completions 0 of 696)
+  hard     s=0.1    Nelson         D2 0  R 0.09171  R+ 0.09311  D2/R 0  (after-start completions 17 of 1137)
+  standing s=0.001  Nelson         D2 0.155  R 0.09311  R+ 0.09311  D2/R 1.66  (after-start completions 0 of 1567)
+  standing s=0.003  Nelson         D2 0.2165  R 0.09311  R+ 0.09311  D2/R 2.32  (after-start completions 0 of 491)
+  standing s=0.01   Nelson         D2 0.2031  R 0.09311  R+ 0.09311  D2/R 2.18  (after-start completions 0 of 805)
+  standing s=0.02   Nelson         D2 0.1064  R 0.09311  R+ 0.09311  D2/R 1.14  (after-start completions 0 of 1668)
+  standing s=0.03   Nelson         D2 0.09928  R 0.09311  R+ 0.09311  D2/R 1.07  (after-start completions 0 of 376)
+  standing s=0.05   Nelson         D2 0.09864  R 0.09311  R+ 0.09311  D2/R 1.06  (after-start completions 0 of 710)
+  standing s=0.1    Nelson         D2 0.09022  R 0.09311  R+ 0.09311  D2/R 0.969  (after-start completions 0 of 1667)
+  hard     s=0.001  const1e4_gy20  D2 0.0614  R 0.09276  R+ 0.09276  D2/R 0.662  (after-start completions 0 of 1870)
+  hard     s=0.003  const1e4_gy20  D2 0.02519  R 0.09276  R+ 0.09276  D2/R 0.272  (after-start completions 0 of 1867)
+  hard     s=0.01   const1e4_gy20  D2 0.005787  R 0.09276  R+ 0.09276  D2/R 0.0624  (after-start completions 0 of 1858)
+  hard     s=0.02   const1e4_gy20  D2 0  R 0.09276  R+ 0.09276  D2/R 0  (after-start completions 0 of 1843)
+  hard     s=0.03   const1e4_gy20  D2 0  R 0.09276  R+ 0.09276  D2/R 0  (after-start completions 0 of 1829)
+  hard     s=0.05   const1e4_gy20  D2 0  R 0.09231  R+ 0.09276  D2/R 0  (after-start completions 9 of 1834)
+  hard     s=0.1    const1e4_gy20  D2 0  R 0.04495  R+ 0.09276  D2/R 0  (after-start completions 922 of 1789)
+  standing s=0.001  const1e4_gy20  D2 0.1729  R 0.09276  R+ 0.09276  D2/R 1.86  (after-start completions 0 of 399)
+  standing s=0.003  const1e4_gy20  D2 0.2347  R 0.09276  R+ 0.09276  D2/R 2.53  (after-start completions 0 of 1016)
+  standing s=0.01   const1e4_gy20  D2 0.1837  R 0.09276  R+ 0.09276  D2/R 1.98  (after-start completions 0 of 1111)
+  standing s=0.02   const1e4_gy20  D2 0.1121  R 0.09276  R+ 0.09276  D2/R 1.21  (after-start completions 0 of 1946)
+  standing s=0.03   const1e4_gy20  D2 0.09873  R 0.09276  R+ 0.09276  D2/R 1.06  (after-start completions 0 of 1999)
+  standing s=0.05   const1e4_gy20  D2 0.09751  R 0.09276  R+ 0.09276  D2/R 1.05  (after-start completions 0 of 2144)
+  standing s=0.1    const1e4_gy20  D2 0.09241  R 0.09276  R+ 0.09276  D2/R 0.996  (after-start completions 0 of 3008)
+  hard     s=0.001  Gravel_gy20    D2 0.058  R 0.09276  R+ 0.09276  D2/R 0.625  (after-start completions 0 of 936)
+  hard     s=0.003  Gravel_gy20    D2 0.01841  R 0.09276  R+ 0.09276  D2/R 0.199  (after-start completions 0 of 998)
+  hard     s=0.01   Gravel_gy20    D2 0.007613  R 0.09276  R+ 0.09276  D2/R 0.0821  (after-start completions 0 of 1108)
+  hard     s=0.02   Gravel_gy20    D2 0  R 0.09276  R+ 0.09276  D2/R 0  (after-start completions 0 of 1352)
+  hard     s=0.03   Gravel_gy20    D2 0  R 0.09276  R+ 0.09276  D2/R 0  (after-start completions 0 of 1584)
+  hard     s=0.05   Gravel_gy20    D2 0  R 0.09258  R+ 0.09276  D2/R 0  (after-start completions 3 of 1572)
+  hard     s=0.1    Gravel_gy20    D2 0  R 0.04571  R+ 0.09276  D2/R 0  (after-start completions 843 of 1662)
+  standing s=0.001  Gravel_gy20    D2 0.1608  R 0.09276  R+ 0.09276  D2/R 1.73  (after-start completions 0 of 1596)
+  standing s=0.003  Gravel_gy20    D2 0.2238  R 0.09276  R+ 0.09276  D2/R 2.41  (after-start completions 0 of 480)
+  standing s=0.01   Gravel_gy20    D2 0.1979  R 0.09276  R+ 0.09276  D2/R 2.13  (after-start completions 0 of 655)
+  standing s=0.02   Gravel_gy20    D2 0.1113  R 0.09276  R+ 0.09276  D2/R 1.2  (after-start completions 0 of 1351)
+  standing s=0.03   Gravel_gy20    D2 0.1068  R 0.09276  R+ 0.09276  D2/R 1.15  (after-start completions 0 of 1652)
+  standing s=0.05   Gravel_gy20    D2 0.1002  R 0.09276  R+ 0.09276  D2/R 1.08  (after-start completions 0 of 1917)
+  standing s=0.1    Gravel_gy20    D2 0.09138  R 0.09276  R+ 0.09276  D2/R 0.985  (after-start completions 0 of 2739)
+
+== decomposition, S*, 25-y cells: D2/R = (D2/R_sfs) x (R_sfs/R)
+  hard     s=0.03  const1e4  D2/R 3.62e-07 = 1.61e-06 x 0.225
+  hard     s=0.05  const1e4  D2/R 0.271 = 0.766 x 0.354
+  hard     s=0.1   const1e4  D2/R 0.72 = 1 x 0.718
+  standing s=0.03  const1e4  D2/R 0.319 = 0.774 x 0.412
+  standing s=0.05  const1e4  D2/R 0.398 = 1.07 x 0.374
+  standing s=0.1   const1e4  D2/R 0.53 = 0.988 x 0.536
+  hard     s=0.03  Gravel    D2/R 0.000539 = 0.000368 x 1.46
+  hard     s=0.05  Gravel    D2/R 0.415 = 1.02 x 0.407
+  hard     s=0.1   Gravel    D2/R 0.648 = 0.965 x 0.671
+  standing s=0.03  Gravel    D2/R 0.21 = 0.598 x 0.352
+  standing s=0.05  Gravel    D2/R 0.359 = 0.99 x 0.363
+  standing s=0.1   Gravel    D2/R 0.53 = 1.01 x 0.524
+  hard     s=0.03  Gazave    D2/R 0 = 0 x 0.162
+  hard     s=0.05  Gazave    D2/R 0.474 = 1.13 x 0.42
+  hard     s=0.1   Gazave    D2/R 0.704 = 1.01 x 0.694
+  standing s=0.03  Gazave    D2/R 0.384 = 1.12 x 0.343
+  standing s=0.05  Gazave    D2/R 0.218 = 0.646 x 0.337
+  standing s=0.1   Gazave    D2/R 0.568 = 1.05 x 0.54
+  hard     s=0.03  Nelson    D2/R 0.0328 = 0.124 x 0.265
+  hard     s=0.05  Nelson    D2/R 0.405 = 1.02 x 0.398
+  hard     s=0.1   Nelson    D2/R 0.723 = 1.04 x 0.697
+  standing s=0.03  Nelson    D2/R 0.303 = 0.731 x 0.414
+  standing s=0.05  Nelson    D2/R 0.551 = 1.38 x 0.4
+  standing s=0.1   Nelson    D2/R 0.522 = 0.96 x 0.544
+
+== neutral arm (expected counts; D2_iw, R, D3_iw, EU, Rsfs) and D2_iw/R
+  const1e4       v62  N100: 1.38e+04/1.17e+05/1.78e+04/110/1.44e+04 D2/R 0.118  M10: 0.000152/0.00371/0.000189/0.000271/0.00457 D2/R 0.0409
+  const1e4       v66  N100: 1.01e+04/7.21e+04/1.3e+04/192/1.06e+04 D2/R 0.14  M10: 0.722/0.666/0.99/0.0181/0.656 D2/R 1.08
+  const1e4       blog N100: 1.41e+04/1.16e+05/1.82e+04/125/1.47e+04 D2/R 0.121  M10: 0.0296/0.0351/0.0527/0.00099/0.025 D2/R 0.843
+  Gravel         v62  N100: 6.69e+03/6.77e+04/8.75e+03/143/6.95e+03 D2/R 0.0988  M10: 1.3e-07/3.63e-08/1.09e-07/7.88e-09/4.93e-08 D2/R 3.57
+  Gravel         v66  N100: 4.44e+03/3.88e+04/5.78e+03/217/4.6e+03 D2/R 0.115  M10: 7.29e-05/9.15e-05/7.49e-05/1.64e-05/9.39e-05 D2/R 0.797
+  Gravel         blog N100: 6.71e+03/6.65e+04/8.76e+03/160/6.95e+03 D2/R 0.101  M10: 2.75e-07/7.72e-08/2.32e-07/1.68e-08/1.05e-07 D2/R 3.57
+  Gazave         v62  N100: 1.46e+04/9.38e+04/1.89e+04/87.9/1.54e+04 D2/R 0.155  M10: 0.0078/0.0342/0.000878/0.00099/0.0421 D2/R 0.228
+  Gazave         v66  N100: 1.08e+04/6.04e+04/1.38e+04/163/1.14e+04 D2/R 0.178  M10: 0.939/2.01/1.16/0.0375/1.54 D2/R 0.467
+  Gazave         blog N100: 1.49e+04/9.42e+04/1.92e+04/101/1.58e+04 D2/R 0.158  M10: 0.0275/0.0763/0.0209/0.00204/0.0945 D2/R 0.36
+  Nelson         v62  N100: 1.04e+03/1.64e+04/1.41e+03/178/1.09e+03 D2/R 0.0636  M10: 3.24e-30/1.73e-28/3.34e-30/1.24e-28/1.22e-28 D2/R 0.0188
+  Nelson         v66  N100: 710/9.99e+03/949/210/740 D2/R 0.0711  M10: 3.55e-11/4.82e-10/1.92e-12/1.81e-10/2.91e-10 D2/R 0.0736
+  Nelson         blog N100: 1.03e+03/1.59e+04/1.39e+03/189/1.07e+03 D2/R 0.0648  M10: 1.38e-23/6.16e-24/1.73e-23/3.93e-24/1.09e-23 D2/R 2.23
+  const1e4_gy20  v62  N100: 1.68e+04/1.24e+05/2.2e+04/90.4/1.75e+04 D2/R 0.135  M10: 0.357/0.163/0.449/0.0038/0.302 D2/R 2.19
+  const1e4_gy20  v66  N100: 1.28e+04/7.97e+04/1.68e+04/167/1.33e+04 D2/R 0.161  M10: 3.94/2.92/4.34/0.0623/3.03 D2/R 1.35
+  const1e4_gy20  blog N100: 1.73e+04/1.25e+05/2.26e+04/104/1.8e+04 D2/R 0.139  M10: 0.265/0.155/0.335/0.00482/0.248 D2/R 1.71
+  Gravel_gy20    v62  N100: 7.92e+03/7.25e+04/1.04e+04/123/8.52e+03 D2/R 0.109  M10: 0.00705/0.00221/0.00669/0.000103/0.00229 D2/R 3.19
+  Gravel_gy20    v66  N100: 5.51e+03/4.3e+04/7.18e+03/198/5.8e+03 D2/R 0.128  M10: 0.155/0.0754/0.15/0.00289/0.0732 D2/R 2.06
+  Gravel_gy20    blog N100: 8.02e+03/7.17e+04/1.05e+04/140/8.58e+03 D2/R 0.112  M10: 0.0188/0.00589/0.0178/0.000276/0.0061 D2/R 3.19
+  H_EU const1e4       0.119; present segregating share of R sites 0.620
+  H_EU Gravel         0.1197; present segregating share of R sites 0.663
+  H_EU Gazave         0.1185; present segregating share of R sites 0.589
+  H_EU Nelson         0.1209; present segregating share of R sites 0.745
+  H_EU const1e4_gy20  0.1182; present segregating share of R sites 0.592
+  H_EU Gravel_gy20    0.1188; present segregating share of R sites 0.637
+
+cost: sum of task walls 4.57 h (L5 part 2.72 h, comparator 1.60 h)
