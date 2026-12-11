@@ -422,3 +422,306 @@ Each candidate line starts with a role tag and ends with an evidence tag and an 
 6. Jukes and Cantor 1969 chapter and Gillespie and Langley 1979 (not located): the divergence formula.
 7. Behe 2007 (Edge of Evolution) and Behe 2009 (Genetics letter): not located as full text.
 8. Van Valen 1963 and Felsenstein 1971 (Am Nat): paywalled.
+
+
+---
+---
+
+# Addendum 2026-12-10 (D-49 W6, roadmap F6): objects outside the 16 families
+
+Brief: `research/checks/briefs/owner-D49-batch.md` (task W6), method of `research/checks/briefs/owner-D44-lit-search-1.md`. Same legend, tags and rules as above (S = title or URL came back in a search result and I did not open the page; F = I fetched the page; M = my memory only, a lead to verify; DOIs from memory are marked "DOI unverified"). Searched 2026-12-10 with WebSearch (general engine, about 45 searches) and WebFetch (11 attempts). Nothing here is a finding. No object, bib, claim or ledger file was edited; nothing was downloaded or executed; no paywall or bot challenge was bypassed. No quote is recorded, so no locator is needed.
+
+**Fetch outcomes.** One page opened as F: Kryazhimskiy and Plotkin 2008 (PLOS Genetics, open access, CC BY; title, authors, DOI and the start of the abstract seen). The others were not opened: nature.com (Yoo 2025), genome.cshlp.org (Markova-Raina), Elsevier (Barton 2017) and dx.plos.org (Rands) answered with login or redirect pages; eLife (Harris and Pritchard) returned a script-load error; two PDF hosts (hahnlab.sitehost.iu.edu, petrov.stanford.edu) failed on a certificate or DNS error. Those entries stay S. PMC pages are "OA, not opened by me" as in the first section.
+
+**Scope.** `arg_map.py objinfo --gap search` lists 73 objects. Two of them (M-416, M-807) lie inside the 16 families, leaving **71**. Sorted as follows.
+
+- **26 arithmetic-only objects (type identity, req T1)** record sums and ratios from one source: M-007, M-008, M-013, M-015, M-016, M-017, M-102, M-213, M-401, M-806, M-910, M-914 to M-920, M-925 to M-932. No literature search is warranted for the arithmetic; the standard formulas they lean on are covered by families 1, 2 and 7 and by clusters A and E below. M-013 (definition of d) and M-806 (Dawkins's figures) are cross-referenced in cluster A.
+- **45 substantive objects** in clusters A to L below (M-909 is placed under "nothing found").
+
+---
+
+## A. The selective turnover coefficient d, age structure and effective generation count [M-107, M-110, M-114, M-121, M-305, M-306; cross-ref M-013, M-806]
+
+**Maths sources**
+- [maths] Fisher RA. 1930. The Genetical Theory of Natural Selection (reproductive value, ch. 2). M.
+- [maths] Hamilton WD. 1966. The moulding of senescence by natural selection. J Theor Biol 12:12-45. Strength of selection by age class. M (DOI unverified).
+- [maths] Charlesworth B. 1994. Evolution in Age-Structured Populations, 2nd ed. Cambridge UP. The chapter on selection (dynamic aspects) gives allele-frequency change under age structure. S (chapter page at cambridge.org, `.../selection-dynamic-aspects/565F975E3B68D78BF539E6EAEE36ACB4`); paywalled. A scan is also listed at gwern.net (copyright status unknown, not used).
+- [maths] Felsenstein J. 1971. Inbreeding and variance effective numbers in populations with overlapping generations. Genetics 68:581-597. S (title came back via a Waples summary); pages M.
+- [maths] Hill WG. 1972. Effective size of populations with overlapping generations. Theor Popul Biol 3:278-289. M (a Waples summary quotes Hill's Ne = 4 N1 T / (Vk + 2)).
+- [maths] Nunney L, Elam DR. 1994. Estimating the effective population size of conserved populations. Conserv Biol 8:175-184. S as named in a Waples summary.
+- [maths] A 2022 bioRxiv paper argues reproductive-value-weighted frequency change equals the arithmetic change from selection only at the end of the process, so finite-time processes differ (https://www.biorxiv.org/content/10.1101/2022.05.31.494171.full.pdf; authors not read). S; OA preprint.
+- [maths] Haldane JBS. 1924. A mathematical theory of natural and artificial selection, Part I. Trans Camb Phil Soc 23:19-41 (S: defines the selection coefficient for a dominant character). Part V (1927), Proc Camb Phil Soc 23:838-844 (S). The time-to-half-frequency figures that M-806 takes from Dawkins were not located in these results; see Haldane 1924 Part I and the compiled PDF at https://jbshaldane.org/haldane/books/1932-Causes-of-Evolution/haldane-MathematicalTheoryOfNaturalAndArtificialSelection-1924-1932.pdf (S, listed, not opened). Haldane 1924 and 1927 are also under family 7.
+
+**Experimental or data papers**
+- [exp] CCR5-delta32 (M-306): Stephens JC et al. 1998. Dating the origin of the CCR5-Delta32 AIDS-resistance allele by the coalescence of haplotypes. Am J Hum Genet 62:1507-1515. S (summary: origin about 700 years ago, range 275-1,875, from haplotype coalescence; a frequency-based model gave more than 100,000 years; the authors read the gap as recent strong selection). Pages M. OA via PMC (PMC1377146 appeared; not opened).
+- [exp] Sabeti PC et al. 2005. The case for selection at CCR5-Delta32. PLoS Biol 3:e378. S as "a later reanalysis" (allele likely older than 5,000 years; does not stand out on diversity or long-range haplotype measures); title M; PMC1275522 appeared. OA, not opened.
+- [exp] Galvani AP, Novembre J. 2005. The evolutionary history of the CCR5-Delta32 HIV-resistance mutation. Microbes Infect 7:302-309. S (PDF at https://faculty.eeb.ucla.edu/Novembre/GalvaniNovembreMicInf2005.pdf; review of origin, selective rise and geography).
+- [exp] A reanalysis of Morral et al. microsatellite data giving about 3,000 years, credited to Slatkin: named in one search summary only. S (citation not retrieved).
+- For the d fit in M-121 and M-305 (d regressed on k; d falling from 0.86 to 0.015) no external experiment exists; the quantity is Day's own. None found.
+
+**Related research with maths**
+- [rel-main] Waples RS. 2016. A paper in Heredity on Nunney's body of work on Ne and overlapping generations (https://www.nature.com/articles/hdy201629, PMC5026752; title not read, so the citation is unverified). S. It states that Hill's and Felsenstein's models assume constant size and stable age structure.
+- [rel-main] Caballero A. 1994. Developments in the prediction of effective population size. Heredity 73:657-679. S (named in the same summary).
+- [rel-main] The "gene-pool turnover not meaningful beyond Ne scaling" objection recorded in M-107 has no paper behind it in these results.
+- [rel-ID] None found for d. The construction appears only in Day's own papers and posts.
+
+**In bib?** Not found by grep of `bib-*.md`: Fisher 1930, Hamilton 1966, Charlesworth 1994, Felsenstein 1971, Hill 1972, Stephens 1998, Sabeti 2005, Galvani and Novembre 2005. In bib: Charlesworth2009 (Ne review), Wright1938, Haldane (several keys).
+**Search record.** 2026-12-10, WebSearch. Queries: "Nunney effective population size overlapping generations age-structured Hill 1972 Felsenstein 1971 variance effective size"; "Charlesworth Evolution in Age-Structured Populations ... Hamilton 1966" (Hamilton 1966 not returned); "CCR5-delta32 allele origin age coalescence haplotypes Stephens 1998 ..."; "Haldane 1927 ... time to half frequency dominant recessive" (the half-frequency result not returned). None found for a paper deriving d as a "turnover coefficient".
+
+---
+
+## B. Divergence composition, T2T apes, the "mesas", and the unit of structural change [M-011, M-109, M-125, M-902, M-904, M-911, M-922]
+
+**Maths sources** (the quantities are empirical; the maths needed is the Poisson clock and its dispersion index)
+- [maths] Ohta T, Kimura M. 1971. On the constancy of the evolutionary rate of cistrons. J Mol Evol 1:18-25. M.
+- [maths] Cutler DJ. 2000. Understanding the overdispersed molecular clock. Genetics 154:1403-1417. S for the claim (a model with deleterious mutations can explain observed dispersion values); citation M.
+- [maths] Takahata N. 1987. On the overdispersed molecular clock. Genetics 116:169-179 (fluctuating neutral space makes the process non-Poisson). S for the idea; citation M.
+- [maths] Wilke CO. 2004. Molecular clock in neutral protein evolution. BMC Genet 5:25. S (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC517495/; dispersion falls toward Poisson as mu Ne rises past about 10 to 100 in simulations). OA, not opened.
+- [maths] Gillespie JH. 1991. The Causes of Molecular Evolution. Oxford UP. M.
+
+**Experimental or data papers**
+- [exp] Yoo D et al. 2025. Complete sequencing of ape genomes. Nature 641:401-418. DOI 10.1038/s41586-025-08816-3. S; OA (PMC12058530). Source of the T2T alignments behind M-902, M-911 and the divergence composition in M-922. The paper's own divergence figures were not read. In bib (Yoo2025).
+- [exp] Chimpanzee Sequencing and Analysis Consortium. 2005. Initial sequence of the chimpanzee genome. Nature 437:69-87. DOI 10.1038/nature04072. S (PDF copies listed at genome.gov; news summaries give about 35 million single-base differences, about 1.2% of sequence, and about 5 million larger-change sites). In bib (CSAC2005).
+- [exp] Hodgkinson A, Eyre-Walker A. 2011. Variation in the mutation rate across mammalian genomes. Nat Rev Genet 12:756-766. DOI 10.1038/nrg3098. S (Crossref record). Mutation-rate variation is not fully explained by sequence context. In bib (HodgkinsonEyreWalker2011).
+- [exp] A Mol Biol Evol paper on local mutation rates across primates concludes that local rates are very similar between human and apes, implying a cryptic underlying component (https://academic.oup.com/mbe/article/34/5/1100/2963012; authors and title not read). S, lead only.
+- [exp] Bedford T, Hartl DL. 2008. Overdispersion of the molecular clock: temporal variation of gene-specific substitution rates in Drosophila. Mol Biol Evol 25:1631-1638. S for the title and for the finding (dispersion rises linearly with mean substitution count); volume and pages M.
+- [exp] On the window size and the "more than 80 times" figure (M-902): no external paper uses the same windows. None found.
+
+**Related research with maths**
+- [rel-main] Galtier N, Duret L. 2007. Adaptation or biased gene conversion? Extending the null hypothesis of molecular evolution. Trends Genet 23:273-277. S (HAL record https://hal.archives-ouvertes.fr/halsde-00424420; argues gBGC, not selection, explains the rapidly evolving human accelerated regions). Access: open copy on HAL, not opened. Relevant to a mainstream mechanism for localised dense substitution (M-904).
+- [rel-main] Duret L, Galtier N. 2009. Biased gene conversion and the evolution of mammalian genomic landscapes. Annu Rev Genomics Hum Genet 10:285-311. M (DOI unverified). Pollard KS et al. 2006. An RNA gene expressed during cortical development evolved rapidly in humans. Nature 443:167-172. M.
+- [rel-main] On the share of the genome that is constrained (the "90% unconstrained" premise in M-109): Rands CM et al. 2014. 8.2% of the human genome is constrained. PLoS Genet 10(7):e1004525 (S; in bib as Rands2014). Graur D et al. 2013. On the immortality of television sets: function in the human genome according to the evolution-free gospel of ENCODE. Genome Biol Evol 5:578-590 (S for title and thesis; pages M; PMC3622293 appeared). ENCODE Project Consortium. 2012. An integrated encyclopedia of DNA elements in the human genome. Nature 489:57-74 (M; the side that reports over 80% biochemical function).
+- [rel-ID] The ID or creationist literature on junk DNA and ENCODE was not searched by name. None found.
+- Day's terms "relictation" (M-125), "mesa" and "sigillation" (M-904) have no published mainstream counterpart in the results. None found for the terms.
+
+**In bib?** Yes: Yoo2025, CSAC2005, HodgkinsonEyreWalker2011, Rands2014. Not found by grep: Ohta and Kimura 1971, Cutler 2000, Takahata 1987, Wilke 2004, Bedford and Hartl 2008, Galtier and Duret 2007, Graur 2013, ENCODE 2012.
+**Search record.** 2026-12-10, WebSearch. Queries: "Yoo 2025 Nature complete sequencing of ape genomes divergence structural variation human chimpanzee"; "overdispersed molecular clock index of dispersion Gillespie Ohta Kimura ..."; "Chimpanzee Sequencing and Analysis Consortium 2005 ..."; "Hodgkinson Eyre-Walker variation in the mutation rate ..."; "Galtier Duret adaptation or biased gene conversion ..."; "Rands ... Graur ...". Not found: a mainstream paper on substitution density in contiguous blocks of T2T ape genomes.
+
+---
+
+## C. dN/dS: ratio, sensitivity to alignment and gene set, and what it measures [M-905, M-906, M-907]
+
+**Maths sources**
+- [maths] Nei M, Gojobori T. 1986. Simple methods for estimating the numbers of synonymous and nonsynonymous nucleotide substitutions. Mol Biol Evol 3:418-426. M (DOI unverified).
+- [maths] Kryazhimskiy S, Plotkin JB. 2008. The population genetics of dN/dS. PLoS Genet 4(12):e1000304. DOI 10.1371/journal.pgen.1000304. **F** (opened 2026-12-10; open access, CC BY; https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1000304). A search summary says that within one population dN/dS changes little with selection strength and does not rise above 1 with adaptation, unlike across species. Bears on M-907.
+- [maths] Yang Z, Bielawski JP. 2000. Statistical methods for detecting molecular adaptation. Trends Ecol Evol 15:496-503. M.
+
+**Experimental or data papers**
+- [exp] CSAC 2005 (as in B) for human-chimpanzee Ka/Ks. The search did not return the number; it must be read from the paper (S: PDF at https://www.genome.gov/Pages/Research/DIR/Chimp_Analysis.pdf).
+- [exp] Markova-Raina P, Petrov D. 2011. High sensitivity to aligner and high rate of false positives in the estimates of positive selection in the 12 Drosophila genomes. Genome Res 21:863-874. S (title; a 50-55% false-positive figure for the best aligner, PRANK, from a summary; DOI 10.1101/gr.115949.110 unverified). Journal page redirected to a login screen.
+- [exp] Fletcher W, Yang Z. 2010. The effect of insertions, deletions, and alignment errors on the branch-site test of positive selection. Mol Biol Evol 27(10):2257-2267. DOI 10.1093/molbev/msq115. S (simulation: alignment errors can give unacceptably many false positives). Access not checked.
+- [exp] A PMC article (PMC4137709) is described in a summary as finding that the GUIDANCE alignment filter did not consistently improve positive-selection inference (authors and title not read). S, lead only.
+- Direction note: these papers concern positive-selection calls (dN/dS above 1) and false positives. Whether a protein-guided aligner lowers genome-wide dN/dS (the M-906 claim) is not what they test. Candidates only.
+
+**Related research with maths**
+- [rel-main] Kryazhimskiy and Plotkin (above). Kimura 1968 (in bib) and Ohta T. 1973. Slightly deleterious mutant substitutions in evolution. Nature 246:96-98 (M): dN/dS well below 1 is what the neutral and nearly neutral theories expect for most proteins.
+- [rel-ID] None found. Day's reading "1 minus 0.80 = 20% of mutations removed" is his own.
+
+**In bib?** Not found by grep: Nei and Gojobori 1986, Kryazhimskiy and Plotkin 2008, Markova-Raina and Petrov 2011, Fletcher and Yang 2010. In bib: CSAC2005, Kimura1968.
+**Search record.** 2026-12-10, WebSearch, WebFetch (one F). Queries: "Kryazhimskiy Plotkin population genetics of dN/dS PLoS Genetics 2008"; "Markova-Raina Petrov ... Fletcher Yang alignment errors positive selection"; "Fletcher Yang 2010 impact of alignment errors ...". Not found: a paper measuring how protein-guided against genome-wide alignment changes whole-genome human-chimp dN/dS.
+
+---
+
+## D. Protein sequence space, counts of molecules, searches and probability figures [M-402, M-407, M-408, M-412, M-414, M-417; M-401 is arithmetic]
+
+**Maths sources**
+- [maths] Eden M. 1967. Inadequacies of neo-Darwinian evolution as a scientific theory. In Moorhead PS, Kaplan MM, eds. Mathematical Challenges to the Neo-Darwinian Interpretation of Evolution. Wistar Institute Symposium Monograph 5. S (cited as "Inadequacies as a Scientific Theory", p. 11, in a Discovery Institute citation; the title as printed here is M). In bib as part of Wistar1967. A reprint PDF is listed at https://dynamics.org/Altenberg/LIBRARY/REPRINTS/Moorhead+Kaplan_Mathematical-Challenges-to-the-Neo-Darwinian-Interpretation-of-Evolution(1967)_150.pdf (hosted copy; copyright status unknown; not opened).
+- [maths] Schützenberger MP. 1967. Algorithms and neo-Darwinian theory. Wistar volume, p. 75. S. In bib as part of Wistar1967. Ulam S. 1967. How to formulate mathematically problems of rate of evolution. Wistar volume, p. 21. S.
+- [maths] Dembski WA, Marks RJ II. 2009. Conservation of information in search: measuring the cost of success. IEEE Trans Syst Man Cybern A 39:1051-1061. M (DOI unverified). The ID-side treatment of the "programmer supplies the fitness map" point in M-408.
+- [maths] Dembski WA. 1998. The Design Inference. Cambridge UP. M.
+
+**Experimental or data papers**
+- [exp] Count of cells (M-402): Whitman WB, Coleman DC, Wiebe WJ. 1998. Prokaryotes: the unseen majority. PNAS 95:6578-6583. DOI 10.1073/pnas.95.12.6578 (M). S: the abstract gives 4-6 x 10^30 prokaryotic cells and 350-550 Pg C. OA (PMC33863), not opened.
+- [exp] Milo R. 2013. What is the total number of protein molecules per cell volume? A call to rethink some published values. BioEssays 35(12):1050-1055? (volume and pages M). DOI 10.1002/bies.201300066 (S, from an aggregator URL). S: about 2-4 million proteins per cubic micron. OA via PMC3910158, not opened.
+- [exp] Bar-On YM, Phillips R, Milo R. 2018. The biomass distribution on Earth. PNAS 115:6506-6511. M (DOI 10.1073/pnas.1711842115 unverified; not returned by search). OA.
+- [exp] Sequence-to-function maps (M-408): Schuster P, Fontana W, Stadler PF, Hofacker IL. 1994. From sequences to shapes and back: a case study in RNA secondary structures. Proc R Soc Lond B 255:279-284. S (common structures are far rarer than sequences; sequences for a structure are scattered; neutral networks join neighbours).
+- [exp] Lenski RE, Ofria C, Pennock RT, Adami C. 2003. The evolutionary origin of complex features. Nature 423:139-144. DOI 10.1038/nature01568. S (Caltech record and the lab page https://lenski.mmg.msu.edu/papers/nature2003/index.html appeared; not opened). The reference case for the evolutionary-algorithm side, and the one Day's side says depends on a programmer-supplied map.
+- [exp] Operons and gene transfer (M-412, Eden's transfer count): Lawrence JG, Roth JR. 1996. Selfish operons: horizontal transfer may drive the evolution of gene clusters. Genetics 143:1843-1860 (pages M; the model S via a summary). Pal C, Hurst LD. 2004. Evidence against the selfish operon theory. Trends Genet 20:232-234 (S as named). Price MN, Huang KH, Arkin AP, Alm EJ. 2005. Operon formation is driven by co-regulation and not by horizontal gene transfer. Genome Res 15:809-819 (S; https://genome.cshlp.org/content/15/6/809). A rearrangement rate of 10^-2 to 10^-4 per generation in cultured E. coli was quoted in one summary without a source; lead only.
+- There is no external source for Milton's 1 in 10^65 or Schützenberger's 10^-1000 and 10^-100 figures (M-414) beyond the Wistar volume and Day's relay. None found.
+
+**Related research with maths**
+- [rel-main] Häggström O. 2007. Intelligent design and the NFL theorems. Biol Philos 22(2):217-230. S (listed; full text not seen). Elsberry W, Shallit J. 2011. Information theory, evolutionary computation, and Dembski's complex specified information. Synthese 178:237-270. M.
+- [rel-main] Rosenhouse J. 2022. Failures of Mathematical Anti-Evolutionism, ch. 4 "The Legacy of the Wistar Conference" (S: chapter listing at cambridge.org). In `bib-critics.md`.
+- [rel-main] For M-417 (who built the modern synthesis): Provine WB. 1971 (2nd ed. 2001). The Origins of Theoretical Population Genetics. U Chicago Press (S: book record; Fisher, Haldane and Wright as the mathematical founders, per summaries). Mayr E, Provine WB, eds. 1980. The Evolutionary Synthesis. Harvard UP (M). Kingman JFC. 1982. The coalescent. Stoch Proc Appl 13(3):235-248, DOI 10.1016/0304-4149(82)90011-4 (S).
+- [rel-ID] The Wistar contributors above. Axe 2004 and Gauger and Axe on landscape connectivity are under family 11. No further ID-authored paper was found for the "twenty questions" (M-407) or for Milton's figure.
+
+**In bib?** Yes: Wistar1967 (Eden, Schützenberger, Ulam inside it); Rosenhouse via `bib-critics.md`. Not found by grep: Whitman 1998, Milo 2013, Bar-On 2018, Schuster 1994, Lenski 2003 as its own key, Lawrence and Roth 1996, Häggström 2007, Dembski and Marks 2009, Provine 1971, Kingman 1982.
+**Search record.** 2026-12-10, WebSearch. Queries: "Milo 2013 what is the total number of protein molecules per cell volume ...; Bar-On Phillips Milo biomass ..." (Bar-On not returned); "Whitman Coleman Wiebe Prokaryotes the unseen majority ..."; "Mathematical Challenges to the Neo-Darwinian Interpretation of Evolution Wistar ..."; "Lawrence Roth selfish operon ..."; "Dembski Marks conservation of information in search Häggström ..."; "Lenski Ofria Pennock Adami ..."; "Schuster Fontana Stadler Hofacker ..."; "Provine ... Kingman coalescent 1982 history".
+
+---
+
+## E. Binomial genotype spread, joint probability of a named set, serial against aggregate fixation counts [M-701, M-702, M-703, M-704, M-705, M-706, M-709]
+
+**Maths sources**
+- [maths] Barton NH, Etheridge AM, Véber A. 2017. The infinitesimal model: definition, derivation, and implications. Theor Popul Biol 118:50-73. DOI 10.1016/j.tpb.2017.06.001. S; OA (CC BY per a search summary; a PDF copy is listed at https://www.zoology.ubc.ca/~mmosmond/let/pdfs/BartonEtAl2017.pdf). Within-family trait distribution is Gaussian in the many-loci limit; relevant to whether a falling coefficient of variation with more loci means a falling response (M-702).
+- [maths] Sella G, Barton NH. 2019. Thinking about the evolution of complex traits in the era of genome-wide association studies. Annu Rev Genomics Hum Genet 20:461-493. DOI 10.1146/annurev-genom-083115-022316. S; OA (CC BY 4.0; ISTA research explorer https://research-explorer.ista.ac.at/record/6855).
+- [maths] Pritchard JK, Pickrell JK, Coop G. 2010. The genetics of human adaptation: hard sweeps, soft sweeps, and polygenic adaptation. Curr Biol 20(4):R208-R215. DOI 10.1016/j.cub.2009.11.055. S; OA (PMC2994553). Polygenic adaptation (small frequency shifts at many loci) can drive rapid change without a sweep signature; bears on M-703 and M-704, since a pre-specified set of fixations is not the target of polygenic selection.
+- [maths] Kondrashov AS. 1988. Deleterious mutations and the evolution of sexual reproduction. Nature 336:435-440. S (reference-list entry); threshold-selection model.
+- The joint probability p^n against "any k of M" (M-703, M-704) is elementary binomial and Poisson-binomial probability; no paper is needed.
+
+**Experimental or data papers.** The "Bernoulli barrier" is a mathematical claim about Day's own model; no experiment is attached. The Sella and Barton review summarises GWAS-scale data on trait architecture (S). None found beyond that.
+
+**Related research with maths**
+- [rel-main] Walsh B, Lynch M. 2018. Evolution and Selection of Quantitative Traits. Oxford UP. M.
+- [rel-main] The "specified against any" move (M-704) is discussed in the critique literature cited in D (Häggström; Elsberry and Shallit). An algorithmic-information critique also appeared (arXiv https://arxiv.org/pdf/0901.0399; authors not read; S).
+- [rel-ID] Sanford J. 2005. Genetic Entropy and the Mystery of the Genome. FMS Publications. M. Sanford J, Baumgardner J, Brewer W, Gibson P, ReMine W. 2007. Mendel's Accountant: a biologically realistic forward-time population genetics program. Scalable Computing: Practice and Experience 8(2):147-165 (S: journal from an ORNL record, authors from an NCI listing; an open copy is listed at https://core.ac.uk/download/351114229.pdf, not opened). A many-loci, small-effect model that claims steady fitness decline: related in subject to M-701 and M-702 but not the same model. Mainstream counterparts on mutation load: Lynch M, Gabriel W. 1990. Mutation load and the survival of small populations. Evolution 44:1725-1737 (M); Lynch M, Bürger R, Butcher D, Gabriel W. 1993. The mutational meltdown in asexual populations. J Hered 84:339-344 (S as named).
+- M-705 (does a longer fixation time enter the Darwillion) and M-709 (does MITTENS 3.0 omit the Bernoulli Barrier) are textual checks of Day's papers. None found.
+
+**In bib?** Not found by grep: Barton 2017, Sella and Barton 2019, Pritchard 2010, Kondrashov 1988, Sanford 2005, Sanford 2007, Lynch and Gabriel 1990.
+**Search record.** 2026-12-10, WebSearch. Queries: "Barton Etheridge Véber the infinitesimal model ..."; "Sella Barton Thinking about the evolution of complex traits ..."; "Pritchard Pickrell Coop genetics of human adaptation ..."; "Kondrashov 1988 ... Lynch Gabriel ..."; "Sanford Genetic Entropy ... Mendel's Accountant ...".
+
+---
+
+## F. Sweeps, hitchhiking and the all-fixations model [M-018, M-019, M-901]
+
+**Maths sources**
+- [maths] Smith JM, Haigh J. 1974. The hitch-hiking effect of a favourable gene. Genet Res 23:23-35. M (not returned by the search).
+- [maths] Charlesworth B, Morgan MT, Charlesworth D. 1993. The effect of deleterious mutations on neutral molecular variation. Genetics 134(4):1289-1303. S (background selection; the reduction is an exponential function of the genomic deleterious mutation rate). PMC1205596 appeared; OA, not opened.
+- [maths] Gillespie JH. 2000. Genetic drift in an infinite population: the pseudohitchhiking model. Genetics 155:909-919. M.
+- [maths] Kaplan, Hudson, Langley 1989 and Stephan, Wiehe, Lenz 1992: see family 2.
+
+**Experimental or data papers**
+- [exp] Hernandez RD et al. 2011. Classic selective sweeps were rare in recent human evolution. Science 331:920-924. S (diversity dips of about 30% around human-specific substitutions; read by the authors as classic sweeps not dominant; DOI 10.1126/science.1198878 unverified).
+- [exp] A 2014 Mol Biol Evol follow-up (PMC4245817; authors not read) cites Hernandez with "but see Enard et al. 2014". Enard D, Messer PW, Petrov DA. 2014. Genome-wide signals of positive selection in human evolution. Genome Res 24:885-895. M.
+- [exp] Kern AD, Hahn MW. 2018. The neutral theory in light of natural selection. Mol Biol Evol 35(6):1366-1371. S (PDF listed at hahnlab.sitehost.iu.edu; fetch failed). Argues selection at linked sites undermines the neutral prediction.
+- [exp] Jensen JD et al. 2019. The importance of the neutral theory in 1968 and 50 years on: a response to Kern and Hahn 2018. Evolution 73(1):111-114. S for existence (named in summary); DOI M.
+
+**Related research with maths**
+- [rel-main] Pritchard et al. 2010 (cluster E) is the polygenic alternative to sweeps. Garud NR et al. 2015 (soft sweeps in Drosophila, PLoS Genet 11:e1005004) and Berg and Coop 2014 (polygenic adaptation): M, not returned.
+- [rel-main] Phung TN, Huber CD, Lohmueller KE. 2016. Determining the effect of natural selection on linked neutral divergence across species. PLoS Genet 12(8):e1006199. In bib (Phung2016).
+- [rel-ID] None found. Day's "every fixation rides a sweep" (M-019) is his model; no ID-authored paper was located.
+- M-901 (ROOT as a universal over mechanisms): the mechanisms it names have mainstream sources above (gBGC in B; hitchhiking and background selection here; incomplete lineage sorting in G).
+
+**In bib?** Yes: Phung2016. Not found by grep: Smith and Haigh 1974, Charlesworth 1993, Gillespie 2000, Hernandez 2011, Enard 2014, Kern and Hahn 2018, Jensen 2019.
+**Search record.** 2026-12-10, WebSearch. Queries: "Hernandez 2011 classic selective sweeps ... Garud ..." (Garud not returned); "Charlesworth Morgan Charlesworth 1993 ... Smith Haigh 1974 ..." (Smith and Haigh not returned); "Kern Hahn The neutral theory in light of natural selection ...".
+
+---
+
+## G. Ancestral Ne, start state, circularity of Ne = 10,000, and "neutral theory as retreat" [M-202, M-211, M-218, M-220; M-114 is in A]
+
+**Maths sources**
+- [maths] Kingman JFC. 1982. The coalescent. Stoch Proc Appl 13(3):235-248. DOI 10.1016/0304-4149(82)90011-4. S.
+- [maths] Wakeley J. 2009. Coalescent Theory: An Introduction. Roberts and Co. M (a search for the theta-to-ancestral-Ne step returned nothing).
+- [maths] Kimura 1968 (in bib): k = mu under neutrality. King JL, Jukes TH. 1969. Non-Darwinian evolution. Science 164:788-798. M (not returned).
+- [maths] Li H, Durbin R. 2011. Inference of human population history from individual whole-genome sequences. Nature 475:493-496. DOI 10.1038/nature10231. S. PSMC infers Ne history from the distribution of coalescence times in one diploid genome and is reliable only beyond about 20,000 years. It is a route to ancestral Ne that does not assume k = mu, but it assumes a mutation rate and generation time. OA copy PMC3154645, not opened.
+
+**Experimental or data papers**
+- [exp] Hobolth A et al. 2007. Genomic relationships and speciation times of human, chimpanzee, and gorilla inferred from a coalescent hidden Markov model. PLoS Genet 3:e7. In bib (Hobolth2007). A later paper is quoted in a search result as giving an ancestral human-chimpanzee Ne of 2-10 times the present human Ne.
+- [exp] Mailund T et al. 2011. Estimating divergence time and ancestral effective population size of Bornean and Sumatran orangutan subspecies using a coalescent hidden Markov model. PLoS Genet 7:e1001319 (DOI 10.1371/journal.pgen.1001319 S; title M). Mailund T et al. 2012. A new isolation with migration model along complete genomes infers very different divergence processes among closely related great ape species. PLoS Genet 8:e1003125 (M; PMC3527290 appeared, not checked).
+- [exp] Schiffels and Durbin 2014 (in bib, Schiffels2014) and Schrago 2014 (in bib, Schrago2014): ancestral Ne on the human lineage.
+- The start-state question (M-202: empty against full at the split): the coalescent papers are the mainstream treatment of standing ancestral variation (incomplete lineage sorting in about 1% of the genome is quoted in one result, PMC3044849, not read). A paper stating the start state of a pipeline-style model: none found.
+
+**Related research with maths**
+- [rel-main] Kern and Hahn 2018 and Jensen et al. 2019 (cluster F) debate whether neutral theory is a null or in retreat; Ohta 1973 (cluster C) is the nearly neutral extension. For the history behind "post-hoc retreat" (M-220): Provine 1971 (cluster D) and Kimura 1983 (in bib).
+- [rel-ID] None found. M-218 (which terms of the MITTENS-style bound limit total k) is Day's own retraction of 2026-05-07; its maths is families 2, 3 and 8.
+
+**In bib?** Yes: Hobolth2007, Schiffels2014, Schrago2014, Kimura1968, Kimura1983. Not found by grep: Kingman 1982, Li and Durbin 2011, Mailund 2011 and 2012, King and Jukes 1969, Wakeley 2009.
+**Search record.** 2026-12-10, WebSearch. Queries: "Hobolth coalescent hidden Markov model human chimpanzee gorilla ancestral effective population size ... Mailund ..."; "Li Durbin 2011 inference of human population history ... PSMC"; "Kingman 1982 coalescent ... Wakeley ..." (Wakeley part not returned).
+
+---
+
+## H. Ancient-DNA frequency series: temporal Ne and what the panel counts [M-307, M-308]
+
+**Maths sources**
+- [maths] Waples RS. 1989. A generalized approach for estimating effective population size from temporal changes in allele frequency. Genetics 121:379-391. M (not returned).
+- [maths] Nei M, Tajima F. 1981. Genetic drift and estimation of effective population size. Genetics 98:625-640. M. Jorde PE, Ryman N. 2007. Unbiased estimator for genetic drift and effective population size. Genetics 177:927-935. M (not returned).
+- [maths] Fournier R et al. 2023. Haplotype-based inference of recent effective population size in modern and ancient DNA samples (HapNe). Nat Commun, DOI 10.1038/s41467-023-43522-6 (S for DOI and title; volume and pages not read). OA (PMC10692198), not opened.
+- [maths] Huang, Carmi and Ringbauer. 2025. Estimating effective population size trajectories from time-series identity-by-descent segments (TTNE). Genetics, DOI 10.1093/genetics/iyae212 (S; author names from a summary). OA preprint at bioRxiv 10.1101/2024.05.06.592728.
+
+**Experimental or data papers**
+- [exp] Mathieson I et al. 2015. Genome-wide patterns of selection in 230 ancient Eurasians. Nature 528:499-503. DOI 10.1038/nature16152. In bib (Mathieson2015). S: the 1240k capture reagent (more than 1.2 million SNPs) was developed for it; a bioRxiv result says the panel had produced more than 70% of genome-wide ancient human data as of October 2022. This is the family of panel behind the "1,211,499" and "1,143,671" site counts in M-308.
+- [exp] Allentoft ME et al. 2015. Population genomics of Bronze Age Eurasia. Nature 522:167-172. M (not confirmed to use the 1240k panel).
+- [exp] A Zenodo record (https://zenodo.org/records/18320599, "Published January 10, 2026") came back for a query on drift variance in 17,629 ancient European genomes at about 890,000 putatively neutral loci in 500-year bins. Authorship was not read and the match to M-307 or M-308 is unconfirmed. S, not opened; a lead, not a source.
+- [exp] Mathieson and Terhorst 2022 (in bib, MathiesonTerhorst2022) tests selection directly in Bronze Age Britain.
+
+**Related research with maths.** [rel-main] Ancient-DNA selection scans are under family 13; the temporal-Ne estimators above are the standard route to a drift variance. [rel-ID] None found.
+
+**In bib?** Yes: Mathieson2015, MathiesonTerhorst2022. Not found by grep: Waples 1989, Jorde and Ryman 2007, Nei and Tajima 1981, HapNe, TTNE, Allentoft 2015.
+**Search record.** 2026-12-10, WebSearch. Queries: "Waples 1989 temporal method ... Jorde Ryman 2007 ... ancient DNA temporal Ne" (the two named papers not returned); "Mathieson 2015 ... Allentoft ... 1240k".
+
+---
+
+## I. Averaging a rate over a stochastic process, and whether standard models match real populations [M-101, M-117]
+
+**Maths sources**
+- [maths] Gingerich PD. 1983. Rates of evolution: effects of time and temporal scaling. Science 222:159-161. S (rates decline systematically with the length of the interval over which they are measured; DOI 10.1126/science.222.4620.159 unverified).
+- [maths] Gingerich PD. 2001. Rates of evolution on the time scale of the evolutionary process. Genetica 112-113:127-144. S (stationary scaling; about 0.2 standard deviations per generation as a conservative generational rate; PDF listed at deepblue.lib.umich.edu, not opened).
+- [maths] Haldane JBS. 1949. Suggestions as to quantitative measurement of rates of evolution. Evolution 3:51-56. M.
+
+**Experimental or data papers**
+- [exp] Hendry AP, Kinnison MT. 1999. The pace of modern life: measuring rates of contemporary microevolution. Evolution 53:1637-1653. S (haldanes against darwins; correlated but not the same).
+- [exp] For M-117, drift experiments: Buri P. 1956. Gene frequency in small populations of mutant Drosophila. Evolution 10:367-402. S (citation as quoted in several secondary sources; about 107 vials of 16 flies for 19 generations; one secondary source says bw75 was lost in 30 and fixed in 28 vials by generation 19; effective size about 9). The primary paper was not read and sources disagree on 105 against 107 populations. JSTOR (paywalled); a lecture handout is at https://www.staff.uni-mainz.de/birkner/SMPB13/folien_Buri-Experiment1956_25.4.2013.pdf (secondary, not opened).
+- The M-117 claim names "pedigree studies, fruit flies, rats, humans". Only the fruit-fly experiment was matched. None found for rats or human pedigrees in this pass.
+
+**Related research with maths**
+- [rel-main] A 2025 perspective on rate-time relationships cites Gingerich 1983 and Hendry and Kinnison 1999 (https://www.zoology.ubc.ca/~otto/veg/Readings/DeLisle2025.pdf; authors inferred from the file name; not read). S, lead only.
+- [rel-ID] None found. The averaging objection (an observed X over Y is a mean, not a bound) is argued in the critics' and Day's own material; no ID-authored paper on rate scaling was located.
+
+**In bib?** Not found by grep: Gingerich 1983 and 2001, Hendry and Kinnison 1999, Buri 1956, Haldane 1949.
+**Search record.** 2026-12-10, WebSearch. Queries: "Gingerich 1983 rates of evolution ... Hendry Kinnison 1999 ..."; "Buri 1956 convergence of genetic drift Drosophila melanogaster ...".
+
+---
+
+## J. Founder-event hazard of recessive homozygotes [M-501]
+
+**Maths sources.** The analytic figure (0.06 x 0.39 = 2.34%) is binomial arithmetic on carrier frequency; no paper is needed. Wright-Fisher founder simulation: Wright 1931 (family 1).
+
+**Experimental or data papers**
+- [exp] Lohmueller KE et al. 2008. Proportionally more deleterious genetic variation in European than in African populations. Nature 451:994-997. DOI 10.1038/nature06611 (S, from an IDEAS record URL). A news summary quotes Lohmueller saying the title can mislead, since the two groups carry similar numbers of deleterious SNPs per genome. Lohmueller appears in the bib only as a co-author of other entries (Kim2017, Huber2017, Phung2016).
+- [exp] Peischl S, Dupanloup I, Kirkpatrick M, Excoffier L. 2013. On the accumulation of deleterious mutations during range expansions. Mol Ecol 22(24):5972-5982. S (arXiv 1306.1652 is OA); expansion load can persist for thousands of generations. DOI M.
+- No paper on constitutional mismatch repair deficiency (CMMRD) in founder populations was searched. None found.
+
+**Related research with maths.** [rel-main] The two papers above and Lynch and Gabriel 1990 (cluster E). [rel-ID] Sanford 2005 and Mendel's Accountant (cluster E) treat accumulation of load; no ID paper on founder hazards was located.
+
+**Search record.** 2026-12-10, WebSearch. Query: "Lohmueller 2008 ... Peischl Dupanloup Kirkpatrick Excoffier ...".
+
+---
+
+## K. Constancy of the mutation spectrum between the LTEE and humans [M-935]
+
+**Maths sources.** None needed (a comparison of spectra).
+
+**Experimental or data papers**
+- [exp] Wielgoss S, Barrick JE, Tenaillon O, et al. 2011. Mutation rate inferred from synonymous substitutions in a long-term evolution experiment with Escherichia coli. G3 1(3):183-186. DOI 10.1534/g3.111.000406. S (19 genomes at 40,000 generations; 8.9 x 10^-11 per base pair per generation; significant bias towards AT). OA via PMC3246271, not opened. Not in bib; Barrick2009, Good2017 and Tenaillon2016 are.
+- [exp] Harris K, Pritchard JK. 2017. Rapid evolution of the human mutation spectrum. eLife 6:e24284. DOI 10.7554/eLife.24284 (S; almost every great ape species and continental group shows a distinct spectrum; TCC to TTC elevated in Europeans; a possible burst about 15,000 to 2,000 years ago). OA (eLife; PMC5435464); the fetch failed. Not in bib (HarrisNielsen2013 is a different paper).
+- [exp] Tenaillon 2016 (in bib) is the 50,000-generation source and uses synonymous changes as a proxy for the point-mutation rate (per a Wielgoss follow-up summary).
+
+**Related research with maths.** [rel-main] none beyond the above. [rel-ID] none found.
+
+**Search record.** 2026-12-10, WebSearch. Queries: "Harris Pritchard rapid evolution of the human mutation spectrum ... Wielgoss ..."; "Wielgoss Barrick Tenaillon Cruveiller Lenski mutation rate inferred ...".
+
+---
+
+## L. External biology claims, and between-group distance to apes [M-933, M-934; both open objects]
+
+Both objects come from December 2026 material in the repository; their content is not restated here.
+
+**M-934 (new genetic information by duplication, horizontal transfer, exon shuffling, de novo genes; evo-devo).**
+- [exp] Tautz D, Domazet-Lošo T. 2011. The evolutionary origin of orphan genes. Nat Rev Genet 12:692-702. DOI 10.1038/nrg3053 (S; key points: orphan genes occur in all genomes; de novo origin from non-coding regions is an important mechanism; pages M). Paywalled or a green copy; later de novo reviews appeared on PMC (PMC9233646, PMC4383367, PMC6542195; not opened).
+- [maths] Ohno S. 1970. Evolution by Gene Duplication. Springer. M. Gilbert W. 1978. Why genes in pieces? Nature 271:501. M. Neither was returned by the search.
+- [rel-ID] The reposting's claim is an ID-side critique of those mechanisms; the ID literature on them (Behe 2007, Axe) was not searched here; see families 10 and 11.
+
+**M-933 (fixation counts as a distance between human groups and a chimpanzee).**
+- [exp] The search found Reich-lab material, not one clean source: a D-statistic paper reporting excess mismatching to chimpanzee in non-Africans compared with Africans (3.3 < |Z| < 9.4 in one snippet), the SGDP SNP paper at https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/SGDP_SNP_paper_Nature%281%29_0.pdf, and a statement that mutations accumulated about 5% faster in non-Africans since divergence. S; the exact papers (probably Mallick et al. 2016, Nature 538:201-206, DOI 10.1038/nature18964, M) and their numbers must be read before use. A lead, not a verdict.
+- [rel-ID] None found.
+
+**Search record.** 2026-12-10, WebSearch. Queries: "Tautz Domazet-Lošo ... Ohno ... Gilbert"; "Africans versus non-Africans equally distant from chimpanzee genome divergence human populations ...".
+
+---
+
+## Objects with nothing found, or needing no paper
+
+- **No paper located (Day-specific constructs or textual checks):** M-125 (relictation), M-904 (sigillation; mesas to mechanism), M-911 (share of divergence inside mesas), M-902 (only general clock-dispersion literature, see B), M-218 (Day's own bound and its retraction), M-705 and M-709 (textual checks of Day's papers), M-107, M-121 and M-305 (the d construction and its regression), M-414 (Milton and Schützenberger figures: only the Wistar volume), M-501 (CMMRD founder hazard), M-933 (no single paper), M-018 and M-019 beyond the general sweep papers in F.
+- **Not a literature question:** M-909 (evidential weight of endorsements and credentials); no search run. M-417 is a history question; see D.
+- **Arithmetic-only (26):** see Scope; no search run.
+- **Not searched for lack of budget:** ID or creationist literature for M-402 and M-407 beyond the Wistar volume; the rats and human-pedigree parts of M-117; CMMRD.
+
+## Papers most needed but not opened (fetch list for the owner)
+
+1. Yoo et al. 2025 (Nature 641): needed to tie M-922, M-902 and M-911 to the paper's own divergence figures. OA per PMC12058530; nature.com and PMC blocked or redirected my fetch tool.
+2. Kryazhimskiy and Plotkin 2008 is open (F): read the full text for M-907. Then Markova-Raina and Petrov 2011 and Fletcher and Yang 2010 for M-906.
+3. Buri 1956, Gingerich 1983 and Stephens 1998: the primary papers behind M-117, M-101 and M-306.
+4. Barton, Etheridge and Véber 2017 and Sella and Barton 2019 (both CC BY) for M-701 and M-702.
+5. Waples 1989 and Jorde and Ryman 2007 for M-307.
+6. Harris and Pritchard 2017 and Wielgoss 2011 for M-935.
+7. Milo 2013, Whitman 1998 and Bar-On 2018 for M-402's biosphere inputs.
