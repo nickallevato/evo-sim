@@ -94,6 +94,7 @@ B3 quotes three statements: 19- to 46-fold (no k/mu), 0.743 (B3c `non-sequitur`)
 Bands A2 | G5 -> **E5 external `pending` -> `supported`, scoped.** The -906 is the n = 2 clone-pair correction, not a fixation count. Ara-2 is positive under every counting rule on record (708 at 50K and 730 at 60K by Day's s3.2 rule; Good's HMM 939 and 977; Day's Z23105291 strict 94). Ara+5's 0 at 60K lies beyond the last sample (57,500, where the count is 14).
 - **For Day:** the correction formula is right in kind for an unstructured sample. His data handling reproduces every measured cell. Ara-2's sub-population structure is real (94 whole-population against 1,816 within-lineage; the pair is likely cross-clade).
 - **For critics:** RE-10 and RE-03 hold: the negative value comes from the correction. RE-04 is accurate to Day's table, but the zero there is a non-measurement (the audit's diagnosis, not RE-04's).
+- **Note on the side tally (update 2026-12-11, MA-51):** E5's Day prediction was registered at the outcome (`contradicted`) that the same registration had declared unreachable, so the side tally scores it as a Day miss by construction, not on the evidence.
 - **Ruling:** D-1 (the record favours a cross-clade pair) against K-1 (`contested` would re-score a registered band). The lead ruled once: `supported` as registered, with a scope note saying the structure is not an artefact.
 
 ## Verdict changes
@@ -136,7 +137,7 @@ For current totals see [milestone 15](2026-12-11-1-human-map-cap-mutator-dfe-gen
 | B3-internal | `pending`, not an error; 32.3 holds on his inputs | `pending`, not `holds`; the holding route is externally `contradicted` |
 | E5-external | The formula is right in kind; his data handling reproduces; the structure is real | The -906 comes from the correction; Ara-2 is positive under every rule; the 60K zero is a non-measurement |
 
-**Both / the audit's own errors.** Every row of the corrections table is the audit's error and is credited to neither side. B1e-Q2's P7 miss, Q93close's 0.63, E5's E2 range and L3's provenance gap are misses of the audit's own predictions or records. Of the items with a direction, more favoured critics (9) than Day (4) before they were caught. All of them were found by the audit's own reviews, by the write-ups themselves, or by the run.
+**Both / the audit's own errors.** Every row of the corrections table is the audit's error and is credited to neither side. B1e-Q2's P7 miss, Q93close's 0.63, E5's E2 range and L3's provenance gap are misses of the audit's own predictions or records. Of the items with a direction, more favoured critics (12) than Day (5) before they were caught. That count includes the lead's errors that only the unlogged ruling checks caught (B-R4, L-R11/L-R12 and A-R5 favoured critics; B-R12 favoured Day); the table in this post alone gives 9 and 4 (pass ix, MA-51). *Update note 2026-12-11.* All of them were found by the audit's own reviews, by the write-ups themselves, or by the run.
 
 ## Refresh (2026-10-14 to 2026-12-09, eleven passes)
 - **Day, Zenodo:** 39 records throughout; no new id after the 2026-10-13 revision of 22903977. No code, per-gene table, window size or statistic was released for FM or for the genome analysis in any pass, so FM10 stays `pending`.
@@ -157,7 +158,7 @@ For current totals see [milestone 15](2026-12-11-1-human-map-cap-mutator-dfe-gen
 - **Independence.** No outside or non-Claude reviewer has seen any of this.
 
 ## Next
-- Owner items: A2e fidelity approval; O-17 (A2e external, B internal and others); the 205 M -> 199,336,636 parameter question; an umbrella aggregation rule; the fetches named in A2e-fidelity and E5 (Tenaillon 2016 `.gd` files).
+- Owner items: A2e fidelity approval (O-35 in `DECISIONS.md`: the approval stage was dropped on 2026-11-26); O-17 (A2e external, B internal and others); the 205 M -> 199,336,636 parameter question; an umbrella aggregation rule; the fetches named in A2e-fidelity and E5 (Tenaillon 2016 `.gd` files).
 - C2 line 8 ("drops d"): its own task, as a load-bearing node.
 - Day's Cambridge Rate Equation Table 3 and M-933 (human within-species against ape fixed differences): lookups first, as the refreshes propose.
 - For the current batch and F8f, see [milestone 15](2026-12-11-1-human-map-cap-mutator-dfe-gene-flow-overlap-and-panel-sign.md).

@@ -26,13 +26,13 @@ Limits of this table, all of which apply to every row:
 
 | Label | Checks |
 |---|---|
-| blind | 20 |
+| blind | 22 |
 | criterion-only | 5 |
 | reproduction | 4 |
 | single-commit | 18 |
-| unknown | 22 |
+| unknown | 26 |
 | registered, not run | 0 |
-| **total** | **69** |
+| **total** | **75** |
 
 ## Table
 
@@ -109,6 +109,12 @@ Limits of this table, all of which apply to every row:
 | F8c | low | `f8c_m105_overlap_sweep.py` | `bd1ff93` | `c3338be` | 3332 | 3331 | `de6d067` | blind |  |
 | F8d | low | `f8d_m126_island.py` | `adb7838` | `e00bf70` | 326 | 325 | `c0f99c1` | blind |  |
 | F8e | low | `f8e_m505_dfe.py` | `33f744e` | `6837319` | 11777 | 11776 | `6a5e5cf` | blind | hand note (MA-34, 2026-12-11): smoke-informed PE1 and PE3 (predictions were set after the smoke run) |
+| Q93close | low | `q93_closeness.py` | `0ee6292` | `33580df` | 79 | 78 | `33580df` | blind | hand note (MA-47, pass ix, 2026-12-11): no host record for this run |
+| B2f | low | `b2f_finite_time_formula.py` | `4213c5e` | `beaefa4` | 120 | 120 | `beaefa4` | blind | hand note (MA-47, pass ix, 2026-12-11): row added from the nine checks of reviews #81-#98; label is the tool's, not hand-set |
+| L2 | load-bearing | `l2_hardness.py` | `ade0542` | `5591022` | 10 |  | `8d17245` | unknown | hand note (MA-47, pass ix, 2026-12-11): row added; label is the tool's, not hand-set |
+| B1e-Q2 | three-review (D-23) | `b1e_q2_chalub_link.py` | `68fcefb` | `b50b6d9` | 9429 |  | `e2bc2f1` | unknown | hand note (MA-47, MA-48, pass ix, 2026-12-11): row added; the D-24 order was broken (fix pass said no lead ruling written; B-R31..B-R34 followed integration) |
+| L3 | three-review (D-23) | `l3_amk.py` | `9d87dbf` | `292466f` | 520 |  | `78d9d11` | unknown | hand note (MA-47, pass ix, 2026-12-11): row added; label is the tool's, not hand-set |
+| E5-external | load-bearing | `e5_external.py` | `4cfe7e5` | `0bfdfbf` | 196 |  | `cbf1e5f` | unknown | hand note (MA-47, MA-45, pass ix, 2026-12-11): row added; the registration declared `contradicted` unreachable and printed a Day prediction at it |
 
 ## Reading the table
 
@@ -116,6 +122,7 @@ Limits of this table, all of which apply to every row:
 - **Gaps under five minutes with no push in between** are `unknown` unless a disclosure makes them `criterion-only` or `reproduction`. For a sub-minute deterministic script the registration binds the criterion at most.
 - **`blind` rows with a short push lead** deserve the same caution as `unknown` rows: the push shows the registration left the workstation, not that the run had not happened.
 - **Partial disclosures do not change a label** but are quoted in the last column. Two `blind` rows carry one: D1 (bands literature-informed, in its own words "not blind"; one data summary seen) and D15 (analytic baselines run before registration; the simulation sweep was not). A stricter reading puts D1 under `criterion-only`, giving blind 9 and criterion-only 7.
+- **Three of the nine checks of reviews #81-#98 have no main script and are not in the table (hand note, MA-47, pass ix, 2026-12-11).** VID-01-score (criterion in `R4-VID-01-score.md`; registered `e857d1f`), A2e-fidelity (criterion written about 2 min before scoring by the agent that had read the material; its analyst had expected `unverifiable`, which is what it got) and B3-internal (a verdict proposed with no registration). Treat all three as `criterion-only` at best; no label is generated for them.
 - Tier is the review tier in `REVIEW.md` (`pre-tier` = before tiering began at review #14).
 
 To regenerate: `research/.venv/bin/python -I research/tools/prereg_status.py > research/checks/PREREG-STATUS.md`.

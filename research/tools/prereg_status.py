@@ -95,6 +95,12 @@ CHECKS = [
     ("F8c", "low", "f8c_m105_overlap_sweep.py", "R4-F8c.md", ["f8c_m105*"], None),
     ("F8d", "low", "f8d_m126_island.py", "R4-F8d.md", ["f8d_m126*"], None),
     ("F8e", "low", "f8e_m505_dfe.py", "R4-F8e.md", ["f8e_main*", "f8e_chain*", "f8e_analys*", "f8e_compare*", "f8e_gate*"], None),
+    ("Q93close", "low", "q93_closeness.py", "R4-Q93close.md", ["q93_closeness*"], None),
+    ("B2f", "low", "b2f_finite_time_formula.py", "R4-B2f.md", ["b2f*"], None),
+    ("L2", "load-bearing", "l2_hardness.py", "R4-L2.md", ["l2_main*", "l2_smoke*", "l2_inputs*", "l2_screening*"], None),
+    ("B1e-Q2", "three-review (D-23)", "b1e_q2_chalub_link.py", "R4-B1e-Q2.md", ["b1e_q2.*", "b1e_q2_chalub*"], None),
+    ("L3", "three-review (D-23)", "l3_amk.py", "R4-L3.md", ["l3_main*", "l3_smoke*", "l3_counts*", "l3_result*"], None),
+    ("E5-external", "load-bearing", "e5_external.py", "R4-E5-external.md", ["e5_external*"], None),
 ]
 
 # Labels git cannot give.  Each entry: label, evidence (file and words).
@@ -126,6 +132,12 @@ NOTES = {
     "L5b": "hand note (R4-L5b, C-5, 2026-12-11): A1 blind; A2 to A8 and both side predictions criterion-only (scored on TB, whose basis failed, C-1)",
     "F8b": "hand note (MA-34, 2026-12-11): script and output were pushed together, so no push-before-launch is shown (O-31 open)",
     "F8e": "hand note (MA-34, 2026-12-11): smoke-informed PE1 and PE3 (predictions were set after the smoke run)",
+    "Q93close": "hand note (MA-47, pass ix, 2026-12-11): no host record for this run",
+    "B2f": "hand note (MA-47, pass ix, 2026-12-11): row added from the nine checks of reviews #81-#98; label is the tool's, not hand-set",
+    "L2": "hand note (MA-47, pass ix, 2026-12-11): row added; label is the tool's, not hand-set",
+    "B1e-Q2": "hand note (MA-47, MA-48, pass ix, 2026-12-11): row added; the D-24 order was broken (fix pass said no lead ruling written; B-R31..B-R34 followed integration)",
+    "L3": "hand note (MA-47, pass ix, 2026-12-11): row added; label is the tool's, not hand-set",
+    "E5-external": "hand note (MA-47, MA-45, pass ix, 2026-12-11): row added; the registration declared `contradicted` unreachable and printed a Day prediction at it",
 }
 
 
@@ -259,6 +271,7 @@ FOOTER = """
 - **Gaps under five minutes with no push in between** are `unknown` unless a disclosure makes them `criterion-only` or `reproduction`. For a sub-minute deterministic script the registration binds the criterion at most.
 - **`blind` rows with a short push lead** deserve the same caution as `unknown` rows: the push shows the registration left the workstation, not that the run had not happened.
 - **Partial disclosures do not change a label** but are quoted in the last column. Two `blind` rows carry one: D1 (bands literature-informed, in its own words "not blind"; one data summary seen) and D15 (analytic baselines run before registration; the simulation sweep was not). A stricter reading puts D1 under `criterion-only`, giving blind 9 and criterion-only 7.
+- **Three of the nine checks of reviews #81-#98 have no main script and are not in the table (hand note, MA-47, pass ix, 2026-12-11).** VID-01-score (criterion in `R4-VID-01-score.md`; registered `e857d1f`), A2e-fidelity (criterion written about 2 min before scoring by the agent that had read the material; its analyst had expected `unverifiable`, which is what it got) and B3-internal (a verdict proposed with no registration). Treat all three as `criterion-only` at best; no label is generated for them.
 - Tier is the review tier in `REVIEW.md` (`pre-tier` = before tiering began at review #14).
 
 To regenerate: `research/.venv/bin/python -I research/tools/prereg_status.py > research/checks/PREREG-STATUS.md`.

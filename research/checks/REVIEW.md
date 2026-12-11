@@ -564,3 +564,28 @@ File: `results/REVIEW-R4-F8a-combined.md` (1636dc3). Write-up `results/R4-F8a.md
 ## 2026-12-11 - Review #105 (combined, D-40): L5b (PH-2, Day's zero at weak s)
 File: `results/REVIEW-R4-L5b-combined.md` (c83044d). Write-up `results/R4-L5b.md` (registration `l5b_ph2_weak_s.py` 7f56d86; outputs ef316ef). 1 BLOCKER, 4 MAJOR, 9 MINOR, 5 NOTE (correctness 1/1/4/3; Day side 2 MAJOR restating C-1 and C-2, 2 MINOR, 1 NOTE; critic side 1 MAJOR, 3 MINOR, 1 NOTE); no wrong numbers; verdict: changes requested. **BLOCKER C-1 accepted (lead ruling): the trajectory bound TB is not valid for counts summed over kept sweeps, so PH-2 is not excluded and every band is as computed, not established; stage 1 is inconclusive.** C-2 (Rd-P worded >90% is MIXED at 1e-3) accepted, both readings recorded under rule RD. Lead rulings in `briefs/L5b-fix-pass.md` (f094553).
 **Fix pass 2e92382 (2026-12-11):** every MAJOR and MINOR answered; registered scores not rescored; post hoc numbers in `l5b_posthoc_fixpass.py` (6f35926). **Integrated 2026-12-11:** no verdict field moved (C external `contested`; R-a and R-b `contradicted` (scoped), comment "not settled by stage 1; stage 2 needed (validation must change)"; C1, C1a unchanged); PH-2 back to an open post hoc figure; B71 open, stage 2 not registered.
+
+## Unlogged reviews and ruling checks, entered 2026-12-11 (pass ix, MA-44; bookkeeping, no verdict set)
+These 16 files existed but were not in this log. Counts are read from each file's own count line or headings. The eleven in `research/checks/` are logged at their current paths (not moved). No file below is a numbered review; the numbered log's "0 BLOCKER" statements stay true of the log only. Three BLOCKERs exist only here (B-internal reviews, EVO-73, EVO-82).
+
+| File (path under `research/checks/`) | Date | Kind | BLOCKER | MAJOR |
+|---|---|---|---|---|
+| `REVIEW-R4-B-internal-correctness-2.md` | 2026-10-13 | O-5 correctness | 1 | 2 |
+| `REVIEW-R4-B-internal-steelman-day.md` | 2026-10-13 | O-5 steelman, Day | 1 | 2 |
+| `REVIEW-R4-B-internal-steelman-critic.md` | 2026-10-13 | O-5 steelman, critics | 0 | 2 |
+| `REVIEW-R4-A2e-external-correctness-2.md` | 2026-10-13 | O-5 correctness | 0 | 2 |
+| `REVIEW-R4-A2e-external-steelman-day.md` | 2026-10-13 | O-5 steelman, Day | 0 | 3 |
+| `REVIEW-R4-A2e-external-steelman-critic.md` | 2026-10-13 | O-5 steelman, critics | 0 | 2 |
+| `results/REVIEW-R4-L5-steelman-day.md` | 2026-10-13 | L5 D-23 steelman, Day | 0 | 1 |
+| `results/REVIEW-R4-L5-steelman-critic.md` | 2026-10-13 | L5 D-23 steelman, critics | 0 | 6 |
+| `REVIEW-R4-B-internal-ruling-check.md` | 2026-10-14 | ruling check (EVO-73; B-R4..) | 1 | 1 |
+| `REVIEW-R4-B-internal-ruling-check-2.md` | 2026-10-14 | ruling check 2 | 0 | 6 |
+| `REVIEW-R4-A2e-external-ruling-check.md` | 2026-10-14 | ruling check (A-R5) | 0 | 2 |
+| `REVIEW-R4-L5-C-external-ruling-check.md` | 2026-10-14 | ruling check (L-R2, L-R5) | 0 | 3 |
+| `REVIEW-R4-L5-C-ruling-check-2.md` | 2026-10-14 | ruling check 2 (EVO-82; L-R11..L-R15) | 1 | 3 |
+| `results/REVIEW-R4-B1e-Q2-ruling-check.md` | 2026-10-18 | ruling check (B-R32) | 0 | 1 |
+| `results/REVIEW-R4-FMnull-S4-correctness.md` | 2026-10-19 | correctness | 0 | 1 |
+| `results/REVIEW-R4-FMnull-S4-steelman-day.md` | 2026-10-19 | steelman, Day | 0 | 2 |
+
+Open: FMnull-S4 has no critic-side steelman section; queued in `QUEUE.md` item 0-FM (hard rule 1).
+

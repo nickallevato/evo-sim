@@ -58,6 +58,7 @@ Briefs are committed before each task exists (MA-21).
 
 - **FM replication (new 2026-10-10; Day's "The Fourth Mechanism", ROOT-FM): pre-register a per-lineage mesa replication against a neutral null with variable mutation rate (Opus design).** Load-bearing tier (three reviews). Inputs: the public T2T Primate Consortium alignment (Yoo 2025; Progressive Cactus). Must define: window size and mesa-calling rule, the dispersion statistic and its null, per-lineage counts for every ape branch, repeat/SD/CpG masking, ILS-aware polarisation, and the units of the MITTENS-ceiling and Haldane comparison. Predictions for both sides before any run (Day: a human-specific excess survives the heterogeneous-mu null; critics: the pattern is reproduced on the chimp and gorilla lineages and by the null). Run on na-workhorse only; commit the script first. Day's three pre-registration checklist items (code, coordinates, statistic) are unmet as of 2026-10-10; the UATV broadcast is unread. Refresh file: `docs/research/sources/refresh-2026-10-10.md`.
 Next:
+0-FM. **FMnull-S4 critic-side steelman (queued 2026-12-11, pass ix MA-44, Gap: owner):** one fresh reviewer (`review-steelman`, critics' side) on `results/R4-FMnull-S4.md`; correctness (c2ae429) and Day-side (9cf7521) reviews exist, so hard rule 1's equal steelman is open until this section is written. Then fix pass and integration. Needs a gap item before release (OPERATING-PROCESS.md); not released by this entry.
 0. Literature backlog fetch 2026-10-11b (human DFE shares, constraint fraction, Uricchio alpha, CSAC Ka/Ks, Good 2017 SI 5.2 HMM, Stearns/Byars): see `docs/research/sources/refresh-2026-10-11b-lit.md` (owner list of paywalled items at its end).
 0a. **New 2026-10-13 (refresh `sources/refresh-2026-10-13.md`; nothing run, nothing integrated; Sonnet unless stated):**
     - **Gutsick Gibbon video AqC1ZM4icms** ("Six Scientists Roast One Racist Loser", 4:14:03, posted 2026-10-13 about 18:00 UTC): a critic reply now exists and is **unreviewed** (no captions at fetch). Harvest once captions exist (refresh procedure, `HOWTO-refresh.md`), then log in `bib-critics.md` / `quotes-critics.md`; no milestone post may say "no critic reply" meanwhile.
@@ -165,7 +166,7 @@ One line each. Not work: nothing here starts without a gap item or the owner (OP
 
 The old company (prefix EVO) had these chains pre-created on 2026-10-13. None serves an open exit-gap item except L3 (now in the A2e row of `gap-blockers.yaml`). They are cancelled in Paperclip, not deleted; their files stay in the repo. Each restarts only if the owner says so or a gap row comes to need it.
 
-- **FMnull-S4** (ROOT-FM external, already `contested`): written up; correctness and steelman-day reviews done (c2ae429, 9cf7521); steelman-critic review, fix pass and integration not done.
+- **FMnull-S4** (ROOT-FM external, already `contested`): written up; correctness and steelman-day reviews done (c2ae429, 9cf7521); steelman-critic review, fix pass and integration not done (critic-side section now queued as item 0-FM, 2026-12-11).
 - **L1c-b** (codon aligner): pre-registered (cc5fa6f); not run.
 - **L5-C1a** (C1a, not load-bearing): pre-registered (1c6e983); run and integrated 2026-12-11 (see the DONE entry below; superseded).
 - **C1d-fu / D-fu** (C1d, D): pre-registered (3f40a4c, f32dc14); not run.

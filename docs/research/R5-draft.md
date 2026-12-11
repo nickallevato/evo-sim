@@ -46,7 +46,7 @@
 | B7 | holds / accurate / supported | none established | exchangeability |
 | C2 | non-sequitur / unverifiable / contested | yes (scale of s: factor d vs 1) | s scale, dominance, life table |
 | C2a | holds / unverifiable / contested | yes (same) | s scale, selection class |
-| E5 | pending / accurate / pending | none established (no check) | counting rule |
+| E5 | holds / accurate / supported | none established (no check); external scoped, R4 E5-external | counting rule |
 | E6 | holds / unverifiable / pending | none established (no check) | counting rule |
 | F | non-sequitur / partial / contested | yes (linkage) | map length, 2N U_b, adaptive share |
 | F1 | holds / n/a / contested | none (possibility, not feasibility) | regime |
