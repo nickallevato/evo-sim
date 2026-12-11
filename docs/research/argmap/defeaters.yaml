@@ -6577,3 +6577,60 @@
   counter: [d500]
   note: 'Day-side. Granted: R-d'' is source-supplied (T3), the claim stays reading-dependent. Not granted: that R-d'' rescues the comparator; under it Q275 attributes about 15,500 strong within-window crossings per window to the Modern Synthesis, while its coding strong class is about 1.26 per window.'
   hierarchy_edge: false
+
+# ---------------------------------------------------------------- B internal and A2e external, integration (added 2026-12-11; research/checks/results/B-A2e-integration-plan.md, D-56, reviews EVO-83 and EVO-74, #109)
+- id: d502
+  attacker: chk:B-int-D56
+  target: B
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-B-internal.md (section 2 Readings; section 3a SL4, What this costs); claims/B-neutral-theory-cannot-rescue.md (R4 B internal)
+  audit_status: partly
+  audit_basis: 'against the title claim "neutral theory cannot rescue the shortfall" over the lineage, as carried by Q157 ("the neutral substitutions cannot be finished, because the pipe that would finish them never fills"): the governing reading S_L is a counterfactual about a census held about 400 generations and says nothing on whether drift produced the observed divergence; B''s title claim is asserted by no governing reading (RH3, no dialectical support offered); under the lineage-actual reading C the clause is false at 6.5 My on HL''s own criterion 4Ne < G (census 1e5 < X 113,750), so C is non-sequitur; HL''s drainage concession (l.354-356) stands beside the value'
+  counter: [d503]
+  note: 'Critic-side. The field `holds` is scoped (census ceiling only), reading-dependent, and reverses the effect D-15 recorded. Moves toward Day against the superseded non-sequitur; the scope and RH3 keep it from supporting the lineage conclusion.'
+  hierarchy_edge: false
+
+- id: d503
+  attacker: B
+  target: chk:B-int-D56
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-B-internal.md (section 3a SL1, SL2; Review resolution 3); claims/B-neutral-theory-cannot-rescue.md (R4 B internal)
+  audit_status: partly
+  audit_basis: 'against "the clause fails on the lineage-actual reading": HL states the S_L proposition itself three times (l.167-169, l.251-253, l.437-438), and under RD the field takes the reading under which the quoted statement is most defensible; under S_L the clause is literally true by a factor of 72,000 (X about 114,000, l.250-252); the earlier non-sequitur carried one R4-B2 derivation to four readings and was the audit''s error (B-R13 corrects it)'
+  counter: [d502]
+  note: 'Day-side. Granted: the value is the one HL''s own words carry. Not granted: that it supports the lineage conclusion (RH3); one of the two grounds for admitting S_L was false (EVO-83 MAJOR-1) and is struck; the D-55 BENT band cannot change S_L (F about 0).'
+  hierarchy_edge: false
+
+- id: d504
+  attacker: chk:A2e-ext-D56
+  target: A2e
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/B-A2e-integration-plan.md (section 2.3 critic side, 2.4); claims/A2e-ltee-as-ceiling.md (R4 A2e external integration; Readings)
+  audit_status: partly
+  audit_basis: 'against "rate_human <= 1/G_f" (A2e, formal statement, per generation, any effect size, coding-only): bias-corrected relays (Uricchio 2019 lower 95% HPD, alpha 0.096, N2) give 1,065 adaptive substitutions, 5.6x Day''s flip of 191 (1.57x at the narrowest stacked sensitivity); aMK is documented to underestimate (HM7) and Uricchio attributes 72% of human alpha to weakly adaptive variants that aMK does not correct for; so the lean is toward contradicted'
+  counter: [d505]
+  note: 'Critic-side. Stored `contested`, leaning contradicted, very-low certainty (GRADE M0); the lean travels in verdict_scope. Strong-only and fitness-weighted readings stay contested.'
+  hierarchy_edge: false
+
+- id: d505
+  attacker: A2e
+  target: chk:A2e-ext-D56
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-L3.md (section 6); research/checks/results/B-A2e-integration-plan.md (section 2.3 Day side)
+  audit_status: partly
+  audit_basis: 'against "the relays clear the flip": the audit''s own asymptotic-MK point on the human lineage is P = -0.0200 [-0.0743, 48.9101] (band B5), below the 1.72% flip; the relays are model-based published intervals from one post hoc source, gathered with no search strategy (AR-05), rated very low certainty (GRADE M0); L3''s registered rule steps the value from A-R5''s contradicted down to contested and the aMK 0.076 line is struck'
+  counter: [d504]
+  note: 'Day-side. Granted: the step down follows a rule written before A-R5. Not granted: that L3 excludes the critics'' side (the bootstrap interval spans the flip several times over; aMK underestimates).'
+  hierarchy_edge: false

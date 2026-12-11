@@ -186,13 +186,14 @@ nodes:
   verdicts:
     internal: non-sequitur
     fidelity: unverifiable
-    external: pending
+    external: contested
   verdict_scope:
     fidelity: the A2e ceiling passage (MITTENS 3.0 s1-s2, Statement quotes Q130 and Q131 and the premises their paragraphs give), not the s3 G_f
       data citations (scored at A2, A2a, A2b); reading fixed by the formal statement (Day's own bound), so not reading-dependent; one uncited
-      non-standard number (LTEE Ne) sets the value and three cited works are not held; owner approval pending
-    external: 'none: `pending` since 2026-10-13 (D-21) carries no scope of its own; the SCOPED text in the comment above belongs to the superseded
-      `contradicted` value and may not be shown as a current value (B-R20/B-R21 hold; ruled B-R22, 2026-10-18)'
+      non-standard number (LTEE Ne) sets the value and three cited works are not held; owner-approved (D-56)
+    external: 'contested, leaning contradicted, for the per-generation any-effect-size adaptive count (A2e''s formal statement): bias-corrected
+      relays clear Day''s flip of 191 by 5.6x (Uricchio lower HPD, N2; 1.57x at the narrowest stacked sensitivity), the audit''s own aMK (L3)
+      puts the point below it (band B5); very-low certainty (M0), a reproduction; strong-only and fitness-weighted readings contested'
   claim_file: docs/research/claims/A2e-ltee-as-ceiling.md
 - id: A2f
   title: 'Natural-selection-only LTEE rates: 4,615 (blog) vs ~1,408 (Zenodo 3.0) vs ~24,500 "serial" (blog)'
@@ -764,13 +765,12 @@ nodes:
   sourcing: firsthand
   status: extracted
   verdicts:
-    internal: pending
+    internal: holds
     fidelity: partial
     external: contested
   verdict_scope:
-    internal: 'none: `pending` since 2026-10-13 (D-21) carries no scope of its own; the reading-dependent text in the comment above belongs to
-      the superseded `non-sequitur` value, and the B-R11..B-R19 re-ruling to a scoped `holds` is held un-integrated, so neither may be shown as
-      a current value (B-R20/B-R21 hold; ruled B-R22, 2026-10-18)'
+    internal: 'holds ONLY for the census ceiling at G = the lineage duration (B2''s content), reading S_L of Q157 (B-R13); B''s title claim over
+      the lineage is asserted by no governing reading (RH3); reading-dependent (C: non-sequitur)'
   claim_file: docs/research/claims/B-neutral-theory-cannot-rescue.md
 - id: B1
   title: k = mu is a steady-state identity; finite-time count differs (Intrinsic Irrelevance)

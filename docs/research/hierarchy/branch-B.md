@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart TD
-  n_B["B: Neutral theory (k = mu) cannot rescue the shortfall<br/><small>day · int:pending · fid:partial · ext:contested</small>"]
+  n_B["B: Neutral theory (k = mu) cannot rescue the shortfall<br/><small>day · int:holds (scoped) · fid:partial · ext:contested</small>"]
   style n_B fill:#fde2c8,stroke:#b45309,stroke-width:3px
   n_B --> n_ROOT
   n_B -->|supports| n_ROOT
@@ -269,6 +269,7 @@ A value marked `(scoped)` above holds only within this ruled scope (`verdict_sco
 
 | Claim | Field | Value | Scope (verbatim) |
 |---|---|---|---|
+| B | internal | holds (scoped) | holds ONLY for the census ceiling at G = the lineage duration (B2's content), reading S_L of Q157 (B-R13); B's title claim over the lineage is asserted by no governing reading (RH3); reading-dependent (C: non-sequitur) |
 | B1e | internal | holds (scoped) | Scope: both Statement quotes are `holds`, so neither alone carries the value (B-R35, RC-5): the blog quote QB `holds` under every reading (R-A, R-A0, R-B, R-C; T2, B3d), and the Zenodo statement `holds` under reading (A) with reading (B) `non-sequitur` (against the paper's own F_X integral, mean 4Nₑ and SD, Q293, Q294) |
 | B1e | fidelity | partial (scoped) | Scope: both Statement quotes are partial. Zenodo statement, reading (A) governs - Hard Limits is cited and relayed with its domain omitted, `partial`; reading (B) is `misread`. Blog quote QB under R-A is `partial`, narrowed from "the Moran and the Wright-Fisher processes" (C3, C13) to Wright-Fisher and with "derived directly from the discrete process" (C1) relabelled "assumption" (D6, SC3); `misread` under R-A0 and R-B and `partial` under R-C (D7), none field-setting. The Chalub-link half stays `partial` on the ledger basis, P8 band U, the P7 value item having been ruled mis-specified (B-R34) and the E-line identity being post hoc and descriptive |
 | B1e | external | contested (scoped) | Scope: both Statement quotes are contested under their governing readings, so no single quote carries the value (B-R33, conjunction rule): the 2026-08-23 blog quote (1/(2N) "imported") under R-A - true that (7) on the open interval with probability conservation alone leaves the split free unless mass leaving at one end may be booked at the other (P5), the laws being added from the discrete process (C1, C2); false that the value is an input, the classical solution's own integrated outflux at x = 1 being ∫x p^I (P3 with P4) - with R-A0 and R-B contradicted and R-C supported (trivially), none field-setting; the Zenodo statement under its reading (A) - the exponent is supported in logarithms (exact as T/Nₑ → 0) and "every application of k = μ ... is guaranteed to be incorrect" is contested on the start state only (true from an empty start, the paper's premise; from a stationary start the flux is exactly μ; scored at B1, B1c, B6a) - with reading (B) contradicted by the exact diffusion at every T |

@@ -10,7 +10,7 @@ Colours: orange = Day, amber = ally, blue = critic, green = this audit's checks,
 
 ## A · MITTENS rate limit (part 1)
 
-Objections to A1, A2, A2e, A3, A4, A6, A2a.
+Objections to A1, A2, A2e, A3, A4, A6.
 
 ```mermaid
 flowchart RL
@@ -22,7 +22,6 @@ flowchart RL
   A1["A1: Generations available since the split: about 252,000 (6.3 My…"]:::day
   A1c["A1c: Day later places the CHLCA at 250 kya–1.3 Mya, while MITTENS…"]:::day
   A2["A2: G_f from the LTEE: 1,322 generations per fixation (non-mutat…"]:::day
-  A2a["A2a: The 1,600 datum: 25 fixed mutations in ~40,000 LTEE generati…"]:::day
   A2c["A2c: The paper's own correction gives −906 fixations for Ara-2 an…"]:::critic
   A2d["A2d: Day's G_f is an average, not the fastest fixation rate that …"]:::critic
   A2e["A2e: The LTEE rate is an empirical ceiling on what evolution can …"]:::day
@@ -45,13 +44,13 @@ flowchart RL
   chk_A2e["chk:A2e: transfer of the LTEE fixation rate to humans: supply-limited…"]:::audit
   chk_A2e_alpha["chk:A2e-alpha: published alpha (adaptive fraction of coding differences) ma…"]:::audit
   chk_A2e_alpha_uricchio["chk:A2e-alpha-uricchio: Uricchio, Petrov and Enard 2019 full text: human-lineage ABC…"]:::audit
+  chk_A2e_ext_D56["chk:A2e-ext-D56: A2e external integrated per D-56: `contested`, leaning contr…"]:::audit
   chk_E5E6["chk:E5E6: LTEE fixation counts recounted under snapshot, first-crossin…"]:::audit
   chk_F2["chk:F2: multi-locus interference"]:::audit
   chk_GAP02["chk:GAP02: sweep-scan detection window: expected detectable completed s…"]:::audit
   chk_GAP04["chk:GAP04: Weissman–Barton finite-map limit vs F2 and human requirement…"]:::audit
   chk_L3["chk:L3: L3: asymptotic-MK alpha on the human lineage against the A2e…"]:::audit
   chk_VID_01_score["chk:VID-01-score: scoring of the Gutsick Gibbon panel (AqC1ZM4icms, GGR-01..GG…"]:::audit
-  x_CA_06["x:CA-06: Camestros: 35 fixed by 15,000 generations, ~429 gens/fixatio…"]:::critic
   A1c -->|"rebuts · untested"| A1
   A2c -.->|"undermines · partly"| A2
   E1 -.->|"undermines · untested"| A2
@@ -72,17 +71,17 @@ flowchart RL
   chk_A2e_alpha_uricchio -->|"rebuts · upheld"| A2e
   chk_VID_01_score -.->|"undermines · partly"| A2e
   chk_L3 ==>|"undercuts · partly"| A2e
+  chk_A2e_ext_D56 ==>|"undercuts · partly"| A2e
   A3d -.->|"undermines · partly"| A3
   A4b -.->|"undermines · untested"| A4
   A4e ==>|"undercuts · partly"| A4
   A4f -.->|"undermines · partly"| A4
   chk_GAP02 ==>|"undercuts · partly"| A6
-  x_CA_06 -.->|"undermines · untested"| A2a
 ```
 
 ## A · MITTENS rate limit (part 2)
 
-Objections to A2d, A5, A3a, A3x, A3b, A3z, A3x1, A4c, A4d, A4e, A4g, A5a.
+Objections to A2a, A2d, A5, A3a, A3x, A3b, A3z, A3x1, A4c, A4d, A4e, A4g, A5a.
 
 ```mermaid
 flowchart RL
@@ -91,6 +90,7 @@ flowchart RL
   classDef critic fill:#3b82f622,stroke:#3b82f6,stroke-width:2px
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
+  A2a["A2a: The 1,600 datum: 25 fixed mutations in ~40,000 LTEE generati…"]:::day
   A2d["A2d: Day's G_f is an average, not the fastest fixation rate that …"]:::critic
   A3a["A3a: Required fixations rise to 205M: 410M genomic differences fr…"]:::day
   A3b["A3b: Day's SNV-only variant: 17.5M required fixations still gives…"]:::day
@@ -115,7 +115,9 @@ flowchart RL
   chk_R2_arith["chk:R2-arith: R2 arithmetic recomputations recorded in claim files and the…"]:::audit
   chk_R2_fidelity["chk:R2-fidelity: R1–R2 fidelity checks of cited sources"]:::audit
   chk_VID_01_score["chk:VID-01-score: scoring of the Gutsick Gibbon panel (AqC1ZM4icms, GGR-01..GG…"]:::audit
+  x_CA_06["x:CA-06: Camestros: 35 fixed by 15,000 generations, ~429 gens/fixatio…"]:::critic
   x_day_dembski_scaling["x:day-dembski-scaling: Day's answer to Dembski's scaling question (DE-01)"]:::day
+  x_CA_06 -.->|"undermines · untested"| A2a
   G1 ==>|"undercuts · partly"| A2d
   A5g -.->|"undermines · not_upheld"| A5
   x_day_dembski_scaling -.->|"undermines · partly"| A5
@@ -407,6 +409,7 @@ flowchart RL
   B7c["B7c: keruru (former ally): supply is 2N mu with census N; fixatio…"]:::critic
   F["F: Kimura's fixation-time equations (4Ne neutral; (2/s) ln 2Ne …"]:::day
   F1a["F1a: Day: LTEE G_f is a throughput measurement; yet the Q&A divid…"]:::day
+  chk_B_int_D56["chk:B-int-D56: B internal integrated per D-56: Q157 under S_L `holds` (scop…"]:::audit
   chk_B2["chk:B2: Hard Limits against its own text: definition, exact WF chain…"]:::audit
   chk_B4a["chk:B4a: two-lineage divergence with ILS"]:::audit
   chk_B5b["chk:B5b: Mansfield's supply argument with a sourced neutral fraction …"]:::audit
@@ -441,6 +444,7 @@ flowchart RL
   B5j ==>|"undercuts · untested"| B
   chk_B2 ==>|"undercuts · untested"| B
   chk_RHclose ==>|"undercuts · partly"| B
+  chk_B_int_D56 ==>|"undercuts · partly"| B
 ```
 
 ## C · Ancient DNA (part 1)
@@ -1018,7 +1022,7 @@ flowchart RL
 
 ## Other: objections to audit checks and unregistered items (part 1)
 
-Objections to chk:A-sim, chk:A2e, chk:A2e-alpha, chk:A2e-alpha-uricchio, chk:A2e-fidelity, chk:B0, chk:B0.4, chk:B1, chk:B1c, chk:B1e-Q2, chk:B2, chk:B2f, chk:B3, chk:B3-family, chk:B3g.
+Objections to chk:A-sim, chk:A2e, chk:A2e-alpha, chk:A2e-alpha-uricchio, chk:A2e-ext-D56, chk:A2e-fidelity, chk:B-int-D56, chk:B0, chk:B0.4, chk:B1, chk:B1c, chk:B1e-Q2, chk:B2, chk:B2f, chk:B3.
 
 ```mermaid
 flowchart RL
@@ -1027,11 +1031,15 @@ flowchart RL
   classDef critic fill:#3b82f622,stroke:#3b82f6,stroke-width:2px
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
+  A2e["A2e: The LTEE rate is an empirical ceiling on what evolution can …"]:::day
+  B["B: Neutral theory (k = mu) cannot rescue the shortfall"]:::day
   chk_A_sim["chk:A-sim: LTEE scaling simulation"]:::audit
   chk_A2e["chk:A2e: transfer of the LTEE fixation rate to humans: supply-limited…"]:::audit
   chk_A2e_alpha["chk:A2e-alpha: published alpha (adaptive fraction of coding differences) ma…"]:::audit
   chk_A2e_alpha_uricchio["chk:A2e-alpha-uricchio: Uricchio, Petrov and Enard 2019 full text: human-lineage ABC…"]:::audit
+  chk_A2e_ext_D56["chk:A2e-ext-D56: A2e external integrated per D-56: `contested`, leaning contr…"]:::audit
   chk_A2e_fidelity["chk:A2e-fidelity: A2e-fidelity: citation fidelity of the 'LTEE as ceiling' pas…"]:::audit
+  chk_B_int_D56["chk:B-int-D56: B internal integrated per D-56: Q157 under S_L `holds` (scop…"]:::audit
   chk_B0["chk:B0: textbook baselines"]:::audit
   chk_B0_4["chk:B0.4: beneficial fixation time"]:::audit
   chk_B1["chk:B1: empty vs full pipeline"]:::audit
@@ -1040,8 +1048,6 @@ flowchart RL
   chk_B2["chk:B2: Hard Limits against its own text: definition, exact WF chain…"]:::audit
   chk_B2f["chk:B2f: the 'closed-form' F(T) = exp(−π²Nₑ/T) added to Zenodo 229039…"]:::audit
   chk_B3["chk:B3: N vs Nₑ in fixation probability"]:::audit
-  chk_B3_family["chk:B3-family: k/mu family after the concession: reconstruction of 32.3 fro…"]:::audit
-  chk_B3g["chk:B3g: bookkeeping of Day's 2026-08-27 concession: which N/N_e valu…"]:::audit
   chk_L3["chk:L3: L3: asymptotic-MK alpha on the human lineage against the A2e…"]:::audit
   rev_R4_A2e_alpha_correctness["rev:R4-A2e-alpha-correctness: correctness review of A2e-alpha; load-bearing tier"]:::audit
   rev_R4_A2e_alpha_steelman_critic["rev:R4-A2e-alpha-steelman-critic: critic-side steelman review of A2e-alpha; load-bearing tier"]:::audit
@@ -1056,10 +1062,6 @@ flowchart RL
   rev_R4_B2_steelman_critic["rev:R4-B2-steelman-critic: critic-side steelman review of the Hard Limits check; load-b…"]:::audit
   rev_R4_B2_steelman_day["rev:R4-B2-steelman-day: Day-side steelman review of the Hard Limits check; load-bear…"]:::audit
   rev_R4_B2f_combined["rev:R4-B2f-combined: review #82, combined (B2f); low-stakes tier, on stated condi…"]:::audit
-  rev_R4_B3_correctness["rev:R4-B3-correctness: correctness review of the B3 family check; load-bearing tier"]:::audit
-  rev_R4_B3_steelman_critic["rev:R4-B3-steelman-critic: critic-side steelman review of the B3 family check; load-bea…"]:::audit
-  rev_R4_B3_steelman_day["rev:R4-B3-steelman-day: Day-side steelman review of the B3 family check; load-bearin…"]:::audit
-  rev_R4_B3g_combined["rev:R4-B3g-combined: combined review of B3g; low-stakes tier"]:::audit
   rev_R4_correctness["rev:R4-correctness: review #4, correctness"]:::audit
   rev_R4_steelman_critic["rev:R4-steelman-critic: review #4, critic-side steelman"]:::audit
   rev_review_2["rev:review-2: correctness review #2"]:::audit
@@ -1073,7 +1075,9 @@ flowchart RL
   rev_R4_A2e_uricchio_combined ==>|"undercuts · upheld"| chk_A2e_alpha_uricchio
   rev_R4_A2e_uricchio_combined ==>|"undercuts · partly"| chk_A2e_alpha_uricchio
   chk_L3 ==>|"undercuts · partly"| chk_A2e_alpha_uricchio
+  A2e ==>|"undercuts · partly"| chk_A2e_ext_D56
   rev_R4_A2e_fidelity_combined ==>|"undercuts · upheld"| chk_A2e_fidelity
+  B ==>|"undercuts · partly"| chk_B_int_D56
   rev_review_2 ==>|"undercuts · upheld"| chk_B0
   rev_review_2 ==>|"undercuts · upheld"| chk_B0_4
   rev_review_2 ==>|"undercuts · upheld"| chk_B1
@@ -1085,15 +1089,11 @@ flowchart RL
   rev_R4_B2f_combined ==>|"undercuts · upheld"| chk_B2f
   rev_R4_B2f_combined ==>|"undercuts · upheld"| chk_B2f
   rev_review_2 ==>|"undercuts · upheld"| chk_B3
-  rev_R4_B3_correctness ==>|"undercuts · upheld"| chk_B3_family
-  rev_R4_B3_steelman_day ==>|"undercuts · upheld"| chk_B3_family
-  rev_R4_B3_steelman_critic ==>|"undercuts · upheld"| chk_B3_family
-  rev_R4_B3g_combined ==>|"undercuts · upheld"| chk_B3g
 ```
 
 ## Other: objections to audit checks and unregistered items (part 2)
 
-Objections to chk:B3m, chk:B4a, chk:B5b, chk:B9, chk:C-ext-3, chk:C1, chk:C1b, chk:C1c, chk:C1d, chk:C1e, chk:C2, chk:D1, chk:D15, chk:F1.
+Objections to chk:B3-family, chk:B3g, chk:B3m, chk:B4a, chk:B5b, chk:B9, chk:C-ext-3, chk:C1, chk:C1b, chk:C1c, chk:C1d, chk:C1e, chk:C2, chk:D1.
 
 ```mermaid
 flowchart RL
@@ -1104,6 +1104,8 @@ flowchart RL
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
   B3d["B3d: k = 32.3 mu (Bergeron pedigree rate vs Yoo required rate) an…"]:::day
   C["C: European aDNA shows ~zero fixations from intermediate freque…"]:::day
+  chk_B3_family["chk:B3-family: k/mu family after the concession: reconstruction of 32.3 fro…"]:::audit
+  chk_B3g["chk:B3g: bookkeeping of Day's 2026-08-27 concession: which N/N_e valu…"]:::audit
   chk_B3m["chk:B3m: Day's 'median 25 across 55 vertebrates' recomputed from Berg…"]:::audit
   chk_B4a["chk:B4a: two-lineage divergence with ILS"]:::audit
   chk_B5b["chk:B5b: Mansfield's supply argument with a sourced neutral fraction …"]:::audit
@@ -1116,8 +1118,10 @@ flowchart RL
   chk_C1e["chk:C1e: C1c model on each published Holocene N_e trajectory (Gravel,…"]:::audit
   chk_C2["chk:C2: turnover coefficient d"]:::audit
   chk_D1["chk:D1: sequence-space spike: alternatives per needed change from RN…"]:::audit
-  chk_D15["chk:D15: Hössjer's regulatory waiting time (2021 model) swept over sp…"]:::audit
-  chk_F1["chk:F1: latency vs throughput"]:::audit
+  rev_R4_B3_correctness["rev:R4-B3-correctness: correctness review of the B3 family check; load-bearing tier"]:::audit
+  rev_R4_B3_steelman_critic["rev:R4-B3-steelman-critic: critic-side steelman review of the B3 family check; load-bea…"]:::audit
+  rev_R4_B3_steelman_day["rev:R4-B3-steelman-day: Day-side steelman review of the B3 family check; load-bearin…"]:::audit
+  rev_R4_B3g_combined["rev:R4-B3g-combined: combined review of B3g; low-stakes tier"]:::audit
   rev_R4_B3m_combined["rev:R4-B3m-combined: combined review of B3m; low-stakes tier"]:::audit
   rev_R4_B5b_combined["rev:R4-B5b-combined: combined review (correctness, Day-side and critic-side steel…"]:::audit
   rev_R4_B9_combined["rev:R4-B9-combined: review #61, combined (B9); low-stakes tier"]:::audit
@@ -1131,13 +1135,13 @@ flowchart RL
   rev_R4_D1_correctness["rev:R4-D1-correctness: review #11, correctness (D1)"]:::audit
   rev_R4_D1_steelman_critic["rev:R4-D1-steelman-critic: review #11, critic-side steelman (D1)"]:::audit
   rev_R4_D1_steelman_day["rev:R4-D1-steelman-day: review #11, Day-side steelman (D1)"]:::audit
-  rev_R4_D15_correctness["rev:R4-D15-correctness: correctness review of Hössjer regulatory waiting time; load-…"]:::audit
-  rev_R4_D15_steelman_critic["rev:R4-D15-steelman-critic: critic-side steelman review of Hössjer regulatory waiting ti…"]:::audit
-  rev_R4_D15_steelman_day["rev:R4-D15-steelman-day: Day-side steelman review of Hössjer regulatory waiting time;…"]:::audit
   rev_R4_correctness["rev:R4-correctness: review #4, correctness"]:::audit
   rev_R4_new["rev:R4-new: review #4, new checks"]:::audit
   rev_R4_steelman_day["rev:R4-steelman-day: review #4, Day-side steelman"]:::audit
-  rev_review_3["rev:review-3: review #3 (correctness + two-sided steelman)"]:::audit
+  rev_R4_B3_correctness ==>|"undercuts · upheld"| chk_B3_family
+  rev_R4_B3_steelman_day ==>|"undercuts · upheld"| chk_B3_family
+  rev_R4_B3_steelman_critic ==>|"undercuts · upheld"| chk_B3_family
+  rev_R4_B3g_combined ==>|"undercuts · upheld"| chk_B3g
   rev_R4_B3m_combined ==>|"undercuts · upheld"| chk_B3m
   B3d ==>|"undercuts · partly"| chk_B3m
   rev_R4_correctness ==>|"undercuts · upheld"| chk_B4a
@@ -1160,15 +1164,11 @@ flowchart RL
   rev_R4_D1_correctness ==>|"undercuts · upheld"| chk_D1
   rev_R4_D1_steelman_day ==>|"undercuts · upheld"| chk_D1
   rev_R4_D1_steelman_critic ==>|"undercuts · upheld"| chk_D1
-  rev_R4_D15_correctness ==>|"undercuts · upheld"| chk_D15
-  rev_R4_D15_steelman_day ==>|"undercuts · upheld"| chk_D15
-  rev_R4_D15_steelman_critic ==>|"undercuts · upheld"| chk_D15
-  rev_review_3 ==>|"undercuts · upheld"| chk_F1
 ```
 
 ## Other: objections to audit checks and unregistered items (part 3)
 
-Objections to chk:F1b, chk:F2, chk:F3a, chk:FM, chk:FMnull, chk:G2c, chk:GAP02, chk:GAP04, chk:GAP05, chk:GAP07.
+Objections to chk:D15, chk:F1, chk:F1b, chk:F2, chk:F3a, chk:FM, chk:FMnull, chk:G2c, chk:GAP02, chk:GAP04, chk:GAP05.
 
 ```mermaid
 flowchart RL
@@ -1178,6 +1178,8 @@ flowchart RL
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
   ROOT_FM["ROOT-FM: Day, 'The Fourth Mechanism': substitution density along the …"]:::day
+  chk_D15["chk:D15: Hössjer's regulatory waiting time (2021 model) swept over sp…"]:::audit
+  chk_F1["chk:F1: latency vs throughput"]:::audit
   chk_F1b["chk:F1b: in-transit fixation count measured directly (latency vs thro…"]:::audit
   chk_F2["chk:F2: multi-locus interference"]:::audit
   chk_F3a["chk:F3a: Zeng et al. 2021 s = 0.001: quotes, fidelity scan, latency a…"]:::audit
@@ -1187,8 +1189,9 @@ flowchart RL
   chk_GAP02["chk:GAP02: sweep-scan detection window: expected detectable completed s…"]:::audit
   chk_GAP04["chk:GAP04: Weissman–Barton finite-map limit vs F2 and human requirement…"]:::audit
   chk_GAP05["chk:GAP05: slightly deleterious fixations on the human lineage from a s…"]:::audit
-  chk_GAP07["chk:GAP07: indel/SV event counts from germline rates (k = μ) vs Day's b…"]:::audit
-  chk_GAP07b["chk:GAP07b: direct count of divergence events from the UCSC hg38–panTro6…"]:::audit
+  rev_R4_D15_correctness["rev:R4-D15-correctness: correctness review of Hössjer regulatory waiting time; load-…"]:::audit
+  rev_R4_D15_steelman_critic["rev:R4-D15-steelman-critic: critic-side steelman review of Hössjer regulatory waiting ti…"]:::audit
+  rev_R4_D15_steelman_day["rev:R4-D15-steelman-day: Day-side steelman review of Hössjer regulatory waiting time;…"]:::audit
   rev_R4_F1b_combined["rev:R4-F1b-combined: combined review (correctness, Day-side and critic-side steel…"]:::audit
   rev_R4_F3a_combined["rev:R4-F3a-combined: combined review of F3a; low-stakes tier"]:::audit
   rev_R4_FM_correctness["rev:R4-FM-correctness: correctness review of the FM mesa replication; load-bearing …"]:::audit
@@ -1206,6 +1209,11 @@ flowchart RL
   rev_R4_GAPS_steelman_day["rev:R4-GAPS-steelman-day: review #6, Day-side steelman (GAP-04/07/02)"]:::audit
   rev_R4_correctness["rev:R4-correctness: review #4, correctness"]:::audit
   rev_R4_steelman_day["rev:R4-steelman-day: review #4, Day-side steelman"]:::audit
+  rev_review_3["rev:review-3: review #3 (correctness + two-sided steelman)"]:::audit
+  rev_R4_D15_correctness ==>|"undercuts · upheld"| chk_D15
+  rev_R4_D15_steelman_day ==>|"undercuts · upheld"| chk_D15
+  rev_R4_D15_steelman_critic ==>|"undercuts · upheld"| chk_D15
+  rev_review_3 ==>|"undercuts · upheld"| chk_F1
   rev_R4_F1b_combined ==>|"undercuts · upheld"| chk_F1b
   rev_R4_correctness ==>|"undercuts · upheld"| chk_F2
   rev_R4_steelman_day ==>|"undercuts · upheld"| chk_F2
@@ -1227,13 +1235,11 @@ flowchart RL
   rev_R4_GAPS_steelman_day ==>|"undercuts · upheld"| chk_GAP04
   rev_R4_GAP05_combined ==>|"undercuts · partly"| chk_GAP05
   rev_R4_GAP05_combined ==>|"undercuts · upheld"| chk_GAP05
-  rev_R4_GAPS_correctness ==>|"undercuts · upheld"| chk_GAP07
-  chk_GAP07b -.->|"undermines · upheld"| chk_GAP07
 ```
 
 ## Other: objections to audit checks and unregistered items (part 4)
 
-Objections to chk:GAP07b, chk:GAP07c, chk:H, chk:H2-hard, chk:H3, chk:H8, chk:HF, chk:L1, chk:L1b.
+Objections to chk:GAP07, chk:GAP07b, chk:GAP07c, chk:H, chk:H2-hard, chk:H3, chk:H8, chk:HF, chk:L1.
 
 ```mermaid
 flowchart RL
@@ -1242,6 +1248,7 @@ flowchart RL
   classDef critic fill:#3b82f622,stroke:#3b82f6,stroke-width:2px
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
+  chk_GAP07["chk:GAP07: indel/SV event counts from germline rates (k = μ) vs Day's b…"]:::audit
   chk_GAP07b["chk:GAP07b: direct count of divergence events from the UCSC hg38–panTro6…"]:::audit
   chk_GAP07c["chk:GAP07c: share of human–chimp divergent sites still polymorphic in hu…"]:::audit
   chk_H["chk:H: cost of selection (Haldane, Nunney, Keightley)"]:::audit
@@ -1250,12 +1257,12 @@ flowchart RL
   chk_H8["chk:H8: Haldane's 1/300 in Haldane's own regime (R 1.05-3, D measure…"]:::audit
   chk_HF["chk:HF: H follow-ups: soft-rate limit with hardness h, truncation (n…"]:::audit
   chk_L1["chk:L1: human-chimp dN/dS on Ensembl one2one vs all knownCanonical g…"]:::audit
-  chk_L1b["chk:L1b: T2T rerun of L1: GENCODE v35 CAT on hs1 against mPanTro3 (Ca…"]:::audit
   rev_R4_GAP07b_correctness["rev:R4-GAP07b-correctness: review #8, correctness (GAP-07b)"]:::audit
   rev_R4_GAP07b_steelman_critic["rev:R4-GAP07b-steelman-critic: review #8, critic-side steelman (GAP-07b)"]:::audit
   rev_R4_GAP07b_steelman_day["rev:R4-GAP07b-steelman-day: review #8, Day-side steelman (GAP-07b)"]:::audit
   rev_R4_GAP07c_correctness["rev:R4-GAP07c-correctness: review #13, correctness (GAP-07c)"]:::audit
   rev_R4_GAP07c_steelman["rev:R4-GAP07c-steelman: review #13, combined two-sided steelman (GAP-07c)"]:::audit
+  rev_R4_GAPS_correctness["rev:R4-GAPS-correctness: review #6, correctness (GAP-04/07/02)"]:::audit
   rev_R4_H3_correctness["rev:R4-H3-correctness: review #7, correctness (H3)"]:::audit
   rev_R4_H3_steelman_critic["rev:R4-H3-steelman-critic: review #7, critic-side steelman (H3)"]:::audit
   rev_R4_H3_steelman_day["rev:R4-H3-steelman-day: review #7, Day-side steelman (H3)"]:::audit
@@ -1270,11 +1277,10 @@ flowchart RL
   rev_R4_L1_correctness["rev:R4-L1-correctness: correctness review of L1; load-bearing tier"]:::audit
   rev_R4_L1_steelman_critic["rev:R4-L1-steelman-critic: critic-side steelman review of L1; load-bearing tier"]:::audit
   rev_R4_L1_steelman_day["rev:R4-L1-steelman-day: Day-side steelman review of L1; load-bearing tier"]:::audit
-  rev_R4_L1b_correctness["rev:R4-L1b-correctness: review #70, correctness (L1b); load-bearing tier"]:::audit
-  rev_R4_L1b_steelman_critic["rev:R4-L1b-steelman-critic: review #72, critic-side steelman (L1b); load-bearing tier"]:::audit
-  rev_R4_L1b_steelman_day["rev:R4-L1b-steelman-day: review #71, Day-side steelman (L1b); load-bearing tier"]:::audit
   rev_R4_correctness["rev:R4-correctness: review #4, correctness"]:::audit
   rev_R4_new["rev:R4-new: review #4, new checks"]:::audit
+  rev_R4_GAPS_correctness ==>|"undercuts · upheld"| chk_GAP07
+  chk_GAP07b -.->|"undermines · upheld"| chk_GAP07
   rev_R4_GAP07b_correctness ==>|"undercuts · upheld"| chk_GAP07b
   rev_R4_GAP07b_steelman_day ==>|"undercuts · upheld"| chk_GAP07b
   rev_R4_GAP07b_steelman_critic ==>|"undercuts · upheld"| chk_GAP07b
@@ -1297,14 +1303,11 @@ flowchart RL
   rev_R4_L1_correctness ==>|"undercuts · upheld"| chk_L1
   rev_R4_L1_steelman_day ==>|"undercuts · upheld"| chk_L1
   rev_R4_L1_steelman_critic ==>|"undercuts · upheld"| chk_L1
-  rev_R4_L1b_correctness ==>|"undercuts · upheld"| chk_L1b
-  rev_R4_L1b_steelman_day ==>|"undercuts · partly"| chk_L1b
-  rev_R4_L1b_steelman_critic ==>|"undercuts · partly"| chk_L1b
 ```
 
 ## Other: objections to audit checks and unregistered items (part 5)
 
-Objections to chk:L1c, chk:L2, chk:L3, chk:L5, chk:L6, chk:L7, chk:Q93close, chk:R2-term3-ratio, chk:RHclose, chk:RHclose-critics, chk:VID-01-score.
+Objections to chk:L1b, chk:L1c, chk:L2, chk:L3, chk:L5, chk:L6, chk:L7, chk:Q93close, chk:R2-term3-ratio, chk:RHclose, chk:RHclose-critics.
 
 ```mermaid
 flowchart RL
@@ -1314,6 +1317,7 @@ flowchart RL
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
   C["C: European aDNA shows ~zero fixations from intermediate freque…"]:::day
+  chk_L1b["chk:L1b: T2T rerun of L1: GENCODE v35 CAT on hs1 against mPanTro3 (Ca…"]:::audit
   chk_L1c["chk:L1c: alignment method against human-chimp dN/dS (Day's protein-gu…"]:::audit
   chk_L2["chk:L2: L2: sourced proxies for human hardness h (route (a) populati…"]:::audit
   chk_L3["chk:L3: L3: asymptotic-MK alpha on the human lineage against the A2e…"]:::audit
@@ -1324,7 +1328,9 @@ flowchart RL
   chk_R2_term3_ratio["chk:R2-term3-ratio: R2 note comparing Term 3 with Haldane + d (7.7×, corrected t…"]:::audit
   chk_RHclose["chk:RHclose: the owner's 'remotely close' RH rule applied to Day's Q96 (C…"]:::audit
   chk_RHclose_critics["chk:RHclose-critics: the same rule applied to critic statements: Hancock RH-15 (H…"]:::audit
-  chk_VID_01_score["chk:VID-01-score: scoring of the Gutsick Gibbon panel (AqC1ZM4icms, GGR-01..GG…"]:::audit
+  rev_R4_L1b_correctness["rev:R4-L1b-correctness: review #70, correctness (L1b); load-bearing tier"]:::audit
+  rev_R4_L1b_steelman_critic["rev:R4-L1b-steelman-critic: review #72, critic-side steelman (L1b); load-bearing tier"]:::audit
+  rev_R4_L1b_steelman_day["rev:R4-L1b-steelman-day: review #71, Day-side steelman (L1b); load-bearing tier"]:::audit
   rev_R4_L1c_correctness["rev:R4-L1c-correctness: review #73, correctness (L1c); load-bearing tier"]:::audit
   rev_R4_L1c_steelman_critic["rev:R4-L1c-steelman-critic: review #75, critic-side steelman (L1c); load-bearing tier"]:::audit
   rev_R4_L1c_steelman_day["rev:R4-L1c-steelman-day: review #74, Day-side steelman (L1c); load-bearing tier"]:::audit
@@ -1340,11 +1346,10 @@ flowchart RL
   rev_R4_Q93close_combined["rev:R4-Q93close-combined: review #81, combined (Q93close); low-stakes tier"]:::audit
   rev_R4_RHclose_combined["rev:R4-RHclose-combined: review #62, combined (RHclose); low-stakes tier"]:::audit
   rev_R4_RHclose_critics_combined["rev:R4-RHclose-critics-combined: review #63, combined (RHclose-critics); low-stakes tier"]:::audit
-  rev_R4_VID_01_score_R9_check["rev:R4-VID-01-score-R9-check: review #86, fresh-reviewer check of lead ruling R-9 (the gov…"]:::audit
-  rev_R4_VID_01_score_correctness["rev:R4-VID-01-score-correctness: review #83, correctness (VID-01-score); three-review tier by…"]:::audit
-  rev_R4_VID_01_score_steelman_critic["rev:R4-VID-01-score-steelman-critic: review #85, critic-side steelman (VID-01-score); three-revie…"]:::audit
-  rev_R4_VID_01_score_steelman_day["rev:R4-VID-01-score-steelman-day: review #84, Day-side steelman (VID-01-score); three-review t…"]:::audit
   rev_R4_correctness["rev:R4-correctness: review #4, correctness"]:::audit
+  rev_R4_L1b_correctness ==>|"undercuts · upheld"| chk_L1b
+  rev_R4_L1b_steelman_day ==>|"undercuts · partly"| chk_L1b
+  rev_R4_L1b_steelman_critic ==>|"undercuts · partly"| chk_L1b
   rev_R4_L1c_correctness ==>|"undercuts · upheld"| chk_L1c
   rev_R4_L1c_steelman_day ==>|"undercuts · partly"| chk_L1c
   rev_R4_L1c_steelman_critic ==>|"undercuts · partly"| chk_L1c
@@ -1364,16 +1369,11 @@ flowchart RL
   rev_R4_RHclose_combined ==>|"undercuts · upheld"| chk_RHclose
   rev_R4_RHclose_combined ==>|"undercuts · partly"| chk_RHclose
   rev_R4_RHclose_critics_combined ==>|"undercuts · upheld"| chk_RHclose_critics
-  rev_R4_VID_01_score_steelman_day ==>|"undercuts · upheld"| chk_VID_01_score
-  rev_R4_VID_01_score_steelman_day ==>|"undercuts · upheld"| chk_VID_01_score
-  rev_R4_VID_01_score_correctness ==>|"undercuts · upheld"| chk_VID_01_score
-  rev_R4_VID_01_score_steelman_critic ==>|"undercuts · upheld"| chk_VID_01_score
-  rev_R4_VID_01_score_R9_check ==>|"undercuts · upheld"| chk_VID_01_score
 ```
 
 ## Other: objections to audit checks and unregistered items (part 6)
 
-Objections to chk:X1, chk:XT, x:darwinzdf42-hitchhiking, x:dawkins-weasel, x:eugine-sqrtN.
+Objections to chk:VID-01-score, chk:X1, chk:XT, x:darwinzdf42-hitchhiking, x:dawkins-weasel, x:eugine-sqrtN.
 
 ```mermaid
 flowchart RL
@@ -1387,8 +1387,13 @@ flowchart RL
   D9a["D9a: Dawkins's Weasel actually demonstrates the opposite of its p…"]:::day
   H4["H4: Worden's O(1) bits per generation is exactly the Haldane-sca…"]:::day
   chk_GAP02["chk:GAP02: sweep-scan detection window: expected detectable completed s…"]:::audit
+  chk_VID_01_score["chk:VID-01-score: scoring of the Gutsick Gibbon panel (AqC1ZM4icms, GGR-01..GG…"]:::audit
   chk_X1["chk:X1: arithmetic and internal-validity audit of every numeric crit…"]:::audit
   chk_XT["chk:XT: cross-tool replication of the k-vs-mu and fixation-time resu…"]:::audit
+  rev_R4_VID_01_score_R9_check["rev:R4-VID-01-score-R9-check: review #86, fresh-reviewer check of lead ruling R-9 (the gov…"]:::audit
+  rev_R4_VID_01_score_correctness["rev:R4-VID-01-score-correctness: review #83, correctness (VID-01-score); three-review tier by…"]:::audit
+  rev_R4_VID_01_score_steelman_critic["rev:R4-VID-01-score-steelman-critic: review #85, critic-side steelman (VID-01-score); three-revie…"]:::audit
+  rev_R4_VID_01_score_steelman_day["rev:R4-VID-01-score-steelman-day: review #84, Day-side steelman (VID-01-score); three-review t…"]:::audit
   rev_R4_X1_correctness["rev:R4-X1-correctness: review #12, correctness (X1)"]:::audit
   rev_R4_X1_rule_audit["rev:R4-X1-rule-audit: review #12, blind audit of the verdict rule (X1)"]:::audit
   rev_R4_X1_steelman_critic["rev:R4-X1-steelman-critic: review #12, critic-side steelman (X1)"]:::audit
@@ -1397,6 +1402,11 @@ flowchart RL
   x_darwinzdf42_hitchhiking["x:darwinzdf42-hitchhiking: DarwinZDF42: selective sweeps fix many loci at once, mostly …"]:::critic
   x_dawkins_weasel["x:dawkins-weasel: Dawkins's Weasel program (1986): cumulative selection reache…"]:::literature
   x_eugine_sqrtN["x:eugine-sqrtN: Commenter 'Eugine' at Tree of Woe: 'Vox is wrong about paral…"]:::critic
+  rev_R4_VID_01_score_steelman_day ==>|"undercuts · upheld"| chk_VID_01_score
+  rev_R4_VID_01_score_steelman_day ==>|"undercuts · upheld"| chk_VID_01_score
+  rev_R4_VID_01_score_correctness ==>|"undercuts · upheld"| chk_VID_01_score
+  rev_R4_VID_01_score_steelman_critic ==>|"undercuts · upheld"| chk_VID_01_score
+  rev_R4_VID_01_score_R9_check ==>|"undercuts · upheld"| chk_VID_01_score
   rev_R4_X1_correctness ==>|"undercuts · upheld"| chk_X1
   rev_R4_X1_steelman_day ==>|"undercuts · upheld"| chk_X1
   rev_R4_X1_steelman_critic ==>|"undercuts · upheld"| chk_X1
@@ -1421,10 +1431,10 @@ This uses grounded semantics (Dung 1995): an argument is *accepted* when every a
 | Side | as argued: accepted / rejected / undecided | audited, strict: accepted / rejected / undecided | audited, lenient: accepted / rejected / undecided |
 |---|---|---|---|
 | literature (24) | 18 / 6 / 0 | 24 / 0 / 0 | 18 / 6 / 0 |
-| day (102) | 40 / 61 / 1 | 70 / 32 / 0 | 45 / 57 / 0 |
+| day (102) | 39 / 61 / 2 | 70 / 32 / 0 | 44 / 57 / 1 |
 | ally (13) | 2 / 11 / 0 | 10 / 3 / 0 | 5 / 8 / 0 |
 | critic (64) | 37 / 26 / 1 | 62 / 2 / 0 | 46 / 18 / 0 |
-| audit (175) | 114 / 60 / 1 | 115 / 60 / 0 | 115 / 60 / 0 |
+| audit (177) | 115 / 60 / 2 | 117 / 60 / 0 | 116 / 60 / 1 |
 
 **Support is not modelled by Dung's framework.** A claim can be *accepted* (no surviving direct objection) while claims it rests on are rejected. The last column lists those rejected supports (lenient reading), so read both together. ROOT, for instance, draws few direct objections; most objections target its supports.
 
@@ -1467,7 +1477,7 @@ Load-bearing claims are in **bold**.
 | A5g | day | accepted | accepted | accepted | – |
 | A5h | day | rejected | rejected | rejected | – |
 | A6 | day | accepted | accepted | accepted | – |
-| **B** | day | accepted | accepted | accepted | B1, B2, B4, B9, F |
+| **B** | day | undecided | accepted | undecided | B1, B2, B4, B9, F |
 | **B1** | day | rejected | rejected | rejected | B1a |
 | B1a | day | rejected | rejected | rejected | – |
 | **B1c** | literature | accepted | accepted | accepted | B1 |
@@ -1627,7 +1637,9 @@ Load-bearing claims are in **bold**.
 | chk:A2e | audit | rejected | rejected | rejected | – |
 | chk:A2e-alpha | audit | rejected | rejected | rejected | – |
 | chk:A2e-alpha-uricchio | audit | rejected | rejected | rejected | – |
+| chk:A2e-ext-D56 | audit | accepted | accepted | accepted | – |
 | chk:A2e-fidelity | audit | rejected | rejected | rejected | – |
+| chk:B-int-D56 | audit | undecided | accepted | undecided | – |
 | chk:B0 | audit | rejected | rejected | rejected | – |
 | chk:B0.4 | audit | rejected | rejected | rejected | – |
 | chk:B1 | audit | rejected | rejected | rejected | – |

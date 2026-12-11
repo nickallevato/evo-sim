@@ -47,7 +47,7 @@ flowchart TD
   style n_A2d fill:#dbeafe,stroke:#1d4ed8
   n_A2d --> n_A2
   n_A2d -.->|attacks| n_A2e
-  n_A2e["A2e: The LTEE rate is an empirical ceiling on what evolution can <br/><small>day · int:non-sequitur · fid:unverifiable (scoped) · ext:pending</small>"]
+  n_A2e["A2e: The LTEE rate is an empirical ceiling on what evolution can <br/><small>day · int:non-sequitur · fid:unverifiable (scoped) · ext:contested (scoped, leaning contradicted, very-low certainty)</small>"]
   style n_A2e fill:#fde2c8,stroke:#b45309,stroke-width:3px
   n_A2e --> n_A
   n_A2e -->|supports| n_A
@@ -198,7 +198,8 @@ A value marked `(scoped)` above holds only within this ruled scope (`verdict_sco
 
 | Claim | Field | Value | Scope (verbatim) |
 |---|---|---|---|
-| A2e | fidelity | unverifiable (scoped) | the A2e ceiling passage (MITTENS 3.0 s1-s2, Statement quotes Q130 and Q131 and the premises their paragraphs give), not the s3 G_f data citations (scored at A2, A2a, A2b); reading fixed by the formal statement (Day's own bound), so not reading-dependent; one uncited non-standard number (LTEE Ne) sets the value and three cited works are not held; owner approval pending |
+| A2e | fidelity | unverifiable (scoped) | the A2e ceiling passage (MITTENS 3.0 s1-s2, Statement quotes Q130 and Q131 and the premises their paragraphs give), not the s3 G_f data citations (scored at A2, A2a, A2b); reading fixed by the formal statement (Day's own bound), so not reading-dependent; one uncited non-standard number (LTEE Ne) sets the value and three cited works are not held; owner-approved (D-56) |
+| A2e | external | contested (scoped, leaning contradicted, very-low certainty) | contested, leaning contradicted, for the per-generation any-effect-size adaptive count (A2e's formal statement): bias-corrected relays clear Day's flip of 191 by 5.6x (Uricchio lower HPD, N2; 1.57x at the narrowest stacked sensitivity), the audit's own aMK (L3) puts the point below it (band B5); very-low certainty (M0), a reproduction; strong-only and fitness-weighted readings contested |
 | A4d | internal | holds (scoped) | Scope: a token search of the re-fetched, sha256-matched MITTENS 3.0 (22bb4ef8...), reading (c) governing: `holds` as to the absence of the symbol `d` and of any d multiplier on the generation count, not as to the absence of an overlap correction, which survives by citation inside the s8.6 rate; reading (a) is an extended reading and may not set the field or the headline (rule RD line 202) |
 | A4e | internal | holds (scoped) | overlap is absorbed by Ne or modelled directly (Moran) is a coherent reply to the book/Duffy d; conditional on the speaker's recollection. |
 | A5b | external | contested (scoped) | linear only under free recombination in tested range; asexual a = 0.23-0.34 |

@@ -4321,3 +4321,35 @@
   fate_date:
   fate_locator: "Reviewed (#108, D-54 check 2341686), fix-passed (3e5786e) and integrated 2026-12-11; C external contested -> contradicted (scoped, reading-dependent)"
 
+
+- id: L-audit-bint-2026
+  label: "Audit B internal (D-56 integration): Q157 under S_L holds, scoped to the census ceiling at the lineage duration; reading C non-sequitur; B's title claim RH3; reverses D-15's recorded effect"
+  side: audit
+  kind: reply
+  date: 2026-12-11
+  claim_ids: [B]
+  locator: "research/checks/results/R4-B-internal.md; results/B-A2e-integration-plan.md section 1"
+  quote: "the neutral substitutions cannot be finished, because the pipe that would finish them never fills"
+  parents:
+    - {id: L-audit-rhclose-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (EVO-73, EVO-83), fix-passed (d98e923) and integrated 2026-12-11 (D-56); B internal pending -> holds (scoped, reading-dependent)"
+
+- id: L-audit-a2eext-2026
+  label: "Audit A2e external (D-56 integration): contested, leaning contradicted (scoped, very-low certainty), by L3's registered rule applied to A-R5's contradicted"
+  side: audit
+  kind: reply
+  date: 2026-12-11
+  claim_ids: [A2e]
+  locator: "research/checks/results/R4-A2e-alpha.md; results/R4-L3.md section 6; results/B-A2e-integration-plan.md section 2"
+  quote: "It is an unattainable ceiling, the absolute best-case scenario"
+  parents:
+    - {id: L-audit-l3-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (EVO-74, L3 #93-#95) and integrated 2026-12-11 (D-56); A2e external pending -> contested, leaning contradicted (scoped)"
