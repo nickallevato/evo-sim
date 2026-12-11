@@ -4,3 +4,6 @@ host: builder (owner D-49), 3 workers beside L5-C1a; registration names na-workh
 27ca397e77df67fb8efd0a082adf01b9  research/checks/f8c_m105_overlap_sweep.py
 fd3967f5d7eecc5c30f133c6e4235597  research/checks/wf.py
 1b05d9c244d7d056a9d66396e7738668  research/checks/wf_hc.py
+finished (collected) Fri Dec 11 06:14:45 AM UTC 2026; md5:
+9dcf1cd229d2c7b7f9150b3b2fb64e1f  research/checks/results/raw/f8c_m105.json
+83759d54658ac898ac04b31ae9939fdf  research/checks/results/raw/f8c_m105.out

@@ -1,0 +1,51 @@
+f8c M-105: 10 cells, workers=3, mode=main
+  done cal_B20: n=2000 n_fix=956 censored=0 cpu=102.1s rss=56MB
+  done N0_B20: n=480000 n_fix=807 censored=0 cpu=496.9s rss=96MB
+  done cal_B100: n=2000 n_fix=1002 censored=0 cpu=573.3s rss=56MB
+  done V1_B100_2Ns30: n=80000 n_fix=1242 censored=0 cpu=147.9s rss=96MB
+  done V1_B1000_2Ns300: n=65000 n_fix=1011 censored=0 cpu=204.7s rss=96MB
+  done cal_B1000: n=400 n_fix=202 censored=0 cpu=1671.3s rss=53MB
+  done V3_B100_2Ns30: n=60000 n_fix=1175 censored=0 cpu=110.6s rss=96MB
+  done V3_B1000_2Ns300: n=55000 n_fix=1053 censored=0 cpu=170.7s rss=96MB
+  done V1_B100_2Ns3: n=980000 n_fix=1530 censored=0 cpu=1880.4s rss=96MB
+  done V3_B100_2Ns3: n=780000 n_fix=1531 censored=0 cpu=1469.6s rss=96MB
+life table e0=32.0: T=29.7087 y, Day d=0.7890 (1/d=1.2674), Vk=2.0715
+E1 B=20: Ne_hat=140.9 +- 2.4 (N_eq_pred 143.4; ratio 0.982) censored=0 -> pass
+E1 B=100: Ne_hat=718.9 +- 12.1 (N_eq_pred 717.1; ratio 1.003) censored=0 -> pass
+E1 B=1000: Ne_hat=6887.0 +- 243.5 (N_eq_pred 7170.8; ratio 0.960) censored=0 -> pass
+E2 N0: P_fix x B T = 0.9990 (z=-0.03); t_fix/(4 Ne_hat) = 1.0224 (n_fix 807, censored 0) -> pass
+engine bands: pass
+V1_B100_2Ns30: s=0.020918 s_gen=0.016282 2Ne_hat s=30.08 n_fix=1242/80000 cens=0 rho_obs=1.2153 (SE_rel 0.0072, tau 0.050) rho_C=1.2145 rho_D=1.2674 -> ND-consistent
+V1_B1000_2Ns300: s=0.020918 s_gen=0.016282 2Ne_hat s=288.13 n_fix=1011/65000 cens=0 rho_obs=1.2413 (SE_rel 0.0066, tau 0.050) rho_C=1.2384 rho_D=1.2674 -> ND-consistent
+V3_B100_2Ns30: s=0.020918 s_gen=0.020702 2Ne_hat s=30.08 n_fix=1175/60000 cens=0 rho_obs=1.0097 (SE_rel 0.0071, tau 0.050) rho_C=1.0081 rho_D=1.2674 -> C
+V3_B1000_2Ns300: s=0.020918 s_gen=0.020702 2Ne_hat s=288.13 n_fix=1053/55000 cens=0 rho_obs=1.0107 (SE_rel 0.0064, tau 0.050) rho_C=1.0089 rho_D=1.2674 -> C
+V1_B100_2Ns3: s=0.0020918 s_gen=0.0016281 2Ne_hat s=3.01 n_fix=1530/980000 cens=0 rho_obs=1.0926 (SE_rel 0.0154, tau 0.050) rho_C=1.1038 rho_D=1.2674 -> C
+V3_B100_2Ns3: s=0.0020918 s_gen=0.0020896 2Ne_hat s=3.01 n_fix=1531/780000 cens=0 rho_obs=0.9791 (SE_rel 0.0143, tau 0.050) rho_C=1.0005 rho_D=1.2674 -> C
+A3 (V3 all C, rho in [0.95,1.07]): hit
+A4 (V1 2Ns3 C, rho in [1.03,1.17]): hit
+A5 (V1 2Ns30/300 ND-consistent): hit
+Day-side prediction (D in V3 cells and V1 2Ns3): bands ['C', 'C', 'C', 'C']
+wall 2304.1s; total cpu 6827.5s
+	Command being timed: "research/.venv/bin/python -I research/checks/f8c_m105_overlap_sweep.py --workers 3 --out research/checks/results/raw/f8c_m105.json"
+	User time (seconds): 6816.54
+	System time (seconds): 12.00
+	Percent of CPU this job got: 296%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 38:24.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 98628
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 5250552
+	Voluntary context switches: 13177
+	Involuntary context switches: 342018
+	Swaps: 0
+	File system inputs: 328
+	File system outputs: 280
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
