@@ -168,6 +168,37 @@ Nothing here has been requested. Each item needs a prior owner approval in secti
 
 ---
 
+## F. Math map: traceability, rooting, argument ids (D-44, 2026-12-10)
+
+Source: [`math/REVIEW-2026-12-10-traceability.md`](math/REVIEW-2026-12-10-traceability.md), [`math/REMAINING.md`](math/REMAINING.md), [`math/WORKLIST.md`](math/WORKLIST.md). The owner's standard is that every claim's maths is **rooted**: a published paper with the maths, a paper with experiments or data, and a recorded search for other research. Our records then reproduce that maths, and where the claim is a dynamic, a simulation checks it. The calculation is done by a separate math team, **slowly, card by card, as issues come up** ([`math/MATH-TEAM.md`](math/MATH-TEAM.md)).
+
+**Done (2026-12-10, map only):**
+- argument ids (`AR-`) for 1,737 arguments, and `arg_map.py show/test`;
+- the rooting axis and work cards;
+- literature candidates for 16 families;
+- four map passes: 94 objects cite a held paper (from 43), 73 have a linked computed check (from 17), and 214 rejected links are recorded;
+- 88 speakers registered.
+
+**Records re-run, one local thread:** 121 of 121 assert their values, in 27 s total, with a 364 MB peak. 9 fail only their staleness check, because the raw downloads they quote-check are not on this workstation (F9).
+
+| id | Item | Status | Blocker | Next step | Who | Cost |
+|---|---|---|---|---|---|---|
+| F1 | **M-301 / L5-C1a**: does panel ascertainment favour detecting recent sweeps (C1a, reading iv) | queued (pre-registered 1c6e983) | owner go for na-workhorse | `run-on-host`: hostsmoke, then main, 7 workers | operator agent | ≤12 CPU-h, about 2.5 h wall; tokens S |
+| F2 | **Reproduce pilot**: 3 load-bearing cards (M-801 Haldane/Nunney, M-219 divergence/CSAC, M-203 Kimura-Ohta). Each record asserts the paper's own equation or table. Tests MATH-TEAM.md end to end | ready | owner go | Opus agent, one card at a time, local seconds | analyst agent | tokens M |
+| F3 | **Argument map to maths**: tag the 490 defeaters and the standard forms with the object each attacks | ready | — | Sonnet pass, annotation file, then lead merge and spot check | agent | tokens M |
+| F4 | **Variable list draft** (precursor of X-VARLIST / R5 sensitivity table), from `variables:` + `variables_missing:` | ready | — | generate the table; mark inputs with no source | agent | tokens S |
+| F5 | **Parameter keys**: add about 55 objects' missing inputs to parameters.yaml (source, `verified: false`). Verify the 11 literature parameters where the text is held | ready | papers not held (F7) | Sonnet pass | agent | tokens M |
+| F6 | **Second literature search** for the 73 objects outside the 16 families | ready | — | Sonnet, brief like owner-D44-lit-search-1 | agent | tokens M |
+| F7 | **Paper fetch list** (Kimura 1962, Kimura-Ohta 1969, Haldane 1957, Barrick 2009, Matheson et al. 2025, Stephan-Wiehe-Lenz 1992, and others): DOIs and legal sources | list in `literature-candidates.md` | owner fetch (no paywall bypass) | agent prepares a DOI and source table; owner fetches | owner | owner min |
+| F8 | **Simulation designs** (no CPU): M-505 + M-604 shared engine, M-506, then the 10 cross-checks in manifest part 2 | ready | — | `design-check`, pre-register, smoke on host | analyst agent | tokens L; runs ≈ 12 + 2 + 12 CPU-h later |
+| F9 | **Record harness**: 9 records report "raw not held" as stale. Make it a skip, and re-run them on the host that holds `sources/raw` | ready | — | small tool fix | agent | tokens S |
+| F10 | **Automation**: weekly digest runs `arg_map index/cards`; `exit_gap.py` counts open objects (TR-5) | ready | X-TRACE needs owner yes | edit skill and tool | lead | tokens S |
+| F11 | **Person pages with maths**: arguments, `AR-` ids, objects, rooting per person | ready | — | extend `people_pages.py` | agent | tokens S |
+| F12 | **Status board panel**: tier and rooting counts | ready | — | `updN.py` patch, publish via master | operator | tokens S |
+| F13 | **Owner decisions** | needs owner | — | (a) X-TRACE gap item; (b) required level per kind of maths (README); (c) non-math categories for 31 arguments (7 proposals); (d) speaker sides: keruru, 4 Reddit users marked ally, jnpha unknown; (e) F1/F2 go; (f) F7 fetches | owner | owner min |
+
+**Order:** F13(e) → F1 ∥ F2 → F3 → F4 → F5 → F6 → F8 → F9 to F12. F1 runs on na-workhorse while F2 runs locally. F3 to F6 run one Sonnet agent at a time, because they share `objects.yaml`. Each step updates `math/WORKLIST.md`, and progress is the card count.
+
 ## E. Path to R5 and the simulator phase
 
 Exit criteria (from `PLAN.md` "Exit the research phase when"): every load-bearing claim has a reviewed check and three verdicts; every critic and ally argument is mapped; the gap list is closed or recorded as inaccessible; the variable list is final; and, proposed, a criticality pass on the R5 draft with no CRITICAL finding open and every MAJOR closed or owner-accepted. Branches may graduate independently.
@@ -177,7 +208,7 @@ Exit criteria (from `PLAN.md` "Exit the research phase when"): every load-bearin
 3. **Apply proposals a-c, and d if chosen, under the rule freeze** (B1-B4): cooling-off, three-review re-score of every load-bearing verdict moved, new rule revision.
 4. **Outside seats, if approved** (C2-C4, D1-D3): send; record replies verbatim; run B6.
 5. **Close or accept every CRITICAL and MAJOR finding** (section B and the five owner-blocked ones). Exit: the register in `criticality/README.md` shows none open, or the owner's acceptance in `DECISIONS.md`.
-6. **Draft R5** (`R5-draft.md`): verdicts per branch, balance ledger, sensitivity table that becomes the simulator variable list (N, N_e, mu, L, s distribution, dominance, recombination, generation time, start state, demography, T, divergence-counting rule, mutator alleles), using the ROOT aggregation and stopping rule (B5).
+6. **Draft R5** (`R5-draft.md`), with the variable list built from the math map (section F4) and a "rooted / not yet rooted" column per verdict from `math_trace.py`: verdicts per branch, balance ledger, sensitivity table that becomes the simulator variable list (N, N_e, mu, L, s distribution, dominance, recombination, generation time, start state, demography, T, divergence-counting rule, mutator alleles), using the ROOT aggregation and stopping rule (B5).
 7. **Criticality pass on the R5 draft**, by a reviewer who did not integrate it, with its findings kept in their own section (and the Triveritas critique re-run on the R5 text). Exit: criterion in step 5 met on the draft.
 8. **Exit the research phase, then the simulator phase:** brainstorming, spec, plan. No simulator code before step 7 (AGENTS.md).
 
