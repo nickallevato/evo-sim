@@ -117,6 +117,45 @@ Status key: **remediated** = the fix that changes no rule, vocabulary or verdict
 
 **Concordance** (over the 10 findings): repeats an earlier finding with new evidence 6 (MA-21, MA-22, MA-24, MA-25, MA-29, MA-30); new 4 (MA-23, MA-26, MA-27, MA-28). **Closed by this pass:** MA-12, ST-08, ST-09. **Remediated, not closed:** ST-10. **Disagreement in part:** with ST-07's reading that the failure record never helps Day (a registered move against him was withheld on the audit's own severity note), and it confirms ST-01 against MA-04's remedy (pushed registration raised the `blind` count by four and made no unreachable band reachable). **Held back:** proposal l (a fairer Day-side criterion for FM10; could move FM10 and ROOT-FM external, both load-bearing) and proposal m (an operational test for "extended reading"), both under the rule-freeze procedure. **New open owner decisions:** O-24 to O-27.
 
+## Findings of the 2026-12-11 method audit (pass viii: the batch of 2026-12-10/11)
+
+*Added 2026-12-11. File: [`METHOD-AUDIT-2026-12-11.md`](METHOD-AUDIT-2026-12-11.md). Scope: commits `cf9e0b0..8a01f39`. Checks: F8d, F8b, F8c, L5-C1a, F8e and F8a (reviews #99 to #104). The math-map work of D-44 to D-49 is examined as process only. Reviewer: a fresh same-model instance, not blind, not the integrator. No verdict, rule or claim changed.*
+
+**Sound.**
+- Six of six script md5s and every hashed output match the host records.
+- Every registration was committed before its launch.
+- Post hoc work is labelled.
+- The reviews found 13 MAJOR items before integration, all in interpretation. They also corrected the lead (L1).
+- "Who this helps" has 38 Day bullets, 34 critic bullets and 53 for both sides.
+- The F8b reachability pre-check stopped a non-discriminating simulation before it ran.
+
+**"No verdict moved" in six checks** is warranted check by check. It is partly built in: three registrations could move no field. Where the registrations were asymmetric, the stasis protected Day's `contested` (MA-31).
+
+| ID | Severity | Finding (short) | Status | Who | Concordance |
+|---|---|---|---|---|---|
+| MA-31 | MAJOR | In both checks that could move a field (F8a s5, L5-C1a s5), a Day outcome carried a direct registered move. The mirror critic outcome carried "stays contested", "the lead's call" or a prior ruling, and L5-C1a's sensitivities were tilted against CRITIC. F2 (load-bearing) and Gc stayed `contested` by the lead's discretion | proposal | agent (F8f brief now), then owner | new. Proposal n |
+| MA-32 | MAJOR | Day-side outcomes unreachable or near-unreachable in four of six checks: F8a hard (identity), F8c strong selection, F8d D1 (theorem domain), F8e DAY-E1. On the critic side: F8b, caught by its pre-check | open | agent (design) | repeats ST-05, MA-24 |
+| MA-33 | MAJOR | Rule RD has two criteria ("closest to literally true", "best supported") with no precedence. Field readings were chosen by either: F8a soft and the F8c evo005 sentence by text (against Day), A4c by text (for Duffy), F8d by defensibility (for Day). This decides F2 if F8f licenses a move | proposal | agent, then owner | repeats MA-22, AS-04. Proposal m' |
+| MA-34 | MINOR | F8a's main run started 2 min 15 s before its registration reached a remote (worktree commits; D-51 tags are author-dated). F8b's script and output were pushed together. PREREG-STATUS has none of the six checks | open | agent (integrator); owner (O-31) | repeats MA-25 |
+| MA-35 | MINOR | The lead is author, briefer and judge. It ruled on L5-C1a before the review and filled F8e Block R itself, which was integrated unreviewed. Four of six review briefs are not in git | open | agent | repeats MA-21 |
+| MA-36 | MINOR | Write-up MAJORs favoured critics 9 to 4; design asymmetries favoured Day. Side tallies are Day 0 of 7 and critics 6 of 7, all on audit-written predictions; four write-ups print them without the gloss | open | agent | repeats MA-29, MA-06 |
+| MA-37 | MINOR | Three drifts in nine sampled edits: the A4c ruling attribution, stale "F8a in progress" text in four claims, and the C1a/RESULTS rho range without "hard s = 0.03 near 0" | open | agent (integrator) | repeats MA-28 |
+| MA-38 | MINOR | Cited held raw copies are missing: evo005 was re-fetched, while `gene-flow@L3` was integrated unchecked. 43 of 76 cited raw directories are absent from the workstation | open | agent (lead) | new |
+| MA-39 | MINOR | Math-map spot checks have no stated sample size (F3: 6 of 490). Public ELI text is not regenerated after integrations | proposal | owner | new. Proposal o |
+| MA-40 | COSMETIC | Documents disagree with practice or with each other: concurrency (1 against about 3), items in flight, the load-bearing "Do not", criticality cadence (D-38 against `close-batch`), a saturated `Gap: owner` trailer, stale board sections | needs owner | owner (O-30, O-32) | repeats MA-30, MA-20 |
+
+**Counts (10 findings).** By severity: MAJOR 3, MINOR 6, COSMETIC 1. By status: proposal 3 (MA-31, MA-33, MA-39), open 6 (MA-32, MA-34 to MA-38), needs owner 1 (MA-40). None is closed.
+
+**Concordance.**
+- Repeats with new evidence: 7.
+- New: 3 (MA-31, MA-38, MA-39).
+- Closed by this pass: none. B56 and B57 are still undone.
+- MA-23 and MA-26 are overtaken by D-40 and recommended for recording as owner-accepted.
+- Confirmed from pass vii: the reviews correct the lead in both directions, and reachability failures concentrate on Day's side.
+- Disagreement in part: with ST-07, since R1 and two stops kept Day statements out of error.
+- Held back: proposals n (mirror-move test), m' (RD precedence) and o (spot-check sample size).
+- New open owner questions, written in the audit file for the lead to copy into `DECISIONS.md`: O-30 (concurrency and items in flight after D-50), O-31 (whether worktree registrations must be pushed before launch), O-32 (criticality cadence).
+
 ## The Triveritas critique: what it is and what it found
 
 **What it is.** Day's own critique system, published with the listed co-author "Claude Athos" in February and March 2026: "The Triveritas holds that a claim merits warranted assent if and only if it satisfies three jointly necessary conditions: logical validity (L), mathematical coherence (M), and empirical anchoring (E)." (Q203, [`quotes-day.md`](../sources/quotes-day.md)). He uses it to pass or fail theories, papers and other people's arguments, first as three pass/fail tests and later as 0 to 100 scores. Each leg exists in three versions in his texts, with three different pass marks (50, 60, 90).
