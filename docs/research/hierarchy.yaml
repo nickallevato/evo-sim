@@ -3146,6 +3146,10 @@ nodes:
     internal: holds
     fidelity: n/a
     external: contested
+  verdict_scope:
+    external: 'Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote''s own words, gives
+      S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested;
+      value unchanged'
   claim_file: docs/research/claims/F2-multi-locus-interference-feasibility.md
 - id: F3
   title: t ≈ (2/s) ln(2Ne) for a beneficial allele (called "Kimura's equation")
@@ -3760,6 +3764,10 @@ nodes:
     internal: non-sequitur
     fidelity: n/a
     external: contested
+  verdict_scope:
+    external: 'Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote''s own words, gives
+      S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested;
+      value unchanged'
   claim_file: docs/research/claims/Gc-pipeline-cap-230-sweeps.md
 - id: Gd
   title: Only 2% of beneficial mutations escape drift, so sustaining the pipeline requires about 7.8 million beneficial mutations to arise

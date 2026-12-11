@@ -6522,3 +6522,30 @@
   counter: []
   note: 'Applied in the fix pass da89938; lead ruling on conflict 1 in briefs/A2e-analyst-4.md.'
   hierarchy_edge: false
+# ---------------------------------------------------------------- R4 F8a (added 2026-12-11; research/checks/results/R4-F8a.md, review #104)
+- id: d498
+  attacker: chk:F8a
+  target: Gc
+  target_part: P1
+  type: undermining
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-F8a.md Results (soft arm), Readings
+  audit_status: partly
+  audit_basis: 'Gc and F2 external stay contested; soft S-C under reading (a) n_mid, S-U leaning critic under reading (b) n_seg (reading-dependent); N = 1000, s = 0.01, one 36.8 M line; N = 1e4, other DFEs and epistasis untested; hard arm H-U (not a test of the cap)'
+  counter: []
+  note: 'No throughput cap near 230 intermediate-frequency loci on a human-length map at N = 1000: R_int 0.943 at n_mid 267 and 0.900 at 526; the model crosses 0.5 only between n_mid 3006 and 4791, 13-21x Day''s 230 (credit to the critics, magnitude).'
+  hierarchy_edge: false
+- id: d499
+  attacker: chk:F8a
+  target: F2
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-F8a.md Who this helps (Day side)
+  audit_status: partly
+  audit_basis: 'F2 external stays contested; interference binds on the human map at high load (R_int 0.426 at n_mid 4791) and on one 1.5 M group (0.443 at n_mid 338, if the whole beneficial supply sat on it); a < 1 everywhere (M-505, A-M at DFE mean 0.01, conditional on the DFE mean, R-SENS-003)'
+  counter: []
+  note: 'Credit to Day (mechanism): parallelism without interference is not what the model shows at high load; sublinearity holds in every pair as E7#q3 says qualitatively. It does not support a cap near 230 at N = 1000.'
+  hierarchy_edge: false

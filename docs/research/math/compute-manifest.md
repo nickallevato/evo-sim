@@ -133,7 +133,7 @@ Engines: four rows share the `b3_N_vs_Ne.py` / `b1_start_state.py` neutral WF, a
   - For the critics: the limit is the inputs (Ne 500, new mutations only, mu_b ≤ 1e-6), not the s zones.
   - Next: a record and the object's status move, through a write-up.
 - **M-301 (§3): done 2026-12-11** (F1 / L5-C1a). Ran on builder with 4 workers, 4.57 h task time; write-up `R4-L5-C1a.md` (review #102, fix pass 0f017db). Band CRITIC, SENSITIVE; V-iw failed; no verdict field moves. The earlier note that builder's venv lacked scipy is superseded.
-- **M-505 + M-604 (§1-§2):** design and run in progress (F8a).
+- **M-505 + M-604 (§1-§2): done 2026-12-11** (F8a). Registered `f8a_m505_m604.py` (2e902fa; pre-run post hoc 7827def) ran on na-workhorse, 148 tasks, 29.4 CPU-h; write-up `R4-F8a.md` (review #104, fix pass c76ee7f). M-604 soft S-C reading-dependent (S-U under n_seg), hard H-U (not a test of the cap); n_mid* between 3006 and 4791; M-505 band A-M (a = 0.875), conditional on the DFE mean (R-SENS-003). No verdict field moves. M-604 set to open (not resolved: one N, one DFE); M-505 stays blocked.
 
 ## Queue note 2026-12-10 (D-49 W7, roadmap F8): part 2 designed and registered, mains not launched
 Brief: `research/checks/briefs/owner-D49-batch.md` (W7). Two of the ten rows need a simulation and are registered; eight are answered by an existing computed check or by arithmetic, and none is designed for them. No main has run: na-workhorse is busy with F8a and builder with L5-C1a. The lead launches when a host frees up.

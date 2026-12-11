@@ -47,5 +47,7 @@ Arithmetic audit (python3 -I, scratch). Review: pending.
 
 R4 G1 (research/checks/results/R4-G1.md): this is the "any n of M" calculation; supply fraction 3.4e-5 on Gd's 2.3e11 basis (1.7e-5 on 4.5e11). Review: `research/checks/REVIEW.md` (review #5, 2026-10-08).
 
+R4 F8a (research/checks/results/R4-F8a.md; review #104, 2026-12-11; registered f8a_m505_m604.py 2e902fa, fix pass c76ee7f; the pre-registration rests on local-only worktree commits, R4-F8a ruling 3): evidence only. The hard arm concerns load and persistence, not interference, and is H-U (not a test of the 230 cap): under reading (b), at R >= 10, linkage on a human-length map did not change persistence or load. It supplies no input to the drift-input constraint of this claim. No verdict field moves.
+
 ## Simulator variables implied
 - Beneficial-mutation fraction and s distribution as inputs.

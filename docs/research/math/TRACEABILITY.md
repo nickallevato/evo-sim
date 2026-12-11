@@ -29,7 +29,7 @@ Gaps against the standard (an object can have several): reproduce 129, search 73
 Load-bearing nodes: 33; by tier T3 2, T4 31.
 Objects with `variables:` filled: 81 of 162. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 74; computed (name a script): 69; stochastic: 43. Computed R4 checks with no object-level link: 16. R4 write-ups linked nowhere (no object, no claim file): 9.
+R4 write-ups: 75; computed (name a script): 70; stochastic: 44. Computed R4 checks with no object-level link: 16. R4 write-ups linked nowhere (no object, no claim file): 9.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -80,11 +80,11 @@ R4 write-ups: 74; computed (name a script): 69; stochastic: 43. Computed R4 chec
 | C2 | non-sequitur | unverifiable | contested | T4 (T4 / T4) |  | R4-H-C2, R4-X1-rescore, R4-X1-verdict-rule |
 | C2a | holds | unverifiable | contested | T4 (T4 / T4) |  | R4-H-C2 |
 | E5 | holds | accurate | supported | T3 (T3 / T3) | M-503 | R4-X1-rescore, R4-X1-verdict-rule, R4-E5E6, R4-E5-external |
-| E6 | holds | unverifiable | pending | T4 (T3 / T4) | M-503, M-505 | R4-E5E6, R4-F8e |
+| E6 | holds | unverifiable | pending | T4 (T3 / T4) | M-503, M-505 | R4-E5E6, R4-F8e, R4-F8a |
 | F | holds | partial | contested | T4 (T4 / T4) |  | R4-F2-A, R4-X1-rescore, R4-X1-verdict-rule |
 | F1 | holds | n/a | contested | T4 (T4 / T4) |  | R4-F1b |
 | F1a | non-sequitur | n/a | pending | T4 (T4 / T4) |  | R4-F1b, R4-F1a |
-| F2 | holds | n/a | contested | T4 (T0 / T4) | M-604 | R4-F2-A, R4-H2-hard, R4-GAPS-04-07-02 |
+| F2 | holds | n/a | contested | T4 (T0 / T4) | M-604 | R4-F2-A, R4-H2-hard, R4-GAPS-04-07-02, R4-F8a |
 | F3a | holds | misread | contested | T3 (T3 / T3) |  | R4-F3a |
 | FM10 | pending | n/a | contested | T4 (T4 / T4) |  | R4-FM, R4-FMnull |
 | H | holds | partial | contested | T4 (T4 / T4) |  | R4-H-C2, R4-H2-hard, R4-GAPS-04-07-02, R4-H3-human, R4-H8, R4-HF |
@@ -178,13 +178,13 @@ R4 write-ups: 74; computed (name a script): 69; stochastic: 43. Computed R4 chec
 | M-502 | empirical | lookup | resolved | T2 | R2 | T2+R3 | reproduce, variables | 1/6/0/0 |  | Barrick2009, Good2017*, Tenaillon2016* | E, E8 |
 | M-503 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-E5-external, R4-L6 | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E5, E6, E7, E9, E10 |
 | M-504 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E8, A2g |
-| M-505 | inference | simulation | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-F2-A, R4-F8e | Barrick2009, DesaiFisher2007, Good2017*, Tenaillon2016* | E, E3, E6, E7, E9, A5b |
+| M-505 | inference | simulation | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-F2-A, R4-F8e, R4-F8a | Barrick2009, DesaiFisher2007, Good2017*, Tenaillon2016* | E, E3, E6, E7, E9, A5b |
 | M-506 | formula | derivation | resolved | T3 | R1 | T4+R3 | papers, reproduce, variables, sim | 0/2/3/0 | R4-F8b | DesaiFisher2007 | E2 |
 | M-507 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, variables, sim | 0/5/2/0 |  | Cannings1974, KimuraOhta1969* | E4, F6 |
 | M-601 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/2/0/0 | R4-F1b, R4-F3a | Good2017*, Kimura1962*, KimuraOhta1969* | F, F1a, F3 |
 | M-602 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 4/1/0/0 | R4-F1a, R4-F1b, R4-F3a | Kimura1962* | F1a |
 | M-603 | parameter | lookup | resolved | T3 | R2 | T2+R3 | reproduce | 2/1/1/0 | R4-F3a | EyreWalker2006, Zeng2021* | F1a, F3a |
-| M-604 | empirical | simulation | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-F2-A, R4-H2-hard, R4-G1, R4-GAPS-04-07-02 | DesaiFisher2007, Good2017* | F2, Gc, Gd, H9 |
+| M-604 | empirical | simulation | open | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-F2-A, R4-H2-hard, R4-G1, R4-GAPS-04-07-02, R4-F8a | DesaiFisher2007, Good2017* | F2, Gc, Gd, H9 |
 | M-605 | inference | derivation | resolved | T4 | R2 | T2+R3 | reproduce, variables | 1/4/0/0 | R4-F2-A | Kimura1962*, Kimura1968 | F, F4a |
 | M-606 | formula | lookup | resolved | T2 | R2 | T4+R3 | reproduce, variables, sim | 1/2/1/0 |  | KimuraOhta1969* | F5 |
 | M-701 | formula | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search, variables | 0/3/0/0 | R4-G1 |  | G, Ge |

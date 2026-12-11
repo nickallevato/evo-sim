@@ -11,7 +11,9 @@ status: reviewed
 verdicts:
   internal: non-sequitur   # no derivation given; 230 is exactly the constant that reproduces 157,000 (157,000 x t_transit/T), and the paper works backward from the constraint, so the 'match' is circular (unconditional since R4 X1, 2026-10-09); near-candidates: additive halving 200, s6.1 ceiling 100-200
   fidelity: n/a
-  external: "contested"   # falsifier not met in tested regime; ~230 concurrent sweeps persist under hard selection for R >= 5; R4 GAP-04 (post hoc): as a cap, 230 has no support in interference theory (W&B soft-selection ceiling at R/2 is 7.7-8.3e3 at s = 0.01, reached only at very large supply); as a number, 230 matches the concurrency implied by K_a ~ 1e5 (s = 0.01), 1e4 (s = 0.001) or Day's own 200,000 (349 at s = 0.01); human scale untested
+  external: "contested"   # reading-dependent: R4 F8a (review #104) soft arm S-C under reading (a) n_mid, S-U leaning critic under reading (b) n_seg (Readings table below); value unchanged; falsifier not met in tested regime; ~230 concurrent sweeps persist under hard selection for R >= 5; R4 GAP-04 (post hoc): as a cap, 230 has no support in interference theory (W&B soft-selection ceiling at R/2 is 7.7-8.3e3 at s = 0.01, reached only at very large supply); as a number, 230 matches the concurrency implied by K_a ~ 1e5 (s = 0.01), 1e4 (s = 0.001) or Day's own 200,000 (349 at s = 0.01); human scale untested
+verdict_scope:
+  external: "Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote's own words, gives S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested; value unchanged"
 ---
 
 ## Statement (verbatim)
@@ -58,6 +60,16 @@ R4 G1 (research/checks/results/R4-G1.md): multiplicative fitness, soft selection
 R4 GAP-04 (research/checks/results/R4-GAPS-04-07-02.md): POST HOC (`gap04_posthoc_concurrency.py`, `gap0x_posthoc_review.py`). Concurrent active-zone sweeps n_mid = Lambda * ln(81)/s (Day's own 440 at s = 0.01). At W&B's R/2 asymptote (R = 35-37.9 M) the ceiling is 7.7-8.3e3 (s = 0.01) to 7.7-8.3e4 (s = 0.001), up to 2x with interference slowing (W&B Fig. 5 conditions extrapolated); it is reached only at a beneficial supply of order U_tot. At GAP-01 rates (K_a 1e3-1e6) n_mid is 1.7-1,744 at s = 0.01; Day's 200,000 gives 349. Day's separate s6.1 reproductive ceiling (sum of s <= 1-2), untested here, would bind at K_a ~ 6e4-1.2e5 on the active zone alone. Review: `research/checks/REVIEW.md` (review #6, 2026-10-08).
 
 R4 X1 (research/checks/results/R4-X1-rescore.md; rule research/checks/results/R4-X1-verdict-rule.md rev 2; review #12, 2026-10-09): under the single both-sides rule this node is non-sequitur / n/a. N2c: 230 = 157,000 x t/T, circular if fitted; stays Charitable reading tried: attempted: no ambiguous referent.
+
+R4 F8a (research/checks/results/R4-F8a.md; review #104, 2026-12-11; registered f8a_m505_m604.py 2e902fa, fix pass c76ee7f; the pre-registration rests on local-only worktree commits, R4-F8a ruling 3): the 230-cap leg only. Soft arm at N = 1000, s = 0.01 on the human-length map: R_int 0.943 at n_mid 267 and 0.900 at 526, no throughput cap near 230; the model's crossing of 0.5 is at n_mid 3006-4791. Soft S-C under reading (a), n_mid; S-U, leaning critic, under reading (b), n_seg. The internal field (non-sequitur, 230 = 157,000 x t/T) is not touched. Day side: interference does bind at high load (R_int 0.426 at n_mid 4791) and Gc's 157,000 is 230 x T / t_transit, so a cap taken from this model would move that number far more than 25% (information only, not a slip: the model is at N = 1000, not human scale). Critic side: no support for 230 as a cap of the model near 230 at N = 1000. Hard arm H-U, evidence only, with the narrow wording given in F2's R4 F8a paragraph. **No verdict field moves**; the lead declined to move the 230-cap statement toward `contradicted` (N = 1e4, other DFEs and epistasis untested).
+
+Readings (R4 F8a, rule RD): F2#q1 ("the 'active zone' of intermediate-frequency alleles ... approximately 230 simultaneous sweeps", inner quote marks single) is read two ways.
+
+| reading | soft arm | hard arm |
+|---|---|---|
+| (a) count of intermediate-frequency loci, n_mid (the quote's own words); **in the field** | S-C (no cap near 230) | H-U (no hard cell reaches n_mid 230; max 168) |
+| (b) count of open segregating loci, n_open / n_seg | S-U, leaning critic (n_seg 761-15,623, no S1 cell in 230-690) | H-C mechanically, but R_int pinned to 1: not a test of the cap |
+
 
 ## Simulator variables implied
 - Pipeline capacity C as a measured output of G-sim; t_transit.

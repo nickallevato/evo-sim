@@ -49,5 +49,7 @@ Parameter link: none. The substance (recombination does not change the fixation 
 ## Check
 Script: none yet (spec: part of F2 interference simulation, `research/checks/f2_interference.py`, queued). · Result: not run · Review: pending
 
+R4 F8a (research/checks/results/R4-F8a.md; review #104, 2026-12-11; registered f8a_m505_m604.py 2e902fa, fix pass c76ee7f; the pre-registration rests on local-only worktree commits, R4-F8a ruling 3): evidence only. The hard result (H-U, not a test of the cap) concerns load and persistence; under reading (b), at R >= 10, linkage on a human-length map did not change persistence or load. It does not test the Kimura-Ohta recombination citation this claim concerns. Soft arm: R_int stays near 1 with a single 36.8 M line up to n_mid about 526 (0.900). No verdict field moves.
+
 ## Simulator variables implied
 Recombination rate r, number of selected loci, N, s.

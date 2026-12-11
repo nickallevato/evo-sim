@@ -326,6 +326,8 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-F8c-combined | audit | review #101, combined (D-40) review of F8c | results/REVIEW-R4-F8c-combined.md (2026-12-11) |
 | chk:F8e | audit | F8e: DFE-mean sensitivity of F8a's M-505 arm; decisive a 0.966 / 0.868 / 0.719 at mean 0.003 / 0.01 / 0.03 (A-C / A-M / A-M), direction E-C, Block R R-SENS-003; no verdict field moves | RESULTS §F8e; results/R4-F8e.md (added 2026-12-11) |
 | rev:R4-F8e-combined | audit | review #103, combined (D-40) review of F8e | results/REVIEW-R4-F8e-combined.md (2026-12-11) |
+| chk:F8a | audit | F8a: M-604 soft S-C (reading (a) n_mid; S-U under n_seg, reading-dependent), hard H-U (not a test of the 230 cap), n_mid* between 3006 and 4791; M-505 A-M (a = 0.875) conditional on the DFE mean; P5 and P10 miss; no verdict field moves | RESULTS §F8a; results/R4-F8a.md (added 2026-12-11) |
+| rev:R4-F8a-combined | audit | review #104, combined (D-40) review of F8a | results/REVIEW-R4-F8a-combined.md (2026-12-11) |
 | chk:L5-C1a | audit | L5-C1a: random-SNP comparator for C1a's sign (M-301, reading (iv)); band CRITIC, SENSITIVE (D2 vs R, rho 0.21-0.72 at s >= 0.03), V-iw FAILED so comparator not validated; no verdict field moves | RESULTS §L5-C1a; results/R4-L5-C1a.md (added 2026-12-11) |
 | rev:R4-L5-C1a-combined | audit | review #102, combined (D-40) review of L5-C1a | results/REVIEW-R4-L5-C1a-combined.md (2026-12-11) |
 | rev:R4-RHclose-combined | audit | review #62, combined (RHclose); low-stakes tier | results/REVIEW-R4-RHclose-combined.md (2026-10-11) |
@@ -407,3 +409,6 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## F8e: M-505 DFE-mean sensitivity (reviewed #103, fix-passed 2b86193, integrated 2026-12-11; no verdict field moves)
 `results/R4-F8e.md`; registered `f8e_m505_dfe.py` (33f744e). Registry: chk:F8e, rev:R4-F8e-combined (review #103). Lineage L-audit-f8e-2026. No new claim, so no mini-form; no defeater, because "Proposed" in the write-up licenses none (registration s5: no verdict moves; Block R R-SENS-003 qualifies F8a's band only).
+
+## F8a: M-505 and M-604 on a human-length map (reviewed #104, fix-passed c76ee7f, integrated 2026-12-11; no verdict field moves)
+`results/R4-F8a.md`; registered `f8a_m505_m604.py` (2e902fa). Registry: chk:F8a, rev:R4-F8a-combined (review #104). Lineage L-audit-f8a-2026. No new claim, so no mini-form. Defeaters d498 (soft arm, critic side: no cap near 230 at N = 1000, magnitude) and d499 (Day side: interference binds at high load; a < 1 everywhere), both `partly`, because the write-up credits both sides; the hard arm licenses none (H-U).

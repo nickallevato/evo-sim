@@ -11,7 +11,9 @@ status: reviewed
 verdicts:
   internal: "holds"   # interference exists (clonal R_int 0.09-0.65); W&B 2012 Eq. 7 agrees with F2 at 1.5 M within ~6-10% (R4 GAP-04)
   fidelity: n/a
-  external: "contested"   # no collapse to 272 active loci with free recombination (soft) or below ln R/D (hard); R4 GAP-04: W&B asymptotes R/4-R/2 = 8.75-19 per generation at R = 35-38 M bound the interference leg for adaptive shares below ~13-27% (loss <= 4.3% at K_a <= 1e5, <= 31% at 1e6); Day's all-fixations requirement is 3.3-9x above the asymptotes, inside W&B's simulated range only at a beneficial supply of order 1% to several hundred % of all mutations; hard selection with linkage untested; tight linkage supports Day
+  external: "contested"   # reading-dependent: R4 F8a (review #104) soft arm S-C under reading (a) n_mid, S-U leaning critic under reading (b) n_seg (Readings table below); value unchanged; no collapse to 272 active loci with free recombination (soft) or below ln R/D (hard); R4 GAP-04: W&B asymptotes R/4-R/2 = 8.75-19 per generation at R = 35-38 M bound the interference leg for adaptive shares below ~13-27% (loss <= 4.3% at K_a <= 1e5, <= 31% at 1e6); Day's all-fixations requirement is 3.3-9x above the asymptotes, inside W&B's simulated range only at a beneficial supply of order 1% to several hundred % of all mutations; hard selection with linkage untested; tight linkage supports Day
+verdict_scope:
+  external: "Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote's own words, gives S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested; value unchanged"
 ---
 
 ## Statement (verbatim)
@@ -56,6 +58,16 @@ R4 F2 (`f2_multilocus.py` seed 4242 with crc32-derived seeds, `f2_fwdpy11.py`; r
 Earlier note: Script: proposed `research/checks/f2_multilocus.py` (not yet written) · Result: none. Queued in REVIEW.md.
 
 R4 GAP-04 (research/checks/results/R4-GAPS-04-07-02.md): Weissman & Barton 2012 (PLoS Genet 8:e1002740) Eq. 7 agrees with the F2 grid at 1.5 M within ~6-10% (fitted c = 1.79 +/- 0.03 vs 2; c = 2 formally excluded at n = 4) and Eq. 1 with the free cells within 1.4 SE; the form fails at 0.1 M (R/s = 10). At human R = 35-38 M the analytic asymptotes are R/4 (exponential DFE) to R/2 = 8.75-19 per generation; simulations reach ~3R only at baseline density 1e3. Crossing adaptive share: 13-14% (R/4), 25-27% (R/2) of 17.5M. Interference costs <= 4.3% for K_a <= 1e5 and 17-31% at 1e6 (fixed supply). The 'human-scale untested' caveat is partly bounded (interference leg only); hard selection with linkage untested; the H2-hard cap (1,200-8,700 per lineage) is exceeded for K_a >= 1e4. Review: `research/checks/REVIEW.md` (review #6, 2026-10-08).
+
+R4 F8a (research/checks/results/R4-F8a.md; review #104, 2026-12-11; registered f8a_m505_m604.py 2e902fa, fix pass c76ee7f; the pre-registration rests on local-only worktree commits, R4-F8a ruling 3): soft arm, N = 1000, s = 0.01, one 36.8 M line (human-length map, the registration's Day-favourable linkage simplification): R_int 0.943 at n_mid 267 and 0.900 at 526, so no throughput cap near 230 intermediate-frequency loci; R_int falls with load and crosses 0.5 only between n_mid 3006 and 4791 (13-21x Day's 230; above n_mid 1282, more than 5.6x, under an exponential DFE with mean 0.01). Band S-C. Day side: interference does bind on the human map at high load (R_int 0.426 at n_mid 4791), and on a single 1.5 M group R_int is 0.443 at n_mid 338, inside his window, if the whole beneficial supply sat on that one group; a hard-selection load cap near 230 exists at R about 5.65 (ln R / 0.0075, the cost of selection, not interference). Critic side: the audit's own falsifier (R >= 0.5 at human-like parameters) is met at N = 1000; the 'parallelism with interference' picture is what the soft arm shows. Hard arm H-U (not a test of the 230 cap; its R_int is pinned to 1 by the engine's bookkeeping, so the Day band was reachable only through extinction; it gives neither side credit): the only permitted wording is 'under reading (b), at R >= 10, linkage on a human-length map did not change persistence or load'. **No verdict field moves**; the lead declined to move the 230-cap statement toward `contradicted` (N = 1e4, other DFEs and epistasis untested).
+
+Readings (R4 F8a, rule RD): F2#q1 ("the 'active zone' of intermediate-frequency alleles ... approximately 230 simultaneous sweeps", inner quote marks single) is read two ways.
+
+| reading | soft arm | hard arm |
+|---|---|---|
+| (a) count of intermediate-frequency loci, n_mid (the quote's own words); **in the field** | S-C (no cap near 230) | H-U (no hard cell reaches n_mid 230; max 168) |
+| (b) count of open segregating loci, n_open / n_seg | S-U, leaning critic (n_seg 761-15,623, no S1 cell in 230-690) | H-C mechanically, but R_int pinned to 1: not a test of the cap |
+
 
 ## Simulator variables implied
 - number of loci

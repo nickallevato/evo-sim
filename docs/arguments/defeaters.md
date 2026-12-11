@@ -712,6 +712,7 @@ flowchart RL
   chk_F1b["chk:F1b: in-transit fixation count measured directly (latency vs thro…"]:::audit
   chk_F2["chk:F2: multi-locus interference"]:::audit
   chk_F3a["chk:F3a: Zeng et al. 2021 s = 0.001: quotes, fidelity scan, latency a…"]:::audit
+  chk_F8a["chk:F8a: F8a: M-604 soft S-C (reading (a) n_mid; S-U under n_seg, rea…"]:::audit
   chk_GAP04["chk:GAP04: Weissman–Barton finite-map limit vs F2 and human requirement…"]:::audit
   chk_R2_arith["chk:R2-arith: R2 arithmetic recomputations recorded in claim files and the…"]:::audit
   chk_R2_fidelity["chk:R2-fidelity: R1–R2 fidelity checks of cited sources"]:::audit
@@ -726,6 +727,7 @@ flowchart RL
   chk_F2 -.->|"undermines · partly"| F1
   chk_F2 -.->|"undermines · partly"| F2
   chk_GAP04 ==>|"undercuts · partly"| F2
+  chk_F8a ==>|"undercuts · partly"| F2
   chk_B0_4 -.->|"undermines · partly"| F3
   F4a ==>|"undercuts · untested"| F4
   G2e -->|"rebuts · partly"| F1a
@@ -824,6 +826,7 @@ flowchart RL
   Gc["Gc: The active zone limits the pipeline to about 230 simultaneou…"]:::day
   chk_D1["chk:D1: sequence-space spike: alternatives per needed change from RN…"]:::audit
   chk_F2["chk:F2: multi-locus interference"]:::audit
+  chk_F8a["chk:F8a: F8a: M-604 soft S-C (reading (a) n_mid; S-U under n_seg, rea…"]:::audit
   chk_G1["chk:G1: Bernoulli barrier: specific vs any, many-locus response"]:::audit
   chk_GAP04["chk:GAP04: Weissman–Barton finite-map limit vs F2 and human requirement…"]:::audit
   chk_H2_hard["chk:H2-hard: hard-selection multilocus treadmill"]:::audit
@@ -835,6 +838,7 @@ flowchart RL
   chk_H2_hard -.->|"undermines · partly"| Gc
   chk_G1 -.->|"undermines · partly"| Gc
   chk_GAP04 -.->|"undermines · partly"| Gc
+  chk_F8a -.->|"undermines · partly"| Gc
   E9 -->|"rebuts · partly"| G1a
   x_day_math_teacher ==>|"undercuts · partly"| G2a
   chk_RHclose_critics ==>|"undercuts · partly"| G2e
@@ -1412,10 +1416,10 @@ This uses grounded semantics (Dung 1995): an argument is *accepted* when every a
 | Side | as argued: accepted / rejected / undecided | audited, strict: accepted / rejected / undecided | audited, lenient: accepted / rejected / undecided |
 |---|---|---|---|
 | literature (24) | 18 / 6 / 0 | 24 / 0 / 0 | 18 / 6 / 0 |
-| day (102) | 41 / 60 / 1 | 70 / 32 / 0 | 46 / 56 / 0 |
+| day (102) | 40 / 61 / 1 | 70 / 32 / 0 | 45 / 57 / 0 |
 | ally (13) | 2 / 11 / 0 | 10 / 3 / 0 | 5 / 8 / 0 |
 | critic (64) | 37 / 26 / 1 | 62 / 2 / 0 | 46 / 18 / 0 |
-| audit (173) | 113 / 60 / 0 | 113 / 60 / 0 | 113 / 60 / 0 |
+| audit (174) | 114 / 60 / 0 | 114 / 60 / 0 | 114 / 60 / 0 |
 
 **Support is not modelled by Dung's framework.** A claim can be *accepted* (no surviving direct objection) while claims it rests on are rejected. The last column lists those rejected supports (lenient reading), so read both together. ROOT, for instance, draws few direct objections; most objections target its supports.
 
@@ -1570,7 +1574,7 @@ Load-bearing claims are in **bold**.
 | **F1a** | day | rejected | rejected | rejected | – |
 | F1b | critic | accepted | accepted | accepted | – |
 | F1c | critic | accepted | accepted | accepted | – |
-| **F2** | day | accepted | accepted | accepted | F1a |
+| **F2** | day | rejected | accepted | rejected | F1a |
 | F3 | day | accepted | accepted | accepted | F3a |
 | **F3a** | day | rejected | rejected | rejected | – |
 | F4 | critic | rejected | accepted | accepted | – |
@@ -1652,6 +1656,7 @@ Load-bearing claims are in **bold**.
 | chk:F1b | audit | rejected | rejected | rejected | – |
 | chk:F2 | audit | rejected | rejected | rejected | – |
 | chk:F3a | audit | rejected | rejected | rejected | – |
+| chk:F8a | audit | accepted | accepted | accepted | – |
 | chk:FM | audit | rejected | rejected | rejected | – |
 | chk:FMnull | audit | rejected | rejected | rejected | – |
 | chk:G1 | audit | accepted | accepted | accepted | – |
