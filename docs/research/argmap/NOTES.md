@@ -320,6 +320,8 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-E5-external-combined | audit | review #98, combined (D-40) review of E5-external | results/REVIEW-R4-E5-external-combined.md (2026-11-26) |
 | chk:F8d | audit | F8d: island-model WF for M-126; rate invariant (15/15), latency about 1/(1 - F_ST), more gene flow speeds fixation; no verdict field moves | RESULTS §F8d; results/R4-F8d.md (added 2026-12-11) |
 | rev:R4-F8d-combined | audit | review #99, combined (D-40) review of F8d | results/REVIEW-R4-F8d-combined.md (2026-12-11) |
+| chk:F8b | audit | F8b: reachability bound for M-506; max completion probability at s < 0.01, K_new >= 10 is 3.64e-05, critic band unreachable, no simulation registered; no verdict field moves | RESULTS §F8b; results/R4-F8b.md (added 2026-12-10) |
+| rev:R4-F8b-combined | audit | review #100, combined (D-40) review of F8b | results/REVIEW-R4-F8b-combined.md (2026-12-10) |
 | rev:R4-RHclose-combined | audit | review #62, combined (RHclose); low-stakes tier | results/REVIEW-R4-RHclose-combined.md (2026-10-11) |
 | rev:R4-RHclose-critics-combined | audit | review #63, combined (RHclose-critics); low-stakes tier | results/REVIEW-R4-RHclose-critics-combined.md (2026-10-11) |
 | rev:R4-A2e-uricchio-combined | audit | review #64, combined (A2e-alpha Uricchio addendum); low-stakes tier | results/REVIEW-R4-A2e-uricchio-combined.md (2026-10-11) |
@@ -387,3 +389,6 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## F8d: M-126 gene flow and the pace of fixation (reviewed #99, fix-passed 49ee161, integrated 2026-12-11; no verdict field moves)
 `results/R4-F8d.md`; registered `f8d_m126_island.py` (adb7838). Registry: chk:F8d, rev:R4-F8d-combined (review #99). Lineage L-audit-f8d-2026. No claim node rests on M-126, so no claim and no mini-form; no defeater, because the write-up and the fix-pass ruling license none (the rule N candidate on Day's step I -> C is recorded on the M-126 object only). The gene-flow quote is not re-checked against held text.
+
+## F8b: M-506 reachability of serial sweeps (reviewed #100, fix-passed 738e54b, integrated 2026-12-10; no verdict field moves)
+`results/R4-F8b.md`; registered `f8b_m506_reachability.py` (836ab5c). Registry: chk:F8b, rev:R4-F8b-combined (review #100). Lineage L-audit-f8b-2026. No new claim, so no mini-form; no defeater, because the write-up licenses none (E2 verdicts unmoved; the in-model result is scoped to E2's inputs, and the waiting-time omission is a slip-ledger entry, S-F8b-1).

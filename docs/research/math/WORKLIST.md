@@ -133,7 +133,7 @@ Cards: 156; load-bearing: 59; needing CPU: 13.
 | [M-501](worklist/M-501.md) |  | papers, reproduce, search, variables | M |
 | [M-502](worklist/M-502.md) |  | reproduce, variables | M |
 | [M-504](worklist/M-504.md) |  | settle, reproduce | M |
-| [M-506](worklist/M-506.md) |  | settle, papers, reproduce, variables, sim | L (CPU) |
+| [M-506](worklist/M-506.md) |  | papers, reproduce, variables, sim | L (CPU) |
 | [M-507](worklist/M-507.md) |  | reproduce, variables, sim | L (CPU) |
 | [M-606](worklist/M-606.md) |  | reproduce, variables, sim | L (CPU) |
 | [M-701](worklist/M-701.md) |  | papers, reproduce, search, variables | M |

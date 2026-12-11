@@ -1560,9 +1560,9 @@ objects:
   positions:
     day: s_min is a floor under perfect efficiency; no parameter set is both PE and within the safe zone; parallelism is treated explicitly through P
     critic: Independent loci sweep in parallel (pipelining, F1), so the required s is lower by at least the B0.4 factor; the objection is the size of P and K_total, not seriality as such; no critic engaged the paper
-  resolution: simulation
-  status: blocked
-  blocked_on: "after: X-VARLIST (R5 sensitivity table); not run, because no open field on a load-bearing node moves (compute-manifest.md §7)"
+  resolution: derivation
+  status: resolved
+  resolved_by: docs/research/math/records/M-506.json
   compute: {host: na-workhorse, est_cpu_h: 2, est_ram_gb: 1, measured: false}
   family: 2
   variables_missing: [F_sv 0.2-0.7, P 2-10, K_total 20-200, Ne = 500, T generations available]
@@ -1570,6 +1570,9 @@ objects:
     related: [DesaiFisher2007]
     candidates: ['Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)', 'Weissman and Barton 2012, PLoS Genet 8:e1002740 (§8, S; interference leg)']
     search: literature-candidates.md §2 (2026-12-10), sweep-time part only; the s_min zones are the audit's construction
+  evidence: [R4-F8b]
+  evidence_loc: {R4-F8b: '''Results'' and ''The stop decision and what it licenses'': reachability pre-check (f8b_m506_reachability.py, 836ab5c), 180-cell grid; max bound-A completion probability at s < 0.01, K_new >= 10 is 3.64e-05 (8.23e-05 at the open edge s -> 0.01; 2.49e-14 at mu_b 1e-7); critic band (0.05) not reachable, so no simulation registered; margin about 3x in supply at T 25,000, 14-26x at T 5,000'}
+  # scope (B-R21/B-R28, value and scope together): resolved by arithmetic, not simulation, WITHIN E2's model only (new mutations only, hard sweeps, Ne <= 500, mu_b <= 1e-6 per specific locus, T <= 25,000, independent loci, parallelism granted twice): the s_min arithmetic holds and multi-locus completion at s < 0.01 is bounded (<= 8.23e-05). NOT resolved: the zone boundaries (0.01, 0.10) as external facts, the LTEE-to-mammal transfer, out-of-model supply (standing variation, soft sweeps, polygenic shifts, larger Ne, mutational target size, size of P and K_total). No E2 verdict field moves. Day's waiting-time wording (1/(2 Ne mu_b) counts arising, not fixing, copies) is a slip-ledger entry S-F8b-1, readings A and B recorded (R1, lead ruling).
 - id: M-507
   kind: formula
   statement: 'Relictation (Cannings jackpot model): one family replaces a fraction f of 2N gene copies per jackpot generation; exact chain gives t/4Ne above the Wright-Fisher baseline by 14.9%, 20.6% and 28.8% at 2N = 20, 30, 50 (peak ratios 1.071, 1.148, 1.249 at f = 50-60%; the 2N = 30 peak is 1.148 at f = 60%, not 1.146 at f = 50% (20.4%)), no deviation below about 10% replacement (at a +5% cut: true at 2N = 20 and 30, not at 50, +6.6% at f = 10%), and P_fix = 1/(2N) unchanged; the table covers 2N = 20-50 only, so "keeps growing with N" is an extrapolation'

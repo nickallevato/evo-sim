@@ -7,10 +7,10 @@ Heuristics: an input is a *study* input when its cite names a dated author, a `p
 
 | Tier | Meaning | Objects | Nodes (best of objects and claim-file checks) |
 |---|---|---|---|
-| T0 | mapped only (open/blocked) | 25 | 6 |
+| T0 | mapped only (open/blocked) | 24 | 5 |
 | T1 | record, speaker inputs only | 34 | 25 |
 | T2 | record rooted in a study/parameter | 29 | 13 |
-| T3 | computed R4 check linked | 15 | 26 |
+| T3 | computed R4 check linked | 16 | 27 |
 | T4 | stochastic simulation linked | 59 | 164 |
 | | total | 162 | 234 |
 
@@ -23,13 +23,13 @@ Rooting in published work (owner, D-44: a paper with the maths, a paper with exp
 | R2 | cites at least one paper held in full text | 103 |
 | R3 | `literature:` complete: maths paper (and experiment paper for quantities) held, record reproduces it, search recorded | 1 |
 
-Gaps against the standard (an object can have several): reproduce 129, search 73, variables 55, papers 37, settle 25, sim 13, link 2. Objects meeting the standard: 6 of 162.
+Gaps against the standard (an object can have several): reproduce 129, search 73, variables 55, papers 37, settle 24, sim 13, link 2. Objects meeting the standard: 6 of 162.
 
 
 Load-bearing nodes: 33; by tier T3 3, T4 30.
-Objects with `variables:` filled: 81 of 162. Objects with an object-level computed-check link: 78.
+Objects with `variables:` filled: 81 of 162. Objects with an object-level computed-check link: 79.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 71; computed (name a script): 66; stochastic: 40. Computed R4 checks with no object-level link: 17. R4 write-ups linked nowhere (no object, no claim file): 10.
+R4 write-ups: 71; computed (name a script): 66; stochastic: 40. Computed R4 checks with no object-level link: 16. R4 write-ups linked nowhere (no object, no claim file): 9.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -179,7 +179,7 @@ R4 write-ups: 71; computed (name a script): 66; stochastic: 40. Computed R4 chec
 | M-503 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-E5-external, R4-L6 | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E5, E6, E7, E9, E10 |
 | M-504 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E8, A2g |
 | M-505 | inference | simulation | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-F2-A | Barrick2009, DesaiFisher2007, Good2017*, Tenaillon2016* | E, E3, E6, E7, E9, A5b |
-| M-506 | formula | simulation | blocked | T0 | R1 | T4+R3 | settle, papers, reproduce, variables, sim | 0/2/3/0 |  | DesaiFisher2007 | E2 |
+| M-506 | formula | derivation | resolved | T3 | R1 | T4+R3 | papers, reproduce, variables, sim | 0/2/3/0 | R4-F8b | DesaiFisher2007 | E2 |
 | M-507 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, variables, sim | 0/5/2/0 |  | Cannings1974, KimuraOhta1969* | E4, F6 |
 | M-601 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/2/0/0 | R4-F1b, R4-F3a | Good2017*, Kimura1962*, KimuraOhta1969* | F, F1a, F3 |
 | M-602 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 4/1/0/0 | R4-F1a, R4-F1b, R4-F3a | Kimura1962* | F1a |
@@ -265,7 +265,7 @@ R4 write-ups: 71; computed (name a script): 66; stochastic: 40. Computed R4 chec
 
 ## Computed R4 checks with no object-level link
 
-R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-F8b, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
+R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
 
 ## Parameters not verified against raw text
 
