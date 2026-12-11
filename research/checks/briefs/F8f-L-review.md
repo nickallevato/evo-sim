@@ -1,0 +1,7 @@
+# Brief: F8f Arm L combined review (reviewer, D-40)
+
+Lead, 2026-12-11, D-52. One fresh reviewer; one file `research/checks/results/REVIEW-R4-F8f-L-combined.md`: correctness (review-correctness) + Day-side and critic-side steelman sections of equal depth (review-steelman method, both in this file); BLOCKER/MAJOR/MINOR/NOTE.
+Inputs: `R4-F8f-L.md` (b6ab2f9); registration `research/checks/f8f_m604_scale_load.py` (c2a8853; post hoc 943e7e8 Arm S cap; post hoc 3e0079b Arm L cap lift for an N 1e4 extension now queued — not part of the scored run); raw `research/checks/results/raw/f8f_L_*` (md5s in `f8f_L_chain.host`, incl. the lead's time correction).
+Rule on the write-up's "looked wrong" items 1-5 (timing record; asymmetric gate handling — note the lead's 3e0079b response; the R1 "below" wording; L-N sign; clonal in PL7). Check especially: is the proposed move "230-cap mechanism toward `contradicted` under hard selection" licensed by the registration's mirror-move table (MA-31), given the weak-test caveat and that H6-C was unreachable (MA-32)? Readings (a)-(d) of the 230 quote, not ranked (MA-33 open). Does `hard_cap_run` really avoid F8a's pinned-R_int defect (ceiling regulation, finite supply; VL0)?
+Allowed path: the review file only. Local compute: one process <500 MB, <1 min. Do not touch l5c files or math-map files (another agent). Report ≤300 words.
+Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn` (one block, last paragraph).
