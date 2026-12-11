@@ -8,3 +8,11 @@ a772c6d81c40a240972cc49ef91f9f6c  research/checks/f8a_m505_m604.py
 a5f41748832793109eba360eb93b4530  research/checks/wf_f2.py
 fd3967f5d7eecc5c30f133c6e4235597  research/checks/wf.py
 6c9f320f15a401b5a5b25c46a6b09136  research/checks/h2_hard_selection_multilocus.py
+finished: 2026-12-11 04:59:33.999745503 -0500 (builder; analyse finished, 105 main lines incl. header)
+collected 2026-12-11T10:09Z md5:
+0ad9871ce826ca5fbd37c012e912ed81  f8e_analysis.json
+2cf7ca7fd1bb2da6a171e618cd6f8ca5  f8e_main.jsonl
+88411055185a624c59fbbabe0d92744e  f8e_chain.out
+fdf484ff76381ecc2851dc096c59951a  f8e_gate.json
+1bad5fc82497ccb916001a6bd5d12d03  f8e_hostsmoke.jsonl
+72d388f5d3d95d70e47b45a1b4b16345  f8e_analysis_hostsmoke.json

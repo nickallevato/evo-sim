@@ -1,0 +1,232 @@
+hostsmoke: 28 tasks to run (0 already done), nproc 6, anchor True, start 2026-12-11T01:53:51-0500
+done E|line1.5|M2000|MU32|m0.003 rep 0 cpu 148.1 s rss 94 MB
+done E|line36.8|M2000|MU3.2|m0.003 rep 0 cpu 35.1 s rss 50 MB
+done E|line1.5|M2000|MU3.2|m0.003 rep 0 cpu 8.9 s rss 42 MB
+done E|line36.8|M2000|MU0.32|m0.003 rep 0 cpu 22.8 s rss 38 MB
+done E|line1.5|M2000|MU0.32|m0.003 rep 0 cpu 2.6 s rss 35 MB
+done E|line36.8|M2000|MU32|m0.003 rep 0 cpu 242.5 s rss 111 MB
+done E|line1.5|M2000|MU320|m0.03 rep 0 cpu 344.5 s rss 329 MB
+done E|line36.8|M2000|MU320|m0.03 rep 0 cpu 564.9 s rss 266 MB
+done E|line36.8|M2000|MU32|m0.03 rep 0 cpu 148.4 s rss 99 MB
+done E|line1.5|M2000|MU32|m0.03 rep 0 cpu 61.8 s rss 74 MB
+done E|line36.8|M2000|MU3.2|m0.03 rep 0 cpu 39.6 s rss 48 MB
+done E|line1.5|M2000|MU3.2|m0.03 rep 0 cpu 10.2 s rss 43 MB
+done E|line36.8|M2000|MU3.2|m0.01 rep 0 cpu 37.4 s rss 48 MB
+done E|line36.8|M2000|MU0.32|m0.03 rep 0 cpu 24.8 s rss 38 MB
+done E|line1.5|M2000|MU0.32|m0.03 rep 0 cpu 3.2 s rss 35 MB
+done E|line1.5|M2000|MU320|m0.003 rep 0 cpu 1183.6 s rss 356 MB
+done E|clonal|M2000|MU320|m0.003 rep 0 cpu 81.3 s rss 54 MB
+done E|clonal|M2000|MU32|m0.003 rep 0 cpu 6.4 s rss 36 MB
+done E|clonal|M2000|MU3.2|m0.003 rep 0 cpu 1.0 s rss 33 MB
+done E|clonal|M2000|MU0.32|m0.003 rep 0 cpu 0.7 s rss 33 MB
+done E|clonal|M2000|MU32|m0.03 rep 0 cpu 2.7 s rss 35 MB
+done E|clonal|M2000|MU3.2|m0.03 rep 0 cpu 1.0 s rss 33 MB
+done E|clonal|M2000|MU0.32|m0.03 rep 0 cpu 0.7 s rss 33 MB
+done E|line1.5|M2000|MU320|m0.003 rep 1 cpu 1205.6 s rss 343 MB
+done E|clonal|M2000|MU320|m0.03 rep 0 cpu 23.9 s rss 49 MB
+done E|line36.8|M2000|MU320|m0.01 rep 0 cpu 726.6 s rss 400 MB
+done E|line36.8|M2000|MU320|m0.003 rep 0 cpu 1510.8 s rss 488 MB
+done E|line36.8|M2000|MU320|m0.003 rep 1 cpu 1515.9 s rss 476 MB
+hostsmoke finished in 1517 s
+| cell | n | rate | SE | k0 | R_int | SE | n_mid | n_seg | CPU-s/rep | peak MB |
+|---|---|---|---|---|---|---|---|---|---|---|
+| E|clonal|M2000|MU0.32|m0.003 | 1 | 0.004 | nan | 0.001928 | 2.075 | nan | 0 | 4 | 1 | 33 |
+| E|clonal|M2000|MU0.32|m0.03 | 1 | 0.006 | nan | 0.01759 | 0.341 | nan | 1 | 3 | 1 | 33 |
+| E|clonal|M2000|MU3.2|m0.003 | 1 | 0.016 | nan | 0.01928 | 0.830 | nan | 5 | 44 | 1 | 33 |
+| E|clonal|M2000|MU3.2|m0.03 | 1 | 0.02 | nan | 0.1759 | 0.114 | nan | 6 | 40 | 1 | 33 |
+| E|clonal|M2000|MU320|m0.003 | 1 | 0.246 | nan | 1.928 | 0.128 | nan | 99 | 2859 | 81 | 54 |
+| E|clonal|M2000|MU320|m0.03 | 1 | 0.452 | nan | 17.59 | 0.026 | nan | 35 | 1938 | 24 | 49 |
+| E|clonal|M2000|MU32|m0.003 | 1 | 0.014 | nan | 0.1928 | 0.073 | nan | 23 | 352 | 6 | 36 |
+| E|clonal|M2000|MU32|m0.03 | 1 | 0.082 | nan | 1.759 | 0.047 | nan | 13 | 251 | 3 | 35 |
+| E|line1.5|M2000|MU0.32|m0.003 | 1 | 0 | nan | 0.001928 | 0.000 | nan | 1 | 6 | 3 | 35 |
+| E|line1.5|M2000|MU0.32|m0.03 | 1 | 0.018 | nan | 0.01759 | 1.024 | nan | 3 | 10 | 3 | 35 |
+| E|line1.5|M2000|MU3.2|m0.003 | 1 | 0.012 | nan | 0.01928 | 0.622 | nan | 22 | 60 | 9 | 42 |
+| E|line1.5|M2000|MU3.2|m0.03 | 1 | 0.126 | nan | 0.1759 | 0.716 | nan | 20 | 69 | 10 | 43 |
+| E|line1.5|M2000|MU320|m0.003 | 2 | 0.762 | 0.012 | 1.928 | 0.395 | 0.006 | 774 | 4150 | 1195 | 356 |
+| E|line1.5|M2000|MU320|m0.03 | 1 | 1.526 | nan | 17.59 | 0.087 | nan | 164 | 2019 | 345 | 329 |
+| E|line1.5|M2000|MU32|m0.003 | 1 | 0.126 | nan | 0.1928 | 0.654 | nan | 181 | 601 | 148 | 94 |
+| E|line1.5|M2000|MU32|m0.03 | 1 | 0.51 | nan | 1.759 | 0.290 | nan | 70 | 353 | 62 | 74 |
+| E|line36.8|M2000|MU0.32|m0.003 | 1 | 0.002 | nan | 0.001928 | 1.037 | nan | 3 | 9 | 23 | 38 |
+| E|line36.8|M2000|MU0.32|m0.03 | 1 | 0.014 | nan | 0.01759 | 0.796 | nan | 2 | 7 | 25 | 38 |
+| E|line36.8|M2000|MU3.2|m0.003 | 1 | 0.016 | nan | 0.01928 | 0.830 | nan | 25 | 74 | 35 | 50 |
+| E|line36.8|M2000|MU3.2|m0.01 | 1 | 0.044 | nan | 0.06281 | 0.701 | nan | 25 | 69 | 37 | 48 |
+| E|line36.8|M2000|MU3.2|m0.03 | 1 | 0.166 | nan | 0.1759 | 0.944 | nan | 22 | 74 | 40 | 48 |
+| E|line36.8|M2000|MU320|m0.003 | 2 | 1.618 | 0.016 | 1.928 | 0.839 | 0.008 | 1917 | 6021 | 1513 | 488 |
+| E|line36.8|M2000|MU320|m0.01 | 1 | 3.384 | nan | 6.281 | 0.539 | nan | 1260 | 4630 | 727 | 400 |
+| E|line36.8|M2000|MU320|m0.03 | 1 | 4.7 | nan | 17.59 | 0.267 | nan | 572 | 2692 | 565 | 266 |
+| E|line36.8|M2000|MU32|m0.003 | 1 | 0.14 | nan | 0.1928 | 0.726 | nan | 241 | 676 | 243 | 111 |
+| E|line36.8|M2000|MU32|m0.03 | 1 | 1.26 | nan | 1.759 | 0.716 | nan | 181 | 587 | 148 | 99 |
+
+Exponents a:
+  m0.003 line36.8 0.32->32: a = 0.923 +- nan (ratio 70.0x)
+  m0.003 line36.8 3.2->320: a = 1.002 +- nan (ratio 101.1x)
+  m0.003 line1.5 0.32->32: a = nan +- nan (ratio nanx)
+  m0.003 line1.5 3.2->320: a = 0.901 +- nan (ratio 63.5x)
+  m0.003 clonal 0.32->32: a = 0.272 +- nan (ratio 3.5x)
+  m0.003 clonal 3.2->320: a = 0.593 +- nan (ratio 15.4x)
+  m0.01 line36.8 3.2->320: a = 0.943 +- nan (ratio 76.9x)
+  m0.03 line36.8 0.32->32: a = 0.977 +- nan (ratio 90.0x)
+  m0.03 line36.8 3.2->320: a = 0.726 +- nan (ratio 28.3x)
+  m0.03 line1.5 0.32->32: a = 0.726 +- nan (ratio 28.3x)
+  m0.03 line1.5 3.2->320: a = 0.542 +- nan (ratio 12.1x)
+  m0.03 clonal 0.32->32: a = 0.568 +- nan (ratio 13.7x)
+  m0.03 clonal 3.2->320: a = 0.677 +- nan (ratio 22.6x)
+
+BANDS: A (decisive pair) {'m0.003': 'A-C unresolved', 'm0.01': 'A-C unresolved', 'm0.03': 'A-M unresolved'}; direction E-0 (d = 0.276 +- nan); Day-band reachability {'m0.003': 'shown', 'm0.03': 'shown'}
+PREDICTIONS (anchor as a(0.01); `compare` re-scores PE5 if the anchor is absent or disagrees): DAY-E1=miss DAY-E2=miss CRIT-E1=hit CRIT-E2=miss PE1=hit PE2=hit PE3=hit PE4=miss PE5=hit PE6=miss PE7=hit
+analyse finished
+gate: anchor True: 104 tasks, CPU 19.4 h, wall 3.23 h on 6 procs; max peak RSS 488 MB (x1.25 x 6 = 3659 MB); fits True
+main: 104 tasks to run (0 already done), nproc 6, anchor True, start 2026-12-11T02:19:08-0500
+done E|line1.5|M2000|MU0.32|m0.003 rep 1 cpu 65.5 s rss 35 MB
+done E|line1.5|M2000|MU0.32|m0.003 rep 0 cpu 66.9 s rss 35 MB
+done E|line1.5|M2000|MU0.32|m0.003 rep 2 cpu 66.3 s rss 37 MB
+done E|line1.5|M2000|MU0.32|m0.003 rep 3 cpu 66.8 s rss 37 MB
+done E|line36.8|M2000|MU3.2|m0.003 rep 1 cpu 345.1 s rss 53 MB
+done E|line36.8|M2000|MU3.2|m0.003 rep 0 cpu 351.1 s rss 54 MB
+done E|line36.8|M2000|MU0.32|m0.003 rep 1 cpu 585.4 s rss 38 MB
+done E|line36.8|M2000|MU0.32|m0.003 rep 0 cpu 587.3 s rss 38 MB
+done E|line36.8|M2000|MU0.32|m0.003 rep 3 cpu 588.2 s rss 40 MB
+done E|line36.8|M2000|MU0.32|m0.003 rep 2 cpu 596.2 s rss 40 MB
+done E|line1.5|M2000|MU3.2|m0.003 rep 0 cpu 69.6 s rss 43 MB
+done E|line1.5|M2000|MU3.2|m0.003 rep 1 cpu 69.2 s rss 44 MB
+done E|line1.5|M2000|MU3.2|m0.003 rep 2 cpu 73.8 s rss 44 MB
+done E|line1.5|M2000|MU3.2|m0.003 rep 3 cpu 69.7 s rss 44 MB
+done E|clonal|M2000|MU0.32|m0.003 rep 0 cpu 15.7 s rss 34 MB
+done E|clonal|M2000|MU0.32|m0.003 rep 1 cpu 15.7 s rss 34 MB
+done E|clonal|M2000|MU0.32|m0.003 rep 2 cpu 15.8 s rss 34 MB
+done E|clonal|M2000|MU0.32|m0.003 rep 3 cpu 15.5 s rss 34 MB
+done E|line36.8|M2000|MU3.2|m0.003 rep 2 cpu 344.1 s rss 50 MB
+done E|line36.8|M2000|MU3.2|m0.003 rep 3 cpu 341.7 s rss 51 MB
+done E|line1.5|M2000|MU0.32|m0.03 rep 0 cpu 25.8 s rss 37 MB
+done E|line1.5|M2000|MU0.32|m0.03 rep 1 cpu 25.6 s rss 38 MB
+done E|line1.5|M2000|MU0.32|m0.03 rep 2 cpu 25.6 s rss 38 MB
+done E|line1.5|M2000|MU0.32|m0.03 rep 3 cpu 25.4 s rss 37 MB
+done E|line36.8|M2000|MU0.32|m0.03 rep 1 cpu 230.0 s rss 41 MB
+done E|line36.8|M2000|MU0.32|m0.03 rep 0 cpu 232.4 s rss 40 MB
+done E|line36.8|M2000|MU0.32|m0.03 rep 2 cpu 234.3 s rss 41 MB
+done E|line36.8|M2000|MU0.32|m0.03 rep 3 cpu 235.5 s rss 41 MB
+done E|line1.5|M2000|MU320|m0.003 rep 1 cpu 2894.0 s rss 365 MB
+done E|line1.5|M2000|MU320|m0.003 rep 0 cpu 2914.8 s rss 411 MB
+done E|line36.8|M2000|MU320|m0.003 rep 0 cpu 4404.3 s rss 535 MB
+done E|line36.8|M2000|MU320|m0.003 rep 1 cpu 4446.1 s rss 559 MB
+done E|line36.8|M2000|MU320|m0.003 rep 3 cpu 4427.8 s rss 558 MB
+done E|line36.8|M2000|MU320|m0.003 rep 2 cpu 4445.1 s rss 584 MB
+done E|line36.8|M2000|MU32|m0.003 rep 0 cpu 547.7 s rss 113 MB
+done E|line36.8|M2000|MU32|m0.003 rep 1 cpu 519.2 s rss 115 MB
+done E|line36.8|M2000|MU32|m0.003 rep 2 cpu 523.7 s rss 143 MB
+done E|line36.8|M2000|MU32|m0.003 rep 3 cpu 523.5 s rss 113 MB
+done E|line1.5|M2000|MU32|m0.003 rep 0 cpu 403.3 s rss 118 MB
+done E|clonal|M2000|MU3.2|m0.003 rep 0 cpu 14.2 s rss 35 MB
+done E|clonal|M2000|MU3.2|m0.003 rep 1 cpu 12.8 s rss 34 MB
+done E|line1.5|M2000|MU32|m0.003 rep 1 cpu 416.5 s rss 100 MB
+done E|line1.5|M2000|MU32|m0.003 rep 2 cpu 404.6 s rss 100 MB
+done E|line1.5|M2000|MU32|m0.003 rep 3 cpu 394.5 s rss 104 MB
+done E|clonal|M2000|MU3.2|m0.003 rep 2 cpu 10.6 s rss 35 MB
+done E|clonal|M2000|MU3.2|m0.003 rep 3 cpu 10.6 s rss 35 MB
+done E|line36.8|M2000|MU3.2|m0.01 rep 0 cpu 148.5 s rss 51 MB
+done E|clonal|M2000|MU0.32|m0.03 rep 0 cpu 6.8 s rss 34 MB
+done E|line36.8|M2000|MU3.2|m0.01 rep 1 cpu 151.2 s rss 50 MB
+done E|line36.8|M2000|MU3.2|m0.01 rep 2 cpu 150.1 s rss 51 MB
+done E|line36.8|M2000|MU3.2|m0.01 rep 3 cpu 150.8 s rss 50 MB
+done E|clonal|M2000|MU0.32|m0.03 rep 1 cpu 7.0 s rss 34 MB
+done E|clonal|M2000|MU0.32|m0.03 rep 2 cpu 6.9 s rss 34 MB
+done E|clonal|M2000|MU0.32|m0.03 rep 3 cpu 7.0 s rss 34 MB
+done E|line1.5|M2000|MU320|m0.003 rep 3 cpu 2615.2 s rss 401 MB
+done E|line1.5|M2000|MU320|m0.003 rep 2 cpu 2638.1 s rss 407 MB
+done E|line1.5|M2000|MU320|m0.03 rep 0 cpu 832.9 s rss 334 MB
+done E|line1.5|M2000|MU320|m0.03 rep 1 cpu 890.2 s rss 311 MB
+done E|line36.8|M2000|MU320|m0.03 rep 3 cpu 1300.3 s rss 308 MB
+done E|line36.8|M2000|MU320|m0.03 rep 1 cpu 1331.0 s rss 290 MB
+done E|line36.8|M2000|MU320|m0.03 rep 0 cpu 1336.6 s rss 270 MB
+done E|line36.8|M2000|MU320|m0.03 rep 2 cpu 1338.0 s rss 286 MB
+done E|line1.5|M2000|MU320|m0.03 rep 2 cpu 767.9 s rss 294 MB
+done E|line1.5|M2000|MU320|m0.03 rep 3 cpu 754.0 s rss 258 MB
+done E|line36.8|M2000|MU3.2|m0.03 rep 0 cpu 99.5 s rss 51 MB
+done E|line36.8|M2000|MU3.2|m0.03 rep 1 cpu 95.2 s rss 50 MB
+done E|line36.8|M2000|MU3.2|m0.03 rep 2 cpu 94.1 s rss 51 MB
+done E|line1.5|M2000|MU3.2|m0.03 rep 0 cpu 20.8 s rss 42 MB
+done E|line1.5|M2000|MU3.2|m0.03 rep 1 cpu 21.1 s rss 43 MB
+done E|line36.8|M2000|MU3.2|m0.03 rep 3 cpu 92.2 s rss 49 MB
+done E|line1.5|M2000|MU3.2|m0.03 rep 3 cpu 15.9 s rss 43 MB
+done E|line1.5|M2000|MU3.2|m0.03 rep 2 cpu 23.1 s rss 44 MB
+done E|line36.8|M2000|MU32|m0.03 rep 1 cpu 308.9 s rss 104 MB
+done E|line36.8|M2000|MU32|m0.03 rep 0 cpu 319.0 s rss 138 MB
+done E|line36.8|M2000|MU32|m0.03 rep 3 cpu 306.8 s rss 112 MB
+done E|line36.8|M2000|MU32|m0.03 rep 2 cpu 327.4 s rss 106 MB
+done E|line1.5|M2000|MU32|m0.03 rep 0 cpu 138.5 s rss 75 MB
+done E|line1.5|M2000|MU32|m0.03 rep 1 cpu 137.7 s rss 73 MB
+done E|line1.5|M2000|MU32|m0.03 rep 2 cpu 134.6 s rss 75 MB
+done E|line1.5|M2000|MU32|m0.03 rep 3 cpu 141.4 s rss 76 MB
+done E|clonal|M2000|MU320|m0.003 rep 0 cpu 189.5 s rss 56 MB
+done E|clonal|M2000|MU320|m0.003 rep 1 cpu 188.0 s rss 55 MB
+done E|line36.8|M2000|MU320|m0.01 rep 0 cpu 1827.0 s rss 445 MB
+done E|line36.8|M2000|MU320|m0.01 rep 2 cpu 1806.2 s rss 405 MB
+done E|clonal|M2000|MU32|m0.003 rep 0 cpu 11.3 s rss 36 MB
+done E|clonal|M2000|MU320|m0.003 rep 2 cpu 180.5 s rss 56 MB
+done E|clonal|M2000|MU32|m0.003 rep 1 cpu 10.6 s rss 36 MB
+done E|clonal|M2000|MU32|m0.003 rep 2 cpu 11.5 s rss 36 MB
+done E|line36.8|M2000|MU320|m0.01 rep 1 cpu 1821.8 s rss 398 MB
+done E|clonal|M2000|MU32|m0.003 rep 3 cpu 11.0 s rss 36 MB
+done E|clonal|M2000|MU320|m0.003 rep 3 cpu 173.9 s rss 55 MB
+done E|clonal|M2000|MU3.2|m0.03 rep 0 cpu 2.1 s rss 34 MB
+done E|line36.8|M2000|MU320|m0.01 rep 3 cpu 1821.8 s rss 382 MB
+done E|clonal|M2000|MU3.2|m0.03 rep 1 cpu 2.1 s rss 34 MB
+done E|clonal|M2000|MU3.2|m0.03 rep 2 cpu 2.1 s rss 34 MB
+done E|clonal|M2000|MU3.2|m0.03 rep 3 cpu 2.2 s rss 34 MB
+done E|clonal|M2000|MU32|m0.03 rep 0 cpu 5.4 s rss 36 MB
+done E|clonal|M2000|MU32|m0.03 rep 1 cpu 5.4 s rss 36 MB
+done E|clonal|M2000|MU32|m0.03 rep 2 cpu 4.9 s rss 36 MB
+done E|clonal|M2000|MU32|m0.03 rep 3 cpu 4.9 s rss 36 MB
+done E|clonal|M2000|MU320|m0.03 rep 0 cpu 46.1 s rss 49 MB
+done E|clonal|M2000|MU320|m0.03 rep 3 cpu 42.2 s rss 49 MB
+done E|clonal|M2000|MU320|m0.03 rep 1 cpu 44.9 s rss 49 MB
+done E|clonal|M2000|MU320|m0.03 rep 2 cpu 44.8 s rss 49 MB
+main finished in 9626 s
+merge: missing 0, short 0, extra 0 [] [] []
+| cell | n | rate | SE | k0 | R_int | SE | n_mid | n_seg | CPU-s/rep | peak MB |
+|---|---|---|---|---|---|---|---|---|---|---|
+| E|clonal|M2000|MU0.32|m0.003 | 4 | 0.001158 | 6.9e-05 | 0.001928 | 0.601 | 0.036 | 1 | 6 | 16 | 34 |
+| E|clonal|M2000|MU0.32|m0.03 | 4 | 0.006771 | 0.00025 | 0.01759 | 0.385 | 0.014 | 1 | 6 | 7 | 34 |
+| E|clonal|M2000|MU3.2|m0.003 | 4 | 0.005652 | 0.00015 | 0.01928 | 0.293 | 0.008 | 7 | 45 | 12 | 35 |
+| E|clonal|M2000|MU3.2|m0.03 | 4 | 0.02177 | 0.00063 | 0.1759 | 0.124 | 0.004 | 4 | 37 | 2 | 34 |
+| E|clonal|M2000|MU320|m0.003 | 4 | 0.2288 | 0.017 | 1.928 | 0.119 | 0.009 | 128 | 2965 | 183 | 56 |
+| E|clonal|M2000|MU320|m0.03 | 4 | 0.4039 | 0.0054 | 17.59 | 0.023 | 0.000 | 45 | 1953 | 44 | 49 |
+| E|clonal|M2000|MU32|m0.003 | 4 | 0.03351 | 0.0045 | 0.1928 | 0.174 | 0.023 | 23 | 351 | 11 | 36 |
+| E|clonal|M2000|MU32|m0.03 | 4 | 0.086 | 0.0013 | 1.759 | 0.049 | 0.001 | 13 | 264 | 5 | 36 |
+| E|line1.5|M2000|MU0.32|m0.003 | 4 | 0.001904 | 0.00013 | 0.001928 | 0.988 | 0.068 | 2 | 7 | 66 | 37 |
+| E|line1.5|M2000|MU0.32|m0.03 | 4 | 0.01709 | 0.00041 | 0.01759 | 0.972 | 0.023 | 2 | 8 | 26 | 38 |
+| E|line1.5|M2000|MU3.2|m0.003 | 4 | 0.01824 | 0.00029 | 0.01928 | 0.946 | 0.015 | 22 | 67 | 71 | 44 |
+| E|line1.5|M2000|MU3.2|m0.03 | 4 | 0.1308 | 0.0031 | 0.1759 | 0.744 | 0.017 | 17 | 61 | 20 | 44 |
+| E|line1.5|M2000|MU320|m0.003 | 4 | 0.7309 | 0.011 | 1.928 | 0.379 | 0.006 | 768 | 4214 | 2766 | 411 |
+| E|line1.5|M2000|MU320|m0.03 | 4 | 1.507 | 0.0092 | 17.59 | 0.086 | 0.001 | 172 | 2048 | 811 | 334 |
+| E|line1.5|M2000|MU32|m0.003 | 4 | 0.1437 | 0.0047 | 0.1928 | 0.745 | 0.025 | 175 | 589 | 405 | 118 |
+| E|line1.5|M2000|MU32|m0.03 | 4 | 0.5339 | 0.0078 | 1.759 | 0.304 | 0.004 | 63 | 350 | 138 | 76 |
+| E|line36.8|M2000|MU0.32|m0.003 | 4 | 0.001879 | 9.3e-05 | 0.001928 | 0.975 | 0.048 | 2 | 7 | 589 | 40 |
+| E|line36.8|M2000|MU0.32|m0.03 | 4 | 0.01794 | 0.00052 | 0.01759 | 1.020 | 0.029 | 3 | 8 | 233 | 41 |
+| E|line36.8|M2000|MU3.2|m0.003 | 4 | 0.01935 | 0.00014 | 0.01928 | 1.004 | 0.007 | 23 | 67 | 346 | 54 |
+| E|line36.8|M2000|MU3.2|m0.01 | 4 | 0.06399 | 0.0015 | 0.06281 | 1.019 | 0.023 | 27 | 76 | 150 | 51 |
+| E|line36.8|M2000|MU3.2|m0.03 | 4 | 0.1721 | 0.0054 | 0.1759 | 0.978 | 0.030 | 25 | 76 | 95 | 51 |
+| E|line36.8|M2000|MU320|m0.003 | 4 | 1.654 | 0.011 | 1.928 | 0.858 | 0.005 | 1968 | 6091 | 4431 | 584 |
+| E|line36.8|M2000|MU320|m0.01 | 4 | 3.488 | 0.014 | 6.281 | 0.555 | 0.002 | 1268 | 4633 | 1819 | 445 |
+| E|line36.8|M2000|MU320|m0.03 | 4 | 4.707 | 0.013 | 17.59 | 0.268 | 0.001 | 583 | 2685 | 1326 | 308 |
+| E|line36.8|M2000|MU32|m0.003 | 4 | 0.1814 | 0.0037 | 0.1928 | 0.941 | 0.019 | 232 | 668 | 529 | 143 |
+| E|line36.8|M2000|MU32|m0.03 | 4 | 1.262 | 0.013 | 1.759 | 0.718 | 0.007 | 179 | 582 | 316 | 138 |
+
+Exponents a:
+  m0.003 line36.8 0.32->32: a = 0.992 +- 0.012 (ratio 96.5x)
+  m0.003 line36.8 3.2->320: a = 0.966 +- 0.002 (ratio 85.5x)
+  m0.003 line1.5 0.32->32: a = 0.939 +- 0.017 (ratio 75.5x)
+  m0.003 line1.5 3.2->320: a = 0.801 +- 0.005 (ratio 40.1x)
+  m0.003 clonal 0.32->32: a = 0.731 +- 0.032 (ratio 28.9x)
+  m0.003 clonal 3.2->320: a = 0.804 +- 0.017 (ratio 40.5x)
+  m0.01 line36.8 3.2->320: a = 0.868 +- 0.005 (ratio 54.5x)
+  m0.03 line36.8 0.32->32: a = 0.924 +- 0.007 (ratio 70.4x)
+  m0.03 line36.8 3.2->320: a = 0.719 +- 0.007 (ratio 27.4x)
+  m0.03 line1.5 0.32->32: a = 0.747 +- 0.006 (ratio 31.2x)
+  m0.03 line1.5 3.2->320: a = 0.531 +- 0.005 (ratio 11.5x)
+  m0.03 clonal 0.32->32: a = 0.552 +- 0.009 (ratio 12.7x)
+  m0.03 clonal 3.2->320: a = 0.634 +- 0.007 (ratio 18.6x)
+
+BANDS: A (decisive pair) {'m0.003': 'A-C resolved', 'm0.01': 'A-M resolved', 'm0.03': 'A-M resolved'}; direction E-C (d = 0.247 +- 0.007); Day-band reachability {'m0.003': 'not shown at this mean', 'm0.03': 'shown'}
+PREDICTIONS (anchor as a(0.01); `compare` re-scores PE5 if the anchor is absent or disagrees): DAY-E1=miss DAY-E2=miss CRIT-E1=hit CRIT-E2=hit PE1=hit PE2=hit PE3=hit PE4=hit PE5=hit PE6=hit PE7=hit
+analyse finished
