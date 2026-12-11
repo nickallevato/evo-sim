@@ -7,29 +7,29 @@ Heuristics: an input is a *study* input when its cite names a dated author, a `p
 
 | Tier | Meaning | Objects | Nodes (best of objects and claim-file checks) |
 |---|---|---|---|
-| T0 | mapped only (open/blocked) | 24 | 5 |
+| T0 | mapped only (open/blocked) | 26 | 5 |
 | T1 | record, speaker inputs only | 34 | 24 |
 | T2 | record rooted in a study/parameter | 28 | 12 |
 | T3 | computed R4 check linked | 16 | 26 |
 | T4 | stochastic simulation linked | 60 | 167 |
-| | total | 162 | 234 |
+| | total | 164 | 234 |
 
 Rooting in published work (owner, D-44: a paper with the maths, a paper with experiments or data, and a search for other related research):
 
 | Rooting | Meaning | Objects |
 |---|---|---|
-| R0 | cites no published paper | 45 |
+| R0 | cites no published paper | 47 |
 | R1 | cites papers, none held in full text | 13 |
 | R2 | cites at least one paper held in full text | 103 |
 | R3 | `literature:` complete: maths paper (and experiment paper for quantities) held, record reproduces it, search recorded | 1 |
 
-Gaps against the standard (an object can have several): reproduce 129, search 73, variables 55, papers 37, settle 24, sim 12, link 2. Objects meeting the standard: 6 of 162.
+Gaps against the standard (an object can have several): reproduce 130, search 75, variables 56, papers 38, settle 26, sim 12, link 4. Objects meeting the standard: 6 of 164.
 
 
 Load-bearing nodes: 33; by tier T3 2, T4 31.
-Objects with `variables:` filled: 81 of 162. Objects with an object-level computed-check link: 80.
+Objects with `variables:` filled: 81 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 75; computed (name a script): 70; stochastic: 44. Computed R4 checks with no object-level link: 16. R4 write-ups linked nowhere (no object, no claim file): 9.
+R4 write-ups: 77; computed (name a script): 72; stochastic: 46. Computed R4 checks with no object-level link: 17. R4 write-ups linked nowhere (no object, no claim file): 10.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -63,7 +63,7 @@ R4 write-ups: 75; computed (name a script): 70; stochastic: 44. Computed R4 chec
 | Node | Int | Fid | Ext | Tier (obj / claim) | Open objects | Checks named in claim file |
 |---|---|---|---|---|---|---|
 | A | holds | n/a | contested | T4 (T4 / T4) |  | R4-F2-A, R4-GAPS-04-07-02 |
-| A2e | non-sequitur | unverifiable | pending | T4 (T4 / T4) | M-122 | R4-A2e-fidelity, R4-L3, R4-F2-A, R4-GAPS-04-07-02, R4-A2e, R4-A2e-alpha |
+| A2e | non-sequitur | unverifiable | pending | T4 (T4 / T4) | M-122, M-936, M-937 | R4-A2e-fidelity, R4-L3, R4-F2-A, R4-GAPS-04-07-02, R4-A2e, R4-A2e-alpha |
 | A3 | holds | partial | contested | T4 (T4 / T3) |  | R4-GAPS-04-07-02, R4-GAP07b-alignment, R4-GAP07c |
 | B | pending | partial | contested | T4 (T4 / T3) |  | R4-B2, R4-RHclose |
 | B1 | holds | n/a | contested | T4 (T4 / T4) |  | R4-B1c-B4a, R4-XT |
@@ -151,7 +151,7 @@ R4 write-ups: 75; computed (name a script): 70; stochastic: 44. Computed R4 chec
 | M-223 | empirical | lookup | resolved | T4 | R2 | T2+R3 | reproduce, variables | 4/6/0/0 | R4-B1e-Q2 | Chalub2022* | B1e |
 | M-301 | inference | simulation | open | T0 | R2 | T2+R3 | link, settle, reproduce, variables | 0/0/0/0 | R4-B3b-C1, R4-L5-C1a | Mallick2024* | C1, C1a, C |
 | M-302 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/3/0/0 | R4-B3b-C1, R4-C1b, R4-C1c, R4-C1e | Mallick2024*, Mathieson2015* | C, C1, C6 |
-| M-303 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/4/1/0 | R4-B3b-C1, R4-L5 | Kimura1983, KimuraOhta1969*, Mathieson2015*, MathiesonTerhorst2022* | C, C5, C7, C5a |
+| M-303 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/4/1/0 | R4-B3b-C1, R4-L5, R4-L5b | Kimura1983, KimuraOhta1969*, Mathieson2015*, MathiesonTerhorst2022* | C, C5, C7, C5a |
 | M-304 | model-choice | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 1/5/0/0 | R4-H-C2 | MathiesonTerhorst2022* | C2, C2c, C2d, A4a |
 | M-305 | formula | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search | 1/4/0/0 |  |  | C2b |
 | M-306 | formula | derivation | blocked | T0 | R0 | T2+R3 | settle, papers, reproduce, search | 0/0/0/0 |  |  | C3 |
@@ -262,10 +262,12 @@ R4 write-ups: 75; computed (name a script): 70; stochastic: 44. Computed R4 chec
 | M-933 | model-choice | lookup | open | T0 | R0 | T4+R3 | settle, papers, reproduce, search, variables, sim | 0/0/0/0 |  |  |  |
 | M-934 | empirical | lookup | open | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  |  |
 | M-935 | empirical | lookup | open | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  | E |
+| M-936 | inference | derivation | open | T0 | R0 | T2+R3 | link, settle, papers, reproduce, search, variables | 0/0/0/0 |  |  | A5, A2e |
+| M-937 | identity | derivation | open | T0 | R0 | T1 | link, settle, search | 0/0/0/0 |  |  | A4, A4c, B5c, A3c, A2e |
 
 ## Computed R4 checks with no object-level link
 
-R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
+R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-F8f-L, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
 
 ## Parameters not verified against raw text
 

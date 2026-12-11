@@ -97,6 +97,9 @@ objects:
   - pm2c#2313404
   - cm1@00:07:13
   - cm1@00:07:44
+  - ps3@s4
+  - ps3@s6
+  - rd25@p4
   positions:
     day: 'Standing variation shortens only the wait for a beneficial allele, not the fixation time; admits the LTEE is a worst case for mutation supply; cites Lynch on prokaryote efficiency. As stated this fails: a standing start (p0 0.01-0.5) cuts sweep time 27-50% at Ne = 1e4, capped at 2x for p0 <= 0.5 (M-103 record), which is small against the shortfalls'
     critic: Clonal start and no recombination make the comparison apples-to-oranges (Matthews, in vid02); Day replies to a position critics say they do not hold (that humans fixate faster than bacteria)
@@ -203,6 +206,7 @@ objects:
   - gg4@01:50:59
   - gg4@01:52:14
   - gg4@01:52:37
+  - ps3@s1
   positions:
     day: d is defined, derived and evidenced in a chapter and an appendix; "not meaningful" would invalidate every rate; Hancock must show d incoherent or already captured
     critic: d appears in no population-genetics model; the post gives no definition of its variables; WD says d is "essentially nothing to do with" MITTENS (separability open)
@@ -229,6 +233,9 @@ objects:
   - gg1@01:57:50
   - gg1@02:01:51
   - gg1@02:02:07
+  - ps3@s2
+  - ps3@s3
+  - RF-23
   positions:
     day: A total mutation rate must be compared with the total divergence, not the SNP fraction (98.91% omitted); Griffiths was right to flag it
     critic: 'Hancock: the fixation equation does not distinguish mutation types; swapping rate mid-calculation is a Day-side point against Hancock''s whiteboard, and Hancock disputes it'
@@ -251,6 +258,11 @@ objects:
   sources:
   - evo008
   - evo009
+  - RF-21
+  - RF-22
+  - ps3@s3
+  - ps3#p2
+  # 2026-12-11 (nesslig20-ps3): Nesslig20 relays the same restriction with the whole-genome figure printed as 15,482,800 (exact 2 x 38.4 x 201,600 = 15,482,880; the captions say "15 some odd million") and answers it as a Texas sharpshooter (RF-21), the critic position here. candidate (the audit's own): records/M-109.py says Duffy's haploid 38.4 is not carried into his formula and gives 84,672; that drops the x2 for two lineages (pilot/RESULT-sonnet-deref.md l.10); 2 x 38.4 x 201,600 = 76.8 x 201,600, so the haploid correction is carried. The main assertions (15,482,880; 169,344) stand.
   positions:
     day: 'Neutral prediction applies to the entire genome (WD: circular to put all of it in the divergent sites); Day in 009 says the same and charges Hancock with applying all of it to the 1.09%'
     critic: Rerun the clock and a different 1.09% fixes; the 1.09% is the recency of divergence, not the only sites that could fix
@@ -276,6 +288,8 @@ objects:
   - gg1@01:13:37
   - gg1@01:24:24
   - gg1@01:25:39
+  - ps3@s1
+  - ps3@s3
   positions:
     day: d = 0.80 is the weighted time-average correction for overlap; critics should have used 201,600
     critic: Hancock used the number WD presented; Wright-Fisher/Moran-with-N_e already account for overlap
@@ -415,6 +429,8 @@ objects:
   - gg4@03:04:19
   - cm1@00:07:39
   - cm1@00:08:27
+  - ps3@s4
+  - rd25@p2
   positions:
     day: MITTENS is a rate calculation, not a latency calculation; anticipated in the book
     critic: 'Hancock: the arithmetic assumes each mutation arises and fixes before the next; the LTEE regime may not transfer (M-103)'
@@ -439,6 +455,8 @@ objects:
   - gg1@00:50:58
   - cm1@00:14:50
   - cm1@00:14:59
+  - RF-24
+  - ps3@s5
   positions:
     day: 'WD: not the waiting-time problem, "an empirical audit of observable fixations", better called the fixation problem'
     critic: 'Matthews: still a waiting-time problem, mutation rate and fixation rate used interchangeably since Axe''s early-2000s paper'
@@ -853,7 +871,7 @@ objects:
   kind: identity
   statement: 'Genome-size and lineage-count factors in a neutral-count formula: haploid 3.2e9 vs diploid 6.4e9 (Hancock correction), halving 152 to 76, x 2 for two lineages (38M, 37.8M), Day 2019 15M per lineage x 2 = 30M'
   used_by: [B5c, B5e, B5f, B6b]
-  sources: [B5c#q2, B5c#q3, B5c#q4, B5e#q2, B5f#q1, B6b#q2, mc2@L19, kt@L41, ps1@s2.2, ps1@s3.5, gg1@01:51:08, gg1@01:51:32, gg1@01:52:48, gg1@01:53:22, gg1@01:53:30, gg1@01:56:42, gg1@01:57:02, gg1@01:57:50, gg1@01:58:12, gg3@pdbgj4h, gg3@pd8up6t, pm1c#2313318]
+  sources: [B5c#q2, B5c#q3, B5c#q4, B5e#q2, B5f#q1, B6b#q2, mc2@L19, kt@L41, ps1@s2.2, ps1@s3.5, gg1@01:51:08, gg1@01:51:32, gg1@01:52:48, gg1@01:53:22, gg1@01:53:30, gg1@01:56:42, gg1@01:57:02, gg1@01:57:50, gg1@01:58:12, gg3@pdbgj4h, gg3@pd8up6t, pm1c#2313318, ps3@s3]
   positions: {day: 'Day counts each lineage separately: 15M fixed in humans and 15M in chimps', critic: 'Count the haploid genome and the number of lineages explicitly; a flag that drops a factor is wrong (rule: write the formula in full)'}
   resolution: derivation
   status: resolved
@@ -2192,6 +2210,8 @@ objects:
   - cf2@p47
   - cm1@00:08:05
   - cm1@00:14:59
+  - ps3@s4
+  - ps3@s5
   positions:
     day: 'G_f is a measured total throughput of the LTEE, so mutation supply, selection and parallelism are inside the number'
     critic: 'The formula constrains an observed rate without saying which process produced it, so it is not itself a test of selection; the objection restates the supply objection (M-103)'
@@ -3768,3 +3788,29 @@ objects:
   resolution: lookup
   status: open
   note: added 2026-12-10 from pass 3 proposal NEW-3-08 (D-44); map only, nothing computed
+- id: M-936
+  kind: inference
+  statement: 'Neutral parallel fixation with and without recombination: in a clonal population two neutral mutations that arise in different individuals cannot both fix (fixation of one makes its carrier the common ancestor), while under recombination their fixations are nearly independent; does this change the expected neutral substitution rate (each new neutral mutation fixes with probability 1/N either way, so N mu x 1/N = mu in both) or only the correlation and clustering of fixation events, and so does the clonal/recombining difference bear on the rate model (cars on a road, M-115) for neutral fixations at all'
+  used_by: [A5, A2e]
+  sources: [RF-25, rd25@p2, rd25@p4, rd25@p6]
+  positions:
+    day: 'Not addressed for neutral fixations. Day-side on the neighbouring objects: G_f is an observed total throughput (M-713), and recombination cannot compensate once selection acts (M-103), so the clonal start does not spoil the LTEE figure as a bound'
+    critic: 'OkHoneydew6808 (RF-25, a question, not a settled argument): bacterial fixation is clonal, so concurrent mutations exclude each other, while in humans recombination makes neutral fixations nearly independent; offered as what is wrong with the cars-on-a-road model'
+  resolution: derivation
+  status: open
+  family: 8
+  literature:
+    candidates: ['Birky and Walsh 1988, PNAS 85:6414, effects of linkage on rates of molecular evolution (mapper recall, not verified, not in bib-literature.md)']
+  note: 'added 2026-12-11 (deref reddit-rf25-rf26, D-52); map only, nothing computed. Not the same object as M-505 or M-604, which ask about beneficial sweeps under clonal interference; the k = mu identity it leans on is M-209'
+- id: M-937
+  kind: identity
+  statement: "Nesslig20 PS-3 (Peaceful Science 18133, post 1) arithmetic not held elsewhere: d toy example 600/20 = 30, 600/40 = 15, 600/30 = 20, 30/0.5 = 60, 600/60 = 10; N_e/N_gen = 4/(V_k + 2) = 0.571 and 0.286 at V_k 5 and 12; Porubsky 98-206 halved 49-103; 4N_e x 20 y = 800,000 y at N_e 10,000; G_f = 1/75 = 0.0133, 1/76.8 = 0.0130, E. coli 1/7.5e-5 = 13,333 (1/4.1e-4 = 2,439 at the library rate, M-007); 2N_e = 6e7 at N_e 3e7; k ratio 75/7.5e-5 = 1e6 against the section's own inputs 32/4.6e-5 = 6.96e5 (10^5.84) and the library's 38.4/4.1e-4 = 93,659 (10^4.97); Duffy relay 15,482,800 x 35e6/3.2e9 = 169,343.1 against the exact 2 x 38.4 x 201,600 = 15,482,880, which gives the printed 169,344.0"
+  used_by: [A4, A4c, B5c, A3c, A2e]
+  sources: [RF-22, ps3@s1, ps3@s3, ps3@s4, ps3@s6]
+  positions:
+    day: "Duffy's relayed 169,344 reproduces from 2 x 38.4 x 201,600 (the printed 15,482,800 is 80 short, no effect); the post's E. coli genome rate 7.5e-5 is 5.5x below the library's 4.1e-4, which moves its neutral LTEE G_f from 13,333 to about 2,439; its human k = 75 is twice the pedigree haploid 38.4 (M-917)"
+    critic: "The d toy example, the N_e ratios, the 49-103 range, 4N_e = 800,000 y and 1/75 reproduce; 'almost 6 orders' holds on the section's own inputs (10^5.84), and the human-over-bacteria direction holds on every input set"
+  resolution: derivation
+  status: open
+  family: none
+  note: 'added 2026-12-11 (deref nesslig20-ps3, D-52); map only, arithmetic checked in the source map rows, no record yet'

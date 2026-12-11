@@ -110,3 +110,7 @@ people:
   zero-joke:      {name: "-zero-joke- (Reddit commenter, RE-1 thread)", side: critic, aliases: ["-zero-joke-"]}
   ursisterstoy:   {name: "ursisterstoy (Reddit commenter, RE-1 thread)", side: critic, aliases: ["ursisterstoy"]}
   jnpha:          {name: "jnpha (Reddit commenter, RE-1 thread; answers a broken-link question, takes no side on the maths)", side: unknown, aliases: ["jnpha"]}
+  # deref 2026-12-11 (D-52): speakers of nesslig20-ps3 and reddit-rf25-rf26.
+  john-harshman:  {name: "John_Harshman (Peaceful Science commenter, topic 18133 post 2)", side: critic, aliases: ["Harshman", "John_Harshman", "John Harshman"]}
+  okhoneydew6808: {name: "OkHoneydew6808 (Reddit r/DebateEvolution, post 1y11440; asks a question, not convinced by Day's model)", side: critic, aliases: ["OkHoneydew6808"]}
+  square-ring3208: {name: "Square_Ring3208 (Reddit r/DebateEvolution, post 1ybt23t; argues about Day's person, no maths)", side: critic, aliases: ["Square_Ring3208"]}

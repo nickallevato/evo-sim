@@ -25446,6 +25446,573 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+- id: AR-779070
+  source: nesslig20-ps3
+  locator: ps3@s1
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Will should not be surprised to see people not understanding what factor d is supposed to be, since, in the previous live stream, he did not even bother to explain what it is." (RF-20)'
+  steps: 'P: Duffy named d ("selective turnover coefficient", "corrects for overlapping generations") and used 1.0 for bacteria, with no value for humans or chimps. C: the audience''s confusion is the presenter''s
+    fault. Targets the presentation; the maths question is M-107. Day-side answer (Duffy at vid02@00:30:41: "I think it''s because people did not read probability zero"): d is defined in the book (M-013).
+    candidate: "What is the supposed value for humans or chimps? He did not provide any. He still does not in the latest live stream" is contradicted by the same post''s s3 relay, where Duffy uses "the
+    d corrected size of 201,600" = 252,000 x 0.80, i.e. d = 0.80 for humans (M-110).'
+  objects:
+  - M-013
+  - M-107
+  - M-110
+  nodes:
+  - A4
+  - A4c
+  arithmetic: 201,600 / 252,000 = 0.80 (M-110).
+  flag: ''
+- id: AR-8eed7f
+  source: nesslig20-ps3
+  locator: ps3@s1
+  speaker: Nesslig20 (relaying Will Duffy)
+  person: nesslig20
+  side: critic
+  relay: true
+  rh: dialectic
+  quote: '"Day selective turnover coefficient d is designed to answer an entirely different question: How fast does the entire gene pool turn over?"'
+  steps: 'Relay of Duffy''s position on M-107: Wright-Fisher and Moran answer how fast drift moves neutral alleles; d answers how fast the gene pool turns over. Fidelity against vid02@00:34:52 ("Day''s
+    selective turnover coefficient D is designed to answer an entirely different question. How fast does the entire gene pool turn over?"): accurate.'
+  objects:
+  - M-107
+  nodes:
+  - A4
+  - A4e
+  arithmetic: n/a
+  flag: ''
+- id: AR-ddfa34
+  source: nesslig20-ps3
+  locator: ps3@s1
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Therefore, correcting for the former automatically corrects for the latter."'
+  steps: 'P: the gene-pool turnover rate is the number of generations per unit time. P: the drift rate per unit time scales linearly with it. C: the N_e correction already covers turnover, so d adds nothing.
+    Same as the M-107 critic position (Hancock). The audit''s R4-H-C2 (M-107 evidence) finds g_eff = d g_nominal equivalent to standard theory with generation length T/d: a unit conversion, which agrees
+    that d is not a separate speed; whether T/d is the right generation length is the next row.'
+  objects:
+  - M-107
+  nodes:
+  - A4
+  - A4e
+  - C2
+  arithmetic: n/a
+  flag: ''
+- id: AR-088109
+  source: nesslig20-ps3
+  locator: ps3@s1
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Factor d = 0.5 pushes the generation time to 60 years, which is completely erroneous!!"'
+  steps: 'Toy example: half of births to parents aged 20, half to parents aged 40; Nesslig20 reads this as 50% overlap, d = 0.5. P: mean generation time 30 y already averages early and late births. C: 600
+    y hold 20 generations on average (15 to 30 per lineage), not 600/60 = 10. candidate (reading): "overlap 50%, so d = 0.5" is the post''s construction of d, not Day''s definition (a ratio of allele-frequency
+    changes, l(x)v(x)-weighted, M-013); the effect it attacks (generation length T/d) is the equivalence R4-H-C2 found. It is an error only if Day''s T is already the mean parental age, which is the M-107/M-110
+    question; R4-F8c (M-105) found "/ d" on a sweep time overstates by 16-29% in an age-structured model.'
+  objects:
+  - M-013
+  - M-105
+  - M-107
+  - M-937
+  nodes:
+  - A4
+  - A4c
+  - A4e
+  arithmetic: '600/20 = 30, 600/40 = 15, 600/30 = 20, 30/0.5 = 60, 600/60 = 10: holds (M-937).'
+  flag: ''
+- id: AR-4148f6
+  source: nesslig20-ps3
+  locator: ps3@s1
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Overlapping generations increasing the sampling error, which reduces the effective population size down to 57% or 29% relative to the census (reproducing adults only) population size."'
+  steps: 'P: N_e = 4 N_gen / (V_k + 2) (called "the William Hill formula"; Hill 1972 is a candidate on M-107). P: V_k 5-12 "for most of human history" (uncited, rule F). C: overlap is handled through N_e.'
+  objects:
+  - M-107
+  - M-937
+  nodes:
+  - A4
+  - A4e
+  arithmetic: '4/(5+2) = 0.571, 4/(12+2) = 0.286: holds (0.57, 0.29) (M-937).'
+  flag: ''
+- id: AR-a7f607
+  source: nesslig20-ps3
+  locator: ps3@s1
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"NOTE: by reducing N down to N_e to account for overlapping generations, this will actually increase the rate of genetic drift per generation."'
+  steps: 'P: var(Δp) = p(1-p)/(2N_e). C: lowering N_e speeds drift, the opposite of Duffy''s slowdown. Implicit: the neutral substitution rate is k = μ for any N_e (M-209), so neither direction changes
+    the neutral count; N_e matters for latency (4N_e) and for sweep times.'
+  objects:
+  - M-107
+  - M-209
+  nodes:
+  - A4
+  - B5
+  arithmetic: n/a
+  flag: ''
+- id: AR-1f4dc9
+  source: nesslig20-ps3
+  locator: ps3@s1
+  speaker: Nesslig20 (relaying Will Duffy)
+  person: nesslig20
+  side: critic
+  relay: true
+  rh: dialectic
+  quote: '"The d formula involves variables that simply have not been accounted for in standard population genetic models."'
+  steps: 'Relay of Duffy''s claim that d is new. Fidelity against vid02@00:34:52 ("The D formula involves variables that simply have not been accounted for in standard population"): accurate. Nesslig20''s
+    reply: the formula was on screen under four seconds and not explained (a presentation point). Day-side: the formula is in the book (M-013); critic-side: no population-genetics model uses it (M-107).'
+  objects:
+  - M-013
+  - M-107
+  nodes:
+  - A4
+  - A4f
+  arithmetic: n/a
+  flag: ''
+- id: AR-5fa8c7
+  source: nesslig20-ps3
+  locator: ps3@s1
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: rhetoric
+  quote: '"On top of that, I am definitely not going to waste my money (not even a penny) to buy AI generated slop."'
+  steps: 'Device: dismissive label for the primary source; audience: Peaceful Science readers; function: excuse not reading the book while criticising d. Dialectical core: none. Turned back to method: the
+    d definition is in Day''s own text (M-013) and the audit holds it; a critique of d is stronger when it engages that definition.'
+  objects:
+  - M-221
+  nodes: []
+  arithmetic: n/a
+  flag: ''
+- id: AR-884084
+  source: nesslig20-ps3
+  locator: ps3@s2
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"CORRECTION: I have re-watched Gutsick’s video with Zach, and Zach does indeed say that his mutation rate of 76.8 (haploid genome-wide) mutation rate is accurate for single-nucleotide (point)
+    mutations, and not for mutations that cause inversions and indels, during the segment from [1:57:00 to 1:57:'
+  steps: 'Critic concedes a Day-side point. P: Duffy (vid02@00:36:55): the Porubsky 152 includes structural variants, so it cannot validate an SNV-only calculation. C: Nesslig20 retracts the paragraph that
+    denied this. Same as the M-108 Day position ("Griffiths was right to flag it").'
+  objects:
+  - M-108
+  nodes:
+  - A3b
+  - A3x
+  arithmetic: n/a
+  flag: ''
+- id: AR-218b9d
+  source: nesslig20-ps3
+  locator: ps3@s3
+  speaker: Nesslig20 (relaying Will Duffy)
+  person: nesslig20
+  side: critic
+  relay: true
+  rh: dialectic
+  quote: '"First, the calculation as we just talked about is being run on the diploid genome size 76.8 instead of the haploid genome of 38.4."'
+  steps: 'Duffy''s reason 1. P: 1.2e-8 per site x 6.4e9 = 76.8; x 3.2e9 = 38.4. C: Hancock''s count doubles the haploid rate. Same as Hancock''s own correction (vid02@00:36:13) and M-213. Fidelity against
+    vid02@00:37:36-00:37:58: accurate.'
+  objects:
+  - M-108
+  - M-213
+  nodes:
+  - B5c
+  arithmetic: '1.2e-8 x 3.2e9 = 38.4; 1.2e-8 x 6.4e9 = 76.8: holds (M-213).'
+  flag: ''
+- id: AR-0ad2fa
+  source: nesslig20-ps3
+  locator: ps3@s3
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"So, a mutation rate of 76.8 is still not unreasonable, despite Zach’s error of using the diploid genome size."'
+  steps: 'P: Porubsky 98-206 de novo per diploid generation, so 49-103 haploid. C: 76.8 lies inside. candidate: the 98-206 range includes structural variants, and s2''s CORRECTION accepts that 76.8 is an
+    SNV-only rate; supporting an SNV calculation with the SV-inclusive range is the move s2 concedes (M-108). At the pedigree SNV rate 1.1-1.5e-8 the haploid count is 35.2-48.0 (M-917), below the 49-103
+    range.'
+  objects:
+  - M-108
+  - M-213
+  - M-917
+  nodes:
+  - B5c
+  - B5e
+  arithmetic: '98/2 = 49, 206/2 = 103: holds; 76.8 is inside (M-937).'
+  flag: ''
+- id: AR-2db0cc
+  source: nesslig20-ps3
+  locator: ps3@s3
+  speaker: Nesslig20 (relaying Will Duffy)
+  person: nesslig20
+  side: critic
+  relay: true
+  rh: dialectic
+  quote: '"Number two, minor. He’s using 252,000 generations instead of the d corrected size of 201,600."'
+  steps: 'Duffy''s reason 2. P: d = 0.80. C: 201,600 effective generations. Nesslig20''s reply: "I covered why including this factor d is erroneous previously in section 1" (M-107 rows above). Not the same
+    object as M-105: M-110 multiplies the window by d (neutral count), M-105 divides a sweep time by d; for a neutral count k x G x d the two are the same rescaling, but R4-F8c''s 16-29% overstatement was
+    measured for sweeps and does not carry to k = μ, which has no s. Fidelity against vid02@00:37:58: accurate.'
+  objects:
+  - M-105
+  - M-107
+  - M-110
+  nodes:
+  - A4c
+  - A1
+  arithmetic: '252,000 x 0.80 = 201,600: holds (M-110).'
+  flag: ''
+- id: AR-ccca36
+  source: nesslig20-ps3
+  locator: ps3@s3
+  speaker: Nesslig20 (relaying Will Duffy)
+  person: nesslig20
+  side: critic
+  relay: true
+  rh: dialectic
+  quote: '"Zach is using circular reasoning in assuming the neutral prediction of 35 million differences all fall perfectly into the divergent sites. In reality, divergent sites are only 1.09% of the genome."
+    (RF-22)'
+  steps: 'Duffy''s reason 3, Day-side (relay, rule U: not scored as Nesslig20''s or Day''s). P: neutral mutations fall across the whole genome. P: the divergent sites are 1.09% of it. C: only 1.09% of predicted
+    substitutions land in the divergent zone. Fidelity against vid02@00:37:58-00:38:18: accurate (the captions have "the divergent sites"). Day''s own text takes the critic side of the maths (evo009@L58:
+    "the neutral mutations have to apply to the entire genome").'
+  objects:
+  - M-109
+  nodes:
+  - A3c
+  - B6a
+  arithmetic: 35e6 / 3.2e9 = 1.09375% (M-109).
+  flag: ''
+- id: AR-38d000
+  source: nesslig20-ps3
+  locator: ps3@s3
+  speaker: Nesslig20 (relaying Will Duffy)
+  person: nesslig20
+  side: critic
+  relay: true
+  rh: dialectic
+  quote: '"So the proper formula would therefore be: 15,482,800 (35,000,000 / 3,200,000,000) = 169,344"'
+  steps: 'Formula in full: 2 lineages x 38.4 per haploid genome x 201,600 generations = 15,482,880 (the same as 38,707,200 x 1/2 x 0.80, i.e. Hancock''s 2 x 76.8 x 252,000 with Duffy''s reasons 1 and 2
+    applied), times the divergent share 35e6/3.2e9. Nesslig20 (s3) reads the 15.48M the same way: "based on Will’s haploid mutation rate of 38.4 and the “d corrected” number of generations of 201,600".
+    candidate (slip, no effect): the printed 15,482,800 is 80 short of 15,482,880 and gives 169,343.1; the printed 169,344 follows from 15,482,880. candidate (the audit''s own): record M-109.py states that
+    Duffy''s haploid 38.4 "is not carried into his own formula; with 38.4 it gives 84,672"; that drops the factor 2 for two lineages, the false flag `pilot/RESULT-sonnet-deref.md` l.10 names. On the two-lineage
+    reading the haploid correction is carried.'
+  objects:
+  - M-109
+  - M-110
+  - M-213
+  - M-937
+  nodes:
+  - A3c
+  - B5c
+  arithmetic: '2 x 38.4 x 201,600 = 15,482,880; x 35e6/3.2e9 = 169,344.0: reproduces; 15,482,800 x 35e6/3.2e9 = 169,343.1 (M-937).'
+  flag: ''
+- id: AR-47a3d7
+  source: nesslig20-ps3
+  locator: ps3@s3
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: rhetoric
+  quote: '"It’s the weirdest instance of the Texas Sharpshooter fallacy I have ever seen." (RF-21)'
+  steps: 'Device: fallacy label with incredulity ("ASTONISHINGLY wrong", "complete asinine"); audience: Peaceful Science readers; function: mark Duffy''s step as absurd before stating why. Dialectical core:
+    the next row.'
+  objects:
+  - M-109
+  - M-221
+  nodes: []
+  arithmetic: n/a
+  flag: ''
+- id: AR-5feede
+  source: nesslig20-ps3
+  locator: ps3@s3
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Every location wherein humans have fixed a neutral mutation which makes it different from chimps (and vice versa) is by definition a divergent site."'
+  steps: 'P: each predicted fixation is a divergence by definition. I: the observed divergent sites are the realised outcome of the predicted process, so scaling the prediction by their share counts that
+    share twice. C: compare the whole-genome prediction with the observed count. Readings of Duffy''s step (rule RD): (A) the predicted count may only land on targets fixed in advance: the critic''s double-counting
+    point applies; (B) the expected overlap of two independent random site sets (predicted and observed): 169,344 is right for that question, but the neutral model says the observed set is the predicted
+    set realised, not an independent draw, so the overlap is not the test. Same maths as the M-109 critic position (Hancock, evo009@L57: "Rerun the clock, and a different 1.09% would fix") and Day''s own
+    (evo009@L58). Implicit: post-split fixations are divergences, with ancestral polymorphism and multiple hits aside (M-219).'
+  objects:
+  - M-109
+  - M-219
+  nodes:
+  - A3c
+  - B6a
+  arithmetic: n/a
+  flag: ''
+- id: AR-a004a6
+  source: nesslig20-ps3
+  locator: ps3@s4
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"To Will’s credit, he adequately explained the differences using intuitive between a latency-based calculation"'
+  steps: 'Critic credits the Day-side ally: the highway analogy (3,600 s / 360 cars = 10 s per car) explains rate against latency (M-115, Duffy at vid02@00:40:45).'
+  objects:
+  - M-115
+  nodes:
+  - F1
+  - G1
+  arithmetic: '3,600 / 360 = 10: holds (M-115).'
+  flag: ''
+- id: AR-9716d6
+  source: nesslig20-ps3
+  locator: ps3@s4
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"It does not mean the rate of neutral allele fixation is only 1 per 800,000 year interval."'
+  steps: 'P: Duffy''s earlier slide: 4N_e = 40,000 generations at N_e = 10,000, x 20 y = 800,000 y. C: 4N_e is the latency of one fixation, not the spacing between fixations. Same as the serial against
+    aggregate reading (M-706) and the rate-latency object (M-115).'
+  objects:
+  - M-115
+  - M-706
+  nodes:
+  - F1
+  - G1
+  - G2g
+  arithmetic: '4 x 10,000 = 40,000; x 20 = 800,000: holds (M-937).'
+  flag: ''
+- id: AR-320fbd
+  source: nesslig20-ps3
+  locator: ps3@s4
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"That entirely depends on the value you use for factor G_f."'
+  steps: 'P: F = T/G_f is neither a latency nor a rate calculation until G_f is chosen. P: for neutral human fixations G_f = 1/k = 1/μ_G. C: G_f = 1/75 = 0.0133 generations per fixation (0.0130 at 76.8).
+    Day-side: G_f is an observed LTEE throughput that already holds supply, selection and parallelism (M-713); whether it transfers is M-103. At the pedigree haploid count 38.4, 1/38.4 = 0.026.'
+  objects:
+  - M-212
+  - M-706
+  - M-713
+  nodes:
+  - G2h
+  - A5
+  arithmetic: '1/75 = 0.0133, 1/76.8 = 0.0130: holds (M-937).'
+  flag: ''
+- id: AR-c6c791
+  source: nesslig20-ps3
+  locator: ps3@s4
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"So G_f = 1,400 can still be accurate for E. coli."'
+  steps: 'Critic self-correction, conceding a Day-side input: Barrick et al. 2019''s 444 and 23 are accumulation rates, not fixations, so they do not refute 1,400. Then: E. coli u_G about 0.000075, neutral
+    G_f = 1/0.000075 = 13,333. candidate: the library''s LTEE ancestral genome rate is 4.1e-4 (4.6e6 x 8.9e-11, M-007), 5.5x the post''s 7.5e-5, so the neutral G_f is about 2,439, not 13,333; the post''s
+    own s6 inputs (4.6e6 x 1e-11) give 4.6e-5.'
+  objects:
+  - M-007
+  - M-103
+  - M-937
+  nodes:
+  - A2
+  - A2e
+  arithmetic: '1/0.000075 = 13,333: holds as written; 1/4.1e-4 = 2,439 (M-937).'
+  flag: ''
+- id: AR-18b9ac
+  source: nesslig20-ps3
+  locator: ps3@s4
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"The fact that we see a fixation rate of 1,400 very rapidly (after just 60,000 generations) means that fixation is mostly driven by selection (not drift), which is also concluded by the authors
+    of the LTEE experiment."'
+  steps: 'P: the LTEE started from a clone, so the neutral fixation rate reaches k = μ only after about 2N_e generations. P: LTEE N_e over 30 million (Day states about 3e7, `parameters.yaml` ltee.Ne_effective
+    3.3e7, unverified: both sides use the same figure). C: the observed 1,400 is selection-driven. Implicit: the delay is a ramp (fixation-time distribution), not a step (M-917 empty-start share). Day-side
+    (vid02@00:43:29 relays Duffy calling the clonal-start point "a really valid point").'
+  objects:
+  - M-103
+  - M-917
+  nodes:
+  - A2e
+  - A5
+  arithmetic: '2 x 30e6 = 60e6 generations: holds (M-937).'
+  flag: ''
+- id: AR-5a0ac2
+  source: nesslig20-ps3
+  locator: ps3@s5
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"MITTENS is indeed a waiting-time problem argument." (RF-24)'
+  steps: 'Against Duffy (vid02@00:42:07: "not a waiting time problem ... an empirical audit of observable fixations"). P: every waiting-time argument concludes the accepted time is too short. C: MITTENS
+    is one (not "the" one). A labelling dispute over M-116; both readings are recorded there.'
+  objects:
+  - M-116
+  nodes:
+  - F1c
+  arithmetic: n/a
+  flag: ''
+- id: AR-bd4d5e
+  source: nesslig20-ps3
+  locator: ps3@s5
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"If the neutral mutation rate doubles, so does the neutral fixation rate."'
+  steps: 'P: k = μ (M-209). C: MITTENS depends on mutation rate whatever its label. Day-side: F_max = t_div x d / (g_len x G_f) has no μ term; μ enters only through the observed G_f (M-713). Both hold at
+    once: the formula has no μ, its input does.'
+  objects:
+  - M-116
+  - M-209
+  - M-713
+  nodes:
+  - F1c
+  - G2h
+  arithmetic: n/a
+  flag: ''
+- id: AR-a47ec0
+  source: nesslig20-ps3
+  locator: ps3@s6
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"If you start with clonal population without any standing variation, you need to wait for 2N_e generations for haploid populations, or 4N_e generations for diploid populations, until you reach
+    the constant neutral fixation rate of k = u_G."'
+  steps: 'P: a clonal start has no segregating neutral variants. C: the neutral rate ramps up over about the mean conditional fixation time (2N_e haploid, 4N_e diploid); a population at mutation-drift equilibrium
+    starts at k = μ. Same object as the clonal-start transfer question (M-103) and the empty-start fill (M-917).'
+  objects:
+  - M-103
+  - M-917
+  nodes:
+  - A2e
+  - B6a
+  arithmetic: n/a
+  flag: ''
+- id: AR-8b6295
+  source: nesslig20-ps3
+  locator: ps3@s6
+  speaker: Nesslig20 (relaying Vox Day)
+  person: nesslig20
+  side: critic
+  relay: true
+  rh: dialectic
+  quote: '"If those variants were beneficial, they’d have already swept to fixation."'
+  steps: 'Day''s reply to the clonal-start objection, read out by Duffy and transcribed by Nesslig20 (a relay of a relay, rule U). P: standing variation is mostly neutral noise. C: it gives no head start
+    on adaptation. Day''s source text is not held in the repo (unverifiable here). Nesslig20''s reply (next row).'
+  objects:
+  - M-103
+  nodes:
+  - A2e
+  arithmetic: n/a
+  flag: ''
+- id: AR-daa664
+  source: nesslig20-ps3
+  locator: ps3@s6
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Standing variation often DOES contain mutations “waiting for their moment”."'
+  steps: 'P: environmental change can turn neutral or deleterious variants beneficial (uncited, rule F). C: populations rich in standing variation adapt faster than clonal ones. Critic position on M-103.'
+  objects:
+  - M-103
+  nodes:
+  - A2e
+  arithmetic: n/a
+  flag: ''
+- id: AR-7dbfaf
+  source: nesslig20-ps3
+  locator: ps3@s6
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"All of this means that the neutral fixation rate of k=75 for humans is almost 6-orders of magnitude greater compared to the rate of k=0.000075 for E. coli."'
+  steps: 'P: L = 3.2e9 against 4.6e6; per-site u about 1e-8 against 1e-11. C: k_human / k_E.coli about 1e6. candidate: the section''s own inputs give 3.2e9 x 1e-8 = 32 and 4.6e6 x 1e-11 = 4.6e-5 (ratio
+    6.96e5, 5.8 orders: "almost 6" holds on them), not 75 and 7.5e-5; at the library''s rates (38.4 and 4.1e-4, M-007) the ratio is 93,659, 5.0 orders. Direction holds on every input set.'
+  objects:
+  - M-007
+  - M-937
+  nodes:
+  - A2
+  - A2e
+  arithmetic: 75/0.000075 = 1e6; 32/4.6e-5 = 6.96e5 (10^5.84); 38.4/4.1e-4 = 93,659 (10^4.97) (M-007, M-937).
+  flag: ''
+- id: AR-2c20a2
+  source: nesslig20-ps3
+  locator: ps3@s6
+  speaker: Nesslig20
+  person: nesslig20
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Michael Lynch is not saying evolution is faster."'
+  steps: 'Reply to Duffy''s Lynch relay (vid02@00:44:31: prokaryotes "much more efficient ... at promoting simple to moderately complex molecular adaptations"). P: Lynch''s point is selection efficiency
+    at large N_e. C: higher efficiency for beneficial mutations is not a higher total fixation rate; eukaryotes'' total is dominated by neutral fixations. Lynch''s text is not held (relay of a relay). Day-side
+    reading: a bacterial throughput is then an upper bound for adaptive fixations in humans (M-103).'
+  objects:
+  - M-007
+  - M-103
+  nodes:
+  - A2e
+  arithmetic: n/a
+  flag: ''
+- id: AR-709da0
+  source: nesslig20-ps3
+  locator: ps3#p2
+  speaker: Harshman (John_Harshman on Peaceful Science)
+  person: john-harshman
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"I believe 35 million is the number of point mutations by which a given human and a given chimp will differ (which is of course somewhat more than the number of fixations)." (RF-23)'
+  steps: 'P: CSAC: about 35M point differences and about 5M other events between one human and one chimp genome. C: Duffy''s 35M is that count, and it includes polymorphism, so it exceeds the fixations.
+    Nesslig20 accepts it (post 3, and a CORRECTION in post 1 s3). Implicit: the 1.09% in Duffy''s restriction is this same count over 3.2e9, so Duffy''s "divergent sites" include polymorphic sites (M-219,
+    M-010 via A3c).'
+  objects:
+  - M-011
+  - M-108
+  - M-109
+  - M-219
+  nodes:
+  - A3c
+  - A3x
+  arithmetic: 35e6 / 3.2e9 = 1.094% (M-109).
+  flag: ''
 - id: AR-08dcf3
   source: ox
   locator: ox@L1
@@ -29447,6 +30014,97 @@ arguments:
   - M-001
   nodes:
   - ROOT
+  arithmetic: n/a
+  flag: ''
+- id: AR-b8d0f4
+  source: reddit-rf25-rf26
+  locator: rd25@p2
+  speaker: OkHoneydew6808
+  person: okhoneydew6808
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"I could not grasp the problems with Will''s cars on a road model from last session, which seems to take into account parallel fixation." (RF-25)'
+  steps: 'A question, critic venue. P: Duffy''s highway analogy (3,600 s / 360 cars = 10 s per car) allows overlapping fixations. C: the poster cannot see what is wrong with it. Same object as the rate
+    against latency question (M-115), where Day and Duffy say the observed average holds for overlapping fixations and critics ask whether applying it to the divergence time follows.'
+  objects:
+  - M-115
+  nodes:
+  - F1
+  - G1
+  arithmetic: n/a
+  flag: ''
+- id: AR-bbab2c
+  source: reddit-rf25-rf26
+  locator: rd25@p4
+  speaker: OkHoneydew6808
+  person: okhoneydew6808
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"This means that other mutations B which happened at the same time as A in other bacteria at the start are probably not present in the population at fixation, except due to gene transfers."'
+  steps: 'P: in a clonal population, fixation of A makes the A-carrier the ancestor of the whole population. C: a concurrent B that arose in another cell is lost (except by gene transfer). Exact for asexual
+    neutral mutations that arise in different individuals: their fixations are mutually exclusive. Not M-505 or M-604: those ask about beneficial sweeps under clonal interference (sublinear throughput,
+    a sweep cap); this row is about neutral fixations.'
+  objects:
+  - M-103
+  - M-936
+  nodes:
+  - A2e
+  arithmetic: n/a
+  flag: ''
+- id: AR-33dbba
+  source: reddit-rf25-rf26
+  locator: rd25@p6
+  speaker: OkHoneydew6808
+  person: okhoneydew6808
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"In the same example as before, assuming both A and B are neutral the probability of one achieving fixation does not affect as much the probability of the other."'
+  steps: 'P: recombination is the norm in humans. C: in a recombining population the fixations of A and B are nearly independent. Implicit (needed for the argument to bear on MITTENS): independence changes
+    how many neutral fixations a population makes per generation. candidate (on the implicit premise): each new neutral mutation fixes with probability 1/N with or without recombination, so the expected
+    neutral substitution rate is N μ x 1/N = μ in a clonal and in a recombining population; recombination changes the correlation and clustering of fixation events, not their mean rate. The clonal/recombining
+    difference bears on beneficial sweeps (M-505, M-604) and on whether the LTEE G_f transfers to humans (M-103), not on k = μ.'
+  objects:
+  - M-103
+  - M-209
+  - M-936
+  nodes:
+  - A2e
+  - B5
+  arithmetic: n/a
+  flag: ''
+- id: AR-f1ac04
+  source: reddit-rf25-rf26
+  locator: rd26@p1
+  speaker: Square_Ring3208
+  person: square-ring3208
+  side: critic
+  relay: false
+  rh: dialectic
+  quote: '"Any supported scientific truth can withstand an individual being cast aside." (RF-26)'
+  steps: 'P: a supported finding does not depend on the standing of any one proponent (examples given: Dawkins, Krauss). C: dropping Day as a source costs evolution nothing. Implicit: the same holds the
+    other way, so Day''s numbers stand or fall on their maths, not on his views. The poster flags a possible fallacy himself ("I’m sure I’m making some sort of logical fallacy"). No maths.'
+  objects: []
+  nodes:
+  - ROOT
+  arithmetic: n/a
+  flag: ''
+- id: AR-0ad0b1
+  source: reddit-rf25-rf26
+  locator: rd26@p1
+  speaker: Square_Ring3208
+  person: square-ring3208
+  side: critic
+  relay: false
+  rh: rhetoric
+  quote: '"Will should absolutely cast vox aside based on his horrible views."'
+  steps: 'Device: appeal to dissociation on the person''s views (circumstantial ad hominem in form); audience: r/DebateEvolution readers; function: urge Duffy to drop Day. Dialectical core: none about the
+    numbers. Turned back to method: the audit scores Day''s statements by their derivations whoever holds them, and so does the poster''s own first sentence.'
+  objects:
+  - M-221
+  nodes: []
   arithmetic: n/a
   flag: ''
 - id: AR-a1dfb4
