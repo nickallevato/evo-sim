@@ -3950,7 +3950,7 @@ nodes:
   claim_file: docs/research/claims/H4-worden-speed-limit.md
 - id: H5
   title: 'Hössjer: after scaling by mutation rate and genome length the gap is ~2x, but Haldane''s cost of parallel selected fixations keeps the
-    selected count near 15,800, so the MITTENS conclusion stands'
+    selected count, perhaps, of the order of eq. (3)''s bound, 15,800, so the MITTENS conclusion stands'
   side: ally
   branch: H
   parent: H
@@ -3964,7 +3964,7 @@ nodes:
   status: reviewed
   verdicts:
     internal: non-sequitur
-    fidelity: pending
+    fidelity: unverifiable
     external: contested
   verdict_scope:
     external: '''slower than 1/300'' stays conditional on K (tested to 64,000) and on the survival horizon'

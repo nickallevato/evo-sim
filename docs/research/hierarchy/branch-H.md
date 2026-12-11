@@ -36,7 +36,7 @@ flowchart TD
   style n_H4 fill:#fde2c8,stroke:#b45309
   n_H4 --> n_H
   n_H4 -->|supports| n_H
-  n_H5["H5: Hössjer: after scaling by mutation rate and genome length th<br/><small>ally · int:non-sequitur · fid:pending · ext:contested (scoped)</small>"]
+  n_H5["H5: Hössjer: after scaling by mutation rate and genome length th<br/><small>ally · int:non-sequitur · fid:unverifiable · ext:contested (scoped)</small>"]
   style n_H5 fill:#fef3c7,stroke:#a16207,stroke-width:3px
   n_H5 --> n_H
   n_H5 -->|supports| n_H

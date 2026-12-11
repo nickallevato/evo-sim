@@ -206,8 +206,9 @@ Date: 2026-09-14
 - **HO-05** | PDF p5 | branch B4 | Hossjer
   > "the neutral theory of evolution cannot explain common ancestry between humans and chimps at all based on genome-wide nucleotide differences between the two species, since the neutral theory is used in the first place to date the assumed time of divergence."
   - note: Circularity claim (shared with McCarthy MC-12).
-- **HO-06** | PDF p3 | branch A | Hossjer
-  > "I agree with this conclusion, also after adjusting the MITTENS equation for the different mutation rates of humans and E. coli."
+- **HO-06** | PDF p3 (l.127-129 of the held extract) | branch A | Hossjer
+  > "I agree with this conclusion, also after adjusting the MITTENS equation for the different mutation rates of humans and E. coli. according to equation (3)."
+  - note: Corrected 2026-12-11 (R4 H5-fidelity, D-54 check): the earlier entry ended at "E. coli." without a mark; the held PDF (sha256 9d9c8699...d7e463) continues "according to equation (3)." The stop after "coli" is the abbreviation point; the text is printed as found.
 - **HO-11** | PDF p6 | branch H | Hossjer
   > "so that the overall fitness of the population declines over time and the population eventually (and quite rapidly) dies."
   - note: Genetic-entropy-style claim about slightly deleterious fixations; no calculation in the text.

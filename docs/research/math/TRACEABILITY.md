@@ -29,7 +29,7 @@ Gaps against the standard (an object can have several): reproduce 130, search 75
 Load-bearing nodes: 33; by tier T3 2, T4 31.
 Objects with `variables:` filled: 81 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 80; computed (name a script): 75; stochastic: 49. Computed R4 checks with no object-level link: 20. R4 write-ups linked nowhere (no object, no claim file): 8.
+R4 write-ups: 82; computed (name a script): 76; stochastic: 49. Computed R4 checks with no object-level link: 21. R4 write-ups linked nowhere (no object, no claim file): 9.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -90,7 +90,7 @@ R4 write-ups: 80; computed (name a script): 75; stochastic: 49. Computed R4 chec
 | H | holds | partial | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H2-hard, R4-GAPS-04-07-02, R4-H3-human, R4-H8, R4-HF |
 | H1 | holds | partial | supported | T4 (T4 / T4) |  | R4-X1-rescore, R4-H-C2, R4-H3-human, R4-X1-verdict-rule |
 | H2 | n/a | accurate | contested | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human |
-| H5 | non-sequitur | pending | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-GAP05, R4-HF, R4-L2 |
+| H5 | non-sequitur | unverifiable | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-GAP05, R4-HF, R4-L2 |
 | H8 | holds | pending | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-HF, R4-L2 |
 | ROOT | pending | n/a | pending | T4 (T4 / T0) |  |  |
 | ROOT-FM | pending | pending | contested | T4 (T4 / T4) |  | R4-FM, R4-FMnull, R4-FMnull-S4 |
@@ -283,7 +283,7 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 
 ## Computed R4 checks with no object-level link
 
-R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-D15-status, R4-F1a-external, R4-F8f-L, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-L5c, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
+R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-D15-status, R4-E6-external, R4-F1a-external, R4-F8f-L, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-L5c, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
 
 ## Parameters not verified against raw text
 
@@ -342,7 +342,7 @@ R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-D15-status,
 | `mutation.m506_K_total` | Day (E2) | literature |
 | `mutation.m704_M_mccarthy` | McCarthy (as named; not held) | literature |
 | `mutation.m707_new_mutations` | Z18167588 | speaker |
-| `mutation.m805_hossjer_rate_ratio` | Hossjer (eq. 3, 1.25e-8 / 1e-10; paper not held) | literature |
+| `mutation.m805_hossjer_rate_ratio` | Hossjer (eq. 3, 1.25e-8 / 1e-10; paper held 2026-12-11, sha256 9d9c8699153bffcb0c0ada26df6b07bb15f1168a6b4e868356df5a8fe4d7e463) | literature |
 | `mutation.m913_kappa` | paul | literature |
 | `population.Ne_modern_human` | textbook | literature |
 | `population.Ne_ancestral_hc.old_placeholder` |  | literature |
@@ -405,7 +405,7 @@ R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-D15-status,
 | `genome.unconstrained_fraction` | Hancock, Day (uncited in the object) | literature |
 | `genome.panel_snps_1240k` | Mathieson2015 / Mallick2024 (held) | literature |
 | `genome.functional_sites_day` | Day (C-series) | literature |
-| `genome.m805_hossjer_length_ratio` | Hossjer (eq. 4, 3e9 / 4.6e6; paper not held) | literature |
+| `genome.m805_hossjer_length_ratio` | Hossjer (eq. 4, 3e9 / 4.6e6; paper held 2026-12-11, sha256 9d9c8699153bffcb0c0ada26df6b07bb15f1168a6b4e868356df5a8fe4d7e463) | literature |
 | `genome.m808_L` | Day (H8) | literature |
 | `genome.m912_L_aligned` | Rimmer inputs (paul) | literature |
 | `genome.m913_L` | paul | literature |

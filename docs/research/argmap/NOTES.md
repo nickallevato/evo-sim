@@ -301,6 +301,8 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-A2e-external-ruling-check | audit | EVO-74, fresh D-54 check of A-R3..A-R5 | results/REVIEW-R4-A2e-external-ruling-check.md (3840bee) |
 | chk:F1a-ext | audit | F1a external integrated: `contested`, leaning contradicted (scoped as K2, R-cap, very-low certainty), A2e's value against the 19,800-divisor cap; composite route post hoc; reproduction (A-R7) | results/R4-F1a-external.md; results/R4-F1a-external-criterion.md (added 2026-12-11) |
 | rev:R4-F1a-external-combined | audit | review #110, combined (correctness, Day-side and critic-side steelmen), 0 BLOCKER / 1 MAJOR / 8 MINOR / 5 NOTE | results/REVIEW-R4-F1a-external-combined.md (4fbe6cc) |
+| chk:H5-fid | audit | H5 fidelity integrated: `unverifiable` (rule F, closed list, D-62); lookup and reading check, no script | results/R4-H5-fidelity.md (added 2026-12-11) |
+| rev:R4-H5-fidelity-check | audit | review #111, D-54 check (correctness, seeded spot check 3/3, Day-side and critic-side steelmen), 0 BLOCKER / 1 MAJOR / 4 MINOR / 3 NOTE | results/REVIEW-R4-H5-fidelity-check.md (f86763a) |
 | chk:Q93close | audit | the owner's "remotely close" RH rule applied to Day's Q93 ("over 10,000 ... will not fixate at all"): 25 readings (window x meaning of 10,000 x criterion); tag reading-dependent, value dialectic; B2b Readings table | RESULTS §Q93close; results/R4-Q93close.md (added 2026-10-13) |
 | rev:R4-L5-combined | audit | review #80, combined (correctness, steelman-day, steelman-critic) for L5 | results/REVIEW-R4-L5-combined.md (2026-10-13) |
 | rev:R4-Q93close-combined | audit | review #81, combined (Q93close); low-stakes tier | results/REVIEW-R4-Q93close-combined.md (2026-10-13) |
@@ -440,3 +442,6 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## F1a external: integration (review #110, 2026-12-11; value move `pending` -> `contested`, leaning contradicted, scoped)
 `results/R4-F1a-external.md`; no script, no new run. Registry: chk:F1a-ext, rev:R4-F1a-external-combined (review #110). Lineage L-audit-f1aext-2026. No new claim, so no mini-form. Defeaters d506 (critic side: bias-corrected rows sit 6.1x to 27.9x above the cap; the interference route is closed) and d507 (Day side: the audit's own aMK point is below the cap; the single-row proposals were rejected as second rankings; the route is post hoc).
+
+## H5 fidelity: integration (review #111, 2026-12-11; value move `pending` -> `unverifiable`)
+`results/R4-H5-fidelity.md`; no script, no new run. Registry: chk:H5-fid, rev:R4-H5-fidelity-check (review #111). Lineage L-audit-h5fid-2026. No new claim, so no mini-form. No defeater added: the write-up licenses none (the field is a citation-gap score, not a counter to a Day or critic argument).

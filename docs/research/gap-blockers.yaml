@@ -24,9 +24,6 @@ items:
 - id: FM10
   blocker: outside
   next: "internal waits on Day releasing his method (owner decision 2026-10-10, D-09). External: the D-25 fairer-criterion check (B60) is the one permitted task."
-- id: H5
-  blocker: in-flight   # D-58 (2026-12-11): owner approved the Hössjer PDF fetch; brief 63bf86b
-  next: "Fidelity `pending` until the Hössjer PDF (HO-1) is held. D-58 approved the fetch (brief 63bf86b). Next after the fetch: one fidelity check on H5 (sha256 recorded). Status already `reviewed`."
 - id: H8
   blocker: in-flight   # D-61 (2026-12-11): open copies only; brief 63bf86b
   next: "Fidelity `pending`. D-61: fetch legally open copies only, record the rest inaccessible (brief 63bf86b). Next after the fetch: one fidelity check on H8 over the held works; unheld works recorded `inaccessible` (exit criterion X-GAPS)."
