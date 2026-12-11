@@ -10,12 +10,17 @@ sourcing: firsthand
 status: extracted
 verdicts:
   internal: pending   # SUPERSEDED 2026-10-13 (D-21), was non-sequitur: reading-dependent (RD, owner-approved consistency fix 2026-10-11; value = the reading under which the QUOTED STATEMENT is most defensible, i.e. closest to literally true, not the reading best for Day). Readings D (delivered share 0.256), Takahata N_e = 1e5 held (F 0.281), S (current size) and HL's 2 My window (F 0.025) make 'nearly empty' literally close -> dialectic -> non-sequitur (R4-B2 Rule N, N2b within HL: it needs an empty lineage pipe that HL's own text, Q140, Q151, Q152, Q156, excludes). Recorded alongside: reading F over 6.5 My (Q157/Q158 'fills' = flux fill 0.697, 2.25x the 0.30 edge) -> rhetoric -> holds, SCOPED to the B2 statement only (current-size confinement, HL abstract l.22-24); the lineage-level conclusion ('cannot rescue the shortfall') then gets 'no dialectical support offered' (RH3), not a bare holds. Quote 1 (Feb blog line) predates HL by seven months, not answerable to HL under N2b (versions ledger SC)
+  # weak probe (D-55): BENT per severe-testing ST-03 (docs/research/criticality/severe-testing-2026-10-12.md); severe probe pending: B37
   # INTERNAL pending since 2026-10-13 (owner D-21, "Put them back to `pending` until three reviews are done"): the non-sequitur value moved a load-bearing field on one review where three are required (audit finding MA-03); three reviews commissioned. Readings table unchanged (rule RD not revisited).
   fidelity: partial
   external: contested
 verdict_scope:
   internal: "none: `pending` since 2026-10-13 (D-21) carries no scope of its own; the reading-dependent text in the comment above belongs to the superseded `non-sequitur` value, and the B-R11..B-R19 re-ruling to a scoped `holds` is held un-integrated, so neither may be shown as a current value (B-R20/B-R21 hold; ruled B-R22, 2026-10-18)"
 ---
+
+## Weak probe (D-55)
+
+2026-12-11. Owner D-55 (answers O-17): "Keep + 'weak probe' note (Recommended)". Values do not change. B internal. The deciding probe is RHclose (row 54 of the pass): numbers already known from R4-B2, edges set by the author with them in view, and the verdict field then followed a selection rule redefined the same evening (MA-03). The field is `pending` (D-21), and D-56 sets it from the reviews already done; any value it takes carries this note. Label: BENT per ST-03 (docs/research/criticality/severe-testing-2026-10-12.md, section 6). A severe probe is pending: B37 (ROADMAP). Until it runs, read this field as resting on a BENT probe, which leans to the critics' side.
 
 ## Statement (verbatim)
 > There is absolutely nothing Dennis McCarthy or anyone else can do at this point to salvage either natural selection or neutral theory as an adequate engine for evolution and the origin of species. The one is far too weak to account for the empirically observed genetic changes and the second is flat-out wrong.

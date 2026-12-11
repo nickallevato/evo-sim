@@ -10,9 +10,14 @@ sourcing: firsthand
 status: reviewed  # reviews #20, #24; fix pass 4971d70 (F1a-operator-1, 2026-11-26)
 verdicts:
   internal: non-sequitur
+  # weak probe (D-55): BENT per severe-testing ST-03 (docs/research/criticality/severe-testing-2026-10-12.md); severe probe pending: B37
   fidelity: n/a
   external: pending
 ---
+
+## Weak probe (D-55)
+
+2026-12-11. Owner D-55 (answers O-17): "Keep + 'weak probe' note (Recommended)". Values do not change. F1a internal `non-sequitur`. The deciding probe is F1a (row 33 of the pass): both sides' registered models predict the same counts, no outcome could change the verdict, and the `non-sequitur` rests on a reading of Day's text. B37 adds readers who have not seen the audit's reading. Label: BENT per ST-03 (docs/research/criticality/severe-testing-2026-10-12.md, section 6). A severe probe is pending: B37 (ROADMAP). Until it runs, read this field as resting on a BENT probe, which leans to the critics' side.
 
 ## Statement (verbatim)
 > The MITTENS calculation does not assume sequential fixation. The LTEE rate of 1,322 gen/fix is a total throughput measurement

@@ -12,7 +12,12 @@ verdicts:
   internal: holds
   fidelity: n/a
   external: "supported"   # full pipe gives k = mu and d = 2muT + theta_anc (forward sim)
+  # weak probe (D-55): BENT per severe-testing ST-03 (docs/research/criticality/severe-testing-2026-10-12.md); severe probe pending: A20
 ---
+
+## Weak probe (D-55)
+
+2026-12-11. Owner D-55 (answers O-17): "Keep + 'weak probe' note (Recommended)". Values do not change. B6 external `supported`. It rests on B1 and B4a (PARTIAL: derivations that assume the equilibrium start) and on B1c / G2c-B6c (BENT: the registered falsifier needed about a million concurrent sweeps and linkage was excluded by design). A20 tests the ancestral polymorphism itself on data. Label: BENT per ST-03 (docs/research/criticality/severe-testing-2026-10-12.md, section 6). A severe probe is pending: A20 (ROADMAP). Until it runs, read this field as resting on a BENT probe, which leans to the critics' side.
 
 ## Statement (verbatim)
 > The ‘pipeline’ would have been full from the X generations preceding that point in time.
