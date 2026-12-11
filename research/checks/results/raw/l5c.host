@@ -1,0 +1,23 @@
+builder.allevato.io
+Fri Dec 11 16:30:44 UTC 2026
+ 11:30:44 up 4 days,  5:54,  2 users,  load average: 6.00, 6.00, 6.00
+Mem:            7939         797        6045           1        1420        7141
+commit a8ce294 (L5c registration); queued behind F8f Arm L; W 6, RAM 7
+2cdcd99704f5dedc9b164d2389d93068  research/checks/l5c_ph2_stage2.py
+0f801f2f11a3c1ca467a0f76936998a3  research/checks/l5b_ph2_weak_s.py
+592baec774b9ae24fe32e5e70be1b19d  research/checks/l5_c1a_randsnp.py
+89607a4b09cb2df0c71ed467047bcd02  research/checks/l5_adna_power.py
+
+--- relaunch gate/main/analyse after post hoc e6d3b6f (JSON fix)
+Fri Dec 11 17:11:30 UTC 2026
+ 12:11:30 up 4 days,  6:35,  1 user,  load average: 0.02, 1.13, 3.44
+Mem:            7939         664        6092           0        1507        7275
+efe8c0f862d7556c29f9c945c52194c4  research/checks/l5c_ph2_stage2.py
+collected 2026-12-11T18:42Z; chain-exit 0 at 18:36:42Z (main 25 of 38 cells per gate plan: gy20 cells and control s=0.1 dropped in the registered order). md5:
+17808d771eef8901ea29b289c924d184  l5c_analysis.txt
+8e9a561991446f8d0aa02314fb097c54  l5c_gate.out
+7b5f7cdf0b7584a04196885130a7c25c  l5c_main.out
+3f9d9ef9ea227c5aca14612b9bf59ad8  l5c_hostsmoke.out
+930208accef5c1bb29b44aa99e8d5cd7  l5c_chain.out
+9c9db5858ac4cc76a1efafdde2afec90  l5c/l5c_plan.json
+a4806fc3f55321057f1650e22c1dcda5  l5c/l5c_tables.npz

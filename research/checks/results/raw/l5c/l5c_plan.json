@@ -1,0 +1,188 @@
+{
+ "gate": "PASS",
+ "cells": [
+  [
+   "const1e4",
+   "hard",
+   0.001,
+   "main"
+  ],
+  [
+   "const1e4",
+   "standing",
+   0.001,
+   "main"
+  ],
+  [
+   "Gravel",
+   "hard",
+   0.001,
+   "main"
+  ],
+  [
+   "Gravel",
+   "standing",
+   0.001,
+   "main"
+  ],
+  [
+   "Gazave",
+   "hard",
+   0.001,
+   "main"
+  ],
+  [
+   "Gazave",
+   "standing",
+   0.001,
+   "main"
+  ],
+  [
+   "Nelson",
+   "hard",
+   0.001,
+   "main"
+  ],
+  [
+   "Nelson",
+   "standing",
+   0.001,
+   "main"
+  ],
+  [
+   "const1e4",
+   "hard",
+   0.003,
+   "main"
+  ],
+  [
+   "const1e4",
+   "standing",
+   0.003,
+   "main"
+  ],
+  [
+   "Gravel",
+   "hard",
+   0.003,
+   "main"
+  ],
+  [
+   "Gravel",
+   "standing",
+   0.003,
+   "main"
+  ],
+  [
+   "Gazave",
+   "hard",
+   0.003,
+   "main"
+  ],
+  [
+   "Gazave",
+   "standing",
+   0.003,
+   "main"
+  ],
+  [
+   "Nelson",
+   "hard",
+   0.003,
+   "main"
+  ],
+  [
+   "Nelson",
+   "standing",
+   0.003,
+   "main"
+  ],
+  [
+   "const1e4",
+   "hard",
+   0.01,
+   "main"
+  ],
+  [
+   "const1e4",
+   "standing",
+   0.01,
+   "main"
+  ],
+  [
+   "Gravel",
+   "hard",
+   0.01,
+   "main"
+  ],
+  [
+   "Gravel",
+   "standing",
+   0.01,
+   "main"
+  ],
+  [
+   "Gazave",
+   "hard",
+   0.01,
+   "main"
+  ],
+  [
+   "Gazave",
+   "standing",
+   0.01,
+   "main"
+  ],
+  [
+   "Nelson",
+   "hard",
+   0.01,
+   "main"
+  ],
+  [
+   "Nelson",
+   "standing",
+   0.01,
+   "main"
+  ],
+  [
+   "const1e4",
+   "hard",
+   0.05,
+   "pos"
+  ]
+ ],
+ "mdraw": 1200,
+ "workers": 5,
+ "heavy_max": 2,
+ "h": 0.5810431016754994,
+ "gens_per_s": 5827242.96586929,
+ "anchors": [
+  {
+   "cell": "const1e4_hard_s0.01",
+   "secs": 25.217270612716675,
+   "rss_mb": 143.546875,
+   "replay_meta": true,
+   "c1a_secs_l5": 43.4,
+   "n_kept": 7959
+  },
+  {
+   "cell": "Nelson_standing_s0.01",
+   "secs": 27.6972599029541,
+   "rss_mb": 211.6875,
+   "replay_meta": true,
+   "c1a_secs_l5": 107.2,
+   "n_kept": 71540
+  }
+ ],
+ "checks": {
+  "V-keys": true,
+  "V-replay": true,
+  "V-neutral": true,
+  "V-LD": true,
+  "V-cond": true,
+  "V-tab": true,
+  "V-replay-full": true,
+  "cost": true
+ }
+}
