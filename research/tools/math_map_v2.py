@@ -59,6 +59,33 @@ def load_eli(path):
     return out
 
 
+def _norm(t):
+    t = t.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def load_described(people):
+    """docs/research/math/described.yaml -> attach to each person a list of
+    [speaker key, speaker name, quote, locator, date, ledger id, note]. Every quote must occur verbatim (whitespace and
+    quote marks normalised) in slips.md or a quotes-*.md file; every key must exist. Same fields for every person."""
+    path = MATH / "described.yaml"
+    rows = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("described") or [] if path.exists() else []
+    src = ROOT / "docs/research"
+    pool = _norm("\n".join(f.read_text(encoding="utf-8") for f in [src / "ledgers/slips.md"] + sorted((src / "sources").glob("quotes-*.md"))))
+    for p in people.values():
+        p["d"] = []
+    for r in rows:
+        tgt, spk = r["target"], r.get("speaker") or ""
+        assert tgt in people, ("described.yaml: unknown target", tgt)
+        assert not spk or spk in people, ("described.yaml: unknown speaker", spk)
+        assert spk or r.get("speaker_name"), ("described.yaml: speaker or speaker_name needed", r["quote"][:40])
+        for f in ("quote", "locator", "date"):
+            assert str(r.get(f) or "").strip(), ("described.yaml: empty " + f, tgt, r["quote"][:40])
+        assert _norm(r["quote"]) in pool, ("described.yaml: quote not found verbatim in the ledgers or quotes files", r["quote"][:60])
+        people[tgt]["d"].append([spk, r.get("speaker_name") or "", r["quote"], r["locator"], str(r["date"]), r.get("ledger") or "", r.get("note") or ""])
+    return len(rows)
+
+
 def collect_all():
     nodes, objects, args, meta = math_tree_html.collect()
     raw = yaml.safe_load((MATH / "arguments.yaml").read_text())["arguments"]
@@ -71,6 +98,7 @@ def collect_all():
     for a in args:
         count[a[9]] = count.get(a[9], 0) + 1
     people = {k: {"n": v["name"], "s": v["side"], "al": v.get("aliases") or [], "c": count.get(k, 0)} for k, v in ppl.items()}
+    n_described = load_described(people)
 
     eo = load_eli(MATH / "eli-objects.yaml")
     en = load_eli(MATH / "eli-nodes.yaml")
@@ -112,7 +140,7 @@ def collect_all():
     unl = [o["id"] for o in objects if not o["ub"]]
     if unl:
         branches.append({"id": "-", "roots": [], "order": [], "objs": unl})
-    meta = dict(meta, eli_objects=len([i for i in oids if i in eo]), eli_nodes=len([i for i in nids if i in en]),
+    meta = dict(meta, described=n_described, eli_objects=len([i for i in oids if i in eo]), eli_nodes=len([i for i in nids if i in en]),
                 eli_nodes_file=(MATH / "eli-nodes.yaml").exists())
     return nodes, objects, args, people, eli, branches, meta
 
@@ -188,6 +216,8 @@ figure.q figcaption b{color:var(--ink);font-weight:600}
 .pgrid button{display:flex;gap:10px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 10px;box-shadow:var(--shadow)}
 .pgrid button:hover{border-color:var(--mut)}.pgrid .nm{font-weight:600;font-size:13.5px;line-height:1.25}.pgrid small{display:block;color:var(--mut);font-size:12px}
 .pcard{display:flex;gap:14px;align-items:center;margin:4px 0 8px}
+.ptabs{display:flex;flex-wrap:wrap;gap:2px;border-bottom:1px solid var(--line);margin:12px 0 8px}.ptabs [role=tab]{border:0;background:none;padding:6px 10px 5px;border-bottom:2px solid transparent;color:var(--mut);font-weight:550;font-size:12.5px}.ptabs [role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.dlist li q{display:block;font-size:14px;margin-bottom:3px}.dlist .loc{font-size:11.5px}
 .alist li{border-top:1px solid var(--line);padding:6px 0;font-size:13px}.alist li q{quotes:"\201C" "\201D"}
 .alist .lk{font-size:12px;display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:2px}
 @media (forced-colors:active){.meter i.t1,.meter i.t2,.meter i.t3,.meter i.t4{background:CanvasText}.pips i.on{background:CanvasText}}
@@ -397,7 +427,19 @@ function peopleHTML(){
   return h;
 }
 var PMAX = 25;
-function personPanel(k, all){
+/* names or labels applied to a person, by anyone, in one format for everyone (docs/research/math/described.yaml; order = file order, no ranking) */
+function describedHTML(k, ds){
+  var h = '<p class="ex2">' + esc(L({5:'Words other people, or the person, used to name or describe them, copied exactly, with where they were said. Everyone’s list is made the same way. A short list can mean few were written down, not that few exist.',
+    12:'Names or labels applied to this person, by others or by themselves, copied exactly with speaker, place and date. One format for every person. The list comes from the audit’s ledger and quote files, which were collected for the mathematics, so a short list means few were recorded, not that few exist.',
+    15:'Verbatim names, labels and statements of identity applied to this person (docs/research/math/described.yaml, from slips.md and quotes-*.md). Same fields for every person; file order; no ranking. The quote files were harvested for the mathematics, so absence here is absence from those files.'})) + '</p>';
+  if (!ds.length) return h + '<p><b>' + esc(L({5:'None recorded.',12:'None recorded.',15:'None recorded.'})) + '</b></p>';
+  return h + '<ul class="alist dlist">' + ds.map(function(d){
+    var who = d[0] ? personName(d[0]) : d[1], self = d[0] === k;
+    return '<li><q>' + esc(d[2]) + '</q><div class="loc mut">' + esc(L({5:'Said by ',12:'Speaker: ',15:'Speaker: '}) + who + (self ? ' (the same person)' : '') + (d[6] ? ' (' + d[6] + ')' : '')) + '</div>' +
+      '<div class="loc mut">' + esc(L({5:'Where: ',12:'Locator: ',15:'Locator: '}) + d[3] + ' · ' + d[4]) + '</div>' +
+      '<div class="loc mut">' + esc(L({5:'Audit note: ',12:'Slip ledger: ',15:'Slip ledger: '}) + (d[5] || L({5:'not in the ledger',12:'none (quotes file only)',15:'none (quotes file only)'}))) + '</div></li>'; }).join('') + '</ul>';
+}
+function personPanel(k, all, ptab){
   var p = P[k]; if (!p) return '<p>Unknown person key ' + esc(k) + '</p>';
   var as = APER[k] || [], rel = as.filter(function(a){ return a[10]; }).length, rh = as.filter(function(a){ return a[3] === 'rhetoric'; }).length;
   var h = '<div class="pcard">' + avatar(k, 64) + '<div><p class="kick">' + esc(LV === 5 ? 'A person in the map' : 'Person') + (LV >= 15 ? ' · <code>P-' + esc(k) + '</code>' : '') + '</p><h2 style="margin:0">' + esc(personName(k)) + '</h2></div></div>';
@@ -407,6 +449,10 @@ function personPanel(k, all){
     (LV >= 15 ? '<tr><td class="mut">Tagged rhetoric (rule RH)</td><td>' + rh + '</td></tr>' : '') +
     (LV >= 21 ? '<tr><td class="mut">Aliases</td><td>' + esc(p.al.join(', ')) + '</td></tr>' : '') + '</table>';
   h += '<p class="ex2">' + esc(L({5:'The picture is made from the name only. It says nothing about the person.',12:'The badge is drawn from the person’s key only. Every person gets the same style; it says nothing about them.',15:'Badge generated from the key; same style for everyone; encodes no side.'})) + '</p>';
+  var ds = p.d || [];
+  h += '<div class="ptabs" role="tablist">' + [['args', L({5:'What they said',12:'Arguments',15:'Arguments'}) + ' · ' + as.length], ['desc', L({5:'How they have been described',12:'How they’ve been described',15:'How they’ve been described'}) + ' · ' + ds.length]].map(function(t){
+    return '<button role="tab" data-ptab="' + t[0] + '" aria-selected="' + ((ptab === 'desc') === (t[0] === 'desc')) + '">' + esc(t[1]) + '</button>'; }).join('') + '</div>';
+  if (ptab === 'desc') return h + describedHTML(k, ds);
   if (as.length) {
     var show = all ? as : as.slice(0, PMAX);
     h += '<h3>' + esc(L({5:'What they said',12:'Their arguments',15:'Arguments',21:'Arguments (file order)'})) + '</h3><ul class="alist">' + show.map(function(a){
@@ -458,7 +504,7 @@ function exBlock(id, max){
 function panelHTML(id, opt){
   opt = opt || {};
   var h = '', n = N[id], o = O[id], a = A[id];
-  if (id.indexOf('P-') === 0) return personPanel(id.slice(2), opt.allp) + crossLinks(id);
+  if (id.indexOf('P-') === 0) return personPanel(id.slice(2), opt.allp, opt.ptab) + crossLinks(id);
   if (n) {
     h += '<p class="kick">' + esc((LV >= 15 ? n.id + ' · ' : '') + sideShort(n.s) + ' ' + (LV === 5 ? 'idea' : 'claim') + (n.lb ? (LV >= 15 ? ' · load-bearing' : ' · important to the argument') : '') + (LV >= 15 ? ' · ' + branchLabel(n.b) : '')) + '</p>';
     h += '<h2>' + esc(headline(id, 220)) + '</h2>' + exBlock(id, 220);
@@ -630,11 +676,11 @@ main{flex:1;display:flex;min-height:0;position:relative}
 .ocard .g{font-size:11px;color:var(--mut);margin-top:4px}
 .sel{outline:3px solid var(--acc);outline-offset:2px}
 .dim{opacity:.3}
-#zoom{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:4px;z-index:3}
+#zoom{flex:none;display:flex;flex-direction:column;gap:4px;padding:12px 8px;border-left:1px solid var(--line);background:var(--bg);z-index:3}
 #zoom button{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:16px;box-shadow:var(--shadow)}
 #zoom button.w{width:auto;font-size:12px;padding:0 8px}
 #vp.narrow ~ #zoom{display:none}
-#legend{position:absolute;left:12px;bottom:12px;z-index:3;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;max-width:min(380px,calc(100% - 24px));box-shadow:var(--shadow);font-size:12.5px}
+#legend{flex:none;background:var(--card);border-top:1px solid var(--line);padding:4px 16px;max-height:38vh;overflow:auto;font-size:12.5px}
 #legend summary{cursor:pointer;font:600 11px/1.6 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
 #legend .row{display:flex;align-items:center;gap:8px;margin:4px 0}
 #legend details details summary{font-weight:400;letter-spacing:0;text-transform:none;font-size:12px}
@@ -686,8 +732,8 @@ BODY_NB = """<header>
         <div id="world"><svg id="edges" width="1" height="1"></svg></div>
       </div>
       <div id="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit to screen">⤢</button><button class="w" id="xall">Open all</button><button class="w" id="xnone">Fold</button></div>
-      <div id="legend"></div>
     </div>
+    <div id="legend"></div>
   </div>
   <section id="trace" aria-live="polite"></section>
   <section id="people" class="people"></section>
@@ -834,6 +880,7 @@ world.addEventListener('click', function(e){ var t = e.target.closest('[data-tog
 world.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { if (e.target.closest('button,a')) return; var c = e.target.closest('[data-id]'); if (c) { e.preventDefault(); navigate(c.dataset.id); } } });
 panel.addEventListener('click', function(e){ if (e.target.closest('.x')) { closePanel(); clearHash(); return; }
   var q = e.target.closest('[data-allq]'); if (q) { panelOpt.allq = true; fillPanel(sel, true); return; }
+  var pt = e.target.closest('[data-ptab]'); if (pt) { panelOpt.ptab = pt.dataset.ptab; fillPanel(sel, true); return; }
   var pp = e.target.closest('[data-allp]'); if (pp) { panelOpt.allp = true; fillPanel(sel, true); } });
 document.getElementById('zi').onclick = function(){ pz.zoom(1.25); }; document.getElementById('zo').onclick = function(){ pz.zoom(0.8); };
 document.getElementById('zf').onclick = function(){ pz.fit.apply(null, bounds.concat([24, true])); };
@@ -925,8 +972,9 @@ header h1 span{font-weight:400;color:var(--mut)}
 .btn[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 select.btn{padding:6px 8px;max-width:260px}
 a.btn{text-decoration:none;color:var(--ink)}
-main{flex:1;position:relative;min-height:0}
-#vp{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab}#vp.drag{cursor:grabbing}
+main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column}
+#stage{flex:1;display:flex;min-height:0;position:relative}
+#vp{position:relative;flex:1;min-width:0;overflow:hidden;touch-action:none;cursor:grab}#vp.drag{cursor:grabbing}
 #vp.narrow{overflow:auto;touch-action:pan-y;cursor:auto}#vp.narrow #world{position:relative}
 #world{position:absolute;left:0;top:0;transform-origin:0 0}
 #links{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
@@ -971,10 +1019,10 @@ main{flex:1;position:relative;min-height:0}
 .mchip.hl{border-color:var(--hl);box-shadow:0 0 0 2px var(--hl);font-weight:600}
 .dim{opacity:.18}
 .focus{outline:3px solid var(--hl);outline-offset:3px}
-#zoom{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:4px;z-index:3}
+#zoom{flex:none;display:flex;flex-direction:column;gap:4px;padding:14px 8px;border-left:1px solid var(--line);background:var(--bg);z-index:3}
 #zoom button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:16px}
-#key{position:absolute;right:14px;bottom:14px;z-index:3;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:12px;max-width:310px;box-shadow:var(--shadow)}
-#key .row{display:flex;gap:8px;align-items:center;margin:3px 0}
+#key{flex:none;display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center;background:var(--card);border-top:1px solid var(--line);padding:5px 16px;font-size:12px}
+#key .row{display:flex;gap:8px;align-items:center;margin:2px 0}
 #panel{position:absolute;left:14px;top:14px;bottom:14px;width:420px;max-width:calc(100% - 28px);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 26px;overflow:auto;z-index:5;display:none;box-shadow:0 18px 50px rgba(0,0,0,.16)}
 #panel.on{display:block}#panel h2{font-size:19px;margin:2px 0 6px;line-height:1.25}#panel h3{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:16px 0 6px}
 #panel .x{float:right;border:1px solid var(--line);background:none;border-radius:8px;width:30px;height:30px;margin-left:8px}#panel .vrow{flex-direction:column;align-items:flex-start}
@@ -1007,12 +1055,14 @@ BODY_LG = """<header>
   <a class="btn" href="notebook.html" id="xpage">Field notebook →</a>
 </header>
 <main>
-  <div id="vp" aria-label="Debate ledger: drag or scroll to pan, ctrl+wheel or pinch to zoom"><div id="world"><svg id="links" width="1" height="1"></svg></div></div>
-  <div id="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div>
+  <div id="stage">
+    <div id="vp" aria-label="Debate ledger: drag or scroll to pan, ctrl+wheel or pinch to zoom"><div id="world"><svg id="links" width="1" height="1"></svg></div></div>
+    <div id="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div>
+    <section id="people" class="people"></section>
+    <aside id="panel" aria-live="polite"></aside>
+    <section id="tour" aria-live="polite"></section>
+  </div>
   <div id="key"></div>
-  <section id="people" class="people"></section>
-  <aside id="panel" aria-live="polite"></aside>
-  <section id="tour" aria-live="polite"></section>
 </main>
 <noscript>This page needs JavaScript (inline, no external scripts) to draw the ledger.</noscript>
 """
@@ -1042,7 +1092,7 @@ function bubble(a, side, id){
     (a[10] ? '<span>· ' + esc(LV >= 15 ? 'relay' : 'passing on others’ words') + '</span>' : '') + (LV >= 15 ? '<span class="id">' + esc(a[5] + ' ' + a[6]) + '</span>' : '') + (LV === 21 ? '<span class="id">' + a[0] + '</span>' : '') + '</div></div>'; }
 function render(){
   document.getElementById('sub').textContent = '· ' + SUB[LV] + ' · ' + branchLabel(cur);
-  narrow = vp.getBoundingClientRect().width < 700; vp.classList.toggle('narrow', narrow); pz.enable(!narrow);
+  narrow = vp.parentNode.getBoundingClientRect().width < 700; vp.classList.toggle('narrow', narrow); pz.enable(!narrow);
   world.querySelectorAll('.lane,.laneh,.claim,.bub,.rail,.tile,.found').forEach(function(e){ e.remove(); });
   var b = BR[cur], order = b ? b.order : [], h = '', Lh = LANE[LV];
   var vw = vp.clientWidth;
@@ -1163,6 +1213,7 @@ world.addEventListener('keydown', function(e){ if (e.key !== 'Enter' && e.key !=
 world.addEventListener('mouseover', function(e){ if (sel || tourAt >= 0) return; var c = e.target.closest('.claim'); links.querySelectorAll('path').forEach(function(p){ p.classList.toggle('on', !!(c && p.dataset.e.split(' ')[0] === c.dataset.id)); }); });
 panel.addEventListener('click', function(e){ if (e.target.closest('.x')) { closePanel(); clearHash(); return; }
   var q = e.target.closest('[data-allq]'); if (q) { panelOpt.allq = true; fillPanel(sel, true); return; }
+  var pt = e.target.closest('[data-ptab]'); if (pt) { panelOpt.ptab = pt.dataset.ptab; fillPanel(sel, true); return; }
   var pp = e.target.closest('[data-allp]'); if (pp) { panelOpt.allp = true; fillPanel(sel, true); } });
 document.getElementById('zi').onclick = function(){ pz.zoom(1.25); }; document.getElementById('zo').onclick = function(){ pz.zoom(0.8); };
 document.getElementById('zf').onclick = function(){ pz.fit.apply(null, bounds.concat([20, true])); };
@@ -1303,6 +1354,8 @@ def check(text, name, nodes, objects, args, people, eli):
     assert sorted(drawn_nodes) == sorted(nids), (name, "branch navigator does not cover every node once")
     assert sorted(drawn_objs) == sorted(oids), (name, "objects not all reachable")
     assert not (bad or badp or bada or badper or bade), (name, bad[:5], badp[:5], bada[:5], badper[:5], bade[:5])
+    yd = (yaml.safe_load((MATH / "described.yaml").read_text(encoding="utf-8")) or {}).get("described") or []
+    assert sum(len(p.get("d") or []) for p in d["people"].values()) == len(yd), (name, "described entries differ from described.yaml")
     pc = sum(p["c"] for p in d["people"].values())
     assert pc == len(raw), (name, "person counts do not sum to the argument count")
     code = text.replace(m.group(1), "").replace("http://www.w3.org/2000/svg", "")
@@ -1331,7 +1384,7 @@ def main(argv):
     nodes, objects, args, people, eli, branches, meta = collect_all()
     srcs = {"hierarchy": sha8(ROOT / "docs/research/hierarchy.yaml"), "objects": sha8(MATH / "objects.yaml"),
             "arguments": sha8(MATH / "arguments.yaml"), "people": sha8(MATH / "people.yaml"),
-            "eli-objects": sha8(MATH / "eli-objects.yaml"), "eli-nodes": sha8(MATH / "eli-nodes.yaml")}
+            "described": sha8(MATH / "described.yaml"), "eli-objects": sha8(MATH / "eli-objects.yaml"), "eli-nodes": sha8(MATH / "eli-nodes.yaml")}
     nb, lg = render(nodes, objects, args, people, eli, branches, meta, srcs)
     OUT_NB.write_text(nb, encoding="utf-8")
     OUT_LG.write_text(lg, encoding="utf-8")

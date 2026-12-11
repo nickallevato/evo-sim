@@ -1,0 +1,117 @@
+# How people have been described: verbatim names or labels applied to a person (by others or by themselves).
+# Built by hand (D-49 W5, 2026-12-10) from docs/research/ledgers/slips.md and docs/research/sources/quotes-*.md only.
+# One format for every person and every side: target person key, speaker, verbatim quote, locator, date, slip-ledger id.
+# No ranking, no weighting, no commentary. Entries are in the order target -> file order below.
+# Scope: a name or label (or a statement of identity or credential) applied to the person. Labels applied to a person's
+# argument, book or post are not recorded here; neither are statements of what a person thinks or did.
+# The generator (research/tools/math_map_v2.py) checks every quote as a substring of slips.md or a quotes-*.md file
+# (whitespace and quote marks normalised) and fails if one is not found.
+# Not exhaustive: the quotes files were harvested for the mathematics, not for labels, so a person with no entry here has
+# none *in those files*, not none anywhere. The 2026-10-09 repost of Hilbert's comments in Day's blog (raw text, not yet in
+# the quotes files) holds further words applied to Day; they are not entered because this file takes its text from the ledgers.
+# Fields: target (people.yaml key); speaker (people.yaml key or ""); speaker_name (display name; required when speaker is "");
+#   quote; locator; date; ledger (slip-ledger id or ""); note (optional, fact about the text only, e.g. "relayed", "self").
+described:
+  # ---- applied to Vox Day
+  - target: vox-day
+    speaker: pz-myers
+    quote: "Vox Day's amazing ego, and Bill Dembski don't care"
+    locator: "title of the Pharyngula post (PZ1 header, quotes-critics.md)"
+    date: "2026-10-02"
+    ledger: ""
+  - target: vox-day
+    speaker: erica
+    quote: "Six Scientists Roast One Racist Loser (Heartwarming) (Four Hours) (Hopecore)"
+    locator: "title of the YouTube video AqC1ZM4icms (bib GG-4)"
+    date: "2026-10-13"
+    ledger: "RH-31"
+    note: "channel: Gutsick Gibbon et al."
+  - target: vox-day
+    speaker: vox-day
+    quote: "Six Scientists Roast One Racist Loser"
+    locator: "voxday.net 'The Evo-Avengers Strike Back!' ¶1, as filed at Q281 (quotes-day.md)"
+    date: "2026-10-13"
+    ledger: "RH-31"
+    note: "repeats the video title"
+  - target: vox-day
+    speaker: ""
+    speaker_name: "Hilbert (commenter on the Dembski thread)"
+    quote: "Damn, you’re really just a crank."
+    locator: "Day blog 'The Irrelevance of EES', repost of Hilbert's comment (RF-18, quotes-critics.md)"
+    date: "2026-10-09"
+    ledger: "RH-2"
+    note: "relayed by Day"
+  - target: vox-day
+    speaker: ""
+    speaker_name: "Hilbert (commenter on the Dembski thread)"
+    quote: "McCarthy vs Vox was just two cranks battling each other"
+    locator: "Day blog 'The Irrelevance of EES', repost of Hilbert's comment (RF-18, quotes-critics.md)"
+    date: "2026-10-09"
+    ledger: "RH-2"
+    note: "relayed by Day"
+  - target: vox-day
+    speaker: gg4-panel
+    quote: "This is this is the guy that's fixing the math of all of population genetics."
+    locator: "GG-4, t=03:47:07 (ledger RH-32)"
+    date: "2026-10-13"
+    ledger: "RH-32"
+  - target: vox-day
+    speaker: gg4-panel
+    quote: "he can't even he can't even multiply three numbers."
+    locator: "GG-4, t=03:47:07 (ledger RH-32)"
+    date: "2026-10-13"
+    ledger: "RH-32"
+  # ---- applied to the GG-4 panel
+  - target: gg4-panel
+    speaker: erica
+    quote: "Six Scientists Roast One Racist Loser (Heartwarming) (Four Hours) (Hopecore)"
+    locator: "title of the YouTube video AqC1ZM4icms (bib GG-4)"
+    date: "2026-10-13"
+    ledger: "RH-31"
+    note: "channel: Gutsick Gibbon et al."
+  # ---- applied to Dennis McCarthy
+  - target: dennis-mccarthy
+    speaker: ""
+    speaker_name: "Hilbert (commenter on the Dembski thread)"
+    quote: "McCarthy vs Vox was just two cranks battling each other"
+    locator: "Day blog 'The Irrelevance of EES', repost of Hilbert's comment (RF-18, quotes-critics.md)"
+    date: "2026-10-09"
+    ledger: "RH-2"
+    note: "relayed by Day"
+  # ---- self-descriptions (the speaker is the person)
+  - target: dennis-mccarthy
+    speaker: dennis-mccarthy
+    quote: "I have published multiple peer-reviewed papers on evolution and biogeography"
+    locator: "MC-13, para 3 of McCarthy, 'Why Probability Zero is Wrong About Evolution' (free repost)"
+    date: "2026-09-11"
+    ledger: ""
+  - target: bill-dembski
+    speaker: bill-dembski
+    quote: "As an intelligent design proponent, I have my own arguments for thinking that evolutionary mechanisms face serious explanatory shortfalls."
+    locator: "DE-03, para 3 of Dembski Substack, 'Vox Day Interview on Evolutionary Theory'"
+    date: "2026-09-28"
+    ledger: ""
+  - target: steve-keen
+    speaker: steve-keen
+    quote: "evolutionary dynamics has been a side interest of mine for decades."
+    locator: "KE-03, para 2 of Keen, 'Natura Facit Saltum'"
+    date: "2026-02-03"
+    ledger: ""
+  - target: steve-keen
+    speaker: steve-keen
+    quote: "I first read these works when researching evolutionary programming while undertaking my PhD in economics in the 1990s"
+    locator: "KE-04, para 35 of Keen, 'Natura Facit Saltum'"
+    date: "2026-02-03"
+    ledger: ""
+  - target: jan-ghijselen
+    speaker: jan-ghijselen
+    quote: "I am a math teacher in secondary education."
+    locator: "DZ-03, t=00:00:01 of the video nTVRiEcswI8 (auto-captions)"
+    date: "2026-09-28"
+    ledger: ""
+  - target: camestros-felapton
+    speaker: camestros-felapton
+    quote: "I’m not a biologist, I’m not really a mathematician and I have no real idea what the current state of mathematical modelling of genetics and evolution is"
+    locator: "CA-13, para 12 of 'Reading Vox Day So You Don't Have To 2026 [1]'"
+    date: "2026-01-23/24"
+    ledger: ""
