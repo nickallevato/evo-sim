@@ -843,3 +843,9 @@ Applied: one review page per critic source under `docs/reviews/`, one analyst is
 
 **D-66 (2026-12-11), recommendations in owner questions.** The owner answered by picking options in a multiple-choice question from the lead (2026-12-11 ~22:15 UTC; options given without a recommendation this time); the option label chosen is quoted verbatim, the question as put is summarised. Question: the owner had picked the lead's "(Recommended)" option in all eight questions so far; keep marking recommendations? Owner: "Keep recommending". Applied: owner questions keep one "(Recommended)" option.
 
+**D-67 (2026-12-11), outside review before R5.** The owner answered by picking options in a multiple-choice question from the lead (2026-12-11 ~22:50 UTC); the option label chosen is quoted verbatim, the question as put is summarised. Owner: "Yes, plan for it (Recommended)". Applied: the lead prepares a reviewer packet (the load-bearing checks, raw data and scripts, both sides' cases); the owner chooses whom to ask and sends it. No contact by agents (hard rule 6).
+
+**D-68 (2026-12-11), X-GAPS / Probability Zero.** The owner answered by picking options in a multiple-choice question from the lead (2026-12-11 ~22:50 UTC); the option label chosen is quoted verbatim, the question as put is summarised. Owner: "I'll supply the book". Applied: the owner provides their own copy (held under gitignored `sources/raw/`, never committed or shared, sha256 recorded); one fidelity pass over the claims that cite it runs before R5. The paywalled papers stay as before (ROADMAP D4).
+
+**D-69 (2026-12-11), host choice.** The owner answered by picking options in a multiple-choice question from the lead (2026-12-11 ~22:50 UTC); the option label chosen is quoted verbatim, the question as put is summarised. Owner: "Prefer builder (Recommended)". Applied: new runs go to builder first (at most 6 workers, ~5 GB RAM); na-workhorse only for jobs needing more RAM, within its caps.
+
