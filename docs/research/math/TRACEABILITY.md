@@ -29,7 +29,7 @@ Gaps against the standard (an object can have several): reproduce 130, search 75
 Load-bearing nodes: 33; by tier T3 2, T4 31.
 Objects with `variables:` filled: 81 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 77; computed (name a script): 72; stochastic: 46. Computed R4 checks with no object-level link: 17. R4 write-ups linked nowhere (no object, no claim file): 9.
+R4 write-ups: 79; computed (name a script): 74; stochastic: 48. Computed R4 checks with no object-level link: 19. R4 write-ups linked nowhere (no object, no claim file): 9.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -63,7 +63,7 @@ R4 write-ups: 77; computed (name a script): 72; stochastic: 46. Computed R4 chec
 | Node | Int | Fid | Ext | Tier (obj / claim) | Open objects | Checks named in claim file |
 |---|---|---|---|---|---|---|
 | A | holds | n/a | contested | T4 (T4 / T4) |  | R4-F2-A, R4-GAPS-04-07-02 |
-| A2e | non-sequitur | unverifiable | pending | T4 (T4 / T4) | M-122, M-936, M-937 | R4-A2e-fidelity, R4-L3, R4-F2-A, R4-GAPS-04-07-02, R4-A2e, R4-A2e-alpha |
+| A2e | non-sequitur | unverifiable (scoped) | pending | T4 (T4 / T4) | M-122, M-936, M-937 | R4-A2e-fidelity, R4-L3, R4-F2-A, R4-GAPS-04-07-02, R4-A2e, R4-A2e-alpha |
 | A3 | holds | partial | contested | T4 (T4 / T3) |  | R4-GAPS-04-07-02, R4-GAP07b-alignment, R4-GAP07c |
 | B | pending | partial | contested | T4 (T4 / T3) |  | R4-B2, R4-RHclose |
 | B1 | holds | n/a | contested | T4 (T4 / T4) |  | R4-B1c-B4a, R4-XT |
@@ -79,22 +79,35 @@ R4 write-ups: 77; computed (name a script): 72; stochastic: 46. Computed R4 chec
 | B7 | holds | accurate | supported | T4 (T4 / T4) |  | R4-P1 |
 | C2 | non-sequitur | unverifiable | contested | T4 (T4 / T4) |  | R4-H-C2, R4-X1-rescore, R4-X1-verdict-rule |
 | C2a | holds | unverifiable | contested | T4 (T4 / T4) |  | R4-H-C2 |
-| E5 | holds | accurate | supported | T3 (T3 / T3) | M-503 | R4-X1-rescore, R4-X1-verdict-rule, R4-E5E6, R4-E5-external |
+| E5 | holds | accurate | supported (scoped) | T3 (T3 / T3) | M-503 | R4-X1-rescore, R4-X1-verdict-rule, R4-E5E6, R4-E5-external |
 | E6 | holds | unverifiable | pending | T4 (T3 / T4) | M-503, M-505 | R4-E5E6, R4-F8e, R4-F8a |
 | F | holds | partial | contested | T4 (T4 / T4) |  | R4-F2-A, R4-X1-rescore, R4-X1-verdict-rule |
 | F1 | holds | n/a | contested | T4 (T4 / T4) |  | R4-F1b |
 | F1a | non-sequitur | n/a | pending | T4 (T4 / T4) |  | R4-F1b, R4-F1a |
-| F2 | holds | n/a | contested | T4 (T0 / T4) | M-604 | R4-F2-A, R4-H2-hard, R4-GAPS-04-07-02, R4-F8a, R4-F8f-L |
+| F2 | holds | n/a | contested (scoped) | T4 (T0 / T4) | M-604 | R4-F2-A, R4-H2-hard, R4-GAPS-04-07-02, R4-F8a, R4-F8f-L |
 | F3a | holds | misread | contested | T3 (T3 / T3) |  | R4-F3a |
-| FM10 | pending | n/a | contested | T4 (T4 / T4) |  | R4-FM, R4-FMnull |
-| H | holds | partial | contested | T4 (T4 / T4) |  | R4-H-C2, R4-H2-hard, R4-GAPS-04-07-02, R4-H3-human, R4-H8, R4-HF |
+| FM10 | pending | n/a | contested | T4 (T4 / T4) |  | R4-FM, R4-FMnull, R4-FMnull-S4 |
+| H | holds | partial | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H2-hard, R4-GAPS-04-07-02, R4-H3-human, R4-H8, R4-HF |
 | H1 | holds | partial | supported | T4 (T4 / T4) |  | R4-X1-rescore, R4-H-C2, R4-H3-human, R4-X1-verdict-rule |
 | H2 | n/a | accurate | contested | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human |
-| H5 | non-sequitur | pending | contested | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-GAP05, R4-HF, R4-L2 |
-| H8 | holds | pending | contested | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-HF, R4-L2 |
+| H5 | non-sequitur | pending | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-GAP05, R4-HF, R4-L2 |
+| H8 | holds | pending | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-HF, R4-L2 |
 | ROOT | pending | n/a | pending | T4 (T4 / T0) |  |  |
-| ROOT-FM | pending | pending | contested | T4 (T4 / T4) |  | R4-FM, R4-FMnull |
+| ROOT-FM | pending | pending | contested | T4 (T4 / T4) |  | R4-FM, R4-FMnull, R4-FMnull-S4 |
 | ROOT-M | pending | n/a | pending | T4 (T2 / T4) |  | R4-GAPS-04-07-02, R4-H3-human |
+
+## Scoped values in the tables above
+
+A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed here verbatim; it is never read bare.
+
+| Node | Field | Value | Scope |
+|---|---|---|---|
+| A2e | fidelity | unverifiable (scoped) | the A2e ceiling passage (MITTENS 3.0 s1-s2, Statement quotes Q130 and Q131 and the premises their paragraphs give), not the s3 G_f data citations (scored at A2, A2a, A2b); reading fixed by the formal statement (Day's own bound), so not reading-dependent; one uncited non-standard number (LTEE Ne) sets the value and three cited works are not held; owner approval pending |
+| E5 | external | supported (scoped) | Scope: A2 / G5 as registered. The -906 is the n = 2 clone-pair correction, not a fixation count; Ara-2 is positive under every rule on record (s3.2 snapshot 708 at 50K / 730 at 60K, Good HMM 939 / 977, Day's Z23105291 strict 94 and first-crossing 1,094). Day's pair is likely a cross-clade pair (Z23105291 Ara-2 94 whole-population / 1,816 within-lineage), so this is not a finding that Ara-2's sub-population structure is an artefact. Ara+5's 0 at 60K is beyond the last sample (57,500, F95 14); that diagnosis is the audit's, not RE-04's. |
+| F2 | external | contested (scoped) | Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote's own words, gives S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested; value unchanged |
+| H | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
+| H5 | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
+| H8 | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
 
 ## Objects
 
@@ -267,7 +280,7 @@ R4 write-ups: 77; computed (name a script): 72; stochastic: 46. Computed R4 chec
 
 ## Computed R4 checks with no object-level link
 
-R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-F8f-L, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
+R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-D15-status, R4-F8f-L, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-L5c, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
 
 ## Parameters not verified against raw text
 

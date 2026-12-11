@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart TD
-  n_H["H: Haldane's cost of selection caps mammals at about one benefi<br/><small>day · int:holds · fid:partial · ext:contested</small>"]
+  n_H["H: Haldane's cost of selection caps mammals at about one benefi<br/><small>day · int:holds · fid:partial · ext:contested (scoped)</small>"]
   style n_H fill:#fde2c8,stroke:#b45309,stroke-width:3px
   n_H --> n_ROOT
   n_H -->|supports| n_ROOT
@@ -36,7 +36,7 @@ flowchart TD
   style n_H4 fill:#fde2c8,stroke:#b45309
   n_H4 --> n_H
   n_H4 -->|supports| n_H
-  n_H5["H5: Hössjer: after scaling by mutation rate and genome length th<br/><small>ally · int:non-sequitur · fid:pending · ext:contested</small>"]
+  n_H5["H5: Hössjer: after scaling by mutation rate and genome length th<br/><small>ally · int:non-sequitur · fid:pending · ext:contested (scoped)</small>"]
   style n_H5 fill:#fef3c7,stroke:#a16207,stroke-width:3px
   n_H5 --> n_H
   n_H5 -->|supports| n_H
@@ -51,7 +51,7 @@ flowchart TD
   n_H7 --> n_H
   n_H7 -.->|attacks| n_H
   n_H7 -.->|attacks| n_H5
-  n_H8["H8: Kimura's Fixation Calculator: k_real = min(input flux, polym<br/><small>day · int:holds · fid:pending · ext:contested</small>"]
+  n_H8["H8: Kimura's Fixation Calculator: k_real = min(input flux, polym<br/><small>day · int:holds · fid:pending · ext:contested (scoped)</small>"]
   style n_H8 fill:#fde2c8,stroke:#b45309,stroke-width:3px
   n_H8 --> n_H
   n_H8 -->|supports| n_H
@@ -70,3 +70,13 @@ flowchart TD
   n_G2(["G2 (other branch)"])
   n_ROOT(["ROOT (other branch)"])
 ```
+
+## Scoped values
+
+A value marked `(scoped)` above holds only within this ruled scope (`verdict_scope`); it is never read bare.
+
+| Claim | Field | Value | Scope (verbatim) |
+|---|---|---|---|
+| H | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
+| H5 | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
+| H8 | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |

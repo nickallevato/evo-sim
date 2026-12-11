@@ -64,7 +64,7 @@ flowchart TD
   style n_G2h fill:#dbeafe,stroke:#1d4ed8
   n_G2h --> n_G2
   n_G2h -.->|attacks| n_A
-  n_G3["G3: Specific-vs-any: the product of per-site probabilities price<br/><small>critic · int:holds · fid:accurate · ext:contested</small>"]
+  n_G3["G3: Specific-vs-any: the product of per-site probabilities price<br/><small>critic · int:holds · fid:accurate · ext:contested (scoped)</small>"]
   style n_G3 fill:#dbeafe,stroke:#1d4ed8
   n_G3 --> n_G
   n_G3 -.->|attacks| n_Ga
@@ -89,6 +89,10 @@ flowchart TD
   style n_G5 fill:#dbeafe,stroke:#1d4ed8
   n_G5 --> n_G
   n_G5 -.->|attacks| n_G
+  n_G6["G6: Gutsick Gibbon panel: the standard population-genetics answe<br/><small>critic · int:pending · fid:n/a · ext:pending</small>"]
+  style n_G6 fill:#dbeafe,stroke:#1d4ed8
+  n_G6 --> n_G
+  n_G6 -.->|attacks| n_G
   n_Ga["Ga: P(all) = p^n: 0.02^20,000,000 ≈ 10^−34,000,000 for 20 millio<br/><small>day · int:holds · fid:accurate · ext:contested</small>"]
   style n_Ga fill:#fde2c8,stroke:#b45309
   n_Ga --> n_G
@@ -97,7 +101,7 @@ flowchart TD
   style n_Gb fill:#fde2c8,stroke:#b45309
   n_Gb --> n_G
   n_Gb -->|depends-on| n_G
-  n_Gc["Gc: The active zone limits the pipeline to about 230 simultaneou<br/><small>day · int:non-sequitur · fid:n/a · ext:contested</small>"]
+  n_Gc["Gc: The active zone limits the pipeline to about 230 simultaneou<br/><small>day · int:non-sequitur · fid:n/a · ext:contested (scoped)</small>"]
   style n_Gc fill:#fde2c8,stroke:#b45309
   n_Gc --> n_G
   n_Gc -->|depends-on| n_G
@@ -105,7 +109,7 @@ flowchart TD
   style n_Gd fill:#fde2c8,stroke:#b45309
   n_Gd --> n_G
   n_Gd -->|depends-on| n_Gc
-  n_Ge["Ge: Day: MITTENS 3.0 omits the Bernoulli Barrier and the Averagi<br/><small>day · int:pending · fid:n/a · ext:pending</small>"]
+  n_Ge["Ge: Day: MITTENS 3.0 omits the Bernoulli Barrier and the Averagi<br/><small>day · int:holds · fid:n/a · ext:pending</small>"]
   style n_Ge fill:#fde2c8,stroke:#b45309
   n_Ge --> n_G
   n_Ge ==>|revises| n_G
@@ -114,3 +118,12 @@ flowchart TD
   n_A2(["A2 (other branch)"])
   n_ROOT(["ROOT (other branch)"])
 ```
+
+## Scoped values
+
+A value marked `(scoped)` above holds only within this ruled scope (`verdict_scope`); it is never read bare.
+
+| Claim | Field | Value | Scope (verbatim) |
+|---|---|---|---|
+| G3 | external | contested (scoped) | P_any indistinguishable from 1 at McCarthy's inputs only under neutral k = mu; the threshold applies to the adaptive subset only |
+| Gc | external | contested (scoped) | Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote's own words, gives S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested; value unchanged |

@@ -15,7 +15,7 @@ flowchart TD
   style n_D1 fill:#dbeafe,stroke:#1d4ed8
   n_D1 --> n_D
   n_D1 -.->|attacks| n_D
-  n_D10["D10: Axe: sequences performing a specific function by any domain-<br/><small>literature · int:pending · fid:accurate · ext:contested</small>"]
+  n_D10["D10: Axe: sequences performing a specific function by any domain-<br/><small>literature · int:pending · fid:accurate · ext:contested (scoped)</small>"]
   style n_D10 fill:#e5e7eb,stroke:#374151
   n_D10 --> n_D
   n_D10 -->|supports| n_D
@@ -198,3 +198,11 @@ flowchart TD
   n_D9a -->|supports| n_D
   n_ROOT(["ROOT (other branch)"])
 ```
+
+## Scoped values
+
+A value marked `(scoped)` above holds only within this ruled scope (`verdict_scope`); it is never read bare.
+
+| Claim | Field | Value | Scope (verbatim) |
+|---|---|---|---|
+| D10 | external | contested (scoped) | Axe's 10^64 is conditional on a hydropathic signature and low-level function |

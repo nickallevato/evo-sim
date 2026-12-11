@@ -12,7 +12,7 @@ Colors: Day = orange, ally = yellow, critic = blue, literature = gray. A dashed 
 | [D](branch-D.md) | 41 |  |
 | [E](branch-E.md) | 11 | E5, E6 |
 | [F](branch-F.md) | 12 | F, F1, F1a, F2, F3a |
-| [G](branch-G.md) | 25 |  |
+| [G](branch-G.md) | 26 |  |
 | [H](branch-H.md) | 12 | H, H1, H2, H5, H8 |
-| [R](branch-R.md) | 11 | FM10 |
+| [R](branch-R.md) | 12 | FM10 |
 | [ROOT](branch-ROOT.md) | 11 | ROOT, ROOT-FM, ROOT-M |

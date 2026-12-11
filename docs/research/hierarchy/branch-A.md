@@ -47,7 +47,7 @@ flowchart TD
   style n_A2d fill:#dbeafe,stroke:#1d4ed8
   n_A2d --> n_A2
   n_A2d -.->|attacks| n_A2e
-  n_A2e["A2e: The LTEE rate is an empirical ceiling on what evolution can <br/><small>day · int:non-sequitur · fid:pending · ext:contested</small>"]
+  n_A2e["A2e: The LTEE rate is an empirical ceiling on what evolution can <br/><small>day · int:non-sequitur · fid:unverifiable (scoped) · ext:pending</small>"]
   style n_A2e fill:#fde2c8,stroke:#b45309,stroke-width:3px
   n_A2e --> n_A
   n_A2e -->|supports| n_A
@@ -103,11 +103,11 @@ flowchart TD
   style n_A3x1 fill:#e5e7eb,stroke:#374151
   n_A3x1 --> n_A3x
   n_A3x1 -->|supports| n_A3x
-  n_A3z["A3z: Day 2026-10-11: Yoo 2025 implies 410 million total genomic d<br/><small>day · int:holds · fid:pending · ext:pending</small>"]
+  n_A3z["A3z: Day 2026-10-11: Yoo 2025 implies 410 million total genomic d<br/><small>day · int:holds · fid:partial · ext:contested</small>"]
   style n_A3z fill:#fde2c8,stroke:#b45309
   n_A3z --> n_A3a
   n_A3z -->|supports| n_A3a
-  n_A4["A4: The Selective Turnover Coefficient d (about 0.45) reduces ef<br/><small>day · int:holds for hazard-scale s · fid:n/a · ext:contested</small>"]
+  n_A4["A4: The Selective Turnover Coefficient d (about 0.45) reduces ef<br/><small>day · int:holds · fid:n/a · ext:contested</small>"]
   style n_A4 fill:#fde2c8,stroke:#b45309
   n_A4 --> n_A
   n_A4 -->|supports| n_A
@@ -124,12 +124,12 @@ flowchart TD
   style n_A4c fill:#fef3c7,stroke:#a16207
   n_A4c --> n_A4
   n_A4c -->|depends-on| n_A4
-  n_A4d["A4d: MITTENS 3.0 drops d and uses 252,000 nominal generations<br/><small>day · int:holds · fid:n/a · ext:pending</small>"]
+  n_A4d["A4d: MITTENS 3.0 drops d and uses 252,000 nominal generations<br/><small>day · int:holds (scoped) · fid:n/a · ext:pending</small>"]
   style n_A4d fill:#fde2c8,stroke:#b45309
   n_A4d --> n_A4
   n_A4d ==>|revises| n_A4
   n_A4d ==>|supersedes| n_A
-  n_A4e["A4e: Hancock: overlapping generations are handled by effective si<br/><small>critic · int:holds · fid:unverifiable · ext:pending</small>"]
+  n_A4e["A4e: Hancock: overlapping generations are handled by effective si<br/><small>critic · int:holds (scoped) · fid:unverifiable · ext:pending</small>"]
   style n_A4e fill:#dbeafe,stroke:#1d4ed8
   n_A4e --> n_A4
   n_A4e -.->|attacks| n_A4g
@@ -150,7 +150,7 @@ flowchart TD
   n_A5a --> n_A5
   n_A5a ==>|revises| n_A5
   n_A5a -->|supports| n_A
-  n_A5b["A5b: KITTENS: the 1.075M shortfall factors into 94,000 (mutation-<br/><small>critic · int:holds · fid:accurate · ext:contested</small>"]
+  n_A5b["A5b: KITTENS: the 1.075M shortfall factors into 94,000 (mutation-<br/><small>critic · int:holds · fid:accurate · ext:contested (scoped)</small>"]
   style n_A5b fill:#dbeafe,stroke:#1d4ed8
   n_A5b --> n_A5
   n_A5b -.->|attacks| n_A2e
@@ -191,3 +191,14 @@ flowchart TD
   n_B4(["B4 (other branch)"])
   n_ROOT(["ROOT (other branch)"])
 ```
+
+## Scoped values
+
+A value marked `(scoped)` above holds only within this ruled scope (`verdict_scope`); it is never read bare.
+
+| Claim | Field | Value | Scope (verbatim) |
+|---|---|---|---|
+| A2e | fidelity | unverifiable (scoped) | the A2e ceiling passage (MITTENS 3.0 s1-s2, Statement quotes Q130 and Q131 and the premises their paragraphs give), not the s3 G_f data citations (scored at A2, A2a, A2b); reading fixed by the formal statement (Day's own bound), so not reading-dependent; one uncited non-standard number (LTEE Ne) sets the value and three cited works are not held; owner approval pending |
+| A4d | internal | holds (scoped) | Scope: a token search of the re-fetched, sha256-matched MITTENS 3.0 (22bb4ef8...), reading (c) governing: `holds` as to the absence of the symbol `d` and of any d multiplier on the generation count, not as to the absence of an overlap correction, which survives by citation inside the s8.6 rate; reading (a) is an extended reading and may not set the field or the headline (rule RD line 202) |
+| A4e | internal | holds (scoped) | overlap is absorbed by Ne or modelled directly (Moran) is a coherent reply to the book/Duffy d; conditional on the speaker's recollection. |
+| A5b | external | contested (scoped) | linear only under free recombination in tested range; asexual a = 0.23-0.34 |

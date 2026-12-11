@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart TD
-  n_C["C: European aDNA shows ~zero fixations from intermediate freque<br/><small>day · int:non-sequitur · fid:n/a · ext:contested</small>"]
+  n_C["C: European aDNA shows ~zero fixations from intermediate freque<br/><small>day · int:non-sequitur · fid:n/a · ext:contested (scoped)</small>"]
   style n_C fill:#fde2c8,stroke:#b45309
   n_C --> n_ROOT
   n_C -->|supports| n_ROOT
@@ -74,7 +74,7 @@ flowchart TD
   n_C6 --> n_C
   n_C6 -->|supports| n_C
   n_C6 -->|supports| n_B4
-  n_C7["C7: Day: 'genetic drift isn't happening at all over the last 700<br/><small>day · int:non-sequitur · fid:n/a · ext:contradicted</small>"]
+  n_C7["C7: Day: 'genetic drift isn't happening at all over the last 700<br/><small>day · int:non-sequitur (scoped) · fid:n/a · ext:contradicted (scoped)</small>"]
   style n_C7 fill:#fde2c8,stroke:#b45309
   n_C7 --> n_C
   n_C7 -->|depends-on| n_C
@@ -87,3 +87,13 @@ flowchart TD
   n_B4(["B4 (other branch)"])
   n_ROOT(["ROOT (other branch)"])
 ```
+
+## Scoped values
+
+A value marked `(scoped)` above holds only within this ruled scope (`verdict_scope`); it is never read bare.
+
+| Claim | Field | Value | Scope (verbatim) |
+|---|---|---|---|
+| C | external | contested (scoped) | Scope: reading R-c governs, in which the source states no s (zero excludes the required rate only if the sweeps had s >= s*: 0.03-0.05 on the blog statistic B10, 0.05 on Z50, 0.1 on Z10); `contradicted` under R-a and R-b (s <= 1e-2), `supported` under the extended reading R-d (s >= 0.05), which no source gives; the observation itself is not in question |
+| C7 | internal | non-sequitur (scoped) | Scope: the fixation reading governs - the count is true and the inference "so drift is not happening" is the non-sequitur at C; the strict allele-frequency drift reading is `n/a` (rhetoric, unscored) and the census reading is pending a sourced census (flips at about 8.2e5) |
+| C7 | external | contradicted (scoped) | Scope: the fixation reading governs - the count itself is supported (P about 1e-17 for a fixation from p0 = 0.5 in 280 generations) and the conclusion "drift isn't happening" is contradicted by R4 C1d (F_adj 0.002-0.014 between AADR bins, 28-250 generations), with attribution to drift vs admixture, structure and composition left open at B2e; strict reading `n/a` (rhetoric), census reading pending |

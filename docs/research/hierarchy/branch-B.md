@@ -39,7 +39,7 @@ flowchart TD
   n_B1d ==>|revises| n_B1
   n_B1d ==>|revises| n_B1c
   n_B1d ==>|revises| n_B1a
-  n_B1e["B1e: Chalub 2022 shows k = mu is an asymptote / 1/(2N) is importe<br/><small>day · int:pending · fid:partial · ext:pending</small>"]
+  n_B1e["B1e: Chalub 2022 shows k = mu is an asymptote / 1/(2N) is importe<br/><small>day · int:holds (scoped) · fid:partial (scoped) · ext:contested (scoped)</small>"]
   style n_B1e fill:#fde2c8,stroke:#b45309
   n_B1e --> n_B1
   n_B1e -->|supports| n_B1
@@ -251,7 +251,7 @@ flowchart TD
   n_B7c --> n_B7
   n_B7c -.->|attacks| n_B3a
   n_B7c -->|supports| n_B7
-  n_B9["B9: Day: if drift could change the genome, the 3x excess of harm<br/><small>day · int:non-sequitur · fid:unverifiable · ext:pending</small>"]
+  n_B9["B9: Day: if drift could change the genome, the 3x excess of harm<br/><small>day · int:holds (scoped) · fid:unverifiable · ext:contradicted (scoped)</small>"]
   style n_B9 fill:#fde2c8,stroke:#b45309
   n_B9 --> n_B
   n_B9 -->|supports| n_B
@@ -262,3 +262,15 @@ flowchart TD
   n_H10(["H10 (other branch)"])
   n_ROOT(["ROOT (other branch)"])
 ```
+
+## Scoped values
+
+A value marked `(scoped)` above holds only within this ruled scope (`verdict_scope`); it is never read bare.
+
+| Claim | Field | Value | Scope (verbatim) |
+|---|---|---|---|
+| B1e | internal | holds (scoped) | Scope: both Statement quotes are `holds`, so neither alone carries the value (B-R35, RC-5): the blog quote QB `holds` under every reading (R-A, R-A0, R-B, R-C; T2, B3d), and the Zenodo statement `holds` under reading (A) with reading (B) `non-sequitur` (against the paper's own F_X integral, mean 4Nₑ and SD, Q293, Q294) |
+| B1e | fidelity | partial (scoped) | Scope: both Statement quotes are partial. Zenodo statement, reading (A) governs - Hard Limits is cited and relayed with its domain omitted, `partial`; reading (B) is `misread`. Blog quote QB under R-A is `partial`, narrowed from "the Moran and the Wright-Fisher processes" (C3, C13) to Wright-Fisher and with "derived directly from the discrete process" (C1) relabelled "assumption" (D6, SC3); `misread` under R-A0 and R-B and `partial` under R-C (D7), none field-setting. The Chalub-link half stays `partial` on the ledger basis, P8 band U, the P7 value item having been ruled mis-specified (B-R34) and the E-line identity being post hoc and descriptive |
+| B1e | external | contested (scoped) | Scope: both Statement quotes are contested under their governing readings, so no single quote carries the value (B-R33, conjunction rule): the 2026-08-23 blog quote (1/(2N) "imported") under R-A - true that (7) on the open interval with probability conservation alone leaves the split free unless mass leaving at one end may be booked at the other (P5), the laws being added from the discrete process (C1, C2); false that the value is an input, the classical solution's own integrated outflux at x = 1 being ∫x p^I (P3 with P4) - with R-A0 and R-B contradicted and R-C supported (trivially), none field-setting; the Zenodo statement under its reading (A) - the exponent is supported in logarithms (exact as T/Nₑ → 0) and "every application of k = μ ... is guaranteed to be incorrect" is contested on the start state only (true from an empty start, the paper's premise; from a stationary start the flux is exactly μ; scored at B1, B1c, B6a) - with reading (B) contradicted by the exact diffusion at every T |
+| B9 | internal | holds (scoped) | Scope: reading A governs (selection fully relaxed, mutation load, Lynch 2016), `holds`; reading B (literal fixation of harmful substitutions over 4Ne generations) is `non-sequitur` under N2a - "within centuries" against Day's own "~one million years apiece" in the same comment |
+| B9 | external | contradicted (scoped) | scoped to premises 1 and 2 as worded (premise 1 false under standard theory; premise 2 against R4-L1 dN/dS ~0.21-0.27) |

@@ -26,7 +26,7 @@ flowchart TD
   style n_F1c fill:#dbeafe,stroke:#1d4ed8
   n_F1c --> n_F1
   n_F1c -.->|attacks| n_F
-  n_F2["F2: Feasibility of pipelining: multi-locus sweeps under linkage,<br/><small>day · int:holds · fid:n/a · ext:contested</small>"]
+  n_F2["F2: Feasibility of pipelining: multi-locus sweeps under linkage,<br/><small>day · int:holds · fid:n/a · ext:contested (scoped)</small>"]
   style n_F2 fill:#fde2c8,stroke:#b45309,stroke-width:3px
   n_F2 --> n_F
   n_F2 -->|depends-on| n_F1
@@ -60,3 +60,11 @@ flowchart TD
   n_B1a(["B1a (other branch)"])
   n_B2d(["B2d (other branch)"])
 ```
+
+## Scoped values
+
+A value marked `(scoped)` above holds only within this ruled scope (`verdict_scope`); it is never read bare.
+
+| Claim | Field | Value | Scope (verbatim) |
+|---|---|---|---|
+| F2 | external | contested (scoped) | Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote's own words, gives S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested; value unchanged |
