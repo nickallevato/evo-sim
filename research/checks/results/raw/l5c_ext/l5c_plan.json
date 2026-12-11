@@ -1,0 +1,347 @@
+{
+ "gate": "PASS",
+ "cells": [
+  [
+   "const1e4",
+   "hard",
+   0.001,
+   "main"
+  ],
+  [
+   "const1e4",
+   "standing",
+   0.001,
+   "main"
+  ],
+  [
+   "Gravel",
+   "hard",
+   0.001,
+   "main"
+  ],
+  [
+   "Gravel",
+   "standing",
+   0.001,
+   "main"
+  ],
+  [
+   "Gazave",
+   "hard",
+   0.001,
+   "main"
+  ],
+  [
+   "Gazave",
+   "standing",
+   0.001,
+   "main"
+  ],
+  [
+   "Nelson",
+   "hard",
+   0.001,
+   "main"
+  ],
+  [
+   "Nelson",
+   "standing",
+   0.001,
+   "main"
+  ],
+  [
+   "const1e4",
+   "hard",
+   0.003,
+   "main"
+  ],
+  [
+   "const1e4",
+   "standing",
+   0.003,
+   "main"
+  ],
+  [
+   "Gravel",
+   "hard",
+   0.003,
+   "main"
+  ],
+  [
+   "Gravel",
+   "standing",
+   0.003,
+   "main"
+  ],
+  [
+   "Gazave",
+   "hard",
+   0.003,
+   "main"
+  ],
+  [
+   "Gazave",
+   "standing",
+   0.003,
+   "main"
+  ],
+  [
+   "Nelson",
+   "hard",
+   0.003,
+   "main"
+  ],
+  [
+   "Nelson",
+   "standing",
+   0.003,
+   "main"
+  ],
+  [
+   "const1e4",
+   "hard",
+   0.01,
+   "main"
+  ],
+  [
+   "const1e4",
+   "standing",
+   0.01,
+   "main"
+  ],
+  [
+   "Gravel",
+   "hard",
+   0.01,
+   "main"
+  ],
+  [
+   "Gravel",
+   "standing",
+   0.01,
+   "main"
+  ],
+  [
+   "Gazave",
+   "hard",
+   0.01,
+   "main"
+  ],
+  [
+   "Gazave",
+   "standing",
+   0.01,
+   "main"
+  ],
+  [
+   "Nelson",
+   "hard",
+   0.01,
+   "main"
+  ],
+  [
+   "Nelson",
+   "standing",
+   0.01,
+   "main"
+  ],
+  [
+   "const1e4_gy20",
+   "hard",
+   0.001,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "standing",
+   0.001,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "hard",
+   0.001,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "standing",
+   0.001,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "hard",
+   0.003,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "standing",
+   0.003,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "hard",
+   0.003,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "standing",
+   0.003,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "hard",
+   0.01,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "standing",
+   0.01,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "hard",
+   0.01,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "standing",
+   0.01,
+   "gy20"
+  ],
+  [
+   "const1e4",
+   "hard",
+   0.05,
+   "pos"
+  ],
+  [
+   "const1e4",
+   "hard",
+   0.1,
+   "pos"
+  ]
+ ],
+ "mdraw": 1200,
+ "workers": 3,
+ "heavy_max": 2,
+ "h": 0.5810431016754994,
+ "gens_per_s": 5827242.96586929,
+ "anchors": [
+  {
+   "cell": "const1e4_hard_s0.01",
+   "secs": 25.217270612716675,
+   "rss_mb": 143.546875,
+   "replay_meta": true,
+   "c1a_secs_l5": 43.4,
+   "n_kept": 7959
+  },
+  {
+   "cell": "Nelson_standing_s0.01",
+   "secs": 27.6972599029541,
+   "rss_mb": 211.6875,
+   "replay_meta": true,
+   "c1a_secs_l5": 107.2,
+   "n_kept": 71540
+  }
+ ],
+ "checks": {
+  "V-keys": true,
+  "V-replay": true,
+  "V-neutral": true,
+  "V-LD": true,
+  "V-cond": true,
+  "V-tab": true,
+  "V-replay-full": true,
+  "cost": true
+ },
+ "post_hoc": "lead 2026-12-11 ~19:00 UTC, NOT blind (25 cells' results seen in R4-L5c.md bf039d5): runs the 13 cells the gate's cost fallback dropped (gy20 x12, control s=0.1) so V-pos and the gy20 sensitivity can be evaluated; host na-workhorse, W 3 (F8f Arm S holds 6 workers there); mdraw and everything else as the registered plan. Reported as a post hoc extension.",
+ "extra_cells": [
+  [
+   "const1e4_gy20",
+   "hard",
+   0.001,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "standing",
+   0.001,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "hard",
+   0.001,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "standing",
+   0.001,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "hard",
+   0.003,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "standing",
+   0.003,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "hard",
+   0.003,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "standing",
+   0.003,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "hard",
+   0.01,
+   "gy20"
+  ],
+  [
+   "const1e4_gy20",
+   "standing",
+   0.01,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "hard",
+   0.01,
+   "gy20"
+  ],
+  [
+   "Gravel_gy20",
+   "standing",
+   0.01,
+   "gy20"
+  ],
+  [
+   "const1e4",
+   "hard",
+   0.1,
+   "pos"
+  ]
+ ]
+}
