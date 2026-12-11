@@ -1,0 +1,17 @@
+builder.allevato.io
+Fri Dec 11 15:14:36 UTC 2026
+ 10:14:36 up 4 days,  4:38,  1 user,  load average: 0.00, 0.02, 0.00
+Mem:            7939         683        6451           0        1128        7255
+commit c2a8853 (F8f registration); arm L
+0ce687243c3e7bbb554a2cf9798804c2  research/checks/f8f_m604_scale_load.py
+a772c6d81c40a240972cc49ef91f9f6c  research/checks/f8a_m505_m604.py
+a5f41748832793109eba360eb93b4530  research/checks/wf_f2.py
+fd3967f5d7eecc5c30f133c6e4235597  research/checks/wf.py
+6c9f320f15a401b5a5b25c46a6b09136  research/checks/h2_hard_selection_multilocus.py
+finished: Arm L analyse 2026-12-11T15:01Z (builder, file mtime 10:01 -0500); collected 2026-12-11T17:11Z md5:
+6f9bb59f88fcabac48fa099d6a02425e  f8f_L_main.jsonl
+507f943d1ff79dda25a66fdfd7893bef  f8f_L_analysis.json
+ed95940b71c40bb9bc2d8af20c71898c  f8f_L_chain.out
+6fd72696884eb9d2684a034c77d4cb71  f8f_L_gate.json
+9735ae40ede0ddd244b54c7ce9bdc654  f8f_L_hostsmoke.jsonl
+c38d9af448b52106a9fe0a8a9af87a39  f8f_L_analysis_hostsmoke.json
