@@ -8,6 +8,13 @@ B1d); 29 billion does not reproduce at the same Ne/N. The record also gives T/4N
 generation window at the Ne values in play (justatest90's condition, B5f q2). Inputs carry their
 quote id, claim file or parameters.yaml key; held() checks each quote verbatim.
 
+Reproduce (D-45 F2, 2026-12-10): the record asserts Kimura & Ohta 1969's own equations and numbers, each quote
+checked verbatim by held_raw() against the held text (sources/raw/sources/manual/KimuraOhta1969.txt, pdftotext of the
+user-downloaded PMC PDF, sha256 pinned; gitignored, so where it is absent the quotes are reported unchecked on stdout
+and the arithmetic still runs). The text is OCR-noisy ("4N," for 4Ne, "lo4" for 10^4); quotes keep it as printed.
+Eq. 14 t1(p) = -(1/p) 4Ne (1-p) ln(1-p) and its limit Eq. 15 t1(0) = 4Ne; the single-copy value p = 1/(2N) "very
+close to 4Ne"; the mean time to loss 2 (Ne/N) ln(2N) = 1.6 ln(2N) at Ne/N = 0.8, "about 16" at N = 10^4.
+
 Run: research/.venv/bin/python -I docs/research/math/records/M-203.py [--write]
 Without --write it checks that M-203.json is current; --write saves it.
 """
@@ -15,7 +22,7 @@ import hashlib, json, math, pathlib, sys
 
 HERE = pathlib.Path(__file__).resolve()
 ROOT = HERE.parents[4]
-DATE = "2026-11-26"
+DATE = "2026-12-10"
 QL = "docs/research/sources/quotes-literature.md"
 CL = "docs/research/claims/"
 PY = "docs/research/parameters.yaml"
@@ -25,6 +32,37 @@ def held(rel, quote):
     """The quote, checked verbatim (whitespace-normalised) against a held file."""
     norm = lambda s: " ".join(s.split())
     assert norm(quote) in norm((ROOT / rel).read_text(encoding="utf-8")), (rel, quote[:60])
+    return quote
+
+
+RAW_DONE, RAW_SKIPPED = [], []
+
+
+def raw_root():
+    """sources/raw of this checkout, or of the main checkout when this is a git worktree (raw is gitignored)."""
+    if (ROOT / "sources/raw").is_dir():
+        return ROOT / "sources/raw"
+    g = ROOT / ".git"
+    if g.is_file() and g.read_text().startswith("gitdir:"):
+        main = pathlib.Path(g.read_text().split(":", 1)[1].strip()).parents[2] / "sources/raw"
+        if main.is_dir():
+            return main
+    return None
+
+
+def held_raw(rel, sha, quote):
+    """The quote, checked verbatim (whitespace-normalised) against a held full text under sources/raw (sha256 pinned).
+    Raw absent (another machine): the quote is counted unchecked on stdout; nothing machine-dependent enters the json."""
+    root = raw_root()
+    f = root / rel if root else None
+    if f is None or not f.exists():
+        RAW_SKIPPED.append(quote[:40])
+        return quote
+    b = f.read_bytes()
+    assert hashlib.sha256(b).hexdigest() == sha, (rel, "sha256 differs from the pinned held text")
+    norm = lambda s: " ".join(s.split())
+    assert norm(quote) in norm(b.decode("utf-8")), (rel, quote[:60])
+    RAW_DONE.append(quote[:40])
     return quote
 
 
@@ -46,7 +84,7 @@ def finish(rec):
         js.write_text(out, encoding="utf-8")
     elif js.exists():
         assert js.read_text(encoding="utf-8") == out, f"{js.name} is stale; rerun with --write"
-    print(f"{HERE.stem}: all asserts pass")
+    print(f"{HERE.stem}: all asserts pass; raw quotes checked {len(RAW_DONE)}, unchecked (raw text absent) {len(RAW_SKIPPED)}")
 
 
 def wright(n, vk):
@@ -101,6 +139,45 @@ near(win[57_143], 1.1025, 0.0001)                        # Day's ancestral pipe 
 near(win[198_000], 0.318, 0.001)                         # Yoo HCB Ne: window shorter than 4Ne
 assert T - 228_000 == 24_000
 
+# ---- reproduce: Kimura & Ohta 1969's own equations and numbers (D-45 F2) ---------------------------
+KO, KO_SHA = "sources/manual/KimuraOhta1969.txt", "94bf13e8085e06528750f841a688103f6d3ff06787bc8d3805540ab0e410de12"
+K_EQ14 = held_raw(KO, KO_SHA, "ti (P) = - - (4Ne ( 1-p) loge ( 1-p) }. (14)")           # p.765, Eq. 14 (OCR)
+K_EQ15 = held_raw(KO, KO_SHA, "At the limit of p + 0, we have - ti (0) = 4Ne. (15)")      # p.765, Eq. 15
+K_SHOW = held_raw(KO, KO_SHA, "This shows that an originally rare mutant gene in a population of effective size N , takes "
+                              "about 4Ne generations until it spreads to the whole population if we disregard the cases "
+                              "in which such a gene is eventually lost from the population.")         # p.766
+K_P1 = held_raw(KO, KO_SHA, "If N is large, this is very close to 4N,, the value given asyl(0) in (15).")  # p.769
+K_CONF = held_raw(KO, KO_SHA, "thus confirming the result given in (15).")                  # p.770 (series check)
+K_LOSS = held_raw(KO, KO_SHA, "Since the ratio N,/N is around 0.8 in man (CROW1954), a single mutant gene which appeared "
+                              "in a human population will be lost from the population on the average in about 1.6 "
+                              "log,2N generations. If N = lo4, this amounts to about 16")                # p.770
+K_SUM = held_raw(KO, KO_SHA, "It was shown that a single mutant gene, if it is selectively neutral, takes about 4N, "
+                             "generations until fixation in a population of effective size Ne.")      # Summary p.770
+K_MOM = held_raw(KO, KO_SHA, "we have studied the average (i.e., the first moment) of the length of time until fixation")
+assert "4N, generations" in K_SUM and "4Ne generations" in KO15                          # quotes-literature reads "4N," as "4Ne"
+
+
+def t1(p, ne):
+    """Eq. 14: mean generations to fixation, conditional on fixation, neutral, initial frequency p."""
+    return -(1 / p) * 4 * ne * (1 - p) * math.log1p(-p)
+
+
+for ne in (1e4, 57_143, 2e9):
+    near(t1(1e-12, ne) / (4 * ne), 1.0, 1e-9)                                            # Eq. 15: limit p -> 0 is 4Ne
+single_copy = {n: t1(1 / (2 * n), 0.8 * n) / (4 * 0.8 * n) for n in (1e4, 1e5, 8e9)}
+near(single_copy[1e4], 1 - 1 / (4 * 1e4), 1e-8)                                          # 0.999975: "very close to 4Ne"
+assert all(1 - 1e-4 < v < 1 for v in single_copy.values())
+loss = {n: 2 * 0.8 * math.log(2 * n) for n in (1e4, 1e5, 8e9)}                           # 2 (Ne/N) ln(2N) = 1.6 ln(2N)
+near(loss[1e4], 15.85, 0.01)
+assert round(loss[1e4]) == 16                                                            # "about 16"
+near(loss[1e5], 19.53, 0.01)
+near(loss[8e9], 37.59, 0.01)
+pipe_ko_anc = 4 * 0.8 * 100_000
+assert pipe_ko_anc == 320_000                                                            # K&O's 0.8 at census 1e5
+near(228_000 / pipe_ko_anc, 0.7125, 1e-9)
+near(29e9 / pipe_ko, 1.133, 0.001)                                                       # Day's two pipes bracket K&O's 0.8
+assert ratio < 0.8 < ne_needed / 8e9
+
 finish({
     "object": "M-203",
     "inputs": [
@@ -126,4 +203,24 @@ finish({
     "notes": "4 Ne is the textbook mean (both sides accept it). 228,000 reproduces (Vk = 5 is an implicit input). "
              "29 billion is 1.59x the value at the same Ne/N and needs Ne = 0.91 N; K&O's 0.8 would give 2.56e10. "
              "The 252,000-generation window is long against 4Ne only for Ne near 1e4.",
+    "reproduces": {
+        "paper": "KimuraOhta1969 (sources/raw/sources/manual/KimuraOhta1969.txt, sha256 94bf13e8...e0de12; PDF 80694ab2...299fc5)",
+        "Eq14_Eq15": {"locator": "p.765, Eq. 14 t1(p) = -(1/p) 4Ne (1-p) ln(1-p); Eq. 15 t1(0) = 4Ne",
+                      "limit_over_4Ne": 1.0},
+        "single_copy": {"locator": "p.769: p = 1/(2N), 'very close to 4Ne' (Ne/N = 0.8)",
+                        "t1_over_4Ne": {str(k): round(v, 8) for k, v in single_copy.items()}},
+        "time_to_loss": {"locator": "p.770: Ne/N around 0.8 in man, about 1.6 ln(2N), 'about 16' at N = 1e4",
+                         "generations": {str(k): round(v, 2) for k, v in loss.items()}},
+        "Ne_over_N_0.8_pipes": {"locator": "p.770 (Ne/N 0.8, CROW 1954)", "census_1e5": pipe_ko_anc, "census_8e9": pipe_ko,
+                                "day_ratios": {"228000": g(ratio), "29e9": g(ne_needed / 8e9)}},
+        "moments": {"locator": "p.770: first moment only", "variance_given": False},
+    },
+    "reproduce_notes": "K&O's Eq. 14 tends to 4Ne (Eq. 15), and at one new copy the mean is 0.99998 of 4Ne at N = 1e4, so "
+                       "4Ne as the conditional mean is the paper's own result (both sides accept it). Their 'about 16' "
+                       "generations to loss reproduces (15.85). The paper gives Ne/N about 0.8 in man; Day's two pipes "
+                       "imply 0.571 (228,000 at census 1e5) and 0.906 (29e9 at 8e9), on either side of it: K&O's 0.8 gives "
+                       "320,000 and 2.56e10 (Day side: his figures are within 0.71-1.13x of the paper's ratio; critic side: "
+                       "the two figures do not use one Ne/N). The paper's 4Ne treats Ne as a fixed parameter of the diffusion "
+                       "and gives the mean only, no spread. The OCR text prints '4N,' where quotes-literature has '4Ne'; "
+                       "B7b's p.769 locator for the 0.8 and 1/2N sentences is p.770 in the held text.",
 })

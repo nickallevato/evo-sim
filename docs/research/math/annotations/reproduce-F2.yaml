@@ -20,3 +20,11 @@ M-219:
     reproduces:
       Hobolth2007: "Materials and Methods, Coal-HMM: ancestral coalescence time exponential with mean theta_HC = 2 N_HC mu, so the pairwise ancestral term is 2 theta_HC = 4 N mu (the object's theta); Abstract N_HC 65,000 +- 30,000 and Introduction '2-10 times N_H = 10,000' set against Day's Ne = 1e4 -> records/M-219.py section 'reproduce'. Hobolth2007 moves from related to math: it is the held paper that states the coalescent form."
       CSAC2005: "p.71 Genome-wide rates: divergence time = t1 + t2 (t1 6-7 My, t2 1-2 My) -> ancestral share 0.125-0.25; 1.23% total, polymorphism 14-22%, fixed 1.06% or less (1.23 x 0.86 = 1.058); p.73 ~35 million substitution events; p.71 ~2.4 Gb high-quality sequence -> records/M-219.py section 'reproduce'."
+M-203:
+  literature:
+    math: [KimuraOhta1969, Kimura1983, CrowKimura1970]
+    related: [Chalub2022]
+    candidates: ['Kimura 1970, Genet Res 15:131 (literature-candidates.md §1, S)']
+    search: literature-candidates.md §1 (2026-12-10)
+    reproduces:
+      KimuraOhta1969: "p.765 Eq. 14 t1(p) = -(1/p) 4Ne (1-p) ln(1-p) and its limit Eq. 15 t1(0) = 4Ne; p.769 single copy p = 1/(2N) 'very close to 4Ne'; p.770 Ne/N about 0.8 in man and mean time to loss 1.6 ln(2N), 'about 16' at N = 1e4 -> records/M-203.py section 'reproduce'. Held as sources/raw/sources/manual/KimuraOhta1969.{pdf,txt} (manual download 2026-10-07, quotes-literature); the bib-literature row still says not retrieved and needs updating by the lead. No experiment paper for this parameter is held."

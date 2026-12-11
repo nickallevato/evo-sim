@@ -1,8 +1,8 @@
 {
   "id": "M-203",
-  "date": "2026-11-26",
+  "date": "2026-12-10",
   "script": "docs/research/math/records/M-203.py",
-  "script_sha256": "114524f2d433a908f1c44252217746c4471781f6013bff300d947a7c42d91e02",
+  "script_sha256": "6a43fbb69c9d5e12dfc862e238c975f1333b3076ccfeea3a53da9d33b828d1fb",
   "object": "M-203",
   "inputs": [
     {
@@ -72,5 +72,42 @@
       }
     }
   },
-  "notes": "4 Ne is the textbook mean (both sides accept it). 228,000 reproduces (Vk = 5 is an implicit input). 29 billion is 1.59x the value at the same Ne/N and needs Ne = 0.91 N; K&O's 0.8 would give 2.56e10. The 252,000-generation window is long against 4Ne only for Ne near 1e4."
+  "notes": "4 Ne is the textbook mean (both sides accept it). 228,000 reproduces (Vk = 5 is an implicit input). 29 billion is 1.59x the value at the same Ne/N and needs Ne = 0.91 N; K&O's 0.8 would give 2.56e10. The 252,000-generation window is long against 4Ne only for Ne near 1e4.",
+  "reproduces": {
+    "paper": "KimuraOhta1969 (sources/raw/sources/manual/KimuraOhta1969.txt, sha256 94bf13e8...e0de12; PDF 80694ab2...299fc5)",
+    "Eq14_Eq15": {
+      "locator": "p.765, Eq. 14 t1(p) = -(1/p) 4Ne (1-p) ln(1-p); Eq. 15 t1(0) = 4Ne",
+      "limit_over_4Ne": 1.0
+    },
+    "single_copy": {
+      "locator": "p.769: p = 1/(2N), 'very close to 4Ne' (Ne/N = 0.8)",
+      "t1_over_4Ne": {
+        "10000.0": 0.999975,
+        "100000.0": 0.9999975,
+        "8000000000.0": 1.0
+      }
+    },
+    "time_to_loss": {
+      "locator": "p.770: Ne/N around 0.8 in man, about 1.6 ln(2N), 'about 16' at N = 1e4",
+      "generations": {
+        "10000.0": 15.85,
+        "100000.0": 19.53,
+        "8000000000.0": 37.59
+      }
+    },
+    "Ne_over_N_0.8_pipes": {
+      "locator": "p.770 (Ne/N 0.8, CROW 1954)",
+      "census_1e5": 320000.0,
+      "census_8e9": 25600000000.0,
+      "day_ratios": {
+        "228000": 0.571426,
+        "29e9": 0.90625
+      }
+    },
+    "moments": {
+      "locator": "p.770: first moment only",
+      "variance_given": false
+    }
+  },
+  "reproduce_notes": "K&O's Eq. 14 tends to 4Ne (Eq. 15), and at one new copy the mean is 0.99998 of 4Ne at N = 1e4, so 4Ne as the conditional mean is the paper's own result (both sides accept it). Their 'about 16' generations to loss reproduces (15.85). The paper gives Ne/N about 0.8 in man; Day's two pipes imply 0.571 (228,000 at census 1e5) and 0.906 (29e9 at 8e9), on either side of it: K&O's 0.8 gives 320,000 and 2.56e10 (Day side: his figures are within 0.71-1.13x of the paper's ratio; critic side: the two figures do not use one Ne/N). The paper's 4Ne treats Ne as a fixed parameter of the diffusion and gives the mean only, no spread. The OCR text prints '4N,' where quotes-literature has '4Ne'; B7b's p.769 locator for the 0.8 and 1/2N sentences is p.770 in the held text."
 }
