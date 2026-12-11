@@ -70,7 +70,7 @@ Exact host commands are in section 8.
         NET focal change times the realized LD at tau (not the path's total variation, not s/8 per generation), so a
         kept path's own rise is inside the bound: this is what TB lacked (review C-1(b)).  Per link and allele, with
         Day's sampling (L5b s3: N decreasing, M increasing, pooled Neolithic tail <= N(f6)):
-        e <= E_draws[N(f6) G(f6 + A)],
+        e <= E_draws[N(f6) G(f6 + A)],      [POST HOC C-1: wrong as registered; the code now sums both dates, s9]
         G(v) = min_z [M(min(1, v + z)) + exp(-z^2 / 2Vc)] (both alleles summed; grid-rigorous rounding: N at the grid
         point below f6, G at the grid point at or above f6 + A, Vc rounded up on VG).  E_B = this bound averaged over
         the simulated tau-states (realized f6 from the explicit simulation).  It is an upper bound on the expected
@@ -250,6 +250,66 @@ Exact host commands are in section 8.
   stage-D mechanism and the post hoc kept-path table of R4-L5b; they are criterion-only, not blind.
   Not reached (both sides): sweep interference (Hill-Robertson) beyond the k-push bound; admixture and migration;
   genotype error; capture heterogeneity; dominance other than additive.
+
+9. POST HOC FIX: THE TWO-DATE BOUND (review C-1 BLOCKER; NOT BLIND; analyst, 2026-12-11; brief L5c-fix-phase1.md,
+   lead ruling D-52).  Everything above stays as registered; this section governs where it differs.
+  What had been seen.  The reviewed run (25 of 38 cells, raw/l5c/, write-up R4-L5c.md bf039d5) and its combined
+  review (REVIEW-R4-L5c-combined.md 3103a15): every band, U_B, PCB, PH-2 ratio and prediction score of that run; the
+  reviewer's post hoc estimates of the omitted term (C-1 R3, R4).  The 13 extension cells (raw/l5c_ext/, plan 5650e2c)
+  were still running; none of their values had been seen.
+  The defect.  Day's event (l5.event_probs) pools the two Neolithic dates, k = Bin(n7, f7) + Bin(c6, f6), with 54% of
+  the expected Neolithic chromosomes from 7,500 BP on v62 (same proportions on v66, blog).  Section 3's premise
+  "pooled Neolithic tail <= N(f6)" misquotes L5b s3, which applies N at the SMALLER of the two dates' frequencies and
+  sums over both dates; it fails whenever f7 < f6.  U_B (B1..B10, Rd-S) and PCB used the 6,500 BP term only, so
+  neither was an upper bound on the count.  The Rd-P bounds already summed over both dates and are unchanged.
+  The fix (code: run_cell).  Per link and allele, with N, G, the grid rounding and the tables exactly as section 3:
+        e <= E_draws[N(f7) G_V7(f7 + A7)] + E_draws[N(f6) G_V6(f6 + A6)],
+  because the pooled tail is <= N(min(f7, f6)) <= N(f7) + N(f6) and each date's term bounds the future given that
+  date's state (the section 3 tail inequality from tau = 7,500 BP: A7 = (x_T - x_7) D_7 + r L_7, Vc7 from the 7,500
+  BP window; sA[7], sa[7], Vw[7], already computed by the registered code).  B_k for k >= 2 uses k |shift| at each
+  date.  PCB adds sup_lookup(A7, V7) per link and candidate (sup over the tau-state at each date).
+  Unchanged: cells, seeds, M_DRAW, bands, readings, sensitivities, predictions, verdict moves, validations other than
+  V-cond's added part, and the sweep sample.  The importance shares q_j stay the registered one-date PCB shares
+  (stored as pcb_1date), so the sampled sweeps, every link and every random stream are those of the reviewed run.
+  Hansen-Hurwitz stays unbiased for the corrected E_B under these q_j (the defensive half keeps q_j >= 0.5 / n_kept).
+  Its direction: if the 7,500 BP term sits in sweeps that the one-date shares under-sample, the corrected U_B's
+  upper limit widens, which cuts toward MIXED (against CRITIC), and the bootstrap shows it; disclosed, both sides.
+  Review C-2 (the gate's x3 cost factor, not in the registration) is recorded, not fixed: there is no gate in the
+  rerun.  The rerun follows a fixed plan (raw/l5c_fix/l5c_plan.json, lead ruling): all 38 cells, W 3, M_DRAW 1200.
+  V-cond2 (added to V-cond; can fail; teeth).  Section 7's V-cond tests the tail inequality only, with no sampling;
+  it could not see C-1.  v_cond2_setting adds Day-type pooled sampling at two dates (start tau7 = T and tau6 = T6;
+  n7 = 311, n6 = 266 chromosomes, Day's v62 expected counts, 54% from tau7, Z50; modern part b^10), exact binomial,
+  both alleles, on the kept paths of V-cond's settings 1-3 (T6 = 20, 30, 20; the gap is wider than Day's 40 of 300
+  generations to give the teeth power; the bound's validity does not depend on the gap).  Pass: the pooled quantity
+  <= the two-date bound + 3 paired SE in all three settings.  Teeth: the registered one-date form must be exceeded
+  in setting 1, else V-cond2 fails.  Prediction (written before localsmoke ran it): two-date holds in all three,
+  one-date exceeded in setting 1 (there f7 is near 0.3 and f6 near 0.6 on kept paths).  Seeds [.., 95, 6, i]; the
+  three registered V-cond settings consume their streams as before.
+  Disclosure (localsmoke, before this commit, values synthetic): the first version used n7 = 20, n6 = 16; at smoke
+  replicates (R1 = 40,000, 108 kept paths) its setting-1 teeth FAILED (one-date exceeded by 0.031 against 3 SE
+  0.053; two-date held in all three).  The sizes were changed to Day's v62 counts for power and fidelity; nothing
+  else was changed.  Second localsmoke: two-date held in all three settings (pooled 0.180 / 7.9e-4 / 0.011 against
+  bound 1.06 / 0.205 / 0.774); one-date exceeded in setting 1 (0.180 against 0.058, diff 0.121 > 3 SE 0.070), teeth
+  ok; V-cond2 PASS; every other smoke line as before; end-to-end and analyse ok; 16.6 s, peak RSS 225 MB.
+  What each side expects from the rerun (the review's post hoc estimates, C-1, D-1, K-1, K-3; not new predictions):
+    Day side: every effect of the restored term cuts toward Day.  U_B and PCB rise by about 10-30x in const1e4- and
+      Gazave-like cells and by more in Nelson-like ones (C-1 R3 lower ends); Rd-S at 3e-3 becomes MIXED, so A2
+      misses; PCB no longer excludes the const1e4 or Gazave PH-2 figure; k* at 1e-3 may fall to 2.
+    Critic side: the 1e-3 labels survive (Rd-S needs a factor above 740; Rd-P is unchanged); PH-2 stays EXCLUDED
+      with A7 holding (smallest margin 8.7e4); the law-free PCB exclusions of the Gravel and Nelson PH-2 figures
+      (margins 8.9e5 and 4e55) survive any plausible factor.
+  V-repro (phase 2 checks it by hand; can fail): every value that is not a bound (hh X, TP, F, XP, BP keys; mech;
+    focal_S, focal_P; overlap; meta except secs and rss_mb; checks; bracket; PCB of the P-forms) equals the reviewed
+    run's json exactly in the 25 cells (and the extension's in the 13 cells), and pcb_1date equals the reviewed
+    run's pcb for the three candidates.  A difference means the rerun is not the reviewed computation.
+  Re-scored post hoc in phase 2, next to the registered scores (registered wording stays registered): A2, A7, A9,
+  A10, the critic clause, PH-2 and V-order; every other score only if V-repro fails.
+  Host commands (lead; after the extension run ends; never commit from the host):
+    rsync -a research/checks/l5c_ph2_stage2.py research/checks/results/raw/l5c_fix/l5c_plan.json to the host (the
+      plan into research/checks/results/raw/l5c_fix/)
+    ... l5c_ph2_stage2.py main research/checks/results/raw/l5c_fix > research/checks/results/raw/l5c_fix_main.out
+    ... l5c_ph2_stage2.py analyse research/checks/results/raw/l5c_fix > research/checks/results/raw/l5c_fix_analysis.txt
+    record hostname, times and md5s in research/checks/results/raw/l5c_fix.host.
 """
 import os
 import sys
@@ -749,6 +809,7 @@ def run_cell(dname, mode, s, sz, mdraw, tabs, smoke=False):
     pkeys = CKEY + list(PFORMS)
     per = {key: np.zeros(n) for key in pkeys}
     rmax = nh = None
+    per1 = {ck: np.zeros(n) for ck in CKEY}     # POST HOC C-1: the registered one-date term, kept for the sample
     nlinks = 0
     for sid, r, p, beta, W2 in link_stream(Vk, mode, cx, seed(KEY_LINK, k)):
         if sid is None:
@@ -757,11 +818,13 @@ def run_cell(dname, mode, s, sz, mdraw, tabs, smoke=False):
         nlinks += sid.size
         A6 = cw[6][0][sid] + r * cw[6][1][sid]
         V6 = cw[6][2][sid]
-        for ck in CKEY:
-            v = 2.0 * sup_lookup(tabs[ck], A6, V6) * W2 * scs[ck.split("|")[0]]
-            per[ck] += np.bincount(sid, v, minlength=n)
         A7 = cw[7][0][sid] + r * cw[7][1][sid]
         V7 = cw[7][2][sid]
+        for ck in CKEY:
+            v6 = 2.0 * sup_lookup(tabs[ck], A6, V6) * W2 * scs[ck.split("|")[0]]   # registered expression, unchanged
+            v7 = 2.0 * sup_lookup(tabs[ck], A7, V7) * W2 * scs[ck.split("|")[0]]   # POST HOC C-1: 7,500 BP term
+            per1[ck] += np.bincount(sid, v6, minlength=n)
+            per[ck] += np.bincount(sid, v6 + v7, minlength=n)
         for pk, (a, b, dn) in PFORMS.items():
             v = 2.0 * (ptail(b - a - A7, V7) + ptail(b - a - A6, V6)) * W2 * scs[dn]
             per[pk] += np.bincount(sid, v, minlength=n)
@@ -771,13 +834,16 @@ def run_cell(dname, mode, s, sz, mdraw, tabs, smoke=False):
     foc_S = {"%s|%s" % (dn, st): float(js["comp"]["D2_tp"][dn][st]["E_f"]) for dn, st in CANDS}
     foc_P = focal_P(Vk, mode, cx)
     pcb = {key: float(per[key].sum()) for key in pkeys}
+    pcb_1date = {ck: float(per1[ck].sum()) for ck in CKEY}
     tt["pcb"] = time.time() - t0
     # sweep sample (defensive mixture), pass 2 records the sampled sweeps' full paths
+    # POST HOC C-1: the shares stay the registered one-date ones (per1), so the sample, and every value that is not
+    # a bound, reproduce the reviewed run exactly (section 9)
     t0 = time.time()
     shares = np.zeros(n)
     for ck in CKEY:
-        tot = per[ck].sum()
-        shares += (per[ck] / tot if tot > 0 else np.full(n, 1.0 / n)) / len(CKEY)
+        tot = per1[ck].sum()
+        shares += (per1[ck] / tot if tot > 0 else np.full(n, 1.0 / n)) / len(CKEY)
     qj = 0.5 * shares + 0.5 / n
     qj /= qj.sum()
     draws = seed(KEY_IS, k).choice(n, size=mdraw, p=qj)
@@ -867,12 +933,16 @@ def run_cell(dname, mode, s, sz, mdraw, tabs, smoke=False):
         for w, fw in ((7, f7), (6, f6)):
             bnd += (fw < a) * ptail(b - fw - sA[w], Vw[w]) + (1 - fw < a) * ptail(b - (1 - fw) - sa[w], Vw[w])
         vals["BP|%s" % pk] = W2 * bnd * scs[dn]
+    # POST HOC C-1 (section 9): the bound sums over both Neolithic dates, N(f7) G_V7(f7 + A7) + N(f6) G_V6(f6 + A6)
+    # per allele, as L5b s3's TB did; the registered code had the 6,500 BP term only
     for ck in CKEY:
         dn = ck.split("|")[0]
         for kk in K_OVER:
-            a1, a2 = (sA[6], sa[6]) if kk == 1 else (kk * sabs[6], kk * sabs[6])
-            vals["B%d|%s" % (kk, ck)] = W2 * scs[dn] * (eb_lookup(tabs[ck], f6, a1, Vw[6]) +
-                                                       eb_lookup(tabs[ck], 1 - f6, a2, Vw[6]))
+            tot = np.zeros(nl)
+            for w, fw in ((7, f7), (6, f6)):
+                a1, a2 = (sA[w], sa[w]) if kk == 1 else (kk * sabs[w], kk * sabs[w])
+                tot += eb_lookup(tabs[ck], fw, a1, Vw[w]) + eb_lookup(tabs[ck], 1 - fw, a2, Vw[w])
+            vals["B%d|%s" % (kk, ck)] = W2 * scs[dn] * tot
     tt["values"] = time.time() - t0
     # Hansen-Hurwitz per draw
     qd = qj[draws]
@@ -901,7 +971,8 @@ def run_cell(dname, mode, s, sz, mdraw, tabs, smoke=False):
                           nq=int(nq), nlinks_all=int(nlinks), nlinks_sampled=int(nl), snp_gens=int(gens + g2 + g3),
                           n_late7=int((te <= tm["t7"]).sum()), secs={a: round(b, 2) for a, b in tt.items()},
                           rss_mb=round(rss_mb(), 1), smoke=smoke),
-                checks=checks, focal_S=foc_S, focal_P=foc_P, pcb=pcb, hh=hh, mech=mech,
+                checks=checks, focal_S=foc_S, focal_P=foc_P, pcb=pcb, pcb_1date=pcb_1date, bound_dates=[7, 6],
+                hh=hh, mech=mech,
                 overlap=dict(k_tight=k_tight, links_per_snp=links_per_snp), bracket=br)
 
 
@@ -1066,11 +1137,78 @@ def v_cond_setting(i, twoN, s, T, u0, y1v, y0v, r, keep, R, zs=(0.05, 0.1, 0.15,
     return ok
 
 
+def v_cond2_setting(i, twoN, s, T, T6, u0, y1v, y0v, r, keep, R, n7=311, n6=266, m=10, teeth=False):
+    """POST HOC C-1 (section 9): V-cond with Day-type sampling at two dates.  Dates tau7 = T (start) and tau6 = T6;
+    pooled Neolithic sample Bin(n7, f7) + Bin(n6, f6), event freq < 0.5 (Z50); modern part M(b) = b^m.  On kept paths
+    the exact pooled quantity mean[Npool(f7, f6) M(f_T)] (both alleles; sampling integrated exactly) must be <= the
+    two-date bound mean[sum_tau N(f_tau) G_tau(f_tau + A_tau)] + 3 SE (paired), N(u) = P(Bin(n7 + n6, u) < 0.5),
+    G_tau(v) = min_z [M(min(1, v + z)) + exp(-z^2 / 2Vc_tau)] over z in 201 points of [0, 1].  Teeth: the registered
+    one-date form (tau6 term only) must FAIL in setting 0, else the test has no power against C-1."""
+    from scipy.stats import binom
+    rng = seed(KEY_VAL, 6, i)
+    C = focal_paths(R, twoN, s, T, u0, rng)
+    kept = np.flatnonzero(C[0] / twoN >= keep)
+    Ck = C[:, kept]
+    nk = kept.size
+    tN = np.full(T + 1, twoN)
+    te, xe = np.full(nk, T), np.full(nk, Ck[T, 0] / twoN)
+    rr = np.full(nk, r)
+    y1i = rng.random(nk) if y1v is None else np.full(nk, y1v)
+    y0i = rng.random(nk) if y0v is None else np.full(nk, y0v)
+    rec, recD, _, _, _ = simulate(Ck, tN, te, xe, s, np.arange(nk), rr, y1i, y0i, (T, T6, 0), rng)
+    xT, fT = Ck[0] / twoN, rec[0]
+    nn = n7 + n6
+    kmax = math.ceil(0.5 * nn) - 1
+    k7 = np.arange(n7 + 1)
+    zg = np.linspace(0.0, 1.0, 201)
+    M = lambda b: np.power(np.clip(b, 0.0, 1.0), m)
+    N1 = lambda u: binom.cdf(kmax, nn, u)
+
+    def npool(a, b):
+        return np.sum(binom.pmf(k7[None, :], n7, a[:, None]) * binom.cdf(kmax - k7[None, :], n6, b[:, None]), 1)
+
+    def G(v, Vc):
+        g = np.full(v.size, np.inf)
+        for z in zg:
+            g = np.minimum(g, M(np.minimum(1.0, v + z)) + ptail(np.full(v.size, z), Vc))
+        return np.minimum(g, 1.0)
+
+    f7, f6 = rec[T], rec[T6]
+    lhs = npool(f7, f6) * M(fT) + npool(1 - f7, 1 - f6) * M(1 - fT)
+    term = {}
+    for Tw, fw in ((T, f7), (T6, f6)):
+        L, S1, S0, xtau = window_stats(Ck, tN, te, xe, s, Tw, xT)
+        sp = (xT - xtau) * recD[Tw] + rr * L
+        sm = -(xT - xtau) * recD[Tw] + rr * L
+        Vc = xT ** 2 * S1 + (1 - xT) ** 2 * S0
+        term[Tw] = N1(fw) * G(fw + sp, Vc) + N1(1 - fw) * G(1 - fw + sm, Vc)
+    out = {}
+    for lab, bnd in (("two-date", term[T] + term[T6]), ("one-date", term[T6])):
+        d = lhs - bnd
+        se = float(d.std(ddof=1) / math.sqrt(nk)) if nk > 1 else float("inf")
+        out[lab] = float(d.mean()) <= 3 * se
+        print("  V-cond2[%d] kept %d: pooled %.4g vs %s bound %.4g (mean diff %.3g, 3 SE %.3g) %s" % (
+            i, nk, float(lhs.mean()), lab, float(bnd.mean()), float(d.mean()), 3 * se,
+            "held" if out[lab] else "exceeded"), flush=True)
+    ok = out["two-date"]
+    if teeth:
+        print("  V-cond2[%d] teeth (one-date form must fail): %s" % (i, "ok" if not out["one-date"] else "FAIL"),
+              flush=True)
+        ok &= not out["one-date"]
+    return ok
+
+
 def v_cond(R1=200_000, R2=100_000):
     a = v_cond_setting(0, 400, 0.05, 40, 0.3, 1.0, 0.0, 0.01, 0.9, R1, teeth=True)
     b = v_cond_setting(1, 1000, 0.02, 60, 0.4, 1.0, 0.2, 0.005, 0.6, R2)
     c = v_cond_setting(2, 400, 0.05, 40, 0.3, None, None, 0.02, 0.9, R1)
-    return a and b and c
+    # POST HOC C-1 (section 9): the two-date bound with Day-type pooled sampling; own seeds, so the three registered
+    # settings above consume their streams exactly as before
+    a2 = v_cond2_setting(0, 400, 0.05, 40, 20, 0.3, 1.0, 0.0, 0.01, 0.9, R1, teeth=True)
+    b2 = v_cond2_setting(1, 1000, 0.02, 60, 30, 0.4, 1.0, 0.2, 0.005, 0.6, R2)
+    c2 = v_cond2_setting(2, 400, 0.05, 40, 20, 0.3, None, None, 0.02, 0.9, R1)
+    print("  V-cond2 (two-date bound, post hoc C-1): %s" % ("PASS" if a2 and b2 and c2 else "FAIL"), flush=True)
+    return a and b and c and a2 and b2 and c2
 
 
 def v_tab(tabs):
