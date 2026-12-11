@@ -1,0 +1,14 @@
+# Brief: F8a fix pass (analyst, skill fix-pass)
+
+Lead, 2026-12-11, D-50 run. Review `research/checks/results/REVIEW-R4-F8a-combined.md` (1636dc3): 0 BLOCKER, 3 MAJOR, 10 MINOR, 8 NOTE.
+
+**Lead rulings (once):**
+- **C-1 accepted.** Split soft and hard everywhere in Proposed and the tally. Soft arm Readings: (a) Day's 230 read as intermediate-frequency alleles (n_mid): S-C; (b) read as open/segregating loci (n_seg): S-U, leaning critic (no S1 cell in [230, 690]). Per the RD rule the field takes the reading under which Day's quote is most defensible; the quote's own words are "intermediate-frequency alleles", so (a) S-C goes in the field with a `reading-dependent:` note and both rows in the table. Remove "by construction".
+- **C-2 accepted.** State the hard arm's realised population (about 73-303; 73-146 in the window cells), the juvenile mortality and the R = 100 cell; reword the hard clause in Proposed.
+- **C-3 accepted; ruling on review item 1 and 2.** The hard arm's R_int is pinned to 1 by its bookkeeping, so it cannot show throughput interference; its Day band was reachable only through extinction (a load test). Record the hard arm as **H-U (not a test of the 230 cap)** in the field under both readings, with H-C kept in the Readings table as the mechanical n_open result. No credit to either side from the hard arm. P8 and P9 are recorded as near-certain hits (not severe); delete "P9 settles the line approximation". P10 stays a miss, logged as the audit's own design error. The reviewer's post hoc load comparison (1.5 M map 2-4 SE worse than free) may be reported as descriptive only.
+- **Ruling 3 (hashes).** Record as fact: the registration and post hoc commits were first made in a subagent worktree as 9c10abb (2026-12-11 00:39:21 UTC) and 8d572fa (02:06:11 UTC), and cherry-picked to `research` as 2e902fa / 7827def at 02:08:41 UTC, after the main run started; the file content is identical (cite the md5). The worktree commits are kept as local tags `f8a-prereg-worktree-9c10abb` and `f8a-posthoc-worktree-8d572fa` (not pushed; whether to publish them is the owner's call). The pre-registration claim therefore rests on local-only commits: say so plainly.
+- All MINORs answered by id; NOTEs optional.
+
+**Deliverable:** edits to `research/checks/results/R4-F8a.md` with a "Review resolution" section. Any new computation is post hoc in `research/checks/f8a_posthoc_fixpass.py` (committed before it runs; stdlib, reads raw only, one process <500 MB, <1 min), output `research/checks/results/raw/f8a_posthoc_fixpass.json`.
+**Allowed paths:** those three files only. Commit with explicit paths, push origin research. Report ≤300 words.
+Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn`.
