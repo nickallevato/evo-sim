@@ -9,7 +9,8 @@ Usage (repo root, local, seconds):
 
 <ref> is an argument id (AR-xxxxxx), a math object (M-205), a hierarchy node (B2b), or a person key from
 people.yaml (vox-day). `test` lists the record scripts that settle the arguments' maths; with --run it runs
-each one in check mode (each record asserts its numbers and checks its saved .json; seconds each). Simulation
+each one in check mode (each record asserts its numbers and checks its saved .json; seconds each; a record
+whose raw files are not held here prints "skip (raw not held)" and counts as PASS with a note). Simulation
 checks (R4) are never run here: they are listed with their script, for the operator on the compute host.
 
 Argument ids are a stable hash of (source map, locator, quote): AR- + 6 hex. They change only if the row's
@@ -170,7 +171,9 @@ def test(sel, orows, run, only=None):
                 p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=120)
                 ok = p.returncode == 0
                 fails += not ok
-                print(f"{o}: record {'PASS' if ok else 'FAIL'}" + ("" if ok else f"\n  {(p.stderr or p.stdout).strip()[-300:]}"))
+                # a record whose raw files are not held on this host says "skip (raw not held)": pass, with a note
+                note = " (note: skip, raw not held on this host; held-text quotes and raw-dependent json values not re-checked)" if ok and "skip (raw not held)" in p.stdout else ""
+                print(f"{o}: record {'PASS' if ok else 'FAIL'}{note}" + ("" if ok else f"\n  {(p.stderr or p.stdout).strip()[-300:]}"))
             else:
                 print(f"{o}: record  -> {' '.join(cmd[1:])}")
         else:
