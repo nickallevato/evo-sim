@@ -69,7 +69,7 @@ No replicate was censored in any main cell. All four discriminating cells are di
 | A4 | V1 2Ns 3 | C and rho in [1.03, 1.17] | C; 1.0926 | hit |
 | A5 | V1 2Ns 30, 300 | ND-consistent | ND-consistent, ND-consistent | hit |
 
-The Day-side prediction missed in all four cells where it could be tested; the critic-side prediction hit in all four. The audit's five numeric predictions all hit. The Day-side misses are not marginal (post hoc, descriptive: observed rho_obs lies 20.6, 35.9, 39.6 and 10.4 SE below rho_D in the four cells, and within 0.2-1.5 SE of rho_C).
+The Day-side prediction missed in all four cells where it could be tested; the critic-side prediction hit in all four. The predictions scored here are the audit's construction from each side's position; a Day prediction not taken from a Day quote is labelled as such, and a tally does not count checks where a side's band was unreachable (MA-32). Both side rows here rest on a quote (Duffy reading Day's slide, GG-47; Hancock, A4e q2), so none is labelled as the audit's construction. The audit's five numeric predictions all hit. The Day-side misses are not marginal (post hoc, descriptive: observed rho_obs lies 20.6, 35.9, 39.6 and 10.4 SE below rho_D in the four cells, and within 0.2-1.5 SE of rho_C).
 
 ## What it means (post hoc, descriptive; not registered)
 - **Headline (fix pass, K2):** under the per-generation reading of s, dividing by d is not supported (V3: the Day-side prediction missed all three cells by 20-40 SE); under the hazard reading it overstates Day's own drift-dominated case (2Ns = 3) by 16%. Under R1 neither moves an A4c field: on Day's stated basis the "/ d" step moves his 18,310 by 20.0%, under the 25% threshold.

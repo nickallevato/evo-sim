@@ -158,8 +158,10 @@ Final line as printed: `== BAND (reading iv): CRITIC -> SENSITIVE (no verdict mo
 | A8 | Rd-2: every informative point DOWN, median rho_EU <= 0.5 | band MIXED: UP at s = 0.03 both modes (1.491, 1.418), FLAT hard 0.05 and 0.1, MIXED standing 0.05, DOWN standing 0.1 (0.6401); no median <= 0.5 | **miss** (in Day's direction) |
 | A9 | T1 hard D2 / R <= 0.8 at every s (0 at s >= 0.02); standing D2 / R in [0.8, 3.0] at every s | hard: 0 at s >= 0.02 in all 24 cells (gy20 included), 0.053 to 0.70 at s <= 0.01; standing 0.95 to 2.65 (1.12 to 2.65 at s <= 0.02) | **hit** at every s (all 84 cells; corrected in the fix pass, C1: T1 is printed at every s) |
 | A10 | neutral N100 v62 D2_iw / R <= 0.5 in every demography | 0.0636 to 0.155 | **hit** |
-| **Day** | every informative point UP on S\* (band DAY); partial: no point DOWN; miss: any point DOWN | 6 of 6 informative points DOWN | **miss** (neither full nor partial) |
-| **Critics** | no informative point UP; every one DOWN or FLAT (CRITIC, NULL, or MIXED of DOWN and FLAT); partial: no UP but some mixed or unresolved; miss: any UP | 6 of 6 DOWN, none UP; band CRITIC | **hit** (on the primary comparison; band SENSITIVE and not validated, so the hit moves nothing) |
+| **Day** (from Day's C1a statement) | every informative point UP on S\* (band DAY); partial: no point DOWN; miss: any point DOWN | 6 of 6 informative points DOWN | **miss** (neither full nor partial) |
+| **Critics** (audit's construction from the claim file's "opposing" line) | no informative point UP; every one DOWN or FLAT (CRITIC, NULL, or MIXED of DOWN and FLAT); partial: no UP but some mixed or unresolved; miss: any UP | 6 of 6 DOWN, none UP; band CRITIC | **hit** (on the primary comparison; band SENSITIVE and not validated, so the hit moves nothing) |
+
+The predictions scored here are the audit's construction from each side's position; a Day prediction not taken from a Day quote is labelled as such, and a tally does not count checks where a side's band was unreachable (MA-32).
 
 Audit's own numeric predictions: 6 hits (A1, A2, A3, A7, A9, A10) and 4 misses (A4, A5, A6, A8). Two misses fell in the critics' direction (A4, A5). One fell in Day's direction (A8). A6 was a bracket that changed rho by less than 4%.
 

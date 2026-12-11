@@ -371,3 +371,5 @@ voxday.net feed (4 new evolution-tagged posts 10-13, one off topic "Nations are 
 
 ## Refresh 2026-12-11
 Feed, `/tag/evolution/`, four new posts (12-09 to 12-10), Zenodo p1 fetched; no evolution post, 39 Zenodo records unchanged. No quotes or bib rows added. See `refresh-2026-12-11.md`.
+
+Raw copies by host: see [raw-holdings-2026-12-11.md](raw-holdings-2026-12-11.md) (B67).

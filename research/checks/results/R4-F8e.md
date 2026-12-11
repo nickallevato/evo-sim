@@ -45,8 +45,8 @@ R_int (rate / k0) on the 36.8 M line, as printed. Normalisation (fix pass, C-8):
 | id | side | registered | result | score |
 |---|---|---|---|---|
 | DAY-E1 | Day | a(0.003, decisive) <= 0.65 | 0.966 +- 0.002 | **miss** (qualified: Day band not reached in any mode at this mean, lowest 0.731; the registered ST-05 reachability was not met) |
-| DAY-E2 | Day | E-D: a(0.003) < a(0.03) beyond 2 SE | d = +0.247 +- 0.007 (E-C) | **miss** (qualified: scored under the audit's cross-DFE reading R1 of Q134; the temporal reading R2, the most defensible, is untested and recorded as RD) |
-| CRIT-E1 | critic | a(0.003, decisive) >= 0.90 | 0.966 +- 0.002 (A-C resolved) | **hit** (qualified: at this mean even clonal gives 0.804, so part of the near-linearity is the regime, not recombination; same reachability qualifier as DAY-E1) |
+| DAY-E2 | Day (audit's construction: the audit's reading R1 of Q134, not a Day quote) | E-D: a(0.003) < a(0.03) beyond 2 SE | d = +0.247 +- 0.007 (E-C) | **miss** (qualified: scored under the audit's cross-DFE reading R1 of Q134; the temporal reading R2, the most defensible, is untested and recorded as RD) |
+| CRIT-E1 | critic (audit's construction) | a(0.003, decisive) >= 0.90 | 0.966 +- 0.002 (A-C resolved) | **hit** (qualified: at this mean even clonal gives 0.804, so part of the near-linearity is the regime, not recombination; same reachability qualifier as DAY-E1) |
 | CRIT-E2 | audit's steelman of the critic position (no quoted critic states a direction) | E-C: a(0.003) > a(0.03) beyond 2 SE | d - 2 se_d = 0.233 > 0 | **hit** (credited to the audit's steelman, not a quoted critic; the direction also appears clonally, see "Post hoc") |
 | PE1 | audit | a(0.003) in [0.90, 1.02] | 0.966 | hit |
 | PE2 | audit | d >= 0.10 | 0.247 | hit |
@@ -56,7 +56,7 @@ R_int (rate / k0) on the 36.8 M line, as printed. Normalisation (fix pass, C-8):
 | PE6 | audit | R_int(line36.8, 3.2) >= 0.85 at both means | 1.004 (0.003), 0.978 (0.03) | hit |
 | PE7 | audit | a(line1.5) < a(line36.8), 3.2->320, both means | 0.801 < 0.966; 0.531 < 0.719 | hit |
 
-Tally: Day 0/2 (both qualified), critics 2/2 (CRIT-E1 qualified; CRIT-E2 is the audit's steelman), audit 7/7. My scoring agrees with the script's on every line. The scores are as registered; the qualifiers (fix pass, D-1, D-4, K-3, K-4) limit their weight as transfer evidence, equally on both sides.
+Tally: Day 0/2 (both qualified), critics 2/2 (CRIT-E1 qualified; CRIT-E2 is the audit's steelman), audit 7/7. The predictions scored here are the audit's construction from each side's position; a Day prediction not taken from a Day quote is labelled as such, and a tally does not count checks where a side's band was unreachable (MA-32). My scoring agrees with the script's on every line. The scores are as registered; the qualifiers (fix pass, D-1, D-4, K-3, K-4) limit their weight as transfer evidence, equally on both sides.
 
 Reachability (ST-05) as observed. The DAY-E1 criterion R_int(320)/R_int(3.2) <= 0.2 at mean 0.003 came out 0.858/1.004 = 0.855. The CRIT-E1 criterion (>= 0.63) is met. At mean 0.003 no clonal or line1.5 pair reaches a <= 0.65 (the lowest is clonal 0.32->32, 0.731). The registration expected "the 0.003 grid has its own clonal/line1.5 controls". The controls ran, but none of them shows Day's band at that mean (see "Looked wrong").
 

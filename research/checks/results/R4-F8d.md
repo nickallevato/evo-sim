@@ -64,13 +64,15 @@ Day-side prediction (R-rate Day, R-latency Day): miss; critic-side (R-rate criti
 ```
 
 ## Predictions versus results (every registered prediction)
+The predictions scored here are the audit's construction from each side's position; a Day prediction not taken from a Day quote is labelled as such, and a tally does not count checks where a side's band was unreachable (MA-32).
+
 | # | Side | Registered prediction | Result | Score |
 |---|---|---|---|---|
 | D1 | Day | R-rate "Day": some S4/S20/Nn cell at 4nm ≤ 1 "slower" | No cell slower; lowest r_P at 4nm ≤ 1 is Nn_4nm0.2 0.981 (tol 0.100); selected cells 1.019-1.039 | **miss** |
 | D2 | Day | R-latency "Day": every class "longer" at 4nm 0.2 and 1 | r_T 5.491, 5.209, 4.525 (0.2); 1.868, 1.842, 1.755 (1); all ≥ 1.25 | **hit** |
 | D | Day | Conjunction as printed (D1 and D2) | "miss" | **miss** (D1 fails; D2 holds) |
-| C1 | Critic | R-rate "critic": every r_P of every cell invariant | 15/15 invariant, r_P 0.981-1.048 | **hit** |
-| C2 | Critic | Latency not disputed (critics also predict longer; band cannot separate sides) | R-latency "Day" | consistent; not a separating test (registered) |
+| C1 | Critic (audit's construction from the M-126 position) | R-rate "critic": every r_P of every cell invariant | 15/15 invariant, r_P 0.981-1.048 | **hit** |
+| C2 | Critic (audit's construction) | Latency not disputed (critics also predict longer; band cannot separate sides) | R-latency "Day" | consistent; not a separating test (registered) |
 | A1 | Audit | G1 and G2 hold | "engine bands: pass" (A1 is not printed by name) | **hit** |
 | A2 | Audit | Nn r_P invariant at every m | 0.981, 0.989, 0.992, 1.017 | **hit** |
 | A3 | Audit | S4, S20 invariant at 4nm ≥ 1; at 4nm 0.2 within [0.85, 1.15] | invariant at 1, 5, 20; 1.039 and 1.019 at 0.2 | **hit** |

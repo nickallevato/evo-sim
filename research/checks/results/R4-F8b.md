@@ -47,12 +47,13 @@ Selected rows (columns `Ne T mu_b s u_fix t_c P_locus_A P_locus_B K E_done_A P_a
 At Table 1b's own setting (Ne 500, T 5,000) bound A at s < 0.01 is at most 2.05e-11. Only five of the 180 grid cells reach 0.05, all at T = 25,000, mu_b = 1e-6 and s ≥ 0.05 (the five rows above with P_all_A ≥ 0.05; the record asserts the set).
 
 ## Predictions versus results (every registered prediction)
+The predictions scored here are the audit's construction from each side's position; a Day prediction not taken from a Day quote is labelled as such, and a tally does not count checks where a side's band was unreachable (MA-32). F8b has no scorable side tally.
 | # | Prediction (registered) | Result | Call |
 |---|---|---|---|
 | P1 | Critic band unreachable: max bound A at s < 0.01, K_new ≥ 10 below the threshold 0.05 | 3.64e-05; "reachable: False" | hit (audit) |
 | P2 | That max is below 1e-3 | 3.64e-05 | hit (audit) |
-| Day band | Completion exceeds T at s < 0.01, K_new ≥ 10 | Forced by the bound: P(all done by T) ≤ 3.64e-05 on the grid | borne out, but **predetermined**; no severe-test credit (ST-05). Fix pass (D3): this does not mean "no credit". Inside E2's model Day's floor claim (q3, "real s_min higher") is now settled by arithmetic, a fortiori. That is stronger support than a simulation pass; it earns no severe-test credit only because the outcome could not have gone the other way |
-| Critic band | Completion below T at s < 0.01, K_new 10-30 | Unreachable inside E2's ranges | not borne out; **not reachable**, so not a test the critic side could pass |
+| Day band (audit's construction from manifest s7; E2's q2/q3 are the Day text) | Completion exceeds T at s < 0.01, K_new ≥ 10 | Forced by the bound: P(all done by T) ≤ 3.64e-05 on the grid | borne out, but **predetermined**; no severe-test credit (ST-05). Fix pass (D3): this does not mean "no credit". Inside E2's model Day's floor claim (q3, "real s_min higher") is now settled by arithmetic, a fortiori. That is stronger support than a simulation pass; it earns no severe-test credit only because the outcome could not have gone the other way |
+| Critic band (audit's construction) | Completion below T at s < 0.01, K_new 10-30 | Unreachable inside E2's ranges | not borne out; **not reachable**, so not a test the critic side could pass |
 
 Context predictions written earlier in claim file E2 (not this script's; scored because they bear on the same quantity):
 | E2 "Pre-registered prediction" | Result | Call |

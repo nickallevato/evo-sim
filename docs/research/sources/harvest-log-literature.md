@@ -172,3 +172,5 @@ Fetched 2026-10-13 00:54 to about 00:57 UTC (2026-10-12 18:54 to 18:57 -06:00) w
 Extraction (files read as data, never executed or loaded; scripts kept in the session scratch directory, outside the download directory, run as `research/.venv/bin/python -I`): one tag stripper for HTML and XML. Text files are in `txt/` beside the fetch directories. 67 quotes (GC-01 to GC-67) cut by script from the extracted text by a start and an end string, written to `quotes-literature.md`, then re-read from that file and checked as substrings after whitespace normalisation; 0 misses.
 
 Not fetched or not read: the GRADE Book; Balshem et al. 2011 and the J Clin Epidemiol papers on the single domains (GRADE guidelines 4 to 9); the GRADE guidance on prognosis (the pass cites a starting level for prognosis only through GC-64); any GRADE-CERQual text.
+
+Raw copies by host: see [raw-holdings-2026-12-11.md](raw-holdings-2026-12-11.md) (B67).

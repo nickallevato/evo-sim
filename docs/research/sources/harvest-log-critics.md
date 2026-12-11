@@ -192,3 +192,5 @@ pending capture, item 5 of the "next" list in this file).
 - Negative result worth as much as the quotes: zero coverage of aDNA (C), the dN/dS = 0.80 numbers (DN),
   the Fourth Mechanism (FM) and sequence space (D). The only `dN/dS` mention in four hours is a
   within-genome heterogeneity argument at t=02:15:08.
+
+Raw copies by host: see [raw-holdings-2026-12-11.md](raw-holdings-2026-12-11.md) (B67).

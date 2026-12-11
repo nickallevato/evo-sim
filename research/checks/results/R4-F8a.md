@@ -116,8 +116,8 @@ Printed lines: `BANDS: M-604 soft S-C (n_mid* = 4791.2875); M-604 hard H-C; M-50
 |---|---|---|---|---|
 | DAY-604 | Day | R_int < 0.5 at n_mid >= 230 (n_open >= 230 hard) on the realistic map, soft and hard | soft window 0.943, 0.900; hard window 0.995-1.003; R_int < 0.5 first at n_mid 4791 | **miss** (scored by the bands S-C / H-C; see Readings for the "some n_mid >= 230" reading). *Fix pass:* soft part miss; hard part scored mechanically, but per C-3 it is not a test of the 230 cap (H-U in the proposed field) |
 | DAY-505 | Day | a <= 0.65 in the recombining human-map arm | 0.875 +- 0.012 | **miss** |
-| CRIT-604 | critic | R_int >= 0.5 at n_mid >= 230 on the realistic map | soft S-C; hard H-C | **hit** (rests on the soft arm alone: CRIT-604 as registered has no hard clause; review K-1) |
-| CRIT-505 | critic | a >= 0.90 in the recombining human-map arm | 0.875 +- 0.012 (upper 2 SE 0.898) | **miss** |
+| CRIT-604 | critic (audit's construction) | R_int >= 0.5 at n_mid >= 230 on the realistic map | soft S-C; hard H-C | **hit** (rests on the soft arm alone: CRIT-604 as registered has no hard clause; review K-1) |
+| CRIT-505 | critic (audit's construction) | a >= 0.90 in the recombining human-map arm | 0.875 +- 0.012 (upper 2 SE 0.898) | **miss** |
 | P1 | audit | S1 R_int >= 0.85 at 32 and 64 | 0.943, 0.900 | hit |
 | P2 | audit | S1 R_int(1024) in [0.30, 0.85] and < R_int(32) | 0.426 < 0.943 | hit |
 | P3 | audit | S2 (line1.5, 64) R_int < 0.60 | 0.443 | hit |
@@ -132,7 +132,7 @@ Printed lines: `BANDS: M-604 soft S-C (n_mid* = 4791.2875); M-604 hard H-C; M-50
 | VM | validation | mask within 0.01 of Haldane | all five rows within 0.01 | pass |
 | VH | validation | \|z\| < 2.5 for k and n_open | max \|z\| 1.84 | pass |
 
-Tally: Day 0/2, critics 1/2 (CRIT-604, qualified), audit 9/11. Both sides' M-505 predictions miss: the decisive exponent falls in the registered middle band.
+Tally: Day 0/2, critics 1/2 (CRIT-604, qualified), audit 9/11. The predictions scored here are the audit's construction from each side's position; a Day prediction not taken from a Day quote is labelled as such, and a tally does not count checks where a side's band was unreachable (MA-32). Both sides' M-505 predictions miss: the decisive exponent falls in the registered middle band.
 
 *Tally split by arm (fix pass, C-1 / C-3; registered scores above unchanged):*
 

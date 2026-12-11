@@ -149,12 +149,14 @@ A linked neutral SNP's path-conditional mean change is the focal step times the 
 
 ## Predictions versus results (every registered prediction)
 
+The predictions scored here are the audit's construction from each side's position; a Day prediction not taken from a Day quote is labelled as such, and a tally does not count checks where a side's band was unreachable (MA-32).
+
 Scores are as the script printed them and are not rescored (lead ruling). A2 to A8 and both side predictions were scored against TB, whose validity for these counts failed (review C-1), so those scores stand on a failed basis. All side predictions and A2 to A7 are criterion-only, not blind (review C-5).
 
 | Id | Registered prediction (short) | Result | Score |
 |---|---|---|---|
-| **Day side** | TB does not exclude PH-2 (bracket <= TB_cell in >= 3 of 4 hard cells at 1e-3), and the band at 1e-3 is not CRITIC | 0 of 4 allowed (ratios 68 to 5e45). Band CRITIC, SENSITIVE | **miss** |
-| **Critic side** | CRITIC at every s <= 1e-2, not SENSITIVE, every bracket figure EXCLUDED | 1e-3 SENSITIVE; 3e-3 MIXED; 1e-2 NOT-EXCLUDED. 28 of 72 main-cell bracket figures ALLOWED (post hoc count), 12 of them at s <= 3e-3 | **miss** |
+| **Day side** (audit's construction; not a Day quote) | TB does not exclude PH-2 (bracket <= TB_cell in >= 3 of 4 hard cells at 1e-3), and the band at 1e-3 is not CRITIC | 0 of 4 allowed (ratios 68 to 5e45). Band CRITIC, SENSITIVE | **miss** |
+| **Critic side** (audit's construction) | CRITIC at every s <= 1e-2, not SENSITIVE, every bracket figure EXCLUDED | 1e-3 SENSITIVE; 3e-3 MIXED; 1e-2 NOT-EXCLUDED. 28 of 72 main-cell bracket figures ALLOWED (post hoc count), 12 of them at s <= 3e-3 | **miss** |
 | A1 | Stage D: regimes 2 + 3 >= 90% of the D2_tp hitchhiker sum, Z50 v62 and B10 blog, every D cell with sum > 0 | 100% in all 8 scored | hit |
 | A2 | Base band CRITIC at 1e-3 **and** at 3e-3 | CRITIC at 1e-3; MIXED at 3e-3 (max 204.5) | **miss** |
 | A3 | SENSITIVE at 1e-3 via (h) or (gy20), through Z50 v66 | (h) MIXED 13.13; (gy20) MIXED 5.998; both v66 | hit |
