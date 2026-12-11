@@ -4386,6 +4386,22 @@
   fate_date:
   fate_locator: "Reviewed (#111) and integrated 2026-12-11; H5 fidelity pending -> unverifiable (rule F, closed list; D-62)"
 
+- id: L-audit-h5int-2026
+  label: "Audit H5 internal under the bound reading (review #114): eq. (3) read as the upper bound it is labelled; internal non-sequitur -> holds, scoped, reading-dependent; R-estimate and R-order non-sequitur"
+  side: audit
+  kind: reply
+  date: 2026-12-11
+  claim_ids: [H5]
+  locator: "research/checks/results/R4-H5-internal-bound.md sections 2, 3, 5"
+  quote: "far less than what equation (4) predicts, perhaps more in line with equation (3)."
+  parents:
+    - {id: L-audit-h5fid-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#114) and integrated 2026-12-11; H5 internal non-sequitur -> holds (scoped, reading-dependent)"
+
 - id: L-audit-e6ext-2026
   label: "Audit E6 external re-count (review #112): the strict count 5,496 re-derived exactly from Good 2017's haplotype state calls (all 12 populations); fidelity unverifiable -> accurate, scoped; external pending (the calls are the model's output)"
   side: audit

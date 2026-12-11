@@ -6662,3 +6662,31 @@
   counter: [d506]
   note: 'Day-side. Granted: the step down follows a rule written before the review. Not granted: that L3 excludes the critics'' side (its interval spans the cap; aMK underestimates, HM7). The route is post hoc; the criterion foresaw one governing row.'
   hierarchy_edge: false
+
+- id: d508
+  attacker: chk:H5-int
+  target: H5
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-H5-internal-bound.md (section 6.2); research/checks/results/REVIEW-R4-H5-internal-bound-check.md (MINOR-3, section 4); Hossjer PDF eq. (2.4), l.108-109
+  audit_status: partly
+  audit_basis: 'against the cost warrant for "perhaps more in line with equation (3)": eq. (2.4), l.108-109, multiplies the genome-length ratio and the mutation-rate ratio as factors of one mutation-supply-based F_max; a cost cap on parallel selected fixations limits that supply independently of either factor, so the cost logic that removes the genome-length scaling (l.118-119) removes the mutation-rate scaling just as well and leaves the cap itself (1,500) as the only cost-warranted figure; eq. (3) survives as a bound only because it sits above the cap'
+  counter: [d509]
+  note: 'Critic-side. Grounded on eq. (2.4), not eq. (3.1) (fn 7, l.193-194, says the cost is not in force there). A warrant defeater, not a verdict move: under R-bound `holds` stands; under R-estimate it adds a reason to the existing non-sequitur.'
+  hierarchy_edge: false
+
+- id: d509
+  attacker: H5
+  target: chk:H5-int
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/REVIEW-R4-H5-internal-bound-check.md (sections 1 (2) and 3); research/checks/results/R4-X1-verdict-rule.md (rule N)
+  audit_status: partly
+  audit_basis: 'against "the warrant failure makes the internal verdict non-sequitur": rule N tests the conclusion against the premises (N2a-N2d), not the author''s route; under R-bound the conclusion "at most about 15,800" follows from the cited cost premise with a 10.5x margin, a weaker conclusion than the premise supports is not N2d, and keeping the mutation-rate factor loosens his own bound 125-fold in his opponents'' favour'
+  counter: [d508]
+  note: 'Day-side. Granted: the asymmetry is real and his text has no cost computation. Not granted: that it creates a verdict under R-bound without a rule change, which only the owner can make.'
+  hierarchy_edge: false

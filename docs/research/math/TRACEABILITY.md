@@ -29,7 +29,7 @@ Gaps against the standard (an object can have several): reproduce 130, search 75
 Load-bearing nodes: 33; by tier T3 2, T4 31.
 Objects with `variables:` filled: 81 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 83; computed (name a script): 77; stochastic: 49. Computed R4 checks with no object-level link: 22. R4 write-ups linked nowhere (no object, no claim file): 8.
+R4 write-ups: 84; computed (name a script): 77; stochastic: 49. Computed R4 checks with no object-level link: 22. R4 write-ups linked nowhere (no object, no claim file): 8.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -90,7 +90,7 @@ R4 write-ups: 83; computed (name a script): 77; stochastic: 49. Computed R4 chec
 | H | holds | partial | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H2-hard, R4-GAPS-04-07-02, R4-H3-human, R4-H8, R4-HF |
 | H1 | holds | partial | supported | T4 (T4 / T4) |  | R4-X1-rescore, R4-H-C2, R4-H3-human, R4-X1-verdict-rule |
 | H2 | n/a | accurate | contested | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human |
-| H5 | non-sequitur | unverifiable | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-GAP05, R4-HF, R4-L2 |
+| H5 | holds (scoped) | unverifiable | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-GAP05, R4-HF, R4-L2 |
 | H8 | holds | unverifiable | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H3-human, R4-H8, R4-HF, R4-L2 |
 | ROOT | pending | n/a | pending | T4 (T4 / T0) |  |  |
 | ROOT-FM | pending | pending | contested | T4 (T4 / T4) |  | R4-FM, R4-FMnull, R4-FMnull-S4 |
@@ -111,6 +111,7 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | F1a | external | contested (scoped, leaning contradicted, very-low certainty) | contested, leaning contradicted, for the per-generation any-effect-size, coding-only adaptive count on the human lineage against the 19,800-divisor cap (R-cap; K2): bias-corrected relays clear the cap 3T/19,807 = 38.17 by 27.9x (Uricchio lower HPD on N2; 6.1x at the narrowest stacked sensitivity, T = 325,000), the audit's own aMK (L3) puts the point below it (band B5); composite route post hoc; very-low certainty (M0), a reproduction |
 | F2 | external | contested (scoped) | Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote's own words, gives S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested; value unchanged |
 | H | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
+| H5 | internal | holds (scoped) | under R-bound (eq. (3) read as the upper bound it is labelled); the cost cap is Hossjer's cited Haldane 1957 (not held; 1/300 via the Nunney relay, H2) and Day's argument he credits (held Z18168236, Q47, same 1/300); the bound holds for any cap up to 10.5x looser than 1/300; Hossjer computes no cost; whether hard selection applied is external (N1); reading-dependent (R-estimate: non-sequitur) |
 | H5 | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
 | H8 | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
 

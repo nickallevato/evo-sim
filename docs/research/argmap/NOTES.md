@@ -307,6 +307,8 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-E6-external-combined | audit | review #112, combined (D-40; correctness, Day-side and critic-side steelmen), 0 BLOCKER / 1 MAJOR / 9 MINOR / 9 NOTE | results/REVIEW-R4-E6-external-combined.md (59d9efa) |
 | chk:E6-clone | audit | E6 clone-genome validation: whole-population calls present in the 50,000 clones at r = 0.9879 (band A, all 8 readings); minor-clone test in Ara-6, Ara+6, Ara-2; E6 external `pending` -> `supported`, scoped; fidelity stays `accurate` | results/R4-E6-clone.md (added 2026-12-11) |
 | rev:R4-E6-clone-combined | audit | review #113, combined (D-40; correctness, Day-side and critic-side steelmen), 0 BLOCKER / 3 MAJOR / 6 MINOR / 10 NOTE | results/REVIEW-R4-E6-clone-combined.md (9466d9e) |
+| chk:H5-int | audit | H5 internal under the bound reading integrated: `holds`, scoped, reading-dependent (R-bound); R-estimate and R-order non-sequitur; reading re-score and arithmetic, no script | results/R4-H5-internal-bound.md (added 2026-12-11) |
+| rev:R4-H5-internal-bound-check | audit | review #114, D-54 check (correctness, Day-side and critic-side steelmen of equal depth), 0 BLOCKER / 0 MAJOR / 6 MINOR / 3 NOTE | results/REVIEW-R4-H5-internal-bound-check.md (9fb6771) |
 | chk:Q93close | audit | the owner's "remotely close" RH rule applied to Day's Q93 ("over 10,000 ... will not fixate at all"): 25 readings (window x meaning of 10,000 x criterion); tag reading-dependent, value dialectic; B2b Readings table | RESULTS §Q93close; results/R4-Q93close.md (added 2026-10-13) |
 | rev:R4-L5-combined | audit | review #80, combined (correctness, steelman-day, steelman-critic) for L5 | results/REVIEW-R4-L5-combined.md (2026-10-13) |
 | rev:R4-Q93close-combined | audit | review #81, combined (Q93close); low-stakes tier | results/REVIEW-R4-Q93close-combined.md (2026-10-13) |
@@ -455,3 +457,6 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## E6 clone validation: integration (review #113, 2026-12-11; value move external `pending` -> `supported`, scoped)
 `results/R4-E6-clone.md`; script e6_clone_validation.py (registered 492e13b, raw 8329485). Registry: chk:E6-clone, rev:R4-E6-clone-combined (review #113). Lineage L-audit-e6clone-2026. No new claim, so no mini-form. No defeater added: the write-up licenses none (a presence test that credits Day on the minor-clone evidence and both sides on its limits; the one critic-side point, the K0 sensitivity, is a scope text and not a defeater).
+
+## H5 internal under the bound reading: integration (review #114, 2026-12-11; value move `non-sequitur` -> `holds`, scoped, reading-dependent)
+`results/R4-H5-internal-bound.md`; no script, no new run. Registry: chk:H5-int, rev:R4-H5-internal-bound-check (review #114). Lineage L-audit-h5int-2026. No new claim, so no mini-form. Defeaters d508 (critic side: the warrant for eq. (3) as a bound has an L-versus-mu gap, eq. (2.4) l.108-109) and d509 (Day side: rule N tests the conclusion against the premises, not the route).

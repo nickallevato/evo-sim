@@ -746,3 +746,6 @@ No review (lookup). The works H8 cites (Wallace 1975, Maynard Smith 1968, Crow a
 
 ## A24: A5a fidelity under the closed rule F list (2026-12-11)
 No script, no run. A5a `fidelity` `n/a` -> `unverifiable` (owner D-62; H5 precedent). The one uncited input, mu_E.coli "about 10^-10", is confirmed uncited in the held PDF; citation gap, immaterial under R1. Nothing else moved.
+
+## A25: H5 internal under the bound reading (2026-12-11)
+No script, no run (reading re-score plus arithmetic, all values reproduce). H5 `internal` `non-sequitur` -> `holds`, scoped, reading-dependent: under R-bound (eq. (3) read as the upper bound it is labelled) the selected count on the cost cap, 1,500 (675 with d), sits inside "at most 15,800" and 6,878x below eq. (4); under R-estimate and R-order the `non-sequitur` stands (N2d gap 10.5x). Day's ally: the old 10.5x rationale compared a bound with a cap, and every cost figure in the record is at or below 15,800. Critics: Hössjer uses the estimate sense in section 3, computes no cost, and the L-versus-mu gap in eq. (2.4) leaves eq. (3) without a cost warrant. Fidelity and external unchanged.

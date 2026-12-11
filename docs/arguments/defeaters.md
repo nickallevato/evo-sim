@@ -882,6 +882,7 @@ flowchart RL
   chk_H["chk:H: cost of selection (Haldane, Nunney, Keightley)"]:::audit
   chk_H2_hard["chk:H2-hard: hard-selection multilocus treadmill"]:::audit
   chk_H3["chk:H3: cost of selection at human scale: hard adaptive treadmill, s…"]:::audit
+  chk_H5_int["chk:H5-int: H5 internal under the bound reading integrated: `holds`, sco…"]:::audit
   chk_H8["chk:H8: Haldane's 1/300 in Haldane's own regime (R 1.05-3, D measure…"]:::audit
   chk_HF["chk:HF: H follow-ups: soft-rate limit with hardness h, truncation (n…"]:::audit
   chk_L2["chk:L2: L2: sourced proxies for human hardness h (route (a) populati…"]:::audit
@@ -893,6 +894,7 @@ flowchart RL
   chk_H -.->|"undermines · upheld"| H5
   chk_H3 -.->|"undermines · partly"| H5
   chk_H8 ==>|"undercuts · partly"| H5
+  chk_H5_int ==>|"undercuts · partly"| H5
   H1 -.->|"undermines · upheld"| H8
   H2 -.->|"undermines · partly"| H8
   chk_H2_hard -.->|"undermines · partly"| H8
@@ -1244,7 +1246,7 @@ flowchart RL
 
 ## Other: objections to audit checks and unregistered items (part 4)
 
-Objections to chk:GAP07, chk:GAP07b, chk:GAP07c, chk:H, chk:H2-hard, chk:H3, chk:H8, chk:HF, chk:L1.
+Objections to chk:GAP07, chk:GAP07b, chk:GAP07c, chk:H, chk:H2-hard, chk:H3, chk:H5-int, chk:H8, chk:HF, chk:L1.
 
 ```mermaid
 flowchart RL
@@ -1253,12 +1255,14 @@ flowchart RL
   classDef critic fill:#3b82f622,stroke:#3b82f6,stroke-width:2px
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
+  H5["H5: Hössjer: after scaling by mutation rate and genome length th…"]:::ally
   chk_GAP07["chk:GAP07: indel/SV event counts from germline rates (k = μ) vs Day's b…"]:::audit
   chk_GAP07b["chk:GAP07b: direct count of divergence events from the UCSC hg38–panTro6…"]:::audit
   chk_GAP07c["chk:GAP07c: share of human–chimp divergent sites still polymorphic in hu…"]:::audit
   chk_H["chk:H: cost of selection (Haldane, Nunney, Keightley)"]:::audit
   chk_H2_hard["chk:H2-hard: hard-selection multilocus treadmill"]:::audit
   chk_H3["chk:H3: cost of selection at human scale: hard adaptive treadmill, s…"]:::audit
+  chk_H5_int["chk:H5-int: H5 internal under the bound reading integrated: `holds`, sco…"]:::audit
   chk_H8["chk:H8: Haldane's 1/300 in Haldane's own regime (R 1.05-3, D measure…"]:::audit
   chk_HF["chk:HF: H follow-ups: soft-rate limit with hardness h, truncation (n…"]:::audit
   chk_L1["chk:L1: human-chimp dN/dS on Ensembl one2one vs all knownCanonical g…"]:::audit
@@ -1297,6 +1301,7 @@ flowchart RL
   rev_R4_H3_correctness ==>|"undercuts · upheld"| chk_H3
   rev_R4_H3_steelman_day ==>|"undercuts · upheld"| chk_H3
   rev_R4_H3_steelman_critic ==>|"undercuts · upheld"| chk_H3
+  H5 ==>|"undercuts · partly"| chk_H5_int
   rev_R4_H8_correctness ==>|"undercuts · upheld"| chk_H8
   rev_R4_H8_steelman_day ==>|"undercuts · upheld"| chk_H8
   rev_R4_H8_steelman_critic ==>|"undercuts · upheld"| chk_H8
@@ -1439,7 +1444,7 @@ This uses grounded semantics (Dung 1995): an argument is *accepted* when every a
 | day (102) | 39 / 61 / 2 | 70 / 32 / 0 | 44 / 57 / 1 |
 | ally (13) | 2 / 11 / 0 | 10 / 3 / 0 | 5 / 8 / 0 |
 | critic (64) | 37 / 26 / 1 | 62 / 2 / 0 | 46 / 18 / 0 |
-| audit (178) | 116 / 60 / 2 | 118 / 60 / 0 | 117 / 60 / 1 |
+| audit (179) | 117 / 60 / 2 | 119 / 60 / 0 | 118 / 60 / 1 |
 
 **Support is not modelled by Dung's framework.** A claim can be *accepted* (no surviving direct objection) while claims it rests on are rejected. The last column lists those rejected supports (lenient reading), so read both together. ROOT, for instance, draws few direct objections; most objections target its supports.
 
@@ -1694,6 +1699,7 @@ Load-bearing claims are in **bold**.
 | chk:H | audit | rejected | rejected | rejected | – |
 | chk:H2-hard | audit | rejected | rejected | rejected | – |
 | chk:H3 | audit | rejected | rejected | rejected | – |
+| chk:H5-int | audit | accepted | accepted | accepted | – |
 | chk:H8 | audit | rejected | rejected | rejected | – |
 | chk:HF | audit | rejected | rejected | rejected | – |
 | chk:L1 | audit | rejected | rejected | rejected | – |

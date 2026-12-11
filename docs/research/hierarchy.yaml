@@ -584,7 +584,7 @@ nodes:
   status: checked
   verdicts:
     internal: holds
-    fidelity: n/a
+    fidelity: unverifiable
     external: contested
   claim_file: docs/research/claims/A5a-hossjer-127-15800-10m.md
 - id: A5b
@@ -3967,7 +3967,7 @@ nodes:
   claim_file: docs/research/claims/H4-worden-speed-limit.md
 - id: H5
   title: 'Hössjer: after scaling by mutation rate and genome length the gap is ~2x, but Haldane''s cost of parallel selected fixations keeps the
-    selected count, perhaps, of the order of eq. (3)''s bound, 15,800, so the MITTENS conclusion stands'
+    selected count, perhaps, at most of the order of eq. (3)''s bound, 15,800, so the MITTENS conclusion stands'
   side: ally
   branch: H
   parent: H
@@ -3980,10 +3980,13 @@ nodes:
   sourcing: firsthand
   status: reviewed
   verdicts:
-    internal: non-sequitur
+    internal: holds
     fidelity: unverifiable
     external: contested
   verdict_scope:
+    internal: 'under R-bound (eq. (3) read as the upper bound it is labelled); the cost cap is Hossjer''s cited Haldane 1957 (not held; 1/300
+      via the Nunney relay, H2) and Day''s argument he credits (held Z18168236, Q47, same 1/300); the bound holds for any cap up to 10.5x looser
+      than 1/300; Hossjer computes no cost; whether hard selection applied is external (N1); reading-dependent (R-estimate: non-sequitur)'
     external: '''slower than 1/300'' stays conditional on K (tested to 64,000) and on the survival horizon'
   claim_file: docs/research/claims/H5-hossjer-cost-step.md
 - id: H6
