@@ -128,6 +128,7 @@ Source: [`criticality/README.md`](criticality/README.md) findings table and [`ME
 | B73 | Outside-review packet for R5 (D-67): the load-bearing checks, raw data and scripts, both sides' cases, a reading guide; owner sends it | D-67 | open | after L5c and F8f integrate | lead + analyst | tokens M |
 | B74 | Probability Zero fidelity pass (D-68): owner supplies the book; one pass over every claim that cites it; sha256 only in git | D-68 | waits on owner copy | before R5 | analyst | tokens M |
 | B75 | Host choice (D-69): builder first; run-on-host skill and AGENTS.md How-to-run updated | D-69 | done 2026-12-11 (da0cafb: run-on-host skill builder-first; AGENTS.md 7066d32) | next session | operator | tokens S |
+| B76 | Reading-dependent count not re-derived: upd33 (be06d11) added +1 to the previous counts (11 claims / 15 fields / 18 with RH tags); a grep of claim-file field lines gave 16 files / 20 field lines. Re-derive by one stated method (B58 register) and fix board, README, HANDOFF, docs/arguments/README.md | operator report on 25a2cd2 | open | next session | operator | tokens S |
 
 ---
 
