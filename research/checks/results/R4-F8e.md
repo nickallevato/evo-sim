@@ -1,6 +1,6 @@
 # R4 F8e / M-505: does the mutator exponent a on the human map depend on the beneficial DFE mean?
 
-Status: write-up, 2026-12-11; combined review `REVIEW-R4-F8e-combined.md` (a07473c, 0 BLOCKER / 2 MAJOR / 10 MINOR / 8 NOTE); fix pass 2026-12-11 (brief `research/checks/briefs/F8e-fix-pass.md`, 92aa6db), see "Review resolution" at the end. No score changes in the fix pass. No verdict value changes here (registration s5: "VERDICT MOVES: none"); everything under "Proposed" is a proposal for the lead and the review. Gap: owner (D-45/D-49/D-50; brief `research/checks/briefs/F8e-write-up.md`). No claim file, ledger, argmap or `objects.yaml` is edited here. Block R (robustness against F8a main) is **pending (F8a main running on na-workhorse)**.
+Status: write-up, 2026-12-11; combined review `REVIEW-R4-F8e-combined.md` (a07473c, 0 BLOCKER / 2 MAJOR / 10 MINOR / 8 NOTE); fix pass 2026-12-11 (brief `research/checks/briefs/F8e-fix-pass.md`, 92aa6db), see "Review resolution" at the end. No score changes in the fix pass. No verdict value changes here (registration s5: "VERDICT MOVES: none"); everything under "Proposed" is a proposal for the lead and the review. Gap: owner (D-45/D-49/D-50; brief `research/checks/briefs/F8e-write-up.md`). No claim file, ledger, argmap or `objects.yaml` is edited here. Block R (robustness against F8a main): **R-SENS-003** (`compare`, ace3d5c); anchor agrees with F8a main (z = -0.52).
 
 **Post hoc status relative to F8a.** F8e is a sensitivity arm of an input F8a fixed in its own registration (`2e902fa`, `f8a_m505_m604.py` l.162 `DFE_MEAN = 0.01`, "an audit assumption: no sourced beneficial DFE, variables_missing in objects.yaml", F8a s2 arm D). Relative to F8a it is post hoc: it was designed after F8a was registered, and after its author had read F8a's committed host smoke (a = 0.866 at mean 0.01, 1 replicate), which the docstring says "informed PE1 and PE3". F8e's own registration (`33f744e`) comes before its own run (see Files), and was written while F8a main was running and before any F8a main output existed (docstring "BLINDNESS"; no `f8a_main*` or `f8a_analysis.json` is in `raw/` today either). So F8e's side bands are pre-registered. Its numeric PE1/PE3 predictions are criterion-only against a smoke the author had seen.
 
@@ -61,7 +61,7 @@ Tally: Day 0/2 (both qualified), critics 2/2 (CRIT-E1 qualified; CRIT-E2 is the 
 Reachability (ST-05) as observed. The DAY-E1 criterion R_int(320)/R_int(3.2) <= 0.2 at mean 0.003 came out 0.858/1.004 = 0.855. The CRIT-E1 criterion (>= 0.63) is met. At mean 0.003 no clonal or line1.5 pair reaches a <= 0.65 (the lowest is clonal 0.32->32, 0.731). The registration expected "the 0.003 grid has its own clonal/line1.5 controls". The controls ran, but none of them shows Day's band at that mean (see "Looked wrong").
 
 ## Block R: robustness of F8a's M-505 band, and anchor vs F8a z
-**Status: pending (F8a main running on na-workhorse).** `f8a_analysis.json` is not collected, so `compare` has not run and no R letter or z is given here.
+**Status: done (registered stage `compare`, run 2026-12-11 after F8a main was collected; commit ace3d5c, output `raw/f8e_compare.json`; mechanical fill by the lead, no other text changed).** F8a main: a(0.01) = 0.875 +- 0.012, A-M resolved. F8e letters: A-C at 0.003, A-M at 0.03. **Band R-SENS-003.** In-run anchor a(0.01) = 0.868 +- 0.005; z vs F8a main = -0.52, |z| < 2.5, so the replicate agrees and PE5 stays scored on the anchor (hit; unchanged by `compare`). `compare` re-scored every prediction with the same results as `analyse`.
 
 The registered rule already fixes one point without any F8a number. F8e's letters are A-C at 0.003 and A-M at 0.03, and they differ, so `compare` cannot return R-ROBUST whatever F8a's letter is. The possible outcomes are R-SENS-003 (if F8a main is A-M), R-SENS-03 (if A-C), R-SENS-BOTH (if A-D) or R-? (if missing). This is the rule applied to known inputs. It is not a forecast of F8a. PE5 is scored above on the in-run anchor, as `score()` does. If `compare` finds |z| >= 2.5, PE5 is re-scored with F8a main's a(0.01) and holds iff 0.719 < a_F8a < 0.966.
 
@@ -84,7 +84,7 @@ The registered rule already fixes one point without any F8a number. F8e's letter
 - **No claim-file field moves** (s5). M-505 stays `blocked` and E6's open field does not move.
 - **E-C** licenses crediting "the critics' linkage reading" in "Who this helps" (s5, registered wording). This credit is inside the model (N = 1000, s_max 0.1, exponential DFE), not at human scale. Fix pass (C-1, lead ruling): the licence is applied to the direction only. Post hoc, the direction appears in the clonal controls at about 70% of the decisive size, so the credit goes to the audit's steelman of the critic position for the direction, and linkage is credited only with its measured part (+0.08 on the decisive pair, none on 0.32 -> 32).
 - The bracket enters the R5 sensitivity table (X-VARLIST) as the row "beneficial DFE mean": decisive a = 0.966 / 0.868 / 0.719 at 0.003 / 0.01 / 0.03, letters A-C / A-M / A-M.
-- R-SENS-* follows from s5 once `compare` has run. F8a's M-505 band would then be "reported as conditional on the DFE mean, with the bracket's letters beside it", and any transfer-leg comment F8a licenses for E7/A5b/A5d would carry that qualifier. Pending.
+- R-SENS-003 (`compare`, ace3d5c): per s5, F8a's M-505 band is "reported as conditional on the DFE mean, with the bracket's letters beside it" (A-C at 0.003, A-M at 0.01 and 0.03), and any transfer-leg comment F8a licenses for E7/A5b/A5d carries that qualifier.
 - **R1:** no verdict move is proposed, so R1 is not triggered for any verdict. By the R1 25% yardstick (R1 is defined for an author's slip; C-9), F8a's arm D exponent is material to an unsourced input of the audit's own, as shown in the fold-ratio line above.
 
 ## Readings (RD) of the quotes F8e scores against
@@ -130,7 +130,7 @@ It does not settle a human value of a. As s2 says, neither mean reproduces the h
 - **The resource estimates were off.** The registration guessed about 33 CPU-h and the run used 16.0. The main peak RSS of 584 MB exceeded the smoke peak of 488 MB the gate sized on. It stayed within the cap.
 
 ## Open
-1. Block R and the anchor-vs-F8a z: run `compare` once F8a main is collected. Re-score PE5 if |z| >= 2.5.
+1. Block R and the anchor-vs-F8a z: done (`compare`, ace3d5c): R-SENS-003, z = -0.52, PE5 not re-scored.
 2. Burn-in adequacy at mean 0.003 (8000 gens, about 6.7 sweep times by s2's rule). No equilibration check is registered, and the R_int trend over T is not examined.
 3. Whether a Day-band cell exists at mean 0.003 at larger N or a shorter map. This is not in the registration, so a design question for the lead.
 4. The human-scale value of a: blocked on data (M-505 `blocked_on`).
