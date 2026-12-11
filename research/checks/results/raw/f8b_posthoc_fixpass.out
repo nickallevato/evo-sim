@@ -1,0 +1,26 @@
+# F8b fix pass, POST HOC. Not registered; reproduces review numbers from committed code.
+# C1 argmax (Ne, T, mu_b, s) = (500, 25000, 1e-06, 0.009), P_locus_A = 0.3598
+C1 P=1 loci=10 P_all_A=3.64e-05
+C1 P=2 loci=20 P_all_A=1.32e-09
+C1 P=5 loci=50 P_all_A=6.35e-23
+C1 P=10 loci=100 P_all_A=4.04e-45
+C1 edge s=0.01 P=2 loci=20 P_all_A=6.78e-09
+# K2 lam_needed(K) for P(all) >= 0.05
+K2 lam_needed K=10 1.351
+K2 lam_needed K=30 2.354
+# K2 cells: Ne T mu_b s K lam factor=lam_needed/lam
+K2 500 25000 1e-06 0.009 10 0.446 3.03
+K2 500 25000 1e-06 0.009 30 0.446 5.28
+K2 500 25000 1e-06 0.01 10 0.495 2.73
+K2 500 25000 1e-06 0.01 30 0.495 4.75
+K2 500 5000 1e-06 0.009 10 0.08919 15.2
+K2 500 5000 1e-06 0.009 30 0.08919 26.4
+K2 500 5000 1e-06 0.01 10 0.09901 13.7
+K2 500 5000 1e-06 0.01 30 0.09901 23.8
+K2 200 25000 1e-06 0.009 10 0.1785 7.57
+K2 200 25000 1e-06 0.009 30 0.1785 13.2
+# C3 Ne*u at s = 0.009
+C3 Ne=200 Ne_u=3.57
+C3 Ne=300 Ne_u=5.35
+C3 Ne=400 Ne_u=7.14
+C3 Ne=500 Ne_u=8.92
