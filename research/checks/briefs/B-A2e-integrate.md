@@ -1,0 +1,12 @@
+# Brief: integrate B internal and A2e external (operator, skill integrate-check; D-56)
+
+Lead, 2026-12-11. Owner D-56: "Integrate B and A2e; approve A2e fidelity (Recommended)". Plan: `research/checks/results/B-A2e-integration-plan.md` (1430060) — use its exact field + `verdict_scope` text (§1 for B, §2 for A2e; 6g of R4-B-internal.md gives B's scope line, d98e923). Lead rulings N-1..N-3 in `briefs/scope-renderers-upkeep.md` (3cac3ea). D-54: B-R11..B-R13 checked by EVO-83, A-R3..A-R5 by EVO-74; A2e's step to `contested` comes from L3's registered rule (N-2).
+Do:
+1. Claim B: `verdicts.internal: holds`, scoped, reading-dependent, per plan; title claim RH3 note per plan. Fix the D-55 note's "leans to the critics' side" wording to fit (plan "Problems found").
+2. Claim A2e: `verdicts.external: contested` with scope "leaning contradicted, <certainty> certainty" exactly as the plan gives; fidelity `unverifiable` stands — add "owner-approved D-56 (2026-12-11)" to its comment. Fix the D-55 note: A12 (L3) was done 2026-11-01 (ROADMAP l.32) — say so instead of "pending".
+3. Bookkeeping per plan §1.4: the dated note under D-15 in `docs/research/DECISIONS.md` and the annotation at `research/checks/results/R4-X1-verdict-rule.md` l.198 (EVO-83 MAJOR-4(ii)/(iii)), using the plan's drafts verbatim.
+4. MINOR-9 grep (plan §1.2 item 4): no hand-written prose in docs/ shows B internal or A2e external bare; fix any hit.
+5. REVIEW.md next entry (#109; check), RESULTS.md, QUEUE, ROADMAP rows, `docs/research/gap-blockers.yaml` B and A2e rows (and F1a: its next waits on A2e — rewrite to the next action or delete rows for closed nodes per `exit_gap.py --lint`); argmap NOTES + defeaters per plan (both sides where warranted).
+6. Regenerate all (`lint_research.py --write-hierarchy`, `gen_mermaid.py`, `math_trace.py --write`, `argmap_check.py`, `argmap_render.py`, `readme_figs.py`; checkout random-id SVGs); counts in README, HANDOFF, docs/arguments/README.md. `board/scope_guard.py` exit 0; `exit_gap.py --lint` 0 errors.
+Push origin research and origin research:master (N-3). Report the before/after values and which side each move favours. Local: one process at a time; no browsers. Report ≤300 words.
+Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn` — all three in ONE block after a blank line (no blank line between them, or the hook rejects).
