@@ -920,7 +920,7 @@ def task(a):
         replay(dname, mode, s, sz, passfn=c1a.run_pass_c)
         extra = dict(c1a_pass=round(time.time() - t1, 2))
     with open(fn + ".tmp", "w") as f:
-        json.dump(res, f)
+        json.dump(res, f, default=_json_np)  # POST HOC bug fix 2026-12-11, see _json_np
     os.replace(fn + ".tmp", fn)
     m = res["meta"]
     info = dict(cell=cname(dname, mode, s), wall=round(time.time() - t0, 1), secs=m["secs"], rss_mb=m["rss_mb"],
@@ -1535,9 +1535,20 @@ def gate(workers, ram_gb, outdir):
     plan = dict(gate="PASS" if allok else "FAIL", cells=[list(c) for c in cells], mdraw=mdraw, workers=W,
                 heavy_max=HEAVY_MAX, h=h, gens_per_s=thr["gens_per_s"], anchors=an, checks=ok)
     with open(os.path.join(outdir, "l5c_plan.json"), "w") as f:
-        json.dump(plan, f, indent=1)
+        json.dump(plan, f, indent=1, default=_json_np)  # POST HOC bug fix 2026-12-11, see _json_np
     print("GATE %s (%.1fs)" % ("PASS" if allok else "FAIL", time.time() - t0), flush=True)
     return allok
+
+
+def _json_np(o):
+    """POST HOC bug fix (lead, 2026-12-11 17:15 UTC): the builder gate crashed in json.dump on a numpy bool in
+    plan["checks"] after printing only validations, timings and the cost plan (no result value). Serialisation
+    only: numpy scalars become Python scalars. No computation, cell, band, seed or prediction changes."""
+    if hasattr(o, "item"):
+        return o.item()
+    if hasattr(o, "tolist"):
+        return o.tolist()
+    raise TypeError(type(o).__name__)
 
 
 def run_main(outdir):
