@@ -591,5 +591,7 @@ These 16 files existed but were not in this log. Counts are read from each file'
 | `results/REVIEW-R4-FMnull-S4-correctness.md` | 2026-10-19 | correctness | 0 | 1 |
 | `results/REVIEW-R4-FMnull-S4-steelman-day.md` | 2026-10-19 | steelman, Day | 0 | 2 |
 
+BLOCKER/MAJOR resolution audit (2026-12-11, a8c4fab): `docs/research/criticality/unlogged-blockers-2026-12-11.md`. 3 of 4 BLOCKERs answered (B-internal x2 by 54adad7/722769f; EVO-73 by B-R11..B-R13, 722769f). **EVO-82 BLOCKER-5 open** (claim C external, value `contested`; ROADMAP B72). MAJORs (39): 24 answered, 3 provisional, 12 open (EVO-82 x3, EVO-83 x5, EVO-74 x1, FMnull-S4 x3).
+
 Open: FMnull-S4 has no critic-side steelman section; queued in `QUEUE.md` item 0-FM (hard rule 1).
 
