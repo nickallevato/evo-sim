@@ -1,4 +1,6 @@
 # Four-level plain-language explanations for the 234 hierarchy nodes (owner request D-48, 2026-12-10; task T3).
+# Spot check (seed 50: D2f, H6, B4a, B9, E6, ROOT-FM): eli5 6/6, eli12 6/6 at level, attribution and verdicts 6/6;
+# eli15 at level 3/6 (H6, E6, ROOT-FM carry bare ids/raw figures). Regex: 24 eli12 with >1 number or id-like token -> follow-up pending.
 # Written only from docs/research/hierarchy.yaml and the claim files named in `basis` (statement, the three verdict fields, R4 paragraphs).
 # Levels: eli5 <= 2, eli12 <= 3, eli15 <= 4, eli21 <= 5 sentences. Verdicts are as recorded in the claim files; reading-dependent verdicts say so.
 # Day's claim and the critics' reply are stated with equal care; the audit's own findings are labelled "The audit found".
