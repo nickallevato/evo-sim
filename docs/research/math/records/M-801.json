@@ -2,7 +2,7 @@
   "id": "M-801",
   "date": "2026-11-26",
   "script": "docs/research/math/records/M-801.py",
-  "script_sha256": "0bfea1641b0043cdae558628f15dfc292d2abb7e156ea272943af2212c07995c",
+  "script_sha256": "6962f81cf43e46c992ccc0032b63892215d49655600f0a345dc551cf3ccc3dd5",
   "object": "M-801",
   "inputs": [
     {
@@ -38,5 +38,51 @@
       "holds": "the budget is stated in deaths per beneficial substitution, so neutral fixations pay none (PS-04); hard/soft is M-803"
     }
   },
-  "notes": "300 = 30/0.10 holds exactly and is independent of N, so Nesslig20's N_e notation changes nothing. The 300 is verified only as Nunney 2003 reports Haldane; Haldane 1957 is not retrieved, so the D = 30 and 10% inputs are Haldane's as relayed. D = 30 is above the new-copy value 2 ln(2N) = 19.8 at N = 1e4 (about 200 generations at 10%), so 300 is the slower end of Haldane's own accounting. Whether the budget binds (hard vs soft selection, M = 2Ku) is M-803, not this record."
+  "notes": "300 = 30/0.10 holds exactly and is independent of N, so Nesslig20's N_e notation changes nothing. The 300 is verified only as Nunney 2003 reports Haldane; Haldane 1957 is not retrieved, so the D = 30 and 10% inputs are Haldane's as relayed. D = 30 is above the new-copy value 2 ln(2N) = 19.8 at N = 1e4 (about 200 generations at 10%), so 300 is the slower end of Haldane's own accounting. Whether the budget binds (hard vs soft selection, M = 2Ku) is M-803, not this record.",
+  "reproduces": {
+    "paper": "Nunney2003 (sources/raw/sources/txt/Nunney2003.txt, sha256 dafb59aa...c419814)",
+    "Eq1": {
+      "locator": "Nunney 2003 p.186, Eq. 1: C1 = -2 ln(p0), genetic deaths in units of N (diploid, additive)",
+      "p0_for_C1_30": 3.05902e-07,
+      "N_where_one_new_copy_gives_30": 1634510.0,
+      "C1_one_copy_N_1e4": 19.81
+    },
+    "Eq2": {
+      "locator": "p.186, Eq. 2: C = n C1",
+      "haldane_generations_n_loci": "300 n"
+    },
+    "chain": {
+      "locator": "p.186: 'about 30N genetic deaths' ... 'total mortality of 300N' ... 'one substitution per 300 generations'",
+      "genetic_deaths_per_N": 30,
+      "total_deaths_per_N": 300,
+      "deaths_per_generation_max_per_N": 1,
+      "generations": 300
+    },
+    "M_eq_2Ku": {
+      "locator": "Abstract p.185; Discussion p.193",
+      "K_50000_u_5e-6": 0.5,
+      "K_10000_u_5e-6": 0.1,
+      "K_1e5_u_5e-6": 1.0,
+      "K_10000_extinct_if_faster_than_generations": 300
+    },
+    "table1_single_locus_C0_plus_C1": {
+      "locator": "Table 1 p.190 (K = 5000, 500; R = 10); 'about 70' p.192",
+      "K5000": {
+        "0.05": 497.6,
+        "0.1": 194.6,
+        "0.25": 69.4,
+        "1.0": 16.6,
+        "10.0": 8.2
+      },
+      "K500": {
+        "0.05": 473.5,
+        "0.1": 208.5,
+        "0.25": 74.5,
+        "1.0": 18.0,
+        "10.0": 5.8
+      },
+      "seven_loci_M10_K5000": 35.2
+    }
+  },
+  "reproduce_notes": "Nunney's chain reproduces exactly: 30N genetic deaths at 10% of mortality = 300N total deaths, at most N deaths per generation, so 300 generations. Eq. 1 puts Haldane's 30 at p0 = e^-15 = 3.06e-7, which Nunney attributes to mutation-selection balance; one new copy (p0 = 1/2N) gives 30 only at N = 1.63e6, so 'single new copy' in the object statement is the map's wording, not Nunney's. Nunney's simulations (density-dependent, K = 500-5000, R = 10) give single-locus costs of 5.8-208.5 generations for M >= 0.1, below Haldane's 300 (critic side: the budget is not fixed at 10%), and 474-498 at M = 0.05, above it (Day side: small or low-mutation populations do worse than Haldane). The Discussion puts K = 1e4, u = 5e-6 (M = 0.1) at 'about every 300 generations', higher than the Table 1 M = 0.1 rows (195-209, K = 5000/500); it is not a Table 1 row (its paragraph cites Fig. 3, which is not read here)."
 }

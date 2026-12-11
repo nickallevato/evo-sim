@@ -1,0 +1,12 @@
+# D-45 F2 reproduce pilot (MATH-TEAM.md step 3.5). Apply with --replace: each `literature` mapping below is the
+# object's full existing literature block plus `reproduces` (and any key the brief asks to add), because
+# apply_annotations refuses a key the object already has. Paper locators are checked verbatim by held_raw() in the
+# record against the held full text (sha256 pinned in the record). Nothing here moves a verdict.
+M-801:
+  literature:
+    math: [Haldane1957, Nunney2003, KimuraMaruyama1969]
+    related: [ReMine2005]
+    candidates: ['Van Valen 1963, Am Nat 97:185 (literature-candidates.md §7, F)', 'Felsenstein 1971, Am Nat 105:1 (§7, F)', 'Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (§7, F)']
+    search: literature-candidates.md §7 (2026-12-10)
+    reproduces:
+      Nunney2003: "Eq. 1 C1 = -2 ln(p0) and Eq. 2 C = n C1 (p.186); the 30N -> 300N -> 300 generations chain (p.186); M = 2Ku with the Abstract and Discussion examples (p.185, p.193); Table 1 fixed and per-locus costs, single-locus C0 + C1 and 'about 70' at M = 0.25 (p.190, p.192) -> records/M-801.py section 'reproduce'. Haldane1957 not held: its own equations are not reproduced, only as Nunney relays them."
