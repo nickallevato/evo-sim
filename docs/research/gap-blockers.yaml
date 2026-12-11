@@ -15,9 +15,6 @@
 # row is to confirm or correct it (one operator task for all of them, see OPERATING-PROCESS.md).
 
 items:
-- id: E6
-  blocker: none   # 2026-12-11: fidelity moved to accurate (review #112); external pending, the clone-genome test is the one Day names
-  next: "Fidelity `accurate` (scoped to final-state counts, review #112). External `pending`: the strict count reproduces Good 2017's calls, which does not show the calls are true (Z23105291 p.2, Q352). What would decide it is Day's own clone-genome validation (p.2; p.4: 4,025 of 4,119): first confirm the clone columns are in the held annotated files (the workbook and D-4 say so), then one design-check for it with predictions for both sides. If the clone data are not held, set blocker owner (fetch decision)."
 - id: B3
   blocker: after   # D-59 (2026-12-11): umbrella fields stay pending with both joinings recorded
   next: "Decided (D-59): B3 internal stays `pending` as an umbrella; both joinings recorded (R-a convergent holds via B3d; R-b conjunctive non-sequitur via B3c). R5 rolls up from the children, not the umbrella. Nothing to do before the ROOT roll-up."

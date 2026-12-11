@@ -113,3 +113,9 @@ Source: `docs/research/math/annotations/params-F5.yaml` `literature_check` (L1b,
 
 Critic-side and Day-side balance of this block: one range is the audit's own (L1c), one is a critic's uncited figure with an audit misattribution (L4), one is a critic's input with a half-held citation (L1b), one is a Day figure with no independent support in the paper he is read against (L7b). None moves a verdict field; `verified:` in `parameters.yaml` stays false or partial for all four.
 | S4-Scally | Scally 2012 (PMC3303130) | FMnull S4 criterion cites it for "the ILS rate" (audit-registered criterion, `48241c7`) | **accurate** (as a description of what the source reports, not a Day or critic claim) | Source reports "no significant difference" between ((H,G),C) and ((C,G),H) and ILS varying "by more than expected under a model of genome-wide neutral evolution" at 1 Mbp (SCAL-1..3, checked against Europe PMC text 2026-12-11; local copy identical). Statistic is a CoalHMM ILS fraction, not phi_R: match is qualitative. No verdict moves. |
+
+## E6 clone validation (R4 E6-clone, 2026-12-11; review #113)
+
+| Check | Source | Cited for (by) | Status | Evidence / note |
+|---|---|---|---|---|
+| E6-clone | Z23105291 p.4 (clone validation; C1, C4, C5) | 4,025 of 4,119 confirmed, split 67/15/12 (**Day**, E6 claim) | no field move (rule S: C1-C7 are not Statement quotes of E6); `verdicts.fidelity` stays `accurate`, scoped | Clone-validation figures (C4, C5): registered readings do not reproduce (8-reading grid, F-C; Clone Validation sheet not held); a post hoc per-mutation reading excluding promotions does, within 2 (reviewer PH-1: N 4,119 = 4,119; confirmed 4,027 vs 4,025; split 68/16/8 vs 67/15/12). The reproducing set leaves out the 669 Ara+1/Ara+3 promotions, which C1 and C4 do not mention and the clones cannot test. Favours Day on the count, with a minor scope point against. |

@@ -4401,3 +4401,19 @@
   fate: alive
   fate_date:
   fate_locator: "Reviewed (#112), fix-passed (156c1dc, 9dde4b2) and integrated 2026-12-11; E6 fidelity unverifiable -> accurate (scoped); external pending"
+
+- id: L-audit-e6clone-2026
+  label: "Audit E6 clone-genome validation (review #113): Day's strict whole-population calls checked against the 50,000 per-cell clone genomes; band A under all 8 readings; external pending -> supported, scoped to the minor-clone test; fidelity stays accurate"
+  side: audit
+  kind: reply
+  date: 2026-12-11
+  claim_ids: [E6]
+  locator: "research/checks/results/R4-E6-clone.md section Who this helps (Day side)"
+  quote: "This is direct evidence, independent of the pooled-frequency HMM, for the exclusion behind 5,496 < 8,679 in those three populations."
+  parents:
+    - {id: L-audit-e6ext-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#113), fix-passed (a4e80eb) and integrated 2026-12-11; E6 external pending -> supported (scoped)"

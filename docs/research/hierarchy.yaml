@@ -2987,13 +2987,21 @@ nodes:
   verdicts:
     internal: holds
     fidelity: accurate
-    external: pending
+    external: supported
   verdict_scope:
     fidelity: 'Scope: the final-state per-population strict and within-lineage counts of Table 1 (Z23105291) and N5 = 189 (so 1,587 gen/fix),
       re-derived from Good 2017''s haplotype state files, all 12 populations exact (S2 = 5,496; W = 7,166). In the registered run 9 of 12 populations
       (4,561 strict) came from the haplotype files Day cites and Ara+2, Ara+4, Ara-3 (935, 17.0%) from Good''s well-mixed calls as a stand-in;
       a post hoc run on their haplotype files gives the same counts. Not tested: the dating rule (first generation of the final contiguous run),
       the clone-genome validation (4,025 of 4,119, p.4), the naive 8,679, the event and interval section, and per-mutation identities.'
+    external: 'Scope: whole-population calls fixed by 50,000 present in both 50,000 clones at rate r [0.9879]; the whole-population vs single-lineage
+      distinction confirmed by a minor-lineage clone in the D-eligible populations only [m6, p6, m2]; in the others it rests on Good''s model
+      (C7); calls after 50,000, the 8,679, and the dating rule not tested. Post hoc: presence at 50,000 was largely implied by pooled frequencies
+      (98.4% of calls at pooled f >= 0.9 at 50,000), so the discriminating evidence is the minor-clone test in Ara-6, Ara+6 and Ara-2 (1,720 of
+      4,788 calls, 35.9%); the Ara+1/Ara+3 promotions are present in both major clones, but their promotion (minor extinction) is not tested by
+      the clones; post hoc evidence sensitivity: the minor clones of Ara-2 and Ara+6 have no reads in 20-40 kb blocks (13 of 94 and 12 of 1,599
+      `WP50` sites), possibly deletions; counting those sites as absent gives Ara-2 y = 77/94 = 0.819 and band B in 2 of 8 readings (U1-K0, U2-K0);
+      this is not a reading of a quoted statement, so the value stays at the registered A.'
   claim_file: docs/research/claims/E6-strict-vs-95-counts.md
 - id: E7
   title: A 100-fold higher mutation rate raises LTEE fixation throughput only 8.5-17-fold (mean 12.75), so fixation is bottlenecked by sweep dynamics,

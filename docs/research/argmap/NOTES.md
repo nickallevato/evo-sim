@@ -305,6 +305,8 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-H5-fidelity-check | audit | review #111, D-54 check (correctness, seeded spot check 3/3, Day-side and critic-side steelmen), 0 BLOCKER / 1 MAJOR / 4 MINOR / 3 NOTE | results/REVIEW-R4-H5-fidelity-check.md (f86763a) |
 | chk:E6-ext | audit | E6 external re-count: strict count 5,496 re-derived exactly from Good 2017's haplotype calls (all 12); E6 fidelity `unverifiable` -> `accurate`, scoped; external pending | results/R4-E6-external.md (added 2026-12-11) |
 | rev:R4-E6-external-combined | audit | review #112, combined (D-40; correctness, Day-side and critic-side steelmen), 0 BLOCKER / 1 MAJOR / 9 MINOR / 9 NOTE | results/REVIEW-R4-E6-external-combined.md (59d9efa) |
+| chk:E6-clone | audit | E6 clone-genome validation: whole-population calls present in the 50,000 clones at r = 0.9879 (band A, all 8 readings); minor-clone test in Ara-6, Ara+6, Ara-2; E6 external `pending` -> `supported`, scoped; fidelity stays `accurate` | results/R4-E6-clone.md (added 2026-12-11) |
+| rev:R4-E6-clone-combined | audit | review #113, combined (D-40; correctness, Day-side and critic-side steelmen), 0 BLOCKER / 3 MAJOR / 6 MINOR / 10 NOTE | results/REVIEW-R4-E6-clone-combined.md (9466d9e) |
 | chk:Q93close | audit | the owner's "remotely close" RH rule applied to Day's Q93 ("over 10,000 ... will not fixate at all"): 25 readings (window x meaning of 10,000 x criterion); tag reading-dependent, value dialectic; B2b Readings table | RESULTS §Q93close; results/R4-Q93close.md (added 2026-10-13) |
 | rev:R4-L5-combined | audit | review #80, combined (correctness, steelman-day, steelman-critic) for L5 | results/REVIEW-R4-L5-combined.md (2026-10-13) |
 | rev:R4-Q93close-combined | audit | review #81, combined (Q93close); low-stakes tier | results/REVIEW-R4-Q93close-combined.md (2026-10-13) |
@@ -450,3 +452,6 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## E6 external: integration (review #112, 2026-12-11; value move fidelity `unverifiable` -> `accurate`, scoped)
 `results/R4-E6-external.md`; script e6_strict_count.py (registered 208d6d4) and post hoc e6_strict_posthoc.py. Registry: chk:E6-ext, rev:R4-E6-external-combined (review #112). Lineage L-audit-e6ext-2026. No new claim, so no mini-form. No defeater added: the write-up licenses none (a count reproduction credits both sides and leaves external `pending`).
+
+## E6 clone validation: integration (review #113, 2026-12-11; value move external `pending` -> `supported`, scoped)
+`results/R4-E6-clone.md`; script e6_clone_validation.py (registered 492e13b, raw 8329485). Registry: chk:E6-clone, rev:R4-E6-clone-combined (review #113). Lineage L-audit-e6clone-2026. No new claim, so no mini-form. No defeater added: the write-up licenses none (a presence test that credits Day on the minor-clone evidence and both sides on its limits; the one critic-side point, the K0 sensitivity, is a scope text and not a defeater).
