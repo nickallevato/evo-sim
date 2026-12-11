@@ -26,6 +26,13 @@ Set up 2026-12-10 under D-44. The math is done by a separate agent team, **slowl
 4. **Verify:** run `test` again and regenerate the generated files. The card disappears when its gaps are gone.
 5. **Commit** with explicit paths, trailer `Gap: <item>` (X-TRACE once approved; until then `owner` citing D-44). Review per D-40: math-map work and lookups get a seeded spot check, not a review.
 
+## Lessons from the pilot (F2, 2026-12-10: M-801, M-219, M-203)
+- **Worktrees:** the venv is not in a worktree. Symlink `research/.venv` to the main checkout's for the session (do not commit it), or the commit hook and `arg_map test` fail.
+- **Quotes against raw text:** `sources/raw/` is gitignored and lives in the main checkout. Use a `held_raw()` helper that checks the quote against the raw file and pins its sha256 (pattern in `records/M-801.py`), not `held()`, which only sees tracked files.
+- **Applying `literature:`:** the key already exists on most objects after the map passes. Annotation files that change it carry the object's whole `literature` block and are applied with `apply_annotations.py --replace`.
+- **R3 needs every `math` paper held.** A classic that isn't held (Haldane 1957, Kimura 1983) keeps an object at R2 even when the record reproduces a held paper. Either move the unheld paper to `related` with a reason, or add it to the fetch list.
+- **Cost:** about 3 cards in 10 minutes of agent time; each record runs in seconds.
+
 ## Never
 - Move a verdict field from a card. Card work changes the rooting of the maths, not the verdicts. A finding that would move a verdict goes on an owner card and through a check.
 - Run simulations on the workstation, or more than 11 busy processes on na-workhorse.

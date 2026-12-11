@@ -683,13 +683,14 @@ objects:
   family: 1
   variables: [population.Ne_ancestral_hc.day_b1d_implied, population.Ne_modern_human]
   variables_missing: ['census 8 billion (Day, 29 billion = 4 Ne)', Vk = 5 offspring variance for the ancestral census]
+  evidence: [R4-XT, R4-P1, R4-B2]
+  evidence_loc: {R4-XT: '''Results'' rows B0.2 (neutral mean t_fix = 3.911-3.970 N, l.15) and B3 (mean t_fix / 4Ne = 0.98-0.995, l.24)', R4-P1: 'Result table rows C1-C2, l.31-32: diffusion conditional neutral fixation time tends to 4N; exact WF ratio 3.727 to 3.9995 N for N = 10 to 1e4', R4-B2: '''Results against predictions'' row P2, l.14: exact chain conditional mean 396.5 vs 4Ne = 400 (not on the near list; added because it computes the 4Ne mean directly)'}
   literature:
     math: [KimuraOhta1969, Kimura1983, CrowKimura1970]
     related: [Chalub2022]
     candidates: ['Kimura 1970, Genet Res 15:131 (literature-candidates.md §1, S)']
     search: literature-candidates.md §1 (2026-12-10)
-  evidence: [R4-XT, R4-P1, R4-B2]
-  evidence_loc: {R4-XT: '''Results'' rows B0.2 (neutral mean t_fix = 3.911-3.970 N, l.15) and B3 (mean t_fix / 4Ne = 0.98-0.995, l.24)', R4-P1: 'Result table rows C1-C2, l.31-32: diffusion conditional neutral fixation time tends to 4N; exact WF ratio 3.727 to 3.9995 N for N = 10 to 1e4', R4-B2: '''Results against predictions'' row P2, l.14: exact chain conditional mean 396.5 vs 4Ne = 400 (not on the near list; added because it computes the 4Ne mean directly)'}
+    reproduces: {KimuraOhta1969: 'p.765 Eq. 14 t1(p) = -(1/p) 4Ne (1-p) ln(1-p) and its limit Eq. 15 t1(0) = 4Ne; p.769 single copy p = 1/(2N) ''very close to 4Ne''; p.770 Ne/N about 0.8 in man and mean time to loss 1.6 ln(2N), ''about 16'' at N = 1e4 -> records/M-203.py section ''reproduce''. Held as sources/raw/sources/manual/KimuraOhta1969.{pdf,txt} (manual download 2026-10-07, quotes-literature); the bib-literature row still says not retrieved and needs updating by the lead. No experiment paper for this parameter is held.'}
 - id: M-204
   kind: formula
   statement: 'Short-time completion fraction F(T) ~ exp(-pi^2 Ne / T) for T << 4Ne (also Chalub-derived closed form), against the naive fill T/(4Ne); applied to humans, Ne/T ~ 1.8e7 gives exp(-pi^2 x 1.8e7) ~ 10^(-77.15 million) (Day: "seventy-eight-millionth"); a 10^14-locus rescue leaves 10^(-78 million); Day simulation: six fixations against ~750 expected linearly'
@@ -945,13 +946,15 @@ objects:
   family: 6
   variables: [population.Ne_ancestral_hc.yoo_2025_HCB, population.Ne_ancestral_hc.yoo_2025_HCG, population.Ne_modern_human, mutation.mu_per_site_per_gen.pedigree_human, divergence.t_div_years.day_2026_mittens3, divergence.snv_differences_total.chimp_consortium_2005]
   variables_missing: [t2 1-2 My (ancestral lineage split interval)]
-  literature:
-    experiment: [CSAC2005]
-    related: [Hobolth2007, PradoMartinez2013]
-    candidates: ['Nei and Li 1979, PNAS 76:5269 (literature-candidates.md §6, M)', 'Takahata and Nei 1985, Genetics 110:325 (§6, M)', 'Edwards and Beerli 2000, Evolution 54:1839 (§6, M)']
-    search: 'literature-candidates.md §6 (2026-12-10): the 2 mu T + theta form was searched and not found in a result'
   evidence: [R4-B1c-B4a]
   evidence_loc: {R4-B1c-B4a: '''2. B4a: two-lineage divergence with ancestral polymorphism'' l.93-170 (comparison with CSAC l.164-170): exact expected pairwise divergence vs 2 mu T + 4 Ne_anc mu for Ne_anc 1e4 to 1.98e5, fixed vs polymorphic-but-different shares'}
+  literature:
+    math: [Hobolth2007]
+    experiment: [CSAC2005]
+    related: [PradoMartinez2013]
+    candidates: ['Nei and Li 1979, PNAS 76:5269 (literature-candidates.md §6, M)', 'Takahata and Nei 1985, Genetics 110:325 (§6, M)', 'Edwards and Beerli 2000, Evolution 54:1839 (§6, M)']
+    search: 'literature-candidates.md §6 (2026-12-10): the 2 mu T + theta form was searched and not found in a result'
+    reproduces: {Hobolth2007: 'Materials and Methods, Coal-HMM: ancestral coalescence time exponential with mean theta_HC = 2 N_HC mu, so the pairwise ancestral term is 2 theta_HC = 4 N mu (the object''s theta); Abstract N_HC 65,000 +- 30,000 and Introduction ''2-10 times N_H = 10,000'' set against Day''s Ne = 1e4 -> records/M-219.py section ''reproduce''. Hobolth2007 moves from related to math: it is the held paper that states the coalescent form.', CSAC2005: 'p.71 Genome-wide rates: divergence time = t1 + t2 (t1 6-7 My, t2 1-2 My) -> ancestral share 0.125-0.25; 1.23% total, polymorphism 14-22%, fixed 1.06% or less (1.23 x 0.86 = 1.058); p.73 ~35 million substitution events; p.71 ~2.4 Gb high-quality sequence -> records/M-219.py section ''reproduce''.'}
 - id: M-220
   kind: inference
   statement: 'Is neutral theory a post-hoc retreat: drift dominates molecular evolution while selection dominates phenotypes; neutral and parallel-fixation models predate Day (Kimura 1968, Ohta)'
@@ -2234,14 +2237,15 @@ objects:
   family: 7
   variables: [haldane.gens_per_substitution]
   variables_missing: [cost 30 N selective deaths per substitution, sustainable selective mortality 10% per generation]
+  evidence: [R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8]
+  evidence_loc: {R4-H-C2: '''H: cost of selection (a) Haldane''s 300, reproduced'' l.7-12 and ''(c) Day''s cost figures'' l.50-56: 30 / 0.10 = 300, D = 30 needs p0 = 9e-14 (haploid) or 3e-7 (diploid); standing variation p0 1e-2 to 1e-6 gives diploid D 9.2-27.8; Term 3 implies budget s_max = 1.0 against Haldane 0.10', R4-H2-hard: '''Results'' l.14-23, Findings 2-3 l.26-27 and ''Verdict on Day''s residual claim'' l.32-34: hard-selection multilocus simulation, realised death 2-3% at lam = 1/300 (D about 7, not 30), cap on substitution rate = ln R / D, not a fixed 10%', R4-H3-human: '''Headline'' l.7-20 and section 1 ''Analytic results'' l.159-225: Haldane''s cost as a hard-selection persistence limit; sustainable rate phi (ln R - U) / D, structure confirmed (shared budget) but the 10% parameter replaced by ln R; l.19 restates 300 and 487', R4-H8: 'Sections 3 ''Main results'' l.26-44 and 5 ''Interpretation'' l.85-93: 1/300 in Haldane''s own regime (R 1.05-3, D measured), lam50 against a D = 30 rescale; tests whether 300 generations per substitution holds under hard and two soft arms'}
+  evidence_rejected: {R4-FM: mesa replication on the T2T alignment; does not compute this object, R4-FMnull: neutral-null calibration of the '80 times more variable' statement; does not compute this object, R4-GAP05: slightly deleterious fixations under a sourced DFE; does not compute this object, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-HF: soft/truncation rate limits (M-803 side); does not recompute 30 N deaths or 10%, R4-L2: hardness h; does not recompute the 300, R4-P1: exact-rational recheck of printed block-E figures; does not compute this object}
   literature:
     math: [Haldane1957, Nunney2003, KimuraMaruyama1969]
     related: [ReMine2005]
     candidates: ['Van Valen 1963, Am Nat 97:185 (literature-candidates.md §7, F)', 'Felsenstein 1971, Am Nat 105:1 (§7, F)', 'Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (§7, F)']
     search: literature-candidates.md §7 (2026-12-10)
-  evidence: [R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8]
-  evidence_loc: {R4-H-C2: '''H: cost of selection (a) Haldane''s 300, reproduced'' l.7-12 and ''(c) Day''s cost figures'' l.50-56: 30 / 0.10 = 300, D = 30 needs p0 = 9e-14 (haploid) or 3e-7 (diploid); standing variation p0 1e-2 to 1e-6 gives diploid D 9.2-27.8; Term 3 implies budget s_max = 1.0 against Haldane 0.10', R4-H2-hard: '''Results'' l.14-23, Findings 2-3 l.26-27 and ''Verdict on Day''s residual claim'' l.32-34: hard-selection multilocus simulation, realised death 2-3% at lam = 1/300 (D about 7, not 30), cap on substitution rate = ln R / D, not a fixed 10%', R4-H3-human: '''Headline'' l.7-20 and section 1 ''Analytic results'' l.159-225: Haldane''s cost as a hard-selection persistence limit; sustainable rate phi (ln R - U) / D, structure confirmed (shared budget) but the 10% parameter replaced by ln R; l.19 restates 300 and 487', R4-H8: 'Sections 3 ''Main results'' l.26-44 and 5 ''Interpretation'' l.85-93: 1/300 in Haldane''s own regime (R 1.05-3, D measured), lam50 against a D = 30 rescale; tests whether 300 generations per substitution holds under hard and two soft arms'}
-  evidence_rejected: {R4-FM: mesa replication on the T2T alignment; does not compute this object, R4-FMnull: neutral-null calibration of the '80 times more variable' statement; does not compute this object, R4-GAP05: slightly deleterious fixations under a sourced DFE; does not compute this object, R4-GAPS-04-07-02: 'GAP-04 (W&B limit), GAP-07 (event counts), GAP-02 (sweep scans); does not compute this object', R4-HF: soft/truncation rate limits (M-803 side); does not recompute 30 N deaths or 10%, R4-L2: hardness h; does not recompute the 300, R4-P1: exact-rational recheck of printed block-E figures; does not compute this object}
+    reproduces: {Nunney2003: 'Eq. 1 C1 = -2 ln(p0) and Eq. 2 C = n C1 (p.186); the 30N -> 300N -> 300 generations chain (p.186); M = 2Ku with the Abstract and Discussion examples (p.185, pp.192-193); Table 1 fixed and per-locus costs, single-locus C0 + C1 and ''about 70'' at M = 0.25 (p.190, p.192) -> records/M-801.py section ''reproduce''. Haldane1957 not held: its own equations are not reproduced, only as Nunney relays them.'}
 - id: M-802
   kind: formula
   statement: "Day's extension of the Haldane limit with d: G_eff = G x d = 325,000 x 0.45 = 146,250 effective generations, achievable fixations 146,250/300 = 487 (487.5 truncated), shortfall 20,000,000/487 = 41,068-fold; without d 325,000/300 = 1,083; the claim that selection runs at 45% of Haldane's rate applies d to a death-budget argument as an additional step (Z18168236 s4.2; the 88 Million x post uses the same 146,250)"

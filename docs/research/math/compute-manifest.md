@@ -125,3 +125,12 @@ Engines: four rows share the `b3_N_vs_Ne.py` / `b1_start_state.py` neutral WF, a
 - Identities, and arithmetic of stated figures.
 - The inference and endorsement items M-904, M-909 and M-910.
 - Objects with a computed check nearby: they go to the P6a link pass first, and only those the pass rejects come here.
+
+## Update 2026-12-10 (D-45)
+- **M-506 (§7): decided by arithmetic, no simulation.** The pre-registered reachability bound is `research/checks/f8b_m506_reachability.py` (836ab5c); its output is `raw/f8b_m506_reachability.out` (d76be26; the lead re-ran it and the output matched exactly). Even counting every supplied mutation and ignoring sweep time, P(all K_new ≥ 10 sweeps done by T) is at most 3.6e-05 at s < 0.01 within E2's own ranges (registered threshold 0.05), and 0.0057 at s = 0.1, T = 5,000. The critics' band is unreachable, so a simulation could not fail for either side (ST-05).
+  - For Day: the §2.1 caveat holds; s_min is a floor.
+  - Possible Day slip (slip ledger): the 1,000-generation wait counts arising mutations, not established ones, so it is about 1/(2s) too short. The correction strengthens his conclusion.
+  - For the critics: the limit is the inputs (Ne 500, new mutations only, mu_b ≤ 1e-6), not the s zones.
+  - Next: a record and the object's status move, through a write-up.
+- **M-301 (§3):** not launched. Builder's venv lacks scipy; installing the pinned requirements there waits on the owner. The alternative is na-workhorse.
+- **M-505 + M-604 (§1-§2):** design and run in progress (F8a).

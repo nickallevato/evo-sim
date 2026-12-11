@@ -19,11 +19,11 @@ Rooting in published work (owner, D-44: a paper with the maths, a paper with exp
 | Rooting | Meaning | Objects |
 |---|---|---|
 | R0 | cites no published paper | 45 |
-| R1 | cites papers, none held in full text | 23 |
-| R2 | cites at least one paper held in full text | 94 |
-| R3 | `literature:` complete: maths paper (and experiment paper for quantities) held, record reproduces it, search recorded | 0 |
+| R1 | cites papers, none held in full text | 13 |
+| R2 | cites at least one paper held in full text | 103 |
+| R3 | `literature:` complete: maths paper (and experiment paper for quantities) held, record reproduces it, search recorded | 1 |
 
-Gaps against the standard (an object can have several): reproduce 132, search 73, variables 55, papers 46, settle 25, sim 14, link 2. Objects meeting the standard: 3 of 162.
+Gaps against the standard (an object can have several): reproduce 129, search 73, variables 55, papers 37, settle 25, sim 14, link 2. Objects meeting the standard: 6 of 162.
 
 
 Load-bearing nodes: 33; by tier T3 3, T4 30.
@@ -104,37 +104,37 @@ R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 chec
 | M-102 | formula | derivation | resolved | T2 | R0 | T1 | search | 2/4/0/0 |  |  |  |
 | M-103 | model-choice | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 1/2/2/0 | R4-A2e, R4-F2-A | DesaiFisher2007, Good2017*, HermissonPennings2005, MesserPetrov2013* | A2e, A2d, ROOT, A, A5, A5f |
 | M-104 | parameter | lookup | resolved | T2 | R2 | T2+R3 | reproduce | 3/1/0/0 |  | CSAC2005* |  |
-| M-105 | formula | derivation | resolved | T2 | R1 | T4+R3 | papers, reproduce, sim | 2/3/0/0 |  | Kimura1962, KimuraOhta1969 | A4c |
+| M-105 | formula | derivation | resolved | T2 | R2 | T4+R3 | reproduce, sim | 2/3/0/0 |  | Kimura1962*, KimuraOhta1969* | A4c |
 | M-106 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 1/3/2/0 | R4-H3-human, R4-H8, R4-HF | DesaiFisher2007, Haldane1957, Nunney2003*, ReMine2005 | D4b, H, H5, H8 |
 | M-107 | model-choice | derivation | resolved | T4 | R0 | T4+R3 | papers, reproduce, search | 3/1/2/0 | R4-H-C2 |  | A4, A4e, A4f, B5h, C2, C2a |
 | M-108 | model-choice | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 2/4/0/0 | R4-GAPS-04-07-02, R4-GAP07b-alignment, R4-GAP07c, R4-GAP07t | Jonsson2017, Kong2012* | A3b, A3x |
 | M-109 | formula | derivation | resolved | T2 | R1 | T4+R3 | papers, reproduce, search, sim | 2/4/0/0 |  | Kimura1968 | A3c, B6a |
 | M-110 | parameter | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search | 4/1/0/0 |  |  | A4c, A1, B1a, G2b |
 | M-111 | identity | derivation | resolved | T4 | R2 | T1 |  | 1/1/1/0 | R4-B3b-C1, R4-B2f, R4-P1, R4-XT, R4-B1c-B4a | BallouxLehmann2012*, Chalub2022*, Kimura1968, fwdpy11* | B2, B3, B1, B7, ROOT-DE |
-| M-112 | model-choice | derivation | resolved | T2 | R1 | T4+R3 | papers, reproduce, sim | 2/1/1/0 |  | Kimura1983, KimuraOhta1969 | B, B2 |
-| M-113 | formula | lookup | resolved | T4 | R2 | T4+R3 | reproduce | 1/1/1/0 | R4-P1, R4-XT | Kimura1962, fwdpy11* | B7a, F4, B7, D7 |
+| M-112 | model-choice | derivation | resolved | T2 | R2 | T4+R3 | reproduce, sim | 2/1/1/0 |  | Kimura1983, KimuraOhta1969* | B, B2 |
+| M-113 | formula | lookup | resolved | T4 | R2 | T4+R3 | reproduce | 1/1/1/0 | R4-P1, R4-XT | Kimura1962*, fwdpy11* | B7a, F4, B7, D7 |
 | M-114 | parameter | lookup | resolved | T2 | R2 | T2+R3 | reproduce, search | 6/1/0/0 |  | Zeng2021* | A4a, A4c |
 | M-115 | inference | derivation | resolved | T4 | R1 | T2+R3 | papers, reproduce | 0/2/1/0 | R4-F1a, R4-F1b | DesaiFisher2007 | F, F1, F1a, F1b, B2d, B5g |
 | M-116 | inference | derivation | resolved | T2 | R2 | T2+R3 | reproduce, variables | 1/1/0/0 |  | Axe2004*, BeheSnoke2004, DurrettSchmidt2008, Hossjer2021, KeefeSzostak2001*, Taylor2001 | F1c |
 | M-117 | empirical | data-check | blocked | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  | ROOT-PG |
 | M-118 | empirical | lookup | blocked | T0 | R0 | none | settle | 0/0/0/0 |  |  |  |
 | M-119 | inference | derivation | resolved | T2 | R2 | T2+R3 | reproduce | 2/2/0/0 |  | Keightley2012*, Langergraber2012*, Moorjani2016, Scally2012* | B4d, C6, B4e, B4f |
-| M-120 | model-choice | derivation | resolved | T1 | R2 | T4+R3 | reproduce, sim | 0/3/1/0 |  | Kimura1962, Kimura1983, Lynch2016* | A4g |
+| M-120 | model-choice | derivation | resolved | T1 | R2 | T4+R3 | reproduce, sim | 0/3/1/0 |  | Kimura1962*, Kimura1983, Lynch2016* | A4g |
 | M-121 | parameter | lookup | resolved | T4 | R0 | T2+R3 | papers, reproduce, search | 3/1/0/0 | R4-H-C2 |  | H10, A4a, A4b |
 | M-122 | parameter | lookup | blocked | T0 | R2 | T2+R3 | settle, reproduce, variables | 0/0/0/0 |  | Barrick2009, Good2017*, Tenaillon2016* | A2e |
 | M-123 | inference | lookup | resolved | T2 | R2 | T2+R3 | reproduce, variables | 2/1/0/0 |  | Barrick2009, Good2017*, Tenaillon2016* | A2e |
 | M-124 | inference | lookup | blocked | T0 | R2 | T2+R3 | settle, reproduce, variables | 0/0/0/0 |  | Tenaillon2016* |  |
 | M-125 | formula | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search, variables | 1/2/1/0 |  |  | E4 |
 | M-126 | model-choice | derivation | resolved | T2 | R1 | T4+R3 | papers, reproduce, variables, sim | 1/3/2/0 |  | Maruyama1970, Maruyama1974 |  |
-| M-201 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/3/0/0 | R4-B1c-B4a, R4-XT, R4-P1, R4-B2f | BallouxLehmann2012*, Chalub2022*, Kimura1968, KimuraOhta1969, fwdpy11* | B1, B1a, B6a |
+| M-201 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/3/0/0 | R4-B1c-B4a, R4-XT, R4-P1, R4-B2f | BallouxLehmann2012*, Chalub2022*, Kimura1968, KimuraOhta1969*, fwdpy11* | B1, B1a, B6a |
 | M-202 | inference | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search | 0/0/0/0 | R4-B1c-B4a | Chalub2022*, PradoMartinez2013, Yoo2025* | B1, B6, B1c, B1d, B5f |
-| M-203 | parameter | lookup | resolved | T4 | R2 | T2+R3 | reproduce | 2/4/0/0 | R4-XT, R4-P1, R4-B2 | Chalub2022*, CrowKimura1970, Kimura1983, KimuraOhta1969 | B1, B1a, B1b, B1d, B5f, B7b |
-| M-204 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce, variables | 1/5/0/0 | R4-B2, R4-B2f, R4-B1e-Q2, R4-XT, R4-P1 | Chalub2022*, KimuraOhta1969, fwdpy11* | B1e, B2a, B2c |
+| M-203 | parameter | lookup | resolved | T4 | R2 | T2+R3 |  | 2/4/0/0 | R4-XT, R4-P1, R4-B2 | Chalub2022*, CrowKimura1970, Kimura1983, KimuraOhta1969* | B1, B1a, B1b, B1d, B5f, B7b |
+| M-204 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce, variables | 1/5/0/0 | R4-B2, R4-B2f, R4-B1e-Q2, R4-XT, R4-P1 | Chalub2022*, KimuraOhta1969*, fwdpy11* | B1e, B2a, B2c |
 | M-205 | formula | derivation | resolved | T4 | R1 | T4+R3 | papers, reproduce | 0/5/0/0 | R4-B2b, R4-B2, R4-P1 | CrowKimura1970, Wright1938 | B, B2, B1d, B2b, C7 |
 | M-206 | empirical | data-check | blocked | T0 | R1 | T2+R3 | link, settle, papers, reproduce | 0/0/0/0 | R4-C1d | Frankham1995 | B3, B2e, C5b |
-| M-207 | inference | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 1/5/0/0 | R4-B2, R4-B2f | Chalub2022*, KimuraOhta1969 | B, B2d |
-| M-208 | model-choice | derivation | resolved | T4 | R2 | T4+R3 | reproduce, variables | 1/3/0/0 |  | BallouxLehmann2012*, Chalub2022*, KimuraOhta1969, Razeto2012, fwdpy11* | B1b |
-| M-209 | model-choice | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 1/6/0/0 |  | Kimura1962, Kimura1983, Maruyama1974, fwdpy11* | B5, B7, B1e, B3a, B3c, B3e |
+| M-207 | inference | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 1/5/0/0 | R4-B2, R4-B2f | Chalub2022*, KimuraOhta1969* | B, B2d |
+| M-208 | model-choice | derivation | resolved | T4 | R2 | T4+R3 | reproduce, variables | 1/3/0/0 |  | BallouxLehmann2012*, Chalub2022*, KimuraOhta1969*, Razeto2012, fwdpy11* | B1b |
+| M-209 | model-choice | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 1/6/0/0 |  | Kimura1962*, Kimura1983, Maruyama1974, fwdpy11* | B5, B7, B1e, B3a, B3c, B3e |
 | M-210 | formula | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 4/2/0/0 |  | BallouxLehmann2012*, fwdpy11* | B3, B3b, B3c |
 | M-211 | inference | derivation | resolved | T2 | R1 | T2+R3 | papers, reproduce, search | 2/4/0/0 |  | Charlesworth2009, CrowKimura1970, Kimura1983, Takahata1993 | B3h, C5, C5a |
 | M-212 | formula | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 0/9/0/0 | R4-B5b | BallouxLehmann2012*, Kimura1968, Kimura1983 | B3e, B5a, B5b, B5c, B5d, B5e |
@@ -144,14 +144,14 @@ R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 chec
 | M-216 | model-choice | derivation | resolved | T1 | R1 | T4+R3 | papers, reproduce, variables, sim | 0/4/1/0 |  | Cannings1974 | B3g, B7c, E4 |
 | M-217 | formula | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 2/4/0/0 | R4-B3g | Frankham1995, Yoo2025* | B4, B4b, B4c, H1 |
 | M-218 | inference | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search, variables | 1/4/0/0 |  |  | B4c, H1, H6, H8 |
-| M-219 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/3/0/0 | R4-B1c-B4a | CSAC2005*, Hobolth2007*, PradoMartinez2013 | B6, B4a, B6a, B6b |
-| M-220 | inference | lookup | resolved | T2 | R2 | T2+R3 | reproduce, search, variables | 4/3/0/0 |  | BallouxLehmann2012*, Kimura1962, Kimura1968, Kimura1983, KimuraOhta1969 | B5j |
+| M-219 | formula | derivation | resolved | T4 | R3 | T4+R3 |  | 3/3/0/0 | R4-B1c-B4a | CSAC2005*, Hobolth2007*, PradoMartinez2013 | B6, B4a, B6a, B6b |
+| M-220 | inference | lookup | resolved | T2 | R2 | T2+R3 | reproduce, search, variables | 4/3/0/0 |  | BallouxLehmann2012*, Kimura1962*, Kimura1968, Kimura1983, KimuraOhta1969* | B5j |
 | M-221 | inference | rhetoric | resolved | T1 | R0 | none |  | 0/0/0/0 |  |  | B, B5, B5j, D2k, D8, D13 |
-| M-222 | inference | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 4/2/0/0 | R4-B9 | Charlesworth2013, Kimura1962, Kondrashov1995, Lynch2016* | B9, H10 |
+| M-222 | inference | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 4/2/0/0 | R4-B9 | Charlesworth2013, Kimura1962*, Kondrashov1995, Lynch2016* | B9, H10 |
 | M-223 | empirical | lookup | resolved | T4 | R2 | T2+R3 | reproduce, variables | 4/6/0/0 | R4-B1e-Q2 | Chalub2022* | B1e |
 | M-301 | inference | simulation | blocked | T0 | R2 | T2+R3 | link, settle, reproduce, variables | 0/0/0/0 | R4-B3b-C1 | Mallick2024* | C1, C1a, C |
 | M-302 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/3/0/0 | R4-B3b-C1, R4-C1b, R4-C1c, R4-C1e | Mallick2024*, Mathieson2015* | C, C1, C6 |
-| M-303 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/4/1/0 | R4-B3b-C1, R4-L5 | Kimura1983, KimuraOhta1969, Mathieson2015*, MathiesonTerhorst2022* | C, C5, C7, C5a |
+| M-303 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/4/1/0 | R4-B3b-C1, R4-L5 | Kimura1983, KimuraOhta1969*, Mathieson2015*, MathiesonTerhorst2022* | C, C5, C7, C5a |
 | M-304 | model-choice | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 1/5/0/0 | R4-H-C2 | MathiesonTerhorst2022* | C2, C2c, C2d, A4a |
 | M-305 | formula | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search | 1/4/0/0 |  |  | C2b |
 | M-306 | formula | derivation | blocked | T0 | R0 | T2+R3 | settle, papers, reproduce, search | 0/0/0/0 |  |  | C3 |
@@ -167,7 +167,7 @@ R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 chec
 | M-408 | inference | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search, variables | 0/0/0/0 | R4-D1-spike | Wistar1967* | D1b, D1c, D2g, D2i, D5, D9a |
 | M-409 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, variables, sim | 0/5/0/0 |  | Wistar1967* | D2, D2a, D2d, D4, D4b |
 | M-410 | formula | derivation | resolved | T1 | R0 | T2+R3 | papers, reproduce, variables | 0/5/0/0 |  |  | D7a, D7b |
-| M-411 | formula | derivation | resolved | T1 | R1 | T4+R3 | papers, reproduce, variables, sim | 0/5/1/0 |  | Kimura1962 | D2i, D9, D9a |
+| M-411 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, variables, sim | 0/5/1/0 |  | Kimura1962* | D2i, D9, D9a |
 | M-412 | formula | derivation | resolved | T1 | R2 | T2+R3 | reproduce, search, variables | 0/5/0/0 |  | Wistar1967* | D14 |
 | M-413 | formula | simulation | resolved | T4 | R2 | T4+R3 | reproduce, variables | 0/0/0/0 | R4-D15 | BeheSnoke2004, DurrettSchmidt2007*, DurrettSchmidt2008, Hossjer2021, Lynch2010 | D15 |
 | M-414 | parameter | lookup | resolved | T1 | R2 | T2+R3 | reproduce, search, variables | 0/0/0/3 |  | Wistar1967* | D5a, D8 |
@@ -180,27 +180,27 @@ R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 chec
 | M-504 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E8, A2g |
 | M-505 | inference | simulation | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-F2-A | Barrick2009, DesaiFisher2007, Good2017*, Tenaillon2016* | E, E3, E6, E7, E9, A5b |
 | M-506 | formula | simulation | blocked | T0 | R1 | T4+R3 | settle, papers, reproduce, variables, sim | 0/0/0/0 |  | DesaiFisher2007 | E2 |
-| M-507 | formula | derivation | resolved | T1 | R1 | T4+R3 | papers, reproduce, variables, sim | 0/5/2/0 |  | Cannings1974, KimuraOhta1969 | E4, F6 |
-| M-601 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/2/0/0 | R4-F1b, R4-F3a | Good2017*, Kimura1962, KimuraOhta1969 | F, F1a, F3 |
-| M-602 | formula | derivation | resolved | T4 | R1 | T4+R3 | papers, reproduce | 4/1/0/0 | R4-F1a, R4-F1b, R4-F3a | Kimura1962 | F1a |
+| M-507 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, variables, sim | 0/5/2/0 |  | Cannings1974, KimuraOhta1969* | E4, F6 |
+| M-601 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/2/0/0 | R4-F1b, R4-F3a | Good2017*, Kimura1962*, KimuraOhta1969* | F, F1a, F3 |
+| M-602 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 4/1/0/0 | R4-F1a, R4-F1b, R4-F3a | Kimura1962* | F1a |
 | M-603 | parameter | lookup | resolved | T3 | R2 | T2+R3 | reproduce | 2/1/1/0 | R4-F3a | EyreWalker2006, Zeng2021* | F1a, F3a |
 | M-604 | empirical | simulation | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-F2-A, R4-H2-hard, R4-G1, R4-GAPS-04-07-02 | DesaiFisher2007, Good2017* | F2, Gc, Gd, H9 |
-| M-605 | inference | derivation | resolved | T4 | R1 | T2+R3 | papers, reproduce, variables | 1/4/0/0 | R4-F2-A | Kimura1962, Kimura1968 | F, F4a |
-| M-606 | formula | lookup | resolved | T2 | R1 | T4+R3 | papers, reproduce, variables, sim | 1/2/1/0 |  | KimuraOhta1969 | F5 |
+| M-605 | inference | derivation | resolved | T4 | R2 | T2+R3 | reproduce, variables | 1/4/0/0 | R4-F2-A | Kimura1962*, Kimura1968 | F, F4a |
+| M-606 | formula | lookup | resolved | T2 | R2 | T4+R3 | reproduce, variables, sim | 1/2/1/0 |  | KimuraOhta1969* | F5 |
 | M-701 | formula | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search, variables | 0/3/0/0 | R4-G1 |  | G, Ge |
 | M-702 | inference | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search, variables | 0/2/1/0 | R4-G1 |  | G, G5, G6 |
-| M-703 | formula | derivation | resolved | T4 | R1 | T4+R3 | papers, reproduce, search | 1/2/1/0 | R4-G1 | Kimura1962 | G2g, G3, G3b, G4, Ga, Gb |
+| M-703 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce, search | 1/2/1/0 | R4-G1 | Kimura1962* | G2g, G3, G3b, G4, Ga, Gb |
 | M-704 | inference | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search | 1/1/1/0 | R4-G1 |  | G2f, G3, G3a, G3b, G4 |
 | M-705 | inference | lookup | blocked | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  | G4b |
 | M-706 | inference | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search | 1/1/1/0 | R4-G1, R4-F1a, R4-F1b |  | G2, G2a, G2c, G2d, G2e, G2f |
-| M-707 | formula | derivation | resolved | T4 | R1 | T2+R3 | papers, reproduce, variables | 3/0/1/0 | R4-G1 | Kimura1962 | Gd |
+| M-707 | formula | derivation | resolved | T4 | R2 | T2+R3 | reproduce, variables | 3/0/1/0 | R4-G1 | Kimura1962* | Gd |
 | M-708 | formula | derivation | resolved | T4 | R0 | T4+R3 | papers, reproduce, variables | 1/2/0/0 | R4-G1, R4-GAPS-04-07-02 |  | Gc |
 | M-709 | empirical | lookup | resolved | T1 | R0 | T2+R3 | papers, reproduce, search, variables | 0/2/0/0 |  |  | Ge |
 | M-710 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6 | Good2017*, Good2017-SI*, Tenaillon2016* | G1a |
 | M-711 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/1/0/0 | R4-P1, R4-GAP06 | Barrick2009, Good2017*, Haldane1957, Nunney2003*, ReMine2005, Tenaillon2016* | G2b, G2g, ROOT, A2d, A2j |
 | M-712 | empirical | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 1/1/1/0 | R4-G2c | MesserPetrov2013* | G2c |
 | M-713 | inference | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 2/1/1/0 | R4-F2-A, R4-A2e | Barrick2009, Good2017*, Haldane1957, Nunney2003*, ReMine2005, Tenaillon2016* | G2h, H5, ROOT-H, ROOT-PG, A, A5 |
-| M-801 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/0/0/0 | R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8 | Haldane1957, KimuraMaruyama1969, Nunney2003*, ReMine2005 | H, H2, H4, H5, H6, ROOT-FM |
+| M-801 | formula | derivation | resolved | T4 | R2 | T4+R3 |  | 3/0/0/0 | R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8 | Haldane1957, KimuraMaruyama1969, Nunney2003*, ReMine2005 | H, H2, H4, H5, H6, ROOT-FM |
 | M-802 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/1/0/0 | R4-H-C2, R4-H3-human, R4-P1 | Haldane1957, Nunney2003* | H, H3 |
 | M-803 | model-choice | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/2/0/0 | R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8, R4-HF, R4-L2 | Haldane1957, Keightley2012*, KimuraMaruyama1969, Nunney2003*, ReMine2005 | H2, H2a, H7 |
 | M-804 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/1/0/0 | R4-H-C2, R4-H2-hard, R4-H3-human | Charlesworth2013, Haldane1957, Keightley2012*, Kondrashov1995, Lesecque2012, Lynch2016* | H7, H4 |
@@ -253,7 +253,7 @@ R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 chec
 | M-924 | formula | lookup | open | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Barrick2009, Tenaillon2016* | B4a |
 | M-925 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/4/0/0 |  |  | F3, B5j, F1, H2a |
 | M-926 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/4/0/0 |  |  | A6, A3a, A3b, H, A |
-| M-927 | identity | derivation | resolved | T1 | R1 | T1 | search | 0/2/2/0 |  | Kimura1962 | A2e, A5f, A4, A4d, B9, A6 |
+| M-927 | identity | derivation | resolved | T1 | R2 | T1 | search | 0/2/2/0 |  | Kimura1962* | A2e, A5f, A4, A4d, B9, A6 |
 | M-928 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/8/1/0 |  |  | A, A2, A2e, A3, A5h, A6 |
 | M-929 | identity | derivation | resolved | T3 | R2 | T1 | search | 0/6/1/0 | R4-E5E6 | fwdpy11* | E5, E6, A2, A2e, A5h, B5f |
 | M-930 | identity | derivation | resolved | T1 | R1 | T1 | search | 0/4/1/0 |  | Barrick2009 | B5, B5f, B7, A2e, A2, E6 |

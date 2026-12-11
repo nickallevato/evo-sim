@@ -158,3 +158,15 @@ Four Sonnet passes ran one at a time under brief `owner-D44-map-passes`. Each wr
 - keruru is marked `critic`; bib-critics says "adjacent (ally who retracted)".
 - twizzjewink, Fearless_Oil5750, Hunchback and RobertByers1 are marked `ally` from row content.
 - jnpha is marked `unknown`.
+
+## Addendum 3: errors found in the audit's own files by the reproduce pilot (F2, D-45)
+1. **Kimura 1962, Kimura and Ohta 1969, Keightley 2012, Haak 2015, Prado-Martinez 2013 and Taylor 2001** are held in full (owner-supplied PDFs in `sources/raw/sources/manual/`), but `bib-literature.md` listed them as not retrieved or abstract only. Corrected 2026-12-10 with path and sha256. This moved 9 objects from R1 to R2.
+2. `quotes-literature.md` normalises characters the held texts print differently: "6-7" and "1-2" are en dashes in CSAC 2005, and "4Ne" is printed "4N," in Kimura and Ohta 1969. This is open, for the source-refresh operator.
+3. B7b q2/q3 cite Kimura and Ohta 1969 p.769; in the held text the passage is on p.770. Open.
+4. M-801's statement says "single new copy", but Nunney's Eq. 1 gives C ≈ 30 only at p0 = 3e-7, which Nunney ties to mutation-selection balance. The object statement needs a wording fix (math team). Open.
+5. M-219: CSAC 2005's 14-22% correction is for present-day polymorphism, not θ_anc. The existing check of D against the 1.06% fixed figure therefore does not test θ_anc; the reproduced Hobolth 2007 θ (pairwise 4Nμ, N_HC 65,000) does. Open.
+
+**Results of the three reproduced records, both sides (hard rule 1):**
+- M-801 (Nunney 2003): at M = 0.05 the cost is 474-498 generations per substitution, above Haldane's 300 (Day). At M ≥ 0.1 it is 6-209, below 300 (critics).
+- M-219 (Hobolth 2007, CSAC 2005): against Day's 410 M the ancestral-polymorphism term is only 1.1-2.1% (Day). The ancestral share of pairwise divergence is 12.5-25%, 3-6x Day's 1.44 M, and N_HC is 6.5x his 1e4 (critics).
+- M-203 (Kimura and Ohta 1969): Day's pipe lengths are 0.71-1.13x of K&O's at Ne/N 0.8 (Day). His two pipes use different Ne/N, 0.571 and 0.906 (critics).
