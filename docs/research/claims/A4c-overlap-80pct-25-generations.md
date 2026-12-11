@@ -45,7 +45,7 @@ No script.
 ## Simulator variables implied
 - None until a formulation is sourced.
 
-<!-- reading-dependent: A4c's slide ("selection operates at 80% efficiency", a factor on s) takes the hazard-scale reading as field reading (R4 F8c, D3/K5; lead ruling in briefs/F8c-fix-pass.md), per-generation s recorded beside it. No verdict field moves. -->
+<!-- reading-dependent: A4c's slide ("selection operates at 80% efficiency", a factor on s) takes the hazard-scale reading as field reading (R4 F8c, D3/K5; review D3, accepted in the fix pass, briefs/F8c-fix-pass.md; the lead ruling there covers only the evo005 sentence), per-generation s recorded beside it. No verdict field moves. -->
 
 ### Readings (rule RD; R4 F8c)
 | Statement | Reading | Cell(s) | Band | "/ d" needed? | Note |
