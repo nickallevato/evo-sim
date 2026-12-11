@@ -20,6 +20,7 @@ source (post, paper, video, book)  ->  statements (verbatim, located)
 | `research/tools/math_map.py` | Read-only: lint the map, and print what is left (open objects by resolution, CPU-hours by host). |
 | `research/tools/math_trace.py` | Read-only: grade each object on two axes, computation T0-T4 and rooting R0-R3, against its required level; `--write` regenerates `TRACEABILITY.md`. |
 | `research/tools/arg_map.py` | Argument ids (`AR-xxxxxx`), `show` (trace), `test` (re-run records), `index` (`arguments.yaml`, `ARGUMENTS.md`), `cards` (`WORKLIST.md`, `worklist/`). |
+| `tree.html`, `research/tools/math_tree_html.py` | Generated (D-46): interactive map of the math tree, open in a browser. Hierarchy nodes with math objects under them; pan, zoom, collapse, search, filters (tier, rooting, gap, branch, load-bearing), click panels with arguments; deep links `#M-203`, `#A4`. |
 | `arguments.yaml`, `ARGUMENTS.md` | Generated: every mapped argument with its id, speaker, side, objects and node; the reverse index object -> arguments. |
 | `WORKLIST.md`, `worklist/M-NNN.md` | Generated: one work card per object short of the standard. The math team's queue. |
 | `MATH-TEAM.md` | How the math team takes and closes a card. |
