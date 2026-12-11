@@ -1,3 +1,6 @@
+# DRAFT (D-47). Spot check seed 48 (M-914, M-405, M-115, M-916, M-910, M-402): eli5 readable 6/6;
+# eli12/eli15 too dense for their level in 3/6 (M-914, M-916, M-402: raw figures and ids) -> readability pass pending.
+# Attribution "Critics:" vs the audit's own finding to be rechecked in that pass (e.g. M-910 A5/A3x).
 # Four-level plain-language explanations for the 162 math objects (owner request D-47, 2026-12-10).
 # Written only from docs/research/math/objects.yaml and the records/M-NNN.py docstrings named in `basis`.
 # Levels: eli5 <= 2, eli12 <= 3, eli15 <= 4, eli21 <= 5 sentences. Both sides are stated at every level
