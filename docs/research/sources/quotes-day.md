@@ -2477,3 +2477,206 @@ Filed from the held `sources/raw/vid01-score-2026-10-13/main.txt` (gitignored; s
 - tag (rule RH): dialectic
 - quote: "Eco-evolutionary dynamics, including the famous citrate-utilizing clade in Ara-3 (Blount et al. 2012)"
 - note (Q313): the held text wraps the range after the dash ("10,000–" / "33,000"); the space is the line break, kept as extracted.
+
+## Names and labels applied to people (Q317-Q342; D-50 task 4b, filed 2026-12-10)
+Filed for `docs/research/math/described.yaml` from held raw posts on voxday.net (gitignored `sources/raw/day/*.txt`; sha256 of each file in the entry). Each quote was checked as a whitespace- and quote-mark-normalised substring of the held text; the text printed is the held text as it stands. Short excerpts only. Tag (rule RH): rhetoric for every entry (a name, label or identity statement applied to a person); descriptive identity statements are tagged the same way and are not fact-checked here. Both signs are filed: positive labels and negative labels. Paragraph numbers count the non-empty lines after the `TITLE:` line of the held .txt file.
+
+### Q317 voxday.net 2026-09-30 'Math Teacher Can’t Math' para 1: name or label applied to jan-ghijselen (D-50 4b)
+- source: voxday.net blog post 'Math Teacher Can’t Math', 2026-09-30; held copy `sources/raw/day/blog-2026-09-30-math-teacher-cant-math.txt` (sha256 18a5114cd167b2b58ada4420d486c3f719385213a0cc0349eb8edf644691506b)
+- locator: para 1 of the held text; date 2026-09-30
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Another evolutionary retard publicly demonstrates his retardery to the world"
+- note: the post is about the video nTVRiEcswI8 (bib JG-1)
+
+### Q318 voxday.net 2026-09-30 'Math Teacher Can’t Math' para 1: name or label applied to jan-ghijselen (D-50 4b)
+- source: voxday.net blog post 'Math Teacher Can’t Math', 2026-09-30; held copy `sources/raw/day/blog-2026-09-30-math-teacher-cant-math.txt` (sha256 18a5114cd167b2b58ada4420d486c3f719385213a0cc0349eb8edf644691506b)
+- locator: para 1 of the held text; date 2026-09-30
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "it’s a math teacher who would obviously fail every single word problem on a math test"
+
+### Q319 voxday.net 2026-09-30 'Math Teacher Can’t Math' para 9: name or label applied to jan-ghijselen, erica (D-50 4b)
+- source: voxday.net blog post 'Math Teacher Can’t Math', 2026-09-30; held copy `sources/raw/day/blog-2026-09-30-math-teacher-cant-math.txt` (sha256 18a5114cd167b2b58ada4420d486c3f719385213a0cc0349eb8edf644691506b)
+- locator: para 9 of the held text; date 2026-09-30
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Ericka, this guy, and everyone else to whom they are running to try to “correct the math” are amazingly and astonishingly stupid in their ignorant smugness."
+- note: one sentence naming Ericka, 'this guy' (the math teacher of the post) and 'everyone else'; entered under both named persons
+
+### Q320 voxday.net 2026-09-23 'She Already Ran Away' para 12: name or label applied to erica (D-50 4b)
+- source: voxday.net blog post 'She Already Ran Away', 2026-09-23; held copy `sources/raw/day/blog-2026-09-23-she-already-ran-away.txt` (sha256 6504055a815906f608c3381ece4bb0d949c7518c029680139aad8cea6f5b85b2)
+- locator: para 12 of the held text; date 2026-09-23
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "little Ericka and her enthusiasts can play with fairy tales and dinosaurs like toddlers all they like. It isn’t going to change anything, and there is no chance those midwitted retards were ever going to help"
+- note: 'those midwitted retards' follows 'Ericka and her enthusiasts' in the same sentence group; the referent is read as that group
+
+### Q321 voxday.net 2026-09-23 'She Already Ran Away' para 1: name or label applied to erica (D-50 4b)
+- source: voxday.net blog post 'She Already Ran Away', 2026-09-23; held copy `sources/raw/day/blog-2026-09-23-she-already-ran-away.txt` (sha256 6504055a815906f608c3381ece4bb0d949c7518c029680139aad8cea6f5b85b2)
+- locator: para 1 of the held text; date 2026-09-23
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Ericka the Biology Student"
+
+### Q322 voxday.net 2026-09-22 'Zero Probability Zero Clue' para 1: name or label applied to erica (D-50 4b)
+- source: voxday.net blog post 'Zero Probability Zero Clue', 2026-09-22; held copy `sources/raw/day/blog-2026-09-22-zero-probability-zero-clue.txt` (sha256 86c742815f14be731034082bf5f786532e9a2227893a171ded135b412075ed80)
+- locator: para 1 of the held text; date 2026-09-22
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "a current PhD student in Biological Anthropology who has a Masters of Research degree in Primate Biology, Behavior and Conservation"
+- note: descriptive identity statement (credential); tagged as a label, not checked here
+
+### Q323 voxday.net 2026-10-04 'They Didn’t Read the Book' para 21: name or label applied to erica (D-50 4b)
+- source: voxday.net blog post 'They Didn’t Read the Book', 2026-10-04; held copy `sources/raw/day/blog-2026-10-04-they-didnt-read-the-book.txt` (sha256 9aae51ee4d0e1bb3cc961141f5158aee306feb150b4175ea78a0953431c7d2e9)
+- locator: para 21 of the held text; date 2026-10-04
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Erika Whatever her name is, Youtuber and armchair psychiatrist"
+
+### Q324 voxday.net 2026-10-01 'Snikker-Snak' para 1: name or label applied to erica (D-50 4b)
+- source: voxday.net blog post 'Snikker-Snak', 2026-10-01; held copy `sources/raw/day/blog-2026-10-01-snikker-snak.txt` (sha256 118efbd81720ce80009b587b0493080ca3287e9ff45260a4f0a810ba8d63c7ac)
+- locator: para 1 of the held text; date 2026-10-01
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Since Erika isn’t a sufficiently big girl to defend her own field of science from a game designer"
+
+### Q325 voxday.net 2026-10-01 'Snikker-Snak' para 1: name or label applied to zach-hancock (D-50 4b)
+- source: voxday.net blog post 'Snikker-Snak', 2026-10-01; held copy `sources/raw/day/blog-2026-10-01-snikker-snak.txt` (sha256 118efbd81720ce80009b587b0493080ca3287e9ff45260a4f0a810ba8d63c7ac)
+- locator: para 1 of the held text; date 2026-10-01
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "she’s going to have DOCTOR ZACH HANCOCK white-knight for her"
+
+### Q326 voxday.net 2026-10-01 'Snikker-Snak' para 3: name or label applied to zach-hancock, mansfield (D-50 4b)
+- source: voxday.net blog post 'Snikker-Snak', 2026-10-01; held copy `sources/raw/day/blog-2026-10-01-snikker-snak.txt` (sha256 118efbd81720ce80009b587b0493080ca3287e9ff45260a4f0a810ba8d63c7ac)
+- locator: para 3 of the held text; date 2026-10-01
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Dr. Hancock, like the intrepid Brian, is a POPULATION GENETICIST"
+- note: 'Brian' is read as Brian Mansfield (the post 'The Education of a Population Geneticist', same date, answers brianmansfield6912); entered under both
+
+### Q327 voxday.net 2026-10-01 'They Never Stop Lying' para 6: name or label applied to mansfield (D-50 4b)
+- source: voxday.net blog post 'They Never Stop Lying', 2026-10-01; held copy `sources/raw/day/blog-2026-10-01-they-never-stop-lying.txt` (sha256 235f8dd9cd04eef20d24d05371835ce0fb903d3da053874e2fd4cf604f8b0840)
+- locator: para 6 of the held text; date 2026-10-01
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "someone who claims he is a research geneticist"
+
+### Q328 voxday.net 2026-10-03 'PZ on PZ' para 1: name or label applied to pz-myers (D-50 4b)
+- source: voxday.net blog post 'PZ on PZ', 2026-10-03; held copy `sources/raw/day/blog-2026-10-03-pz-on-pz.txt` (sha256 2501807677cb1d42a44f4b7cb8148b84a6c633fb10359e377c119668837d668b)
+- locator: para 1 of the held text; date 2026-10-03
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "the old wannabe Fifth Horseman of the New Atheism is back! They’re mostly dead now and he’s been irrelevant for at least a decade"
+- note: the referent is Myers (the post links Pharyngula 2026-10-02 in the same sentence)
+
+### Q329 voxday.net 2026-10-01 'They Never Stop Lying' (UPDATE) para 16: name or label applied to dan (D-50 4b)
+- source: voxday.net blog post 'They Never Stop Lying' (UPDATE), 2026-10-01; held copy `sources/raw/day/blog-2026-10-01-they-never-stop-lying.txt` (sha256 235f8dd9cd04eef20d24d05371835ce0fb903d3da053874e2fd4cf604f8b0840)
+- locator: para 16 of the held text; date 2026-10-01
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Sometimes I can’t tell if they’re lying or if they’re just retarded"
+- note: applies to a comment by 'CreationMyths' (people.yaml alias of dan); 'they' is plural, the link names this one comment
+
+### Q330 voxday.net 2026-10-01 'They Never Stop Lying' (second UPDATE) para 19: name or label applied to dan (D-50 4b)
+- source: voxday.net blog post 'They Never Stop Lying' (second UPDATE), 2026-10-01; held copy `sources/raw/day/blog-2026-10-01-they-never-stop-lying.txt` (sha256 235f8dd9cd04eef20d24d05371835ce0fb903d3da053874e2fd4cf604f8b0840)
+- locator: para 19 of the held text; date 2026-10-01
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "CreationMyths is neither lying nor retarded, he’s merely confused MITTENS math with Bernoulli math."
+- note: the second UPDATE withdraws the 'lying or retarded' label of the first; both recorded
+
+### Q331 voxday.net 2026-01-07 'Answering McCarthy' para 1: name or label applied to dennis-mccarthy (D-50 4b)
+- source: voxday.net blog post 'Answering McCarthy', 2026-01-07; held copy `sources/raw/day/blog-2026-01-07-answering-mccarthy.txt` (sha256 7356bd078245418960d5adedd04e621c41a0d0309e21b3a6d63c8e3ddafc3049)
+- locator: para 1 of the held text; date 2026-01-07
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "He’s a true iconoclast."
+- note: positive label
+
+### Q332 voxday.net 2026-01-26 'A Substantive Critique of PZ' para 1: name or label applied to dennis-mccarthy (D-50 4b)
+- source: voxday.net blog post 'A Substantive Critique of PZ', 2026-01-26; held copy `sources/raw/day/blog-2026-01-26-a-substantive-critique-of-pz.txt` (sha256 f6686e84d4fd310efa1a5a6533d2efcb3e23876aa7f6d29c0bf75d93e67f6140)
+- locator: para 1 of the held text; date 2026-01-26
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Dennis McCarthy, the historical literary sleuth"
+- note: positive label
+
+### Q333 voxday.net 2026-01-26 'A Substantive Critique of PZ' para 8: name or label applied to dennis-mccarthy (D-50 4b)
+- source: voxday.net blog post 'A Substantive Critique of PZ', 2026-01-26; held copy `sources/raw/day/blog-2026-01-26-a-substantive-critique-of-pz.txt` (sha256 f6686e84d4fd310efa1a5a6533d2efcb3e23876aa7f6d29c0bf75d93e67f6140)
+- locator: para 8 of the held text; date 2026-01-26
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Mr. McCarthy is familiar with the relevant literature and he is not an innumerate biologist"
+- note: positive label
+
+### Q334 voxday.net 2026-01-27 'An Inspiring Critique' para 31: name or label applied to dennis-mccarthy (D-50 4b)
+- source: voxday.net blog post 'An Inspiring Critique', 2026-01-27; held copy `sources/raw/day/blog-2026-01-27-an-inspiring-critique.txt` (sha256 c786a225889d491e371e23527e8b62d440fe4955ea713f5d1c560a2804b0c1ce)
+- locator: para 31 of the held text; date 2026-01-27
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "Dennis McCarthy is a very good writer."
+- note: positive label
+
+### Q335 voxday.net 2025-08-04 'Inevitable Iconoclasm' para 1: name or label applied to dennis-mccarthy (D-50 4b)
+- source: voxday.net blog post 'Inevitable Iconoclasm', 2025-08-04; held copy `sources/raw/day/blog-2025-08-04-inevitable-iconoclasm.txt` (sha256 e51a776f0bd90491abbb00be5586d2b81296853cdef31320aac9f0840c9fc29c)
+- locator: para 1 of the held text; date 2025-08-04
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "arch-iconoclast Dennis McCarthy"
+- note: positive label
+
+### Q336 voxday.net 2026-09-18 'He Never Read the Book' para 13: name or label applied to dennis-mccarthy (D-50 4b)
+- source: voxday.net blog post 'He Never Read the Book', 2026-09-18; held copy `sources/raw/day/blog-2026-09-18-he-never-read-the-book.txt` (sha256 e20c36b93f1562312ee6458288ed6fb03028ba1e39235da08c317fb0875a88db)
+- locator: para 13 of the held text; date 2026-09-18
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "As I told Dennis in his own comments, he’s not tall enough for this ride."
+
+### Q337 voxday.net 2026-09-18 'He Never Read the Book' para 14: name or label applied to dennis-mccarthy (D-50 4b)
+- source: voxday.net blog post 'He Never Read the Book', 2026-09-18; held copy `sources/raw/day/blog-2026-09-18-he-never-read-the-book.txt` (sha256 e20c36b93f1562312ee6458288ed6fb03028ba1e39235da08c317fb0875a88db)
+- locator: para 14 of the held text; date 2026-09-18
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "If you don’t even read the book you’re claiming to have refuted, then you’re not a serious individual and you don’t merit any intellectual respect whatsoever. That’s just retarded."
+- note: reading-dependent: second person ('you'), generic in form, in a post addressed to McCarthy ('VD: Dennis, it now appears that you not only didn’t read the book'); a reading that it is general and names no one is also plausible
+
+### Q338 voxday.net 2026-04-14 'Anti-Natalism and d' para 1: name or label applied to keruru (D-50 4b)
+- source: voxday.net blog post 'Anti-Natalism and d', 2026-04-14; held copy `sources/raw/day/blog-2026-04-14-anti-natalism-and-d.txt` (sha256 490cb381dbe8617c651d22b3b618fcfda38343a74e3a9e6c1e4486bb3c5bae57)
+- locator: para 1 of the held text; date 2026-04-14
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "A reader of The Frozen Gene"
+- note: descriptive; the sentence links claudekeruru.substack.com
+
+### Q339 voxday.net 2019-02-07 'Evolution Debate Tonight' para 1: name or label applied to gariepy (D-50 4b)
+- source: voxday.net blog post 'Evolution Debate Tonight', 2019-02-07; held copy `sources/raw/day/blog-2019-02-07-evolution-debate-tonight.txt` (sha256 39ca5ffb701b0ae8d4a80ba5b34bfdedaf39c856d2c634b64b884fd168a22dc6)
+- locator: para 1 of the held text; date 2019-02-07
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "biologist JF Gariepy"
+- note: descriptive identity statement
+
+### Q340 voxday.net 2022-03-15 'High Verbal, Low Math' para 7: name or label applied to gariepy (D-50 4b)
+- source: voxday.net blog post 'High Verbal, Low Math', 2022-03-15; held copy `sources/raw/day/blog-2022-03-15-high-verbal-low-math.txt` (sha256 215711c91a745d8a2130d170c8cad4a429feab5cce295753deabd1487f8ddc9e)
+- locator: para 7 of the held text; date 2022-03-15
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "people like Richard Dawkins, Sam Harris, Jordan Peterson, JF Gariepy, Ben Shapiro, Dennis Prager, Sargon of Akkad, and Curtis Doolittle, as well as most e-celebrities. They talk and talk and talk in circles in a manner that is superficially convincing to the average intelligence"
+- note: list of ten names under the post title 'High Verbal, Low Math'; the label (title) is applied to the whole list, Gariepy is one name
+
+### Q341 voxday.net 2026-09-18 'A Mathematician’s Review' para 1: name or label applied to ola-hossjer (D-50 4b)
+- source: voxday.net blog post 'A Mathematician’s Review', 2026-09-18; held copy `sources/raw/day/blog-2026-09-18-a-mathematicians-review.txt` (sha256 3dc3c1392161e4709759dcf8998b82ea73a35c980481bace974f4a4780119b0d)
+- locator: para 1 of the held text; date 2026-09-18
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "a Professor of Mathematical Statistics at Stockholm University"
+- note: descriptive identity statement (credential)
+
+### Q342 voxday.net 2026-09-18 'A Mathematician’s Review' para 1: name or label applied to bill-dembski (D-50 4b)
+- source: voxday.net blog post 'A Mathematician’s Review', 2026-09-18; held copy `sources/raw/day/blog-2026-09-18-a-mathematicians-review.txt` (sha256 3dc3c1392161e4709759dcf8998b82ea73a35c980481bace974f4a4780119b0d)
+- locator: para 1 of the held text; date 2026-09-18
+- branch: adhom
+- tag (rule RH): rhetoric
+- quote: "A significant figure in the Intelligent Design set, William Dembski of the Discovery Institute"

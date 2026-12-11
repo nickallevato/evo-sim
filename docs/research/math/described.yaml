@@ -1,5 +1,7 @@
 # How people have been described: verbatim names or labels applied to a person (by others or by themselves).
-# Built by hand (D-49 W5, 2026-12-10) from docs/research/ledgers/slips.md and docs/research/sources/quotes-*.md only.
+# Built by hand (D-49 W5, 2026-12-10) from docs/research/ledgers/slips.md and docs/research/sources/quotes-*.md; extended 2026-12-10
+# (D-50 task 4b) from held raw pages: each added quote was first filed as Q317-Q342 in quotes-day.md (Day speaking) or LB-01..LB-30 in
+# quotes-critics.md (everyone else, including Hilbert as relayed by Day), tagged RH rhetoric, with the sha256 of the held file.
 # One format for every person and every side: target person key, speaker, verbatim quote, locator, date, slip-ledger id.
 # No ranking, no weighting, no commentary. Entries are in the order target -> file order below.
 # Scope: a name or label (or a statement of identity or credential) applied to the person. Labels applied to a person's
@@ -7,8 +9,11 @@
 # The generator (research/tools/math_map_v2.py) checks every quote as a substring of slips.md or a quotes-*.md file
 # (whitespace and quote marks normalised) and fails if one is not found.
 # Not exhaustive: the quotes files were harvested for the mathematics, not for labels, so a person with no entry here has
-# none *in those files*, not none anywhere. The 2026-10-09 repost of Hilbert's comments in Day's blog (raw text, not yet in
-# the quotes files) holds further words applied to Day; they are not entered because this file takes its text from the ledgers.
+# none *in those files or in the raw pages searched for the 4b extension*, not none anywhere. The 4b search covered the held
+# voxday.net posts, Myers (3 posts), Camestros (parts 1 and 3 only for labels), McCarthy, Dembski, Tree of Woe, the
+# Reddit threads 1wss2wj and 1wv4zeg, Peaceful Science topic 18095 and the held Gutsick Gibbon transcripts; the GG-4 transcript
+# and several comment threads are not held on this host and were not searched. Words by people with no people.yaml key
+# (for example Philalethist_Physiko, Rosenhouse, Dawkins, Tipler as target) are not entered.
 # Fields: target (people.yaml key); speaker (people.yaml key or ""); speaker_name (display name; required when speaker is "");
 #   quote; locator; date; ledger (slip-ledger id or ""); note (optional, fact about the text only, e.g. "relayed", "self").
 described:
@@ -61,6 +66,177 @@ described:
     locator: "GG-4, t=03:47:07 (ledger RH-32)"
     date: "2026-10-13"
     ledger: "RH-32"
+  - target: vox-day
+    speaker: pz-myers
+    quote: "they seem to have found each other in an unholy marriage of stupidity"
+    locator: "Myers, Pharyngula 'Vox Day’s amazing ego, and Bill Dembski don’t care' (PM-1), text block 251 of the tag-stripped page (LB-01; held copy sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html)"
+    date: "2026-10-02"
+    ledger: ""
+    note: "entered under both named persons; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: pz-myers
+    quote: "Vox Day’s long history of coarse racism and ugly misogyny"
+    locator: "Myers, PM-1, text block 255 of the tag-stripped page (LB-02; held copy sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html)"
+    date: "2026-10-02"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: pz-myers
+    quote: "Vox Day was a slacker who learned nothing in college"
+    locator: "Myers, PM-1, text block 259 of the tag-stripped page (LB-03; held copy sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html)"
+    date: "2026-10-02"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: pz-myers
+    quote: "this is an argument made by an unqualified buffoon who churned it out of a battery of AIs"
+    locator: "Myers, PM-1, text block 273 of the tag-stripped page (LB-04; held copy sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html)"
+    date: "2026-10-02"
+    ledger: ""
+    note: "the label is on the person who made the argument (Day); the sentence also characterises the argument, not scored here; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: pz-myers
+    quote: "He has donned the armor of impenetrable narcissism."
+    locator: "Myers, Pharyngula 'Vox Day responds to my criticism of his refutation of evolution' (PM-3), text block 252 of the tag-stripped page (LB-09; held copy sources/raw/critics/pz-vox-day-responds-to-my-criticism-of-his-refutation-of-evolution.html)"
+    date: "2026-10-04"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: erica
+    quote: "Vox Day is one of the worst people I've covered on this channel. He is unambiguously a raging racist, giga misogynist, and clinical narcissist."
+    locator: "Gutsick Gibbon video _Vu0ZVVjwHc 'No, Vox Day’s AI-Generated Books Did Not Debunk Evolution' (GG-3; auto-captions), t=02:26:54 (LB-10; held copy sources/raw/critics/yt/_Vu0ZVVjwHc.transcript.txt)"
+    date: "2026-10-03"
+    ledger: ""
+    note: "captions as printed; the same sentence is relayed by Day on 2026-10-04; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: erica
+    quote: "there's no ambiguity here. Vox day/ Theodore Beiel is racist and also a misogynist."
+    locator: "GG-3 (auto-captions), t=02:55:40 (LB-11; held copy sources/raw/critics/yt/_Vu0ZVVjwHc.transcript.txt)"
+    date: "2026-10-03"
+    ledger: ""
+    note: "'Beiel' as in the captions; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: erica
+    quote: "What a loser."
+    locator: "GG-3 (auto-captions), t=03:17:54 (LB-12; held copy sources/raw/critics/yt/_Vu0ZVVjwHc.transcript.txt)"
+    date: "2026-10-03"
+    ledger: ""
+    note: "said after a clip of Day's words 'I have no peers'; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: camestros-felapton
+    quote: "Day has become something of a has been."
+    locator: "Camestros Felapton, 'Reading Vox Day So You Don’t Have To 2026 [1]' (CF-1), text block 16 of the tag-stripped page (LB-13; held copy sources/raw/critics/ca-part1.html)"
+    date: "2026-01-24"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: camestros-felapton
+    quote: "he may well be a more outside-the-box thinker than other racist dipshits"
+    locator: "Camestros Felapton, 'Reading Vox Day So You Don’t Have To 2026 [3]' (CF-3), text block 21 of the tag-stripped page (LB-14; held copy sources/raw/critics/ca-part3.html)"
+    date: "2026-01-28"
+    ledger: ""
+    note: "'other racist dipshits' (a class that includes Day by the comparison); tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: dennis-mccarthy
+    quote: "the uber-controversial Vox Day"
+    locator: "McCarthy, 'Why Probability Zero is Wrong About Evolution' (free repost, MC-1), para 8 of body_html (LB-15; held copy sources/raw/critics/mccarthy-why-probability-zero-is-wrong-about-0d1.json)"
+    date: "2026-09-11"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: nesslig20
+    quote: "Vox is also a white supremacist, in addition to a completed bingo-card of all kinds of bigotry."
+    locator: "Nesslig20, Peaceful Science, 'Response to Will Duffy Part II' (PS-2), post id 274423 by Nesslig20 (2026-10-05) (LB-16; held copy sources/raw/critics/ps-topic-18095.json)"
+    date: "2026-10-05"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: darwinzdf42
+    quote: "Everything about this is pathetic. God what a loser."
+    locator: "DarwinZDF42, r/DebateEvolution thread 1wss2wj (RE-1), comment id pcovtvf by DarwinZDF42 (created 2026-09-29) (LB-17; held copy sources/raw/critics/arctic-tree-1wss2wj.json)"
+    date: "2026-09-29"
+    ledger: ""
+    note: "the sentence precedes 'Beale ignores recombination ...' in the same comment; 'a loser' is read as Day (Beale); tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: darwinzdf42
+    quote: "like all rightwing blowhards, you’re a coward"
+    locator: "DarwinZDF42, r/DebateEvolution thread 1wv4zeg (RE-12 thread), comment id pd9n2zh by DarwinZDF42 (created 2026-10-01) (LB-18; held copy sources/raw/critics/arctic-tree-1wv4zeg.json)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "addressed to 'Theodore' (Beale), who is asked to comment; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: crisprcse2
+    quote: "Oh, a racist AND a victim of AI psychosis?"
+    locator: "CrisprCSE2, r/DebateEvolution thread 1wv4zeg, comment id pd8u9w1 by CrisprCSE2 (created 2026-10-01) (LB-19; held copy sources/raw/critics/arctic-tree-1wv4zeg.json)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: crisprcse2
+    quote: "VD says it's 10% different. Because he's an idiot."
+    locator: "CrisprCSE2, r/DebateEvolution thread 1wv4zeg, comment id pded54t by CrisprCSE2 (created 2026-10-02) (LB-20; held copy sources/raw/critics/arctic-tree-1wv4zeg.json)"
+    date: "2026-10-02"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: scry-games
+    quote: "Vox and Will(ful Ignorance) Duffy being what they are, I assume it is both."
+    locator: "Scry_Games, r/DebateEvolution thread 1wv4zeg, comment id pddrjbs by Scry_Games (created 2026-10-02) (LB-21; held copy sources/raw/critics/arctic-tree-1wv4zeg.json)"
+    date: "2026-10-02"
+    ledger: ""
+    note: "'it' = 'ignorance and/or dishonesty' in the preceding sentence of the same comment; entered under both named persons; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: erica
+    quote: "vox day is such a loser lmao"
+    locator: "Reddit account Gutsick_Gibbon, r/DebateEvolution thread 1wss2wj, comment id pct9h22 by Gutsick_Gibbon (created 2026-09-29) (LB-22; held copy sources/raw/critics/arctic-tree-1wss2wj.json)"
+    date: "2026-09-29"
+    ledger: ""
+    note: "the account name is taken as Erica's, as in quotes-critics.md RE-12; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: bill-dembski
+    quote: "Vox Day has worked as a novelist, nonfiction author, publisher, game designer, technology entrepreneur, musician, cultural commentator, and long-running blogger."
+    locator: "Dembski, 'Vox Day Interview on Evolutionary Theory' (DM-1), introduction, para 2 of body_html (LB-24; held copy sources/raw/critics/dembski-interview.json)"
+    date: "2026-09-28"
+    ledger: ""
+    note: "descriptive identity statement; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: tree-of-woe
+    quote: "before you were the Internet Superintelligence, you were also a Billboard-topping music producer and a game designer"
+    locator: "Tree of Woe, 'Why is the Probability Zero?' (TW-1), interview question, para 6 of body_html (LB-25; held copy sources/raw/critics/treeofwoe.json)"
+    date: "2026-01-08"
+    ledger: ""
+    note: "interviewer addressing Day; 'Internet Superintelligence' is the interviewer's epithet; tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: will-duffy
+    quote: "he's an economist. Uh, he's a video game designer. He's a publisher. He is an author."
+    locator: "Gutsick Gibbon live stream 6jXiwrcC5PQ 'Teaching Famous Creationist Will Duffy Evolutionary Theory (LIVE) Human Evolution #2' (auto-captions), Duffy's presentation, t=00:18:52 (LB-26; held copy sources/raw/critics/yt/6jXiwrcC5PQ.transcript.txt)"
+    date: "2026-09-22"
+    ledger: ""
+    note: "descriptive identity statement; speaker is Duffy presenting (the turn in which he says 'I discovered a very interesting man'); tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: ""
+    speaker_name: "Hilbert (commenter on the Dembski thread)"
+    quote: "Everybody else here, including Vox (unfortunately), is just a fantasist"
+    locator: "Day blog 'The Irrelevance of EES' (RF-18 post), repost of Hilbert's comment, text block 193 of the tag-stripped page (LB-28; held copy sources/raw/refresh-2026-10-09b/day-post-2026-10-09-the-irrelevance-of-ees/page.html)"
+    date: "2026-10-09"
+    ledger: ""
+    note: "relayed by Day (rule U); tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: ""
+    speaker_name: "Hilbert (commenter on the Dembski thread)"
+    quote: "Tell me you’re a fanatical crank on a religious mission without telling me"
+    locator: "Day blog 'The Irrelevance of EES' (RF-18 post), repost of Hilbert's comment, text block 194 of the tag-stripped page (LB-29; held copy sources/raw/refresh-2026-10-09b/day-post-2026-10-09-the-irrelevance-of-ees/page.html)"
+    date: "2026-10-09"
+    ledger: ""
+    note: "relayed by Day (rule U); tag RH: rhetoric (quotes-critics.md)"
+  - target: vox-day
+    speaker: ""
+    speaker_name: "Hilbert (commenter on the Dembski thread)"
+    quote: "I said some of your expressions made you sound like a fanatical amateur and fantasist. Because I thought you weren’t one. But as it turns out, you actually are one."
+    locator: "Day blog 'The Irrelevance of EES' (RF-18 post), repost of Hilbert's comment, text block 195 of the tag-stripped page (LB-30; held copy sources/raw/refresh-2026-10-09b/day-post-2026-10-09-the-irrelevance-of-ees/page.html)"
+    date: "2026-10-09"
+    ledger: ""
+    note: "relayed by Day (rule U); tag RH: rhetoric (quotes-critics.md)"
   # ---- applied to the GG-4 panel
   - target: gg4-panel
     speaker: erica
@@ -78,6 +254,277 @@ described:
     date: "2026-10-09"
     ledger: "RH-2"
     note: "relayed by Day"
+  - target: dennis-mccarthy
+    speaker: vox-day
+    quote: "He’s a true iconoclast."
+    locator: "'Answering McCarthy', para 1 (Q331; held copy sources/raw/day/blog-2026-01-07-answering-mccarthy.txt)"
+    date: "2026-01-07"
+    ledger: ""
+    note: "positive label; tag RH: rhetoric (quotes-day.md)"
+  - target: dennis-mccarthy
+    speaker: vox-day
+    quote: "Dennis McCarthy, the historical literary sleuth"
+    locator: "'A Substantive Critique of PZ', para 1 (Q332; held copy sources/raw/day/blog-2026-01-26-a-substantive-critique-of-pz.txt)"
+    date: "2026-01-26"
+    ledger: ""
+    note: "positive label; tag RH: rhetoric (quotes-day.md)"
+  - target: dennis-mccarthy
+    speaker: vox-day
+    quote: "Mr. McCarthy is familiar with the relevant literature and he is not an innumerate biologist"
+    locator: "'A Substantive Critique of PZ', para 8 (Q333; held copy sources/raw/day/blog-2026-01-26-a-substantive-critique-of-pz.txt)"
+    date: "2026-01-26"
+    ledger: ""
+    note: "positive label; tag RH: rhetoric (quotes-day.md)"
+  - target: dennis-mccarthy
+    speaker: vox-day
+    quote: "Dennis McCarthy is a very good writer."
+    locator: "'An Inspiring Critique', para 31 (Q334; held copy sources/raw/day/blog-2026-01-27-an-inspiring-critique.txt)"
+    date: "2026-01-27"
+    ledger: ""
+    note: "positive label; tag RH: rhetoric (quotes-day.md)"
+  - target: dennis-mccarthy
+    speaker: vox-day
+    quote: "arch-iconoclast Dennis McCarthy"
+    locator: "'Inevitable Iconoclasm', para 1 (Q335; held copy sources/raw/day/blog-2025-08-04-inevitable-iconoclasm.txt)"
+    date: "2025-08-04"
+    ledger: ""
+    note: "positive label; tag RH: rhetoric (quotes-day.md)"
+  - target: dennis-mccarthy
+    speaker: vox-day
+    quote: "As I told Dennis in his own comments, he’s not tall enough for this ride."
+    locator: "'He Never Read the Book', para 13 (Q336; held copy sources/raw/day/blog-2026-09-18-he-never-read-the-book.txt)"
+    date: "2026-09-18"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-day.md)"
+  - target: dennis-mccarthy
+    speaker: vox-day
+    quote: "If you don’t even read the book you’re claiming to have refuted, then you’re not a serious individual and you don’t merit any intellectual respect whatsoever. That’s just retarded."
+    locator: "'He Never Read the Book', para 14 (Q337; held copy sources/raw/day/blog-2026-09-18-he-never-read-the-book.txt)"
+    date: "2026-09-18"
+    ledger: ""
+    note: "reading-dependent: second person ('you'), generic in form, in a post addressed to McCarthy ('VD: Dennis, it now appears that you not only didn’t read the book'); a reading that it is general and names no one is also plausible; tag RH: rhetoric (quotes-day.md)"
+  # ---- applied to Jan Ghijselen
+  - target: jan-ghijselen
+    speaker: vox-day
+    quote: "Another evolutionary retard publicly demonstrates his retardery to the world"
+    locator: "'Math Teacher Can’t Math', para 1 (Q317; held copy sources/raw/day/blog-2026-09-30-math-teacher-cant-math.txt)"
+    date: "2026-09-30"
+    ledger: ""
+    note: "the post is about the video nTVRiEcswI8 (bib JG-1); tag RH: rhetoric (quotes-day.md)"
+  - target: jan-ghijselen
+    speaker: vox-day
+    quote: "it’s a math teacher who would obviously fail every single word problem on a math test"
+    locator: "'Math Teacher Can’t Math', para 1 (Q318; held copy sources/raw/day/blog-2026-09-30-math-teacher-cant-math.txt)"
+    date: "2026-09-30"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-day.md)"
+  - target: jan-ghijselen
+    speaker: vox-day
+    quote: "Ericka, this guy, and everyone else to whom they are running to try to “correct the math” are amazingly and astonishingly stupid in their ignorant smugness."
+    locator: "'Math Teacher Can’t Math', para 9 (Q319; held copy sources/raw/day/blog-2026-09-30-math-teacher-cant-math.txt)"
+    date: "2026-09-30"
+    ledger: ""
+    note: "one sentence naming Ericka, 'this guy' (the math teacher of the post) and 'everyone else'; entered under both named persons; tag RH: rhetoric (quotes-day.md)"
+  # ---- applied to Erica (Gutsick Gibbon)
+  - target: erica
+    speaker: vox-day
+    quote: "Ericka, this guy, and everyone else to whom they are running to try to “correct the math” are amazingly and astonishingly stupid in their ignorant smugness."
+    locator: "'Math Teacher Can’t Math', para 9 (Q319; held copy sources/raw/day/blog-2026-09-30-math-teacher-cant-math.txt)"
+    date: "2026-09-30"
+    ledger: ""
+    note: "one sentence naming Ericka, 'this guy' (the math teacher of the post) and 'everyone else'; entered under both named persons; tag RH: rhetoric (quotes-day.md)"
+  - target: erica
+    speaker: vox-day
+    quote: "little Ericka and her enthusiasts can play with fairy tales and dinosaurs like toddlers all they like. It isn’t going to change anything, and there is no chance those midwitted retards were ever going to help"
+    locator: "'She Already Ran Away', para 12 (Q320; held copy sources/raw/day/blog-2026-09-23-she-already-ran-away.txt)"
+    date: "2026-09-23"
+    ledger: ""
+    note: "'those midwitted retards' follows 'Ericka and her enthusiasts' in the same sentence group; the referent is read as that group; tag RH: rhetoric (quotes-day.md)"
+  - target: erica
+    speaker: vox-day
+    quote: "Ericka the Biology Student"
+    locator: "'She Already Ran Away', para 1 (Q321; held copy sources/raw/day/blog-2026-09-23-she-already-ran-away.txt)"
+    date: "2026-09-23"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-day.md)"
+  - target: erica
+    speaker: vox-day
+    quote: "a current PhD student in Biological Anthropology who has a Masters of Research degree in Primate Biology, Behavior and Conservation"
+    locator: "'Zero Probability Zero Clue', para 1 (Q322; held copy sources/raw/day/blog-2026-09-22-zero-probability-zero-clue.txt)"
+    date: "2026-09-22"
+    ledger: ""
+    note: "descriptive identity statement (credential); tagged as a label, not checked here; tag RH: rhetoric (quotes-day.md)"
+  - target: erica
+    speaker: vox-day
+    quote: "Erika Whatever her name is, Youtuber and armchair psychiatrist"
+    locator: "'They Didn’t Read the Book', para 21 (Q323; held copy sources/raw/day/blog-2026-10-04-they-didnt-read-the-book.txt)"
+    date: "2026-10-04"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-day.md)"
+  - target: erica
+    speaker: vox-day
+    quote: "Since Erika isn’t a sufficiently big girl to defend her own field of science from a game designer"
+    locator: "'Snikker-Snak', para 1 (Q324; held copy sources/raw/day/blog-2026-10-01-snikker-snak.txt)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-day.md)"
+  - target: erica
+    speaker: pz-myers
+    quote: "two smart educated people have a conversation"
+    locator: "Myers, PM-2, text block 252 of the tag-stripped page (LB-08; held copy sources/raw/critics/pz-can-we-be-done-with-vox-day-now.html)"
+    date: "2026-10-03"
+    ledger: ""
+    note: "positive label; the two are Erica and Hancock (the video Myers links); entered under both; tag RH: rhetoric (quotes-critics.md)"
+  - target: erica
+    speaker: fearless-oil5750
+    quote: "You are FAR better as a “creationist-whisperer” than I am"
+    locator: "Fearless_Oil5750, r/DebateEvolution thread 1wv4zeg, comment id pd92f9r by Fearless_Oil5750 (created 2026-10-01) (LB-23; held copy sources/raw/critics/arctic-tree-1wv4zeg.json)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "positive label, written by a commenter who says he is on her side and is recorded in people.yaml on the Day side; tag RH: rhetoric (quotes-critics.md)"
+  # ---- applied to Zach Hancock
+  - target: zach-hancock
+    speaker: vox-day
+    quote: "she’s going to have DOCTOR ZACH HANCOCK white-knight for her"
+    locator: "'Snikker-Snak', para 1 (Q325; held copy sources/raw/day/blog-2026-10-01-snikker-snak.txt)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-day.md)"
+  - target: zach-hancock
+    speaker: vox-day
+    quote: "Dr. Hancock, like the intrepid Brian, is a POPULATION GENETICIST"
+    locator: "'Snikker-Snak', para 3 (Q326; held copy sources/raw/day/blog-2026-10-01-snikker-snak.txt)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "'Brian' is read as Brian Mansfield (the post 'The Education of a Population Geneticist', same date, answers brianmansfield6912); entered under both; tag RH: rhetoric (quotes-day.md)"
+  - target: zach-hancock
+    speaker: pz-myers
+    quote: "two smart educated people have a conversation"
+    locator: "Myers, PM-2, text block 252 of the tag-stripped page (LB-08; held copy sources/raw/critics/pz-can-we-be-done-with-vox-day-now.html)"
+    date: "2026-10-03"
+    ledger: ""
+    note: "positive label; the two are Erica and Hancock (the video Myers links); entered under both; tag RH: rhetoric (quotes-critics.md)"
+  # ---- applied to Mansfield
+  - target: mansfield
+    speaker: vox-day
+    quote: "Dr. Hancock, like the intrepid Brian, is a POPULATION GENETICIST"
+    locator: "'Snikker-Snak', para 3 (Q326; held copy sources/raw/day/blog-2026-10-01-snikker-snak.txt)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "'Brian' is read as Brian Mansfield (the post 'The Education of a Population Geneticist', same date, answers brianmansfield6912); entered under both; tag RH: rhetoric (quotes-day.md)"
+  - target: mansfield
+    speaker: vox-day
+    quote: "someone who claims he is a research geneticist"
+    locator: "'They Never Stop Lying', para 6 (Q327; held copy sources/raw/day/blog-2026-10-01-they-never-stop-lying.txt)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-day.md)"
+  # ---- applied to P.Z. Myers
+  - target: pz-myers
+    speaker: vox-day
+    quote: "the old wannabe Fifth Horseman of the New Atheism is back! They’re mostly dead now and he’s been irrelevant for at least a decade"
+    locator: "'PZ on PZ', para 1 (Q328; held copy sources/raw/day/blog-2026-10-03-pz-on-pz.txt)"
+    date: "2026-10-03"
+    ledger: ""
+    note: "the referent is Myers (the post links Pharyngula 2026-10-02 in the same sentence); tag RH: rhetoric (quotes-day.md)"
+  # ---- applied to Dr. Dan
+  - target: dan
+    speaker: vox-day
+    quote: "Sometimes I can’t tell if they’re lying or if they’re just retarded"
+    locator: "'They Never Stop Lying' (UPDATE), para 16 (Q329; held copy sources/raw/day/blog-2026-10-01-they-never-stop-lying.txt)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "applies to a comment by 'CreationMyths' (people.yaml alias of dan); 'they' is plural, the link names this one comment; tag RH: rhetoric (quotes-day.md)"
+  - target: dan
+    speaker: vox-day
+    quote: "CreationMyths is neither lying nor retarded, he’s merely confused MITTENS math with Bernoulli math."
+    locator: "'They Never Stop Lying' (second UPDATE), para 19 (Q330; held copy sources/raw/day/blog-2026-10-01-they-never-stop-lying.txt)"
+    date: "2026-10-01"
+    ledger: ""
+    note: "the second UPDATE withdraws the 'lying or retarded' label of the first; both recorded; tag RH: rhetoric (quotes-day.md)"
+  # ---- applied to keruru
+  - target: keruru
+    speaker: vox-day
+    quote: "A reader of The Frozen Gene"
+    locator: "'Anti-Natalism and d', para 1 (Q338; held copy sources/raw/day/blog-2026-04-14-anti-natalism-and-d.txt)"
+    date: "2026-04-14"
+    ledger: ""
+    note: "descriptive; the sentence links claudekeruru.substack.com; tag RH: rhetoric (quotes-day.md)"
+  # ---- applied to Gariepy
+  - target: gariepy
+    speaker: vox-day
+    quote: "biologist JF Gariepy"
+    locator: "'Evolution Debate Tonight', para 1 (Q339; held copy sources/raw/day/blog-2019-02-07-evolution-debate-tonight.txt)"
+    date: "2019-02-07"
+    ledger: ""
+    note: "descriptive identity statement; tag RH: rhetoric (quotes-day.md)"
+  - target: gariepy
+    speaker: vox-day
+    quote: "people like Richard Dawkins, Sam Harris, Jordan Peterson, JF Gariepy, Ben Shapiro, Dennis Prager, Sargon of Akkad, and Curtis Doolittle, as well as most e-celebrities. They talk and talk and talk in circles in a manner that is superficially convincing to the average intelligence"
+    locator: "'High Verbal, Low Math', para 7 (Q340; held copy sources/raw/day/blog-2022-03-15-high-verbal-low-math.txt)"
+    date: "2022-03-15"
+    ledger: ""
+    note: "list of ten names under the post title 'High Verbal, Low Math'; the label (title) is applied to the whole list, Gariepy is one name; tag RH: rhetoric (quotes-day.md)"
+  # ---- applied to Ola Hossjer
+  - target: ola-hossjer
+    speaker: vox-day
+    quote: "a Professor of Mathematical Statistics at Stockholm University"
+    locator: "'A Mathematician’s Review', para 1 (Q341; held copy sources/raw/day/blog-2026-09-18-a-mathematicians-review.txt)"
+    date: "2026-09-18"
+    ledger: ""
+    note: "descriptive identity statement (credential); tag RH: rhetoric (quotes-day.md)"
+  # ---- applied to Bill Dembski
+  - target: bill-dembski
+    speaker: vox-day
+    quote: "A significant figure in the Intelligent Design set, William Dembski of the Discovery Institute"
+    locator: "'A Mathematician’s Review', para 1 (Q342; held copy sources/raw/day/blog-2026-09-18-a-mathematicians-review.txt)"
+    date: "2026-09-18"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-day.md)"
+  - target: bill-dembski
+    speaker: pz-myers
+    quote: "they seem to have found each other in an unholy marriage of stupidity"
+    locator: "Myers, Pharyngula 'Vox Day’s amazing ego, and Bill Dembski don’t care' (PM-1), text block 251 of the tag-stripped page (LB-01; held copy sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html)"
+    date: "2026-10-02"
+    ledger: ""
+    note: "entered under both named persons; tag RH: rhetoric (quotes-critics.md)"
+  - target: bill-dembski
+    speaker: pz-myers
+    quote: "Dembski is purportedly a mathematician"
+    locator: "Myers, PM-1, text block 255 of the tag-stripped page (LB-05; held copy sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html)"
+    date: "2026-10-02"
+    ledger: ""
+    note: "credential statement (doubting); tag RH: rhetoric (quotes-critics.md)"
+  # ---- applied to Will Duffy
+  - target: will-duffy
+    speaker: pz-myers
+    quote: "he is disingenuous and dishonest"
+    locator: "Myers, Pharyngula 'Can we be done with Vox Day now?' (PM-2), text block 252 of the tag-stripped page (LB-06; held copy sources/raw/critics/pz-can-we-be-done-with-vox-day-now.html)"
+    date: "2026-10-03"
+    ledger: ""
+    note: "'he' is Will Duffy, named in the same sentence; tag RH: rhetoric (quotes-critics.md)"
+  - target: will-duffy
+    speaker: pz-myers
+    quote: "too much time given to the lying twit"
+    locator: "Myers, PM-2, text block 252 of the tag-stripped page (LB-07; held copy sources/raw/critics/pz-can-we-be-done-with-vox-day-now.html)"
+    date: "2026-10-03"
+    ledger: ""
+    note: "tag RH: rhetoric (quotes-critics.md)"
+  - target: will-duffy
+    speaker: scry-games
+    quote: "Vox and Will(ful Ignorance) Duffy being what they are, I assume it is both."
+    locator: "Scry_Games, r/DebateEvolution thread 1wv4zeg, comment id pddrjbs by Scry_Games (created 2026-10-02) (LB-21; held copy sources/raw/critics/arctic-tree-1wv4zeg.json)"
+    date: "2026-10-02"
+    ledger: ""
+    note: "'it' = 'ignorance and/or dishonesty' in the preceding sentence of the same comment; entered under both named persons; tag RH: rhetoric (quotes-critics.md)"
+  # ---- applied to Mike Griffiths
+  - target: mike-griffiths
+    speaker: will-duffy
+    quote: "Mike Griffiths is a mathematician. He has four master's degrees in science and mathematics."
+    locator: "same stream 6jXiwrcC5PQ (auto-captions), t=00:20:38 (LB-27; held copy sources/raw/critics/yt/6jXiwrcC5PQ.transcript.txt)"
+    date: "2026-09-22"
+    ledger: ""
+    note: "descriptive identity statement (credential); tag RH: rhetoric (quotes-critics.md)"
   # ---- self-descriptions (the speaker is the person)
   - target: dennis-mccarthy
     speaker: dennis-mccarthy

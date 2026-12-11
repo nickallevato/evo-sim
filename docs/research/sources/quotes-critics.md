@@ -935,3 +935,127 @@ Harvested 2026-10-13 under brief `research/checks/briefs/VID-01-operator.md` (ch
 - **GGR-46** | t=01:51:34 | branch A4 | panel | dialectic
   > "Remember how D was one earlier? This goes back to the whole he's trying to give conventional science the bestcase scenario numbers."
   - note: **Credit to Day** (MINOR-7, rule 1): the panel records that Day's d = 1 choice is a concession to the other side, i.e. that he states he is giving conventional science the best case. Same turn as GGR-15 (d should "actually be about 0.45"). Bears on A4 and on the charity question at A4d; the panel grants the intent while disputing the variable.
+
+## LB: Names and labels applied to people (LB-01 to LB-30; D-50 task 4b, filed 2026-12-10)
+Filed for `docs/research/math/described.yaml` from held raw copies (gitignored `sources/raw/`; sha256 of the file in each entry). Every quote is a short excerpt and was checked as a whitespace- and quote-mark-normalised substring of the held text; the printed text is the held text as it stands. Tag (rule RH): rhetoric for every entry (a name, label or identity statement applied to a person); descriptive identity statements are tagged the same way and are not fact-checked here. Both signs are filed. Locators: `text block N` = Nth non-empty block of the tag-stripped HTML page (blocks split at p, li, h, div, blockquote ends and br); `t=HH:MM:SS` = start of the auto-caption chunk; para N of body_html = Nth non-empty block of the Substack API field; Reddit and Discourse items by comment or post id. Auto-captions contain recognition errors.
+
+- **LB-01** | text block 251 of the tag-stripped page | branch adhom | pz-myers `rhetoric`
+  > "they seem to have found each other in an unholy marriage of stupidity"
+  - note: label applied to vox-day, bill-dembski. Myers, Pharyngula 'Vox Day’s amazing ego, and Bill Dembski don’t care' (PM-1); 2026-10-02. entered under both named persons
+  - local copy: `sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html` (sha256 456fdcd9f87ce6135c1e9e08c04a6fd4341b1b050ee5e1849b89134d4c5c9089)
+- **LB-02** | text block 255 of the tag-stripped page | branch adhom | pz-myers `rhetoric`
+  > "Vox Day’s long history of coarse racism and ugly misogyny"
+  - note: label applied to vox-day. Myers, PM-1; 2026-10-02. 
+  - local copy: `sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html` (sha256 456fdcd9f87ce6135c1e9e08c04a6fd4341b1b050ee5e1849b89134d4c5c9089)
+- **LB-03** | text block 259 of the tag-stripped page | branch adhom | pz-myers `rhetoric`
+  > "Vox Day was a slacker who learned nothing in college"
+  - note: label applied to vox-day. Myers, PM-1; 2026-10-02. 
+  - local copy: `sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html` (sha256 456fdcd9f87ce6135c1e9e08c04a6fd4341b1b050ee5e1849b89134d4c5c9089)
+- **LB-04** | text block 273 of the tag-stripped page | branch adhom | pz-myers `rhetoric`
+  > "this is an argument made by an unqualified buffoon who churned it out of a battery of AIs"
+  - note: label applied to vox-day. Myers, PM-1; 2026-10-02. the label is on the person who made the argument (Day); the sentence also characterises the argument, not scored here
+  - local copy: `sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html` (sha256 456fdcd9f87ce6135c1e9e08c04a6fd4341b1b050ee5e1849b89134d4c5c9089)
+- **LB-05** | text block 255 of the tag-stripped page | branch adhom | pz-myers `rhetoric`
+  > "Dembski is purportedly a mathematician"
+  - note: label applied to bill-dembski. Myers, PM-1; 2026-10-02. credential statement (doubting)
+  - local copy: `sources/raw/critics/pz-vox-days-amazing-ego-and-bill-dembski-dont-care.html` (sha256 456fdcd9f87ce6135c1e9e08c04a6fd4341b1b050ee5e1849b89134d4c5c9089)
+- **LB-06** | text block 252 of the tag-stripped page | branch adhom | pz-myers `rhetoric`
+  > "he is disingenuous and dishonest"
+  - note: label applied to will-duffy. Myers, Pharyngula 'Can we be done with Vox Day now?' (PM-2); 2026-10-03. 'he' is Will Duffy, named in the same sentence
+  - local copy: `sources/raw/critics/pz-can-we-be-done-with-vox-day-now.html` (sha256 43fd2696e5295bf2a4e469aa378b8e088574f42cbf6cbdebee31984c788fc749)
+- **LB-07** | text block 252 of the tag-stripped page | branch adhom | pz-myers `rhetoric`
+  > "too much time given to the lying twit"
+  - note: label applied to will-duffy. Myers, PM-2; 2026-10-03. 
+  - local copy: `sources/raw/critics/pz-can-we-be-done-with-vox-day-now.html` (sha256 43fd2696e5295bf2a4e469aa378b8e088574f42cbf6cbdebee31984c788fc749)
+- **LB-08** | text block 252 of the tag-stripped page | branch adhom | pz-myers `rhetoric`
+  > "two smart educated people have a conversation"
+  - note: label applied to erica, zach-hancock. Myers, PM-2; 2026-10-03. positive label; the two are Erica and Hancock (the video Myers links); entered under both
+  - local copy: `sources/raw/critics/pz-can-we-be-done-with-vox-day-now.html` (sha256 43fd2696e5295bf2a4e469aa378b8e088574f42cbf6cbdebee31984c788fc749)
+- **LB-09** | text block 252 of the tag-stripped page | branch adhom | pz-myers `rhetoric`
+  > "He has donned the armor of impenetrable narcissism."
+  - note: label applied to vox-day. Myers, Pharyngula 'Vox Day responds to my criticism of his refutation of evolution' (PM-3); 2026-10-04. 
+  - local copy: `sources/raw/critics/pz-vox-day-responds-to-my-criticism-of-his-refutation-of-evolution.html` (sha256 10366af4018a335c9d24c6dc9914059c54fe6ea545fafa2bcc131de866099256)
+- **LB-10** | t=02:26:54 | branch adhom | erica `rhetoric`
+  > "Vox Day is one of the worst people I've covered on this channel. He is unambiguously a raging racist, giga misogynist, and clinical narcissist."
+  - note: label applied to vox-day. Gutsick Gibbon video _Vu0ZVVjwHc 'No, Vox Day’s AI-Generated Books Did Not Debunk Evolution' (GG-3; auto-captions); 2026-10-03. captions as printed; the same sentence is relayed by Day on 2026-10-04
+  - local copy: `sources/raw/critics/yt/_Vu0ZVVjwHc.transcript.txt` (sha256 96109519df99f1631d42b94b1f8618e48714ec3fff9afd76481544afac482eb1)
+- **LB-11** | t=02:55:40 | branch adhom | erica `rhetoric`
+  > "there's no ambiguity here. Vox day/ Theodore Beiel is racist and also a misogynist."
+  - note: label applied to vox-day. GG-3 (auto-captions); 2026-10-03. 'Beiel' as in the captions
+  - local copy: `sources/raw/critics/yt/_Vu0ZVVjwHc.transcript.txt` (sha256 96109519df99f1631d42b94b1f8618e48714ec3fff9afd76481544afac482eb1)
+- **LB-12** | t=03:17:54 | branch adhom | erica `rhetoric`
+  > "What a loser."
+  - note: label applied to vox-day. GG-3 (auto-captions); 2026-10-03. said after a clip of Day's words 'I have no peers'
+  - local copy: `sources/raw/critics/yt/_Vu0ZVVjwHc.transcript.txt` (sha256 96109519df99f1631d42b94b1f8618e48714ec3fff9afd76481544afac482eb1)
+- **LB-13** | text block 16 of the tag-stripped page | branch adhom | camestros-felapton `rhetoric`
+  > "Day has become something of a has been."
+  - note: label applied to vox-day. Camestros Felapton, 'Reading Vox Day So You Don’t Have To 2026 [1]' (CF-1); 2026-01-24. 
+  - local copy: `sources/raw/critics/ca-part1.html` (sha256 3817c19378d4abab76e6915fb07e961d34e736407a0f1e7fb09d35659d7fb6ee)
+- **LB-14** | text block 21 of the tag-stripped page | branch adhom | camestros-felapton `rhetoric`
+  > "he may well be a more outside-the-box thinker than other racist dipshits"
+  - note: label applied to vox-day. Camestros Felapton, 'Reading Vox Day So You Don’t Have To 2026 [3]' (CF-3); 2026-01-28. 'other racist dipshits' (a class that includes Day by the comparison)
+  - local copy: `sources/raw/critics/ca-part3.html` (sha256 53d727ee440e3e6c31ed80da30fb6e6092268c6d0e546d27901e2ffb20a7fb4a)
+- **LB-15** | para 8 of body_html | branch adhom | dennis-mccarthy `rhetoric`
+  > "the uber-controversial Vox Day"
+  - note: label applied to vox-day. McCarthy, 'Why Probability Zero is Wrong About Evolution' (free repost, MC-1); 2026-09-11. 
+  - local copy: `sources/raw/critics/mccarthy-why-probability-zero-is-wrong-about-0d1.json` (sha256 d7d808a392292f4ddc10def15d4f35ed8089d4dcbab29b34ef9e709b01ebec3e)
+- **LB-16** | post id 274423 by Nesslig20 (2026-10-05) | branch adhom | nesslig20 `rhetoric`
+  > "Vox is also a white supremacist, in addition to a completed bingo-card of all kinds of bigotry."
+  - note: label applied to vox-day. Nesslig20, Peaceful Science, 'Response to Will Duffy Part II' (PS-2); 2026-10-05. 
+  - local copy: `sources/raw/critics/ps-topic-18095.json` (sha256 7cdf7fc687a97832bb2b270bad2406e1b2a5ca18d7eca87f14ef4040d898afd2)
+- **LB-17** | comment id pcovtvf by DarwinZDF42 (created 2026-09-29) | branch adhom | darwinzdf42 `rhetoric`
+  > "Everything about this is pathetic. God what a loser."
+  - note: label applied to vox-day. DarwinZDF42, r/DebateEvolution thread 1wss2wj (RE-1); 2026-09-29. the sentence precedes 'Beale ignores recombination ...' in the same comment; 'a loser' is read as Day (Beale)
+  - local copy: `sources/raw/critics/arctic-tree-1wss2wj.json` (sha256 fc57f7617202c57df836576cb2d6e7b5da00dc63afb5f966931b9d01eab3f4e8)
+- **LB-18** | comment id pd9n2zh by DarwinZDF42 (created 2026-10-01) | branch adhom | darwinzdf42 `rhetoric`
+  > "like all rightwing blowhards, you’re a coward"
+  - note: label applied to vox-day. DarwinZDF42, r/DebateEvolution thread 1wv4zeg (RE-12 thread); 2026-10-01. addressed to 'Theodore' (Beale), who is asked to comment
+  - local copy: `sources/raw/critics/arctic-tree-1wv4zeg.json` (sha256 ed4b783e2df5d5ac1b6584625b1f47fe058649e0252f00b46c17c79a1524f734)
+- **LB-19** | comment id pd8u9w1 by CrisprCSE2 (created 2026-10-01) | branch adhom | crisprcse2 `rhetoric`
+  > "Oh, a racist AND a victim of AI psychosis?"
+  - note: label applied to vox-day. CrisprCSE2, r/DebateEvolution thread 1wv4zeg; 2026-10-01. 
+  - local copy: `sources/raw/critics/arctic-tree-1wv4zeg.json` (sha256 ed4b783e2df5d5ac1b6584625b1f47fe058649e0252f00b46c17c79a1524f734)
+- **LB-20** | comment id pded54t by CrisprCSE2 (created 2026-10-02) | branch adhom | crisprcse2 `rhetoric`
+  > "VD says it's 10% different. Because he's an idiot."
+  - note: label applied to vox-day. CrisprCSE2, r/DebateEvolution thread 1wv4zeg; 2026-10-02. 
+  - local copy: `sources/raw/critics/arctic-tree-1wv4zeg.json` (sha256 ed4b783e2df5d5ac1b6584625b1f47fe058649e0252f00b46c17c79a1524f734)
+- **LB-21** | comment id pddrjbs by Scry_Games (created 2026-10-02) | branch adhom | scry-games `rhetoric`
+  > "Vox and Will(ful Ignorance) Duffy being what they are, I assume it is both."
+  - note: label applied to vox-day, will-duffy. Scry_Games, r/DebateEvolution thread 1wv4zeg; 2026-10-02. 'it' = 'ignorance and/or dishonesty' in the preceding sentence of the same comment; entered under both named persons
+  - local copy: `sources/raw/critics/arctic-tree-1wv4zeg.json` (sha256 ed4b783e2df5d5ac1b6584625b1f47fe058649e0252f00b46c17c79a1524f734)
+- **LB-22** | comment id pct9h22 by Gutsick_Gibbon (created 2026-09-29) | branch adhom | erica `rhetoric`
+  > "vox day is such a loser lmao"
+  - note: label applied to vox-day. Reddit account Gutsick_Gibbon, r/DebateEvolution thread 1wss2wj; 2026-09-29. the account name is taken as Erica's, as in quotes-critics.md RE-12
+  - local copy: `sources/raw/critics/arctic-tree-1wss2wj.json` (sha256 fc57f7617202c57df836576cb2d6e7b5da00dc63afb5f966931b9d01eab3f4e8)
+- **LB-23** | comment id pd92f9r by Fearless_Oil5750 (created 2026-10-01) | branch adhom | fearless-oil5750 `rhetoric`
+  > "You are FAR better as a “creationist-whisperer” than I am"
+  - note: label applied to erica. Fearless_Oil5750, r/DebateEvolution thread 1wv4zeg; 2026-10-01. positive label, written by a commenter who says he is on her side and is recorded in people.yaml on the Day side
+  - local copy: `sources/raw/critics/arctic-tree-1wv4zeg.json` (sha256 ed4b783e2df5d5ac1b6584625b1f47fe058649e0252f00b46c17c79a1524f734)
+- **LB-24** | para 2 of body_html | branch adhom | bill-dembski `rhetoric`
+  > "Vox Day has worked as a novelist, nonfiction author, publisher, game designer, technology entrepreneur, musician, cultural commentator, and long-running blogger."
+  - note: label applied to vox-day. Dembski, 'Vox Day Interview on Evolutionary Theory' (DM-1), introduction; 2026-09-28. descriptive identity statement
+  - local copy: `sources/raw/critics/dembski-interview.json` (sha256 7f480c40ab771d47b626a3c807aea3b2412a8e61e3e72ec88ef253d04b9acc96)
+- **LB-25** | para 6 of body_html | branch adhom | tree-of-woe `rhetoric`
+  > "before you were the Internet Superintelligence, you were also a Billboard-topping music producer and a game designer"
+  - note: label applied to vox-day. Tree of Woe, 'Why is the Probability Zero?' (TW-1), interview question; 2026-01-08. interviewer addressing Day; 'Internet Superintelligence' is the interviewer's epithet
+  - local copy: `sources/raw/critics/treeofwoe.json` (sha256 e76200def4a9b3448087ccc30a66a4a9e8484a77062a0e0faf55db1ea07ad3c4)
+- **LB-26** | t=00:18:52 | branch adhom | will-duffy `rhetoric`
+  > "he's an economist. Uh, he's a video game designer. He's a publisher. He is an author."
+  - note: label applied to vox-day. Gutsick Gibbon live stream 6jXiwrcC5PQ 'Teaching Famous Creationist Will Duffy Evolutionary Theory (LIVE) Human Evolution #2' (auto-captions), Duffy's presentation; 2026-09-22. descriptive identity statement; speaker is Duffy presenting (the turn in which he says 'I discovered a very interesting man')
+  - local copy: `sources/raw/critics/yt/6jXiwrcC5PQ.transcript.txt` (sha256 67a18fa72901603972dfa3220c2a829df8390bd40f16ef3e3613063dae43664c)
+- **LB-27** | t=00:20:38 | branch adhom | will-duffy `rhetoric`
+  > "Mike Griffiths is a mathematician. He has four master's degrees in science and mathematics."
+  - note: label applied to mike-griffiths. same stream 6jXiwrcC5PQ (auto-captions); 2026-09-22. descriptive identity statement (credential)
+  - local copy: `sources/raw/critics/yt/6jXiwrcC5PQ.transcript.txt` (sha256 67a18fa72901603972dfa3220c2a829df8390bd40f16ef3e3613063dae43664c)
+- **LB-28** | text block 193 of the tag-stripped page | branch adhom | Hilbert (commenter on the Dembski thread) `rhetoric`
+  > "Everybody else here, including Vox (unfortunately), is just a fantasist"
+  - note: label applied to vox-day. Day blog 'The Irrelevance of EES' (RF-18 post), repost of Hilbert's comment; 2026-10-09. relayed by Day (rule U); Hilbert's comment dated 2026-10-08 per RF-18
+  - local copy: `sources/raw/refresh-2026-10-09b/day-post-2026-10-09-the-irrelevance-of-ees/page.html` (sha256 eb95a166533bfa6d08a55c6e7be7edf218f1867f4a029a76404f00ac0a67d4d4)
+- **LB-29** | text block 194 of the tag-stripped page | branch adhom | Hilbert (commenter on the Dembski thread) `rhetoric`
+  > "Tell me you’re a fanatical crank on a religious mission without telling me"
+  - note: label applied to vox-day. Day blog 'The Irrelevance of EES' (RF-18 post), repost of Hilbert's comment; 2026-10-09. relayed by Day (rule U)
+  - local copy: `sources/raw/refresh-2026-10-09b/day-post-2026-10-09-the-irrelevance-of-ees/page.html` (sha256 eb95a166533bfa6d08a55c6e7be7edf218f1867f4a029a76404f00ac0a67d4d4)
+- **LB-30** | text block 195 of the tag-stripped page | branch adhom | Hilbert (commenter on the Dembski thread) `rhetoric`
+  > "I said some of your expressions made you sound like a fanatical amateur and fantasist. Because I thought you weren’t one. But as it turns out, you actually are one."
+  - note: label applied to vox-day. Day blog 'The Irrelevance of EES' (RF-18 post), repost of Hilbert's comment; 2026-10-09. relayed by Day (rule U)
+  - local copy: `sources/raw/refresh-2026-10-09b/day-post-2026-10-09-the-irrelevance-of-ees/page.html` (sha256 eb95a166533bfa6d08a55c6e7be7edf218f1867f4a029a76404f00ac0a67d4d4)
