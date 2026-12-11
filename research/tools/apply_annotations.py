@@ -7,7 +7,7 @@ Usage (repo root): research/.venv/bin/python -I research/tools/apply_annotations
 Only mapping keys are accepted (no verdicts, no statuses, no numbers):
   family, variables, variables_missing, evidence, evidence_loc, required_tier, required_reason, literature
 literature may hold: math, experiment, related (bib-literature keys), candidates (free-text citations not yet in bib),
-search (where and when the search was done), reproduces is NOT accepted here (it needs a record change: math team).
+search (where and when the search was done), reproduces (paper equation/table -> record assert; only with the record change in the same commit, MATH-TEAM.md).
 Each key is appended at the end of the object's block as text; an object that already has the key is refused
 unless --replace is given. Validation: every id exists; evidence ids are R4 files; variables are parameters.yaml keys;
 literature math/experiment/related are bib-literature keys; the result still parses and math_map --lint passes.
@@ -22,7 +22,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 OBJ = ROOT / "docs/research/math/objects.yaml"
 ALLOWED = {"family", "variables", "variables_missing", "evidence", "evidence_loc", "evidence_rejected", "required_tier", "required_reason", "literature"}
-LIT = {"math", "experiment", "related", "candidates", "search"}
+LIT = {"math", "experiment", "related", "candidates", "search", "reproduces"}
 
 
 def pkeys():
