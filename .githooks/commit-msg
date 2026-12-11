@@ -7,7 +7,13 @@ msg="$1"
 head -1 "$msg" | grep -q '^Merge ' && exit 0
 tags=$(git interpret-trailers --parse < "$msg" | sed -n 's/^Gap: *//p' | tr ',' ' ')
 if [ -z "$tags" ]; then
-  echo "commit-msg: missing 'Gap: <ID>' trailer. Open items:" >&2
+  if grep -q '^Gap: ' "$msg"; then
+    echo "commit-msg: a 'Gap:' line is present but not in the final trailer block." >&2
+    echo "Put Gap:, Co-Authored-By: and Claude-Session: together as the LAST lines, after one blank line," >&2
+    echo "with NO blank line between them. Write the message to a file and use 'git commit -F <file>'." >&2
+    exit 1
+  fi
+  echo "commit-msg: missing 'Gap: <ID>' trailer (last block of the message). Open items:" >&2
   research/.venv/bin/python -I research/tools/exit_gap.py --workable >&2
   exit 1
 fi

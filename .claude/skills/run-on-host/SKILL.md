@@ -1,10 +1,10 @@
 ---
 name: run-on-host
-description: Launch, check and collect a pre-registered evo-sim run on na-workhorse (or builder). Use whenever a check script must run off the workstation.
+description: Launch, check and collect a pre-registered evo-sim run on builder (first, D-69) or na-workhorse. Use whenever a check script must run off the workstation.
 ---
 # Run a pre-registered check on a compute host
 
-No computation on the workstation beyond one process, under 500 MB, under a minute. Everything else runs on `na-workhorse` (12 cores, 14 GB). `builder` (`na@builder`, 8 cores, 5 GB) has **no scipy** in its venv; scripts that import scipy cannot run there until the owner approves installing the pinned requirements.
+No computation on the workstation beyond one process, under 500 MB, under a minute. Everything else runs on **`builder` first** (D-69, 2026-12-11; `na@builder`, 8 vCPU, ~7.8 GB, at most 6 workers; its venv has scipy 1.18.1 as of 2026-12-11), or on `na-workhorse` (12 cores, 14 GB, shared with the owner's own jobs) for jobs needing more RAM. (Older note, superseded: builder had **no scipy** in its venv; scripts that import scipy cannot run there until the owner approves installing the pinned requirements.
 
 ## Before launch
 1. The script's commit is pushed (`git log origin/research -1 -- <script>`). Pre-run notes and post hoc fixes are separate, pushed commits.
