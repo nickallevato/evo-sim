@@ -1,0 +1,151 @@
+{
+  "id": "M-506",
+  "date": "2026-12-10",
+  "script": "docs/research/math/records/M-506.py",
+  "script_sha256": "39a034f4bde825737ac647e71b7f37a6c77eddb4ce8edc369e45105477737976",
+  "object": "M-506",
+  "inputs": [
+    {
+      "name": "Ne",
+      "value": [
+        500,
+        200
+      ],
+      "cite": "Z23034852 Table 1b (500); Scenario 1 (200)"
+    },
+    {
+      "name": "T (generations)",
+      "value": [
+        5000,
+        3333,
+        25000
+      ],
+      "cite": "Table 1b; Scenario 3; Scenario 1"
+    },
+    {
+      "name": "mu_b per locus per generation",
+      "value": [
+        1e-08,
+        1e-06
+      ],
+      "cite": "Z23034852 sec. 2.1 ('typical', 'generously high')"
+    },
+    {
+      "name": "K_new",
+      "value": [
+        10,
+        30
+      ],
+      "cite": "compute-manifest.md sec. 7 band"
+    },
+    {
+      "name": "registered threshold",
+      "value": 0.05,
+      "cite": "research/checks/f8b_m506_reachability.py docstring (836ab5c)"
+    }
+  ],
+  "values": {
+    "ln_2Ne_500": 6.9078,
+    "s_min_coefficient_Ne500": 13.8155,
+    "s_min_table1b": {
+      "5": 0.0138,
+      "12": 0.0332,
+      "21": 0.058,
+      "27": 0.0746,
+      "28": 0.0774,
+      "6": 0.0166
+    },
+    "s_min_K10_T5000": 0.0276,
+    "sweep_time_Ne500": {
+      "0.01": 1382,
+      "0.05": 276,
+      "0.1": 138,
+      "0.009": 1535
+    },
+    "bound_max_s_lt_0.01": 3.636e-05,
+    "bound_argmax": [
+      500,
+      25000,
+      1e-06,
+      0.009,
+      10
+    ],
+    "bound_s_0.01_edge": 8.235e-05,
+    "bound_s_0.1_T5000_K10": 0.005656,
+    "cells_at_or_over_0.05": [
+      [
+        200,
+        25000,
+        1e-06,
+        0.1,
+        10
+      ],
+      [
+        500,
+        25000,
+        1e-06,
+        0.05,
+        10
+      ],
+      [
+        500,
+        25000,
+        1e-06,
+        0.05,
+        30
+      ],
+      [
+        500,
+        25000,
+        1e-06,
+        0.1,
+        10
+      ],
+      [
+        500,
+        25000,
+        1e-06,
+        0.1,
+        30
+      ]
+    ],
+    "critic_band_reachable": false
+  },
+  "post_hoc": {
+    "day_wait_generations": {
+      "1e-08": 100000,
+      "1e-06": 1000
+    },
+    "wait_for_fixing_copy_mu_1e-6_Ne500": {
+      "0.005": 100496,
+      "0.009": 56057,
+      "0.01": 50502,
+      "0.05": 10508,
+      "0.1": 5517
+    },
+    "ratio_fixing_over_day": {
+      "0.005": 100.5,
+      "0.009": 56.06,
+      "0.01": 50.5,
+      "0.05": 10.51,
+      "0.1": 5.52
+    },
+    "wait_for_fixing_copy_mu_1e-8_s_0.01": 5050000.0,
+    "scenario1_P_both_done_by_T": {
+      "1e-08": 1.316e-07,
+      "1e-06": 0.00127
+    }
+  },
+  "positions": {
+    "day": {
+      "reading": "s_min is a floor; waiting time makes the real s_min higher",
+      "holds": "inside E2's own ranges (new mutations only, Ne 200-500, mu_b <= 1e-6) no s < 0.01 completes K_new >= 10 sweeps by T with probability above 8.23e-05, even with sweep time set to zero"
+    },
+    "critic": {
+      "reading": "parallel loci and the B0.4 factor lower the required s",
+      "holds": "parallelism is granted in full and sweep time is ignored, and it is still not reached, so the binding term is mutation supply set by E2's inputs (Ne, mu_b, new mutations only), not the s zones: even s = 0.1 completes K_new = 10 by T = 5,000 with probability 0.00566"
+    }
+  },
+  "notes": "The paper's s_min arithmetic holds. The bound is analytic (Poisson supply 2 Ne mu_b, Kimura u, independent loci) and generous to the critic side; a simulation inside E2's ranges could not reach the critic band, so none was registered (ST-05). Day's 1/(2 Ne mu_b) is the wait for an arising copy; the wait for a copy that fixes is longer by 1/u (50.5x at s = 0.01), which lengthens the wait in the direction Day draws (post hoc; slip, not a verdict move; R4-F8b.md).",
+  "check": "research/checks/results/R4-F8b.md"
+}
