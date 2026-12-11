@@ -1438,3 +1438,14 @@ Purpose: the certainty definitions, the five downgrading and three upgrading dom
 > - id: GC-66; locator: Table 5.9 (row flattened by text extraction); role: upgrade: very large effect, threshold; note: factor of 5
 > "it is possible that stroke - much more vulnerable to biased judgments - will be rated down for risk of bias, whereas all-cause mortality will not."
 > - id: GC-67; locator: section 5, Example 1; role: domain: risk of bias, by vulnerability of the outcome; note: basis for counting non-blind same-model review only where a judgement decides the verdict
+
+## FMnull-S4 integration quotes (Scally 2012 fidelity), 2026-12-11
+
+Scally et al., Nature 483:169-175 (PMC3303130), section "Incomplete lineage sorting and selection". Checked 2026-12-11 against the Europe PMC full-text XML of PMC3303130 (`sources/raw/pmc-scally2012-epmc-2026-12-11/ft.xml`, sha256 `269037b86a23acec77a0eabf8ff585efc202677a61b8cd9266329e1452e37b0e`; the pmc.ncbi.nlm.nih.gov page returned a bot challenge, `pmc-scally2012-2026-12-11/page.html`, sha256 `fe498854dfa4f45157c6adc0ab1a095699815fea36d5ed7a9e1eec6330c556bd`, no text). All three sentences matched the held local copy (`Scally2012.txt`, sha256 `3bc497df8eb6149bcbf66d1826ad0a4e448b7eb2ddbc61ab99ab04492092c699`) exactly.
+
+> "Across the genome we find 30% of bases exhibiting ILS, with no significant difference between the number sorting as ((H,G),C) and ((C,G),H)."
+> - id: SCAL-1; locator: Results, ILS and selection, para 1; role: N; note: cited by R4-FMnull-S4 section 6a (S4-A match)
+> "However, the fraction of ILS varies with respect to genomic position (Fig. 2a) by more than expected under a model of genome-wide neutral evolution (Fig. SF5.1)."
+> - id: SCAL-2; locator: Results, ILS and selection, para 1; role: N; note: cited by R4-FMnull-S4 section 6a (S4-R match at 1 Mbp)
+> "Each vertical blue line represents the fraction of ILS between human, chimpanzee and gorilla estimated in a 1 Mbp region."
+> - id: SCAL-3; locator: Fig. 2a caption; role: N; note: scale at which Scally reports the variation

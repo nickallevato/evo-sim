@@ -230,6 +230,8 @@ et al., "Insights into hominid evolution from the gorilla genome sequence", *Nat
 caption line 195; grepped in the fix pass, 2026-12-11). **To be checked against the PMC text at filing** (operator,
 later; not fetched here):
 
+*Checked at integration, 2026-12-11:* all three sentences below match the Europe PMC full text of PMC3303130 exactly (sha256 `269037b8...e37b0`; the pmc.ncbi.nlm.nih.gov page itself returned a bot challenge). Filed as `SCAL-1..3` in `quotes-literature.md`.
+
 - "Across the genome we find 30% of bases exhibiting ILS, with no significant difference between the number sorting as
   ((H,G),C) and ((C,G),H)."
 - "However, the fraction of ILS varies with respect to genomic position (Fig. 2a) by more than expected under a model of
