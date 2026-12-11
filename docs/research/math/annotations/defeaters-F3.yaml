@@ -1,0 +1,668 @@
+# F3 (D-49 W1): which math object(s) each defeater attacks. Map only; computes nothing, moves no verdict.
+# Source: docs/research/argmap/defeaters.yaml (490 rows), docs/research/argmap/standard-forms.md; objects: docs/research/math/objects.yaml.
+# Method: for each defeater, the objects reachable from the target and attacker nodes (objects.yaml `used_by`, and `evidence: R4-<check>`
+# for chk: nodes) were taken as candidates, then kept only where the defeater's note and target_part engage the object's statement.
+# `objects: []` with a reason where none applies (rule audits, bookkeeping on a review fix pass). Rows for review defeaters (rev:) and
+# check defeaters (chk:) are tagged with the object(s) the reviewed check computes. Argmap files are not edited.
+# Two sections: `defeaters:` (dNNN -> objects, basis) and `forms:` (standard-forms.md node id -> union of objects of the defeaters that
+# target it; `defeaters: []` = node is not attacked in defeaters.yaml; `objects: []` then means not derived here).
+# Judgement calls: the object list is the audit's reading of the defeater, not the defeater author's own tag.
+
+defeaters:
+  d002: {objects: [M-503, M-929, M-003], basis: "Attacks which counting rule defines an LTEE fixation (snapshot/correction estimator, -906 and 38 to 0), hence the G_f provenance"}
+  d003: {objects: [M-005, M-006], basis: "G_f is an average that includes faster fixations, so 'fastest rate' and the a fortiori ceiling step fail"}
+  d004: {objects: [M-015, M-505], basis: "Tenfold slip in the s6.4 supermutator arithmetic (3,840 vs 38,400); mutator-sexual transfer argument"}
+  d005: {objects: [M-012, M-711], basis: "Factor of two between lineages; Duffy 180 comparison"}
+  d006: {objects: [M-011, M-009], basis: "Base pairs inside structural variants counted as separate fixation events (unit of the requirement, 410M headline)"}
+  d007: {objects: [M-013, M-107, M-121], basis: "Whether d is defined and whether it would have changed over human history"}
+  d008: {objects: [M-007, M-006, M-103], basis: "Per-genome mutation supply and genome size differ by orders of magnitude; bacterial rate not a ceiling without scaling"}
+  d010: {objects: [M-007, M-011, M-006], basis: "After scaling for per-genome supply and counting SNV events, achievable is about required"}
+  d011: {objects: [M-011, M-009], basis: "The 11.7 factor is bases counted as events (unit of the requirement)"}
+  d012: {objects: [M-006, M-916], basis: "LTEE neutral supply is small (neutral clock arithmetic), so 'unlimited mutation supply' fails as a ceiling premise"}
+  d013: {objects: [M-505, M-007], basis: "Mutator sublinearity (8.5-17x for 100x) against linear supply scaling"}
+  d014: {objects: [M-017, M-505], basis: "Human-parameter rate of one fixation per 27,600 effective generations against supply-parity scaling"}
+  d015: {objects: [M-103, M-006], basis: "Clonal LTEE vs sexual humans: recombination and interference decide whether the LTEE rate transfers as a ceiling"}
+  d016: {objects: [M-007, M-003], basis: "E. coli figure cited for its fixation rate, not its mutation rate (provenance and units of the supply comparison)"}
+  d017: {objects: [M-221, M-209], basis: "Rhetorical finality ('flat-out wrong') against the critics' k = mu; dialectical core is the N vs Ne question"}
+  d018: {objects: [M-202, M-219], basis: "Empty-pipe route to rebut the full-pipe account of divergence (start state, pairwise divergence)"}
+  d019: {objects: [M-209, M-113], basis: "N/Ne route: fixation probability 1/(2Ne) vs 1/(2N)"}
+  d020: {objects: [M-202, M-201], basis: "Start state of the ancestral pipeline; empty-start premise of the finite-window count"}
+  d021: {objects: [M-207, M-115], basis: "Whether the pipe can fill in the lineage window so that the steady state F1 relies on is reached"}
+  d022: {objects: [M-212, M-209, M-914], basis: "McCarthy's model corrected to census supply and 1/(2Ne) (8.25 fixations)"}
+  d023: {objects: [M-211], basis: "Circularity of Ne = 10,000 (from theta = 4 Ne mu, presupposing k = mu)"}
+  d024: {objects: [M-219, M-201], basis: "Observed quantity is pairwise divergence D = 2muT + theta_anc, not the empty-start fixed count"}
+  d025: {objects: [M-111, M-201], basis: "Steady state k = mu against the finite-window empty-start count"}
+  d026: {objects: [M-111, M-112, M-205], basis: "k = mu in every population against the census ceiling and species-lifespan limits"}
+  d027: {objects: [M-209, M-111], basis: "k = mu independent of N (supply 2N mu, fixation 1/(2N))"}
+  d028: {objects: [M-212], basis: "Neutral fixation count 22.5M over 9 My as product of mutation count and fixation probability"}
+  d029: {objects: [M-209, M-113], basis: "Fixation probability 1/20,000 = 1/(2N)"}
+  d030: {objects: [M-212, M-209], basis: "About one neutral fixation per generation (2N mu x 1/(2N))"}
+  d031: {objects: [M-209, M-212], basis: "2N new neutral alleles x 1/(2N)"}
+  d032: {objects: [M-212, M-213], basis: "76 per generation x 2 x 252,000 neutral count; haploid/diploid and lineage factors"}
+  d033: {objects: [M-209, M-212], basis: "Neutral substitution rate equals the mutation rate (N vs Ne in supply and fixation)"}
+  d034: {objects: [M-212, M-713], basis: "A selection-free neutral count accounts for the required differences; F_max has no mutation term"}
+  d035: {objects: [M-212], basis: "7.2M neutral differences, a neutral-count product (secondhand, truncated)"}
+  d036: {objects: [M-209, M-212], basis: "k = mu_G with no N/Ne factor"}
+  d037: {objects: [M-212, M-213], basis: "k = 75, 37.8M neutral fixed differences (genome-size and lineage factors)"}
+  d038: {objects: [M-209, M-212], basis: "k = mu_G"}
+  d039: {objects: [M-201, M-203, M-212], basis: "~9.7M neutral over 252,000 generations; window long relative to the 4Ne fixation time"}
+  d040: {objects: [M-209, M-212], basis: "38.4 per generation = mu_G"}
+  d041: {objects: [M-209, M-111], basis: "Neutral mutations reach fixation at the rate they arrive"}
+  d043: {objects: [M-209, M-212], basis: "An ally's neutral count uses census N in both supply and fixation terms"}
+  d044: {objects: [M-202, M-219], basis: "Pipeline full at the split (start state; standing ancestral variation)"}
+  d045: {objects: [M-202, M-201], basis: "Full pipeline at the split, against the numerical empty-start application"}
+  d046: {objects: [M-109, M-219, M-201], basis: "Ancestral polymorphism (1.44M) against the empty-pipe deficit (2.4M)"}
+  d047: {objects: [M-109, M-219], basis: "Treating all differences as post-split mutations; ancestral polymorphism contribution"}
+  d048: {objects: [M-202, M-712], basis: "A model with no standing variation predicts none is observed; serial-model prediction for segregating variation"}
+  d049: {objects: [M-706, M-712], basis: "Strictly serial reading of fixation predicts almost no standing variation"}
+  d050: {objects: [M-209, M-113], basis: "New neutral mutation starts at 1/(2N); frequency is a martingale"}
+  d051: {objects: [M-209, M-113], basis: "Cited source gives U = 1/(2N) for a neutral gene"}
+  d052: {objects: [M-209, M-216], basis: "Exact chains give P_fix = 1/(2N_census); sweepstakes covariance assumption"}
+  d053: {objects: [M-303, M-308], basis: "Zero fixations as falsification vs prediction; composition of the aDNA fixation counts"}
+  d054: {objects: [M-301], basis: "Panel ascertainment on present-day variable sites"}
+  d055: {objects: [M-301, M-302], basis: "New substitutions cannot register on a panel built from present-day polymorphism; window expectation"}
+  d056: {objects: [M-301], basis: "Direction of the ascertainment bias (favours detecting recent fixations)"}
+  d058: {objects: [M-307, M-211], basis: "Temporal Ne varied 3.3-4.6-fold across the Holocene; constant Ne ~ 1e4 not given"}
+  d059: {objects: [M-303], basis: "Neutral expectation for an intermediate-frequency locus over 240 generations (~1e-29)"}
+  d060: {objects: [M-211, M-307], basis: "Ne ~ 1e4 from theta = 4 Ne mu vs a drift-variance Ne near 2"}
+  d061: {objects: [M-307, M-211], basis: "Temporal-method Ne (8,139; 9,835) uses no mu or coalescent"}
+  d062: {objects: [M-307], basis: "Reading drift-variance numbers as Ne near 2 vs a fold-change"}
+  d063: {objects: [M-415], basis: "Whether the biologists supplied a quantitative reply to the Wistar mathematicians"}
+  d064: {objects: [M-415], basis: "Wistar critiques refuted; addresses Wistar, not MITTENS"}
+  d065: {objects: [M-403], basis: "Measured frequency of function in random sequences (~1 in 5e23) vs Axe 1e-77"}
+  d066: {objects: [M-403], basis: "Functional proteins recovered from 6e12 random 80-mers; prevalence of function"}
+  d067: {objects: [M-221, M-415], basis: "Rhetorical dismissal of Rosenhouse's book ('objectively bad'); dialectical core is whether a quantitative reply exists"}
+  d068: {objects: [M-404, M-401], basis: "Protein-space geometry and ruggedness vs Eden's combinatorics"}
+  d069: {objects: [M-404, M-401], basis: "Same, against Day's use of Eden's space size"}
+  d070: {objects: [M-408], basis: "Success of simulations of evolution as evidence against Schutzenberger (fitness-mapping provenance)"}
+  d071: {objects: [M-415, M-408], basis: "Ch.6 (protein space, Weasel, NFL) as the answer to the Wistar challenges"}
+  d072: {objects: [M-415], basis: "Developments since 1966 and whether a serious reply was given"}
+  d073: {objects: [M-415], basis: "Rosenhouse ch.4 gives no quantitative refutation"}
+  d074: {objects: [M-415, M-401], basis: "No citations or studies named against Eden's argument"}
+  d075: {objects: [M-408], basis: "Provenance of the fitness mapping: evolutionary algorithms have designed fitness functions"}
+  d076: {objects: [M-407], basis: "Ulam's 'not the problem' remark and the twenty-questions comparison; Ulam sided with Eden"}
+  d077: {objects: [M-415, M-404], basis: "Lewontin's admission on continuity bears on local landscape ruggedness; whether a quantitative reply was supplied"}
+  d078: {objects: [M-404, M-415], basis: "Wald: changes that do not markedly change properties (ruggedness); no quantitative reply"}
+  d079: {objects: [M-405, M-415], basis: "Crosby on viable intermediates (path viability)"}
+  d080: {objects: [M-404, M-415], basis: "Waddington's summary as assertion without data (landscape continuity)"}
+  d081: {objects: [M-415], basis: "Mayr's retreat to an argument from existence; no quantitative reply"}
+  d082: {objects: [M-415], basis: "No biologist produced a calculation contradicting the mathematicians"}
+  d083: {objects: [M-404, M-403], basis: "Deep mutational scanning shows rugged landscapes; fraction of function-preserving single changes"}
+  d084: {objects: [M-408], basis: "Programmer-designed fitness function in every evolutionary algorithm"}
+  d085: {objects: [M-415], basis: "Eden demanded the math and Waddington could not supply it"}
+  d086: {objects: [M-402, M-401], basis: "10^52 counts protein molecules that ever existed, not distinct functional proteins"}
+  d087: {objects: [M-405, M-407], basis: "Path length, not search size, is the issue (twenty questions vs viable paths)"}
+  d089: {objects: [M-407, M-401], basis: "Random construction is not the problem; selection sieves (sequence space size and search model)"}
+  d090: {objects: [M-407, M-401], basis: "Same, against Day's use of Eden's sequence space"}
+  d091: {objects: [M-409], basis: "Ulam serial improvement time: gamma = 1e-6 and simultaneity of improvements"}
+  d092: {objects: [M-408], basis: "Built-in matching in simulations (fitness mapping provenance)"}
+  d093: {objects: [M-407, M-401], basis: "Twenty questions: under 1,250 steps reach a specified protein"}
+  d094: {objects: [M-407, M-401], basis: "Same, against Day's use of Eden's 10^325 space"}
+  d095: {objects: [M-411], basis: "Weasel under population genetics: per-letter fixation time at s = 0.001 gives 540,000 generations"}
+  d096: {objects: [M-411, M-408], basis: "Weasel off by about 11,000x for its purpose; fitness mapping built in"}
+  d097: {objects: [M-504, M-003], basis: "LTEE counts include hitchhikers, so G_f is not a beneficial rate (beneficial share of fixations)"}
+  d098: {objects: [M-503, M-916], basis: "Estimator yields -906 and 38 to 0; counting rule that defines an LTEE fixation"}
+  d099: {objects: [M-503, M-505, M-929], basis: "Negative mutator-average distorts the 8.5x ratio used for mutator sublinearity"}
+  d100: {objects: [M-503], basis: "Clades coexist and trajectories are not periodic selection; pooled snapshot counts overcount fixations"}
+  d101: {objects: [M-115, M-601], basis: "Sweep latency of one allele is not the interval between fixations (rate vs latency)"}
+  d102: {objects: [M-115, M-207], basis: "Many alleles in transit at once; whether the pipe fills"}
+  d103: {objects: [M-115], basis: "Measured throughput already includes overlap, so the latency model does not apply"}
+  d104: {objects: [M-115, M-604], basis: "Mutations do not rise one at a time (parallel sweeps)"}
+  d105: {objects: [M-605, M-113], basis: "Beneficial fixation probability about 2s, not 1/N"}
+  d106: {objects: [M-605], basis: "Fixation probability confused with fixation rate"}
+  d107: {objects: [M-706, M-115], basis: "Serial vs aggregate reading: formula assumes each mutation fixes before the next arises"}
+  d108: {objects: [M-706, M-101], basis: "Rate is serial, so a parallelism divisor is needed"}
+  d109: {objects: [M-706, M-115], basis: "Parallel runners analogy: fixations are parallel (serial N_fix = T/t_fix)"}
+  d111: {objects: [M-706, M-115], basis: "'Generations per fixation' reads as one at a time"}
+  d112: {objects: [M-706, M-115], basis: "Evolution is massively parallel (serial vs aggregate reading)"}
+  d113: {objects: [M-703, M-704], basis: "Product of per-event probabilities as a serial lottery; specific vs any"}
+  d114: {objects: [M-704, M-703], basis: "p^n prices a pre-specified list; evolution needs some 20M from a large pool"}
+  d115: {objects: [M-704, M-703, M-221], basis: "Same against the Darwillion; specific vs any, and the rhetoric of the large number"}
+  d116: {objects: [M-704], basis: "Interchangeable fixations are neutral noise (specific vs any)"}
+  d117: {objects: [M-705], basis: "Whether raising fixation time from 1,600 to 40,000 enters the Darwillion"}
+  d118: {objects: [M-106, M-801], basis: "10% cost budget shared by all loci so parallel fixation is costly"}
+  d119: {objects: [M-803, M-801], basis: "Cost depends on M = 2Ku and on hard vs soft selection (Nunney)"}
+  d120: {objects: [M-807, M-804], basis: "Square-root argument helps load, not adaptation; Worden bits vs Haldane limit"}
+  d121: {objects: [M-218, M-801], basis: "Haldane's limit applies to selection, not drift (which terms bound total k)"}
+  d122: {objects: [M-804, M-803], basis: "Deleterious rate of 2.2 intolerable under hard selection (load W = e^-U)"}
+  d123: {objects: [M-804, M-805], basis: "Same, against Hossjer's cost step"}
+  d125: {objects: [M-503, M-929], basis: "A negative net count read as biology (hypermutation fragmenting the population)"}
+  d126: {objects: [M-003], basis: "35 fixed by 15,000 generations gives about 429, not 1,600 (provenance of G_f = 1,600)"}
+  d127: {objects: [M-005, M-115], basis: "An average throughput is the right quantity to multiply by time"}
+  d128: {objects: [M-103], basis: "Recombination does not change fixation time (transfer of the LTEE rate across recombination regimes)"}
+  d129: {objects: [M-007, M-713], basis: "Scaling irrelevant because sexual reproductive capacity is the limit; F_max has no mutation term"}
+  d130: {objects: [M-017], basis: "s8.6 and Appendix D revert to the interval form of the human-derived rate"}
+  d131: {objects: [M-805, M-505], basis: "Supply scaling is sublinear, so Hossjer's linear x125 overstates"}
+  d132: {objects: [M-202], basis: "Self-revision: pipeline was full but much shorter (start state)"}
+  d133: {objects: [M-115, M-207], basis: "Mutations do not rise one at a time (pipe-filling premise)"}
+  d134: {objects: [M-215, M-214], basis: "Pedigree-mu neutral count reaches the observed order within about 2x, not 32x"}
+  d135: {objects: [M-209, M-212], basis: "Self-concession removes the N/Ne input of the 8.25 calculation"}
+  d136: {objects: [M-209], basis: "Self-concession removes k = mu N/Ne"}
+  d137: {objects: [M-217, M-209], basis: "Self-concession removes the N/Ne factor behind the clock recalibration"}
+  d138: {objects: [M-211, M-215], basis: "Pedigree mu is measured directly, so theta/(4 mu_pedigree) does not presuppose k = mu"}
+  d139: {objects: [M-211, M-307], basis: "Temporal-method Ne needs no theta"}
+  d140: {objects: [M-111, M-201], basis: "k = mu is a steady-state rate; finite-window count from an empty start is smaller"}
+  d141: {objects: [M-112, M-205, M-207], basis: "For large vertebrates the pipeline cannot fill within the window"}
+  d142: {objects: [M-201, M-203], basis: "Subtract the mean fixation time from the window"}
+  d143: {objects: [M-203, M-212], basis: "Kimura's fixation-time equation should have been used in the neutral count"}
+  d144: {objects: [M-212], basis: "Mansfield's 2% illustration is arithmetically about 44x short"}
+  d145: {objects: [M-212], basis: "Mutations confused with fixations in the neutral count"}
+  d146: {objects: [M-212, M-213, M-219], basis: "On an SNV basis 2muT is about 19.4M; the 38M match double-counts ancestral divergence"}
+  d147: {objects: [M-212, M-213, M-219], basis: "Same double count if mu_G = 75 is an SNV rate"}
+  d148: {objects: [M-202], basis: "Pipeline 'functionally nonexistent', empirically empty (start state)"}
+  d149: {objects: [M-219, M-109], basis: "theta_anc first-order at Yoo's ancestral Ne; 1.44M holds only at 1e4"}
+  d150: {objects: [M-115, M-712], basis: "G_f includes parallelism, so the serial-model prediction is not about MITTENS"}
+  d151: {objects: [M-216, M-113], basis: "P(fix) = x0 assumes zero covariance between breeding and genotype (sweepstakes)"}
+  d152: {objects: [M-301, M-303], basis: "The panel test does not discriminate between the models"}
+  d153: {objects: [M-301], basis: "Ascertainment effect is band-dependent"}
+  d154: {objects: [M-303, M-308], basis: "Falsification by finding fixations (one and three were found); composition of counts"}
+  d155: {objects: [M-308, M-302], basis: "The 21-count cannot be reproduced from the published procedure"}
+  d156: {objects: [M-302, M-308], basis: "630 is for 150M genome-wide sites; '99.8% in one window' is 53.6% by the paper's own bins"}
+  d157: {objects: [M-304], basis: "d is not identifiable apart from s (Day's s priors give d in [0.481, 0.568])"}
+  d158: {objects: [M-304], basis: "Invariant ratio for random locus pairs cannot detect an artefact (identifiability of d)"}
+  d159: {objects: [M-304, M-013], basis: "'d = 1 for discrete generations' fails on Day's own formula (definition of d and its identifiability)"}
+  d160: {objects: [M-416, M-409], basis: "Fidelity of the Ulam sentence to the Wistar volume; Ulam serial improvement"}
+  d161: {objects: [M-416, M-404], basis: "Lewontin/Levins exchange not in the volume (fidelity of Day's account; landscape continuity)"}
+  d162: {objects: [M-416, M-415], basis: "Ch.6 wording on Mayr not in the volume"}
+  d163: {objects: [M-416, M-415], basis: "Apology is Bossert's, not Eden's (fidelity of the Wistar account)"}
+  d164: {objects: [M-406, M-416], basis: "Eden's hemoglobin computed result is 'a little large but not implausible'"}
+  d165: {objects: [M-407, M-415, M-408], basis: "Wright p.117 gives a calculation (< 1,250 steps), contradicting 'no calculation was supplied'"}
+  d166: {objects: [M-403, M-404], basis: "Protein-space results do not support Eden (prevalence of function; ruggedness)"}
+  d167: {objects: [M-411], basis: "Weasel letters complete in parallel (~13,100 generations, not 540,000); per-letter time overstated"}
+  d168: {objects: [M-411, M-408], basis: "With 12 offspring the algorithm takes 1,300-1,800 generations, not 540,000"}
+  d169: {objects: [M-710, M-115], basis: "Ara+2's 14 fixation events were all sequential, against 'fixed in parallel'"}
+  d170: {objects: [M-115, M-710], basis: "Multiple beneficial variants compete simultaneously in each population"}
+  d171: {objects: [M-706], basis: "'none of my math assumes serial fixation' (serial vs aggregate reading)"}
+  d172: {objects: [M-706, M-115], basis: "MITTENS does not assume sequential fixation"}
+  d173: {objects: [M-115, M-706], basis: "Parallel fixation 'clearly and specifically included' in the rate"}
+  d174: {objects: [M-706, M-115], basis: "After Day's reply the serial reading is still alleged"}
+  d175: {objects: [M-115, M-601], basis: "3.0 s8.2 and Appendix D divide time by fixation time (latency used as spacing)"}
+  d176: {objects: [M-704], basis: "Functional and interchangeable outcomes: specific vs any"}
+  d177: {objects: [M-701, M-702], basis: "(1.01)^1474 vs 14.7 and 107: Bernoulli Barrier differential arithmetic and CV against variance"}
+  d178: {objects: [M-604, M-708], basis: "No collapse to 272 active loci with free recombination (parallel sweep capacity under interference)"}
+  d179: {objects: [M-604, M-708], basis: "Under hard selection ~230 concurrent sweeps persist for R >= 5, not R = 2"}
+  d180: {objects: [M-604], basis: "Day's interference cap not reproduced in the tested regime"}
+  d181: {objects: [M-103, M-006], basis: "Clonal interference makes 'no recombination overhead' a handicap"}
+  d182: {objects: [M-007, M-505], basis: "Linear supply scaling holds only under free recombination; asexual response sublinear"}
+  d183: {objects: [M-505], basis: "A positive 8.5-17x response does not show fixation is not mutation-supply bottlenecked"}
+  d184: {objects: [M-007, M-916], basis: "Hancock's bacterial mu below the measured 8.9e-11 (LTEE neutral clock)"}
+  d185: {objects: [M-001, M-805], basis: "Residual ~2x gap from d = 0.45, which MITTENS 3.0 dropped (Hossjer rescaling)"}
+  d186: {objects: [M-009, M-011], basis: "Yoo 2025 reports 327 Mb SDR per lineage; 410 and 187 Mb not in it (composition of the headline)"}
+  d187: {objects: [M-011, M-009], basis: "Self-concession: counting structural variants per base is a legitimate concern"}
+  d188: {objects: [M-002, M-110], basis: "CHLCA at 250 kya-1.3 Mya, not 6.3 My (divergence-time input; effective generations)"}
+  d189: {objects: [M-503, M-003], basis: "Self-revision: the 95% rule overcounts; strict counts give ~1,587 gen/fix"}
+  d190: {objects: [M-801, M-803], basis: "10% is not a general bound; the cap is ln R / D"}
+  d191: {objects: [M-218, M-801], basis: "A cost bound limits selected substitutions only"}
+  d192: {objects: [M-803], basis: "Soft selection did not reduce the cost at equal supply in either model"}
+  d193: {objects: [M-805], basis: "15,800 is 10.5x Haldane's own 1,500: a rate scaling, not a cost computation"}
+  d194: {objects: [M-218, M-808], basis: "Self-retraction: Term 3 does not cap total k"}
+  d195: {objects: [M-803, M-808], basis: "Cost depends on M and on soft vs hard selection, not on a fixed s_max"}
+  d196: {objects: [M-808, M-106], basis: "s_max = 1 corresponds to ln R = 1 (R about 2.7), not Haldane's 10%"}
+  d197: {objects: [M-218, M-808], basis: "Two unreconciled cost figures in Day's corpus (1 per 39 vs per 300 generations); gap 17.1x"}
+  d198: {objects: [M-203], basis: "Kimura and Ohta 1969 is single-locus and does not mention recombination (neutral fixation time source)"}
+  d199: {objects: [M-603], basis: "Zeng 2021's ~0.001 is for negative selection, not the empirical beneficial s"}
+  d200: {objects: [M-601, M-203], basis: "(2/s) ln(2N) overstates the conditional mean fixation time ~2.3x; attribution to Kimura unsupported"}
+  d201: {objects: [M-601, M-602, M-115], basis: "The 19,800 is a sweep latency used as spacing between fixations"}
+  d202: {objects: [M-115, M-605], basis: "Rate = 2N U_b u(s) independent of latency"}
+  d203: {objects: [M-202, M-201], basis: "Sourced Ne histories give an excess, not a deficit (start state of the pipeline)"}
+  d204: {objects: [M-111, M-209], basis: "Critics' stated totals assume stationarity; after a contraction per-lineage count is not mu T"}
+  d205: {objects: [M-111, M-210], basis: "With overlap and fluctuation k differs from mu (-2% to +38%)"}
+  d206: {objects: [M-210, M-209], basis: "Mutant born in cohort i fixes with 1/N_i, not 1/(2N_t); 0.743 a window artefact"}
+  d207: {objects: [M-215, M-210], basis: "32.3 cannot come from Balloux-Lehmann at human-like parameters"}
+  d208: {objects: [M-209], basis: "P_fix = 1/M for every Ne in an exchangeable model"}
+  d209: {objects: [M-204, M-111], basis: "The exponent is a per-allele latency tail, not a throughput bound"}
+  d210: {objects: [M-204], basis: "Same, against the 1-in-10^78,000,000 headline"}
+  d211: {objects: [M-215, M-219], basis: "Ancestral coalescence can account for the x2 at Ne,anc about 1.3e5"}
+  d212: {objects: [M-901], basis: "Five named mechanisms asserted, not computed (ROOT as a universal over mechanisms)"}
+  d213: {objects: [M-901, M-125, M-507], basis: "Relictation presented as a 'third mechanism' that ROOT does not exclude"}
+  d214: {objects: [M-705], basis: "Unclear what is multiplied by 25; throughput inverse vs latency"}
+  d215: {objects: [M-205], basis: "Abstract's 'about ten thousand' 3.5-11x below the paper's own census ceilings"}
+  d216: {objects: [M-212, M-213], basis: "75 is a de novo count per diploid offspring stated as a per-genome fixation rate"}
+  d217: {objects: [M-212, M-209], basis: "Uses N = Ne = 10,000 for supply and treats all mutations as neutral"}
+  d218: {objects: [M-212, M-213, M-108], basis: "76.8 uses the diploid genome and counts structural-variant events, so 38M is not SNV-basis"}
+  d219: {objects: [M-212, M-219, M-202], basis: "17.5M comparator includes polymorphism; ancestral term ignored"}
+  d220: {objects: [M-706, M-711], basis: "Serial reading tied to Duffy's 180 presentation; 3.0 presents 1,322 as aggregate throughput"}
+  d221: {objects: [M-604, M-115], basis: "Pipelining under linkage: interference cuts the rate; hard selection bounds it by ln R / D"}
+  d222: {objects: [M-704, M-703], basis: "Candidate pool for selected changes not quantified; 22.5M is a neutral count"}
+  d223: {objects: [M-007, M-505], basis: "LTEE and human per-genome supply treated as the same kind of quantity; sublinear exponent reopens gap"}
+  d224: {objects: [M-203, M-601], basis: "B0.2 target: diffusion value of the conditional fixation time at p = 1/(2N) (check on neutral fixation time)"}
+  d225: {objects: [M-601, M-203], basis: "Stochastic asymptote (2/s)(ln(4Ns)+gamma) vs ln(2Ns) (sweep latency formula)"}
+  d226: {objects: [M-201, M-202], basis: "Empty-start simulation is Poisson thinning matching the finite-window formula by construction"}
+  d227: {objects: [M-209], basis: "P_fix = 1/M is a theorem in this exchangeable model class; B3 verifies code"}
+  d228: {objects: [M-115], basis: "Pipelining shown possible, not feasible; serial reading must be tied to a quote"}
+  d229: {objects: [M-801, M-803, M-805], basis: "Mutation-supply confound and 'soft within 15% of hard' in the cost check"}
+  d230: {objects: [M-808, M-218], basis: "R2 7.7x divided a rate with d by one without d; same-basis ratio 17.1"}
+  d231: {objects: [M-219], basis: "Spurious CSAC 'tension' and wrong ancestral node in the B4a divergence check"}
+  d232: {objects: [M-604, M-103], basis: "Extrapolations stated as simulations in the interference check; 'contradicted at r = 1/2' softened"}
+  d233: {objects: [M-302, M-301], basis: "'does not rescue Day' compared against a count the panel model does not simulate"}
+  d234: {objects: [M-201, M-202], basis: "'every sourced history gives an excess' holds by construction (telescoping identity)"}
+  d235: {objects: [M-801, M-803], basis: "'literal 1/300 falsified' overreached; Haldane's regime untested"}
+  d236: {objects: [M-302], basis: "'massive deficit vs neutral' wording removed from the C1b expected-count check"}
+  d237: {objects: [M-304], basis: "d s is exact for hazard-scale s; 'fails as stated' overreached (identifiability of d)"}
+  d238: {objects: [M-604, M-103], basis: "Interference check: soft selection only, human-scale active loci untested (parallel sweep capacity; LTEE transfer)"}
+  d239: {objects: [M-103, M-006], basis: "Asexual saturation predicted by the critics too (A-sim simulation of LTEE ceiling and transfer)"}
+  d240: {objects: [M-604, M-708, M-707], basis: "No cap near 230 concurrent sweeps under multiplicative fitness; 230 equals 157,000 x t_transit/T (circular if fitted)"}
+  d241: {objects: [M-704, M-703], basis: "Middle case: several interchangeable routes per needed change; specific-vs-any flips at lambda50"}
+  d242: {objects: [M-701, M-702], basis: "Under multiplicative fitness expected per-locus response unchanged at n = 157,000; Bernoulli Barrier differential and CV vs variance"}
+  d243: {objects: [M-703, M-706], basis: "p^n prices pre-specified outcomes and does not depend on timing, so it cannot force sequential fixation"}
+  d244: {objects: [M-501], basis: "Founder-event hazard: one carrier suffices; 0.39 conditional from HW sampling"}
+  d245: {objects: [M-501, M-505], basis: "Literal s3.1 reading gives 2.75%; population-level fitness dips rarer at N = 20-100"}
+  d246: {objects: [M-604, M-708], basis: "As a cap, 230 has no support in interference theory (W&B ceiling R/2 is 7.7-8.3e3)"}
+  d247: {objects: [M-604], basis: "W&B asymptotes reached only if more than 13-27% of differences are adaptive; interference costs <= 4.3% below that"}
+  d248: {objects: [M-103, M-006], basis: "Recombination raises the attainable rate: W&B asymptote R/2 is 1,800-25,000x the MITTENS achievable count"}
+  d249: {objects: [M-007, M-505], basis: "Linear supply scaling to ~71 per generation exceeds W&B's recombining asymptote by ~4x"}
+  d250: {objects: [M-009, M-011], basis: "Events per lineage 18-22.5M against 205M headline: unit mismatch between base pairs and events"}
+  d251: {objects: [M-018, M-019], basis: "~10,000-generation detection window (Hernandez 2011) bounds detectable sweeps at ~98 of the 3,200"}
+  d252: {objects: [M-018, M-019], basis: "If sweeps carried most fixations, diversity data constrain it (all-fixations model; detectable signatures)"}
+  d253: {objects: [M-018, M-019], basis: "Pre-emptive: 3,200+ sweeps would leave signatures that scans do not show; hitchhiking blocks of 600-6,250 differences"}
+  d254: {objects: [M-018], basis: "E_detect computed at power 1 is an upper bound; tension with 722 candidate regions needs power >= 0.65 (detectable sweep signatures)"}
+  d255: {objects: [M-108, M-011], basis: "Indel undercount mixed clock deficit with the 5M reading; k = mu SV base pairs vs Yoo's SDRs order-of-magnitude only"}
+  d256: {objects: [M-604], basis: "R/2 is the asymptote of an additive approximation exceeded by W&B's own simulations; Fig. 4 reading at s = 0.05"}
+  d257: {objects: [M-019, M-604], basis: "All-fixations reading is Day's stated model (3.0 s4.3/s8.2); Eq. 13 (R/4) omitted at human scale"}
+  d258: {objects: [M-018], basis: "Non-sequitur verdict rested on K = 3,200 and Ne = 1e4 only; at the top of Day's own range the bound is ~1,000-3,250"}
+  d259: {objects: [M-801, M-106], basis: "The 10% is Haldane's assumed parameter (R about 1.1), not a law; under ceiling regulation the budget is ln R"}
+  d260: {objects: [M-706, M-106], basis: "Parallelism does not raise the total rate of selected substitutions beyond the shared budget"}
+  d261: {objects: [M-808, M-106], basis: "Term 3's 0.0296 per generation matches the R = 2 form only in a 10k window; long-run cap lower"}
+  d262: {objects: [M-805, M-801], basis: "Hossjer's conditional holds mechanically; whether most differences are selected is undetermined (cost payable only for coding K_a)"}
+  d263: {objects: [M-801, M-803, M-804], basis: "Cost check read a 10k-window rate as a lifetime rate; only favourable mutation supplies run"}
+  d264: {objects: [M-801, M-106], basis: "Shared-budget structure vindicated; R unanchored; a_nc below estimator resolution"}
+  d265: {objects: [M-803, M-801], basis: "Verdicts stated without the hard/soft condition; R = 1.1 needs a soft load"}
+  d266: {objects: [M-016, M-006], basis: "Bacteria fast per year because generations are short; per-generation LTEE figure not shown to be a generous bound for humans (units of G_f)"}
+  d267: {objects: [M-205, M-206], basis: "Temporal Ne from ancient genomes about 700-820x below Wright's census ceiling at Bronze Age census"}
+  d268: {objects: [M-209, M-113], basis: "Exactly one of the 2N copies is ancestral, so per-copy fixation probabilities sum to 1; 1/(2Ne) per copy sums above 1"}
+  d269: {objects: [M-702, M-701], basis: "CV of the beneficial-allele count falls but its variance rises; selection responds to variance in log fitness"}
+  d270: {objects: [M-009, M-011, M-012], basis: "Direct hg38-panTro6 count gives 42.1M events, 21.05M per lineage; 205M is 9.7x raw"}
+  d271: {objects: [M-212, M-922], basis: "Critics' rate-based 9.7M per lineage about 2x below measured divergence; observation-based counts land within 7-19%"}
+  d272: {objects: [M-011, M-922], basis: "A3x adds a six-ape inversion count to a human-chimp total; effect on the 40M is nil"}
+  d273: {objects: [M-108, M-922], basis: "Audit's own GAP-07 used a per-species reading of CSAC's 5M for the upper bound and folded the k = mu route into a range"}
+  d274: {objects: [M-222, M-113], basis: "Harmful mutation fixes with ~2|s| e^(-4Ne|s|), not 1/(2N): extinction under unchecked drift"}
+  d275: {objects: [M-307, M-303], basis: "Allele frequencies in AADR change between dated samples at a rate implying Ne of order 1e4: drift operating; completed fixations wrong statistic"}
+  d276: {objects: [M-922, M-108, M-012], basis: "GAP-07b: indel polarization blind above ~100 bp; per-lineage figures recomputed (20.1-20.6M human)"}
+  d277: {objects: [M-009, M-011], basis: "205M as a weighting claim with a range, not a literal event count; hg38 vs panTro6 not T2T"}
+  d278: {objects: [M-009, M-922], basis: "9.7x the lowest ratio the numbers support; SNV-only 'floor' contradicted"}
+  d279: {objects: [M-302], basis: "Likely cause for the unreproduced 21 refuted at mean depth; capture-heterogeneity design flaw withdrawn"}
+  d280: {objects: [M-302, M-308, M-119], basis: "What the 21 means depends on the unsourced Holocene Ne trajectory"}
+  d281: {objects: [M-302, M-308], basis: "Day's stated method on AADR genotypes gives 4,957 post-6000 events against 22,428 / 21; composition of the fixation count"}
+  d282: {objects: [M-303, M-307], basis: "Allele frequencies move between dated AADR bins; 'no drift' contradicted (drift or admixture open)"}
+  d283: {objects: [M-211, M-307], basis: "Day's Ne near 2 excluded by measured drift variance and his own 11-bin table"}
+  d284: {objects: [M-307], basis: "keruru's sampling term under-corrects pseudo-haploid bins; temporal Ne from allele-frequency change"}
+  d285: {objects: [M-205, M-206], basis: "Temporal Ne is a lower bound on a drift Ne; Wright's 4N/(Vk+2) would need 83-99.8% non-drift change"}
+  d286: {objects: [M-302], basis: "0.1% false-minor-call term reproduces the excess for a reason the data do not support (expected panel count)"}
+  d287: {objects: [M-403, M-404], basis: "'Reduce or destroy' in DMS sets; GB1 rugged at single-nucleotide steps (ruggedness; prevalence of function)"}
+  d288: {objects: [M-703, M-704], basis: "Middle case real at gene granularity, not at locus granularity (specific vs any)"}
+  d289: {objects: [M-703], basis: "Against the 'one specific outcome per needed change' reading: beneficial fraction vs G1's requirement (p^n)"}
+  d290: {objects: [M-704, M-703], basis: "Against 'plenty of interchangeable alternatives': per needed change alternatives are few; a gene's pool is shared"}
+  d291: {objects: [M-404, M-401], basis: "Local connectivity measured (RNA networks, GB1) but Eden's cross-family arithmetic untouched"}
+  d292: {objects: [M-302], basis: "Capture heterogeneity applied to modern bin too; 'strongest lever' withdrawn (panel count model)"}
+  d293: {objects: [M-302], basis: "'Ne >= 1e5 consistent' cells ignored Day's tracked fraction; stasis is Day's stated model"}
+  d294: {objects: [M-302], basis: "Growth schedules left out; keruru's downward-bias caveat ignored (panel count model)"}
+  d295: {objects: [M-206, M-307], basis: "Day's two-period pipeline skipped; regional-composition caveat on keruru asserted not computed (temporal Ne)"}
+  d296: {objects: [M-206, M-307], basis: "No damage or library-type dimension in the grid (temporal Ne and census-to-Ne in aDNA)"}
+  d297: {objects: [M-206, M-307], basis: "'Transversions same order as 21' over-read; composition point (temporal Ne)"}
+  d298: {objects: [M-404, M-403], basis: "D1 check: pre-registered triggers fired unacknowledged; GB1 'strictly uphill' margin; walk sampler under-mixed (ruggedness)"}
+  d299: {objects: [M-703, M-704], basis: "Tolerance rows counted as alternatives; gene pool shared (k-of-m); 'reduce or destroy' split"}
+  d300: {objects: [M-703, M-404], basis: "Exact-structure-per-locus is Day's horn by construction; P10 beneficial-fraction comparison never reported"}
+  d301: {objects: [M-107, M-120], basis: "Kimura's diffusion is a smoothing of Wright-Fisher; Moran is the overlapping-generations model"}
+  d302: {objects: [M-107], basis: "Effective population size absorbs overlap, so complete replacement is not assumed (is d needed beyond Ne scaling)"}
+  d303: {objects: [M-107, M-013], basis: "Overlap slows change per nominal generation, but Ne and Moran already carry it; Ne (drift) and d (selection time-scale) are different quantities"}
+  d304: {objects: [M-013, M-107], basis: "d has no population-genetic counterpart; demographic turnover rather than a selection coefficient (definition of d)"}
+  d305: {objects: [M-105, M-107], basis: "20-generation baseline assuming complete replacement is not what standard models use for overlapping populations"}
+  d306: {objects: [M-105, M-114], basis: "Units of the A4c example: baseline 20 generations divided by 80% efficiency, a different correction from d"}
+  d307: {objects: [M-119, M-002], basis: "Not every divergence date rests on k = mu: Langergraber dates the split with pedigree mu and wild-chimp generation times"}
+  d308: {objects: [M-119, M-002], basis: "Same, against Hossjer's statement that neutral theory is used to date the divergence"}
+  d309: {objects: [M-414, M-403], basis: "Four ATP-binding proteins in 6e12 random 80-mers, so function is not at the 1e-65 scale"}
+  d310: {objects: [M-414, M-403], basis: "Taylor et al. estimate ~1e24 library for chorismate mutases, far from 1e65"}
+  d311: {objects: [M-412], basis: "Eden's own caveat omitted by Davis in relaying the 1e36 genetic-transfer count"}
+  d312: {objects: [M-413, M-116], basis: "Waiting-time models of the Behe-Snoke family; transfer to Hossjer, Bechly and Gauger by analogy"}
+  d313: {objects: [M-909, M-805], basis: "Argument from credentials: a statistician's agreement is not evidence about population-genetic assumptions"}
+  d314: {objects: [M-908, M-909], basis: "Tipler's superlative foreword endorsement; credentials as evidential weight"}
+  d315: {objects: [M-805, M-909], basis: "Hossjer's own rescaled bound is below required count only by about 2x; agreement rests on uncomputed Haldane step"}
+  d316: {objects: [M-910, M-011], basis: "Keen's 491 universe-ages uses 205M-based shortfall; with an events count the multiplier falls ~10x"}
+  d317: {objects: [M-910, M-007], basis: "Shortfall is a time multiplier only if the bacterial per-fixation rate is a ceiling for humans"}
+  d318: {objects: [M-005, M-711], basis: "1,400 is an average, not 'the fastest rate of mutational fixation ever observed'"}
+  d319: {objects: [M-012, M-711], basis: "Fixation on both lineages: at least 360 rather than 180 on Hancock's reading"}
+  d320: {objects: [M-704, M-703], basis: "Disputes that the outcome space resembles a lottery with many winning numbers (specific vs any)"}
+  d321: {objects: [M-713], basis: "F_max has no mutation-supply or selection term, so cannot discriminate selection from drift"}
+  d322: {objects: [M-803, M-801], basis: "Cost of selection exists only under hard selection; absent under soft selection or standing variation"}
+  d323: {objects: [M-220], basis: "Whether neutral theory counts as 'Darwinism' (post-hoc retreat); definitional, no numeric content"}
+  d324: {objects: [M-117, M-901], basis: "Inductive: a theory with confirmed quantitative predictions should not be overturned by a model with none"}
+  d325: {objects: [M-901, M-221], basis: "A covariance cannot be 'statistically impossible'; wording point that does not engage the time-budget calculation"}
+  d326: {objects: [M-417, M-415], basis: "Who built the modern synthesis: mathematicians and statisticians; narrow reading of D2l untouched"}
+  d327: {objects: [M-116, M-115], basis: "F is a waiting-time argument of the type criticised for unrealistic assumptions; classification of MITTENS"}
+  d328: {objects: [M-203, M-220], basis: "Possible critic-side slip: 'factor of two error' in Day's 4Ne line vs Kimura and Ohta's ~4Ne for a neutral fixing allele"}
+  d329: {objects: [M-803], basis: "Cost of selection matters in small populations (Nunney's dependence on M = 2Ku); not derived by the critic"}
+  d330: {objects: [M-107], basis: "Effective-size formula for overlapping generations (25 vs 75-80 years) stated from memory, no source"}
+  d331: {objects: [M-212, M-213], basis: "38M 'match' tested on the author's own basis: SNV vs event basis (X1 check)"}
+  d332: {objects: [M-015], basis: "Tenfold slip in the supermutator arithmetic (3,840 vs 38,400) caught 2026-09-28"}
+  d333: {objects: [M-303], basis: "Repo's own neutral figure for the aDNA locus (1.2e-46) found 41x low; corrected"}
+  d334: {objects: [M-009, M-011], basis: "205M read as a count of fixed mutation events is an order of magnitude too high; weighting reading untested"}
+  d335: {objects: [M-008, M-011], basis: "Qualifies the SNV-only concession (required count by version; unit of requirement)"}
+  d336: {objects: [M-922, M-008], basis: "GAP-07b headline (9.7x raw) replaced for fixed events, not withdrawn as a raw count"}
+  d337: {objects: [M-212, M-303], basis: "X1 slip check: C5 fragile (keruru reproduces at Ne about 8k); event-basis rescue asserted not computed"}
+  d338: {objects: [M-212, M-303], basis: "X1 strict standard applied to two critic slips only (B5 neutral count; C5 aDNA)"}
+  d339: {objects: [M-212, M-303], basis: "B5a scored from a comment; C5 on an unretrieved steep method"}
+  d340: {objects: [], basis: "Rule audit of the verdict rule (X1 clauses N3, R1c, N2b): no single math object attacked"}
+  d341: {objects: [M-108, M-008], basis: "Indel lineage split used GAP-07b's withdrawn polarization rule; SV share pooled both lineages"}
+  d342: {objects: [M-008, M-108], basis: "Single central ratio instead of a bracket; 17.5M 'within 2%' compared unlike counts"}
+  d343: {objects: [M-302, M-308], basis: "21 still contradicted on real AADR genotypes; Nelson-type growth removes 92% of Day's tracked count"}
+  d344: {objects: [M-307, M-302], basis: "Flat Ne fits favour Day on the size of the deficit; no trajectory reproduces tracked total with S21 near 21"}
+  d345: {objects: [M-712], basis: "Neither model Day states is serial, so the serial-model prediction does not apply; linked sites untested"}
+  d346: {objects: [M-712, M-706], basis: "Simulation tests what a serial model predicts for variation, not whether sequential fixation is needed"}
+  d347: {objects: [M-115, M-604], basis: "Feasibility with interference, cost and human-scale supply untouched; serial reading fails without interference"}
+  d348: {objects: [M-212], basis: "The neutral-count identity is exact; magnitude depends on the neutral fraction f"}
+  d349: {objects: [M-302], basis: "C1e bracket applied; Nelson gap narrows to 1.2-1.4x (expected panel count)"}
+  d350: {objects: [M-712], basis: "G2c account corrected; serial-model prediction for segregating variation"}
+  d351: {objects: [M-115, M-601, M-706], basis: "F1b wording corrected: informative tests are theory agreement and Poisson dispersion (latency vs rate)"}
+  d352: {objects: [M-212], basis: "B5b caveat applied (neutral-count identity)"}
+  d353: {objects: [M-503, M-003], basis: "Day's abstract states the rule dependence; strict figure is 20% slower than 1,322"}
+  d354: {objects: [M-503, M-929], basis: "Supports the artefact reading for the zero, not for the negative value of the estimator"}
+  d355: {objects: [M-115], basis: "Does not touch the throughput half of F1a; interference and human supply untested"}
+  d356: {objects: [M-205], basis: "Formula and X algebra right; discrepancy is abstract against table, not the Ne model"}
+  d357: {objects: [M-413], basis: "Hossjer-side: premises the prediction rests on (specific target, low-fitness intermediates) are stated ones"}
+  d358: {objects: [M-413], basis: "D15 correctness review applied; no p9 or p90 value changed"}
+  d359: {objects: [M-413], basis: "D15 Day-side steelman applied; option (a) not adopted"}
+  d360: {objects: [M-413], basis: "D15 critic-side steelman applied; fidelity accurate with partial recorded"}
+  d361: {objects: [M-808, M-218, M-803], basis: "Term 3 shortfall in the conclusion's direction; soft selection sustains 10-60x the hard cap if fitness is pure"}
+  d362: {objects: [M-805], basis: "Hossjer's conditional holds mechanically; does not by itself produce the 15,800 figure"}
+  d363: {objects: [M-801, M-803], basis: "Day's verbatim upper bound holds; R is the flip variable; 'slower than 1/300' conditional on K = 1000"}
+  d364: {objects: [M-808, M-803], basis: "H8 correctness review applied (pre-registered-only column, 'at K = 1000' qualifier)"}
+  d365: {objects: [M-808, M-803], basis: "H8 Day-side steelman applied: Term 3 moved to favours-Day"}
+  d366: {objects: [M-808, M-803], basis: "H8 critic-side steelman applied with hard-selection death-budget qualification"}
+  d367: {objects: [M-006, M-103], basis: "Caps keep F within about 2-7x; a smaller human beneficial effect raises kappa*; ceiling is an empirical rate, not a supply model"}
+  d368: {objects: [M-006, M-103], basis: "A2e correctness review: closed form for kappa*, 93,659 relabelled derived"}
+  d369: {objects: [M-006, M-103], basis: "A2e Day-side steelman: decoupled-s table, capped F"}
+  d370: {objects: [M-006, M-103], basis: "A2e critic-side steelman: contradicted not adopted"}
+  d371: {objects: [M-210, M-111], basis: "Numeric k/U rows show an unlocalised U-dependent deficit; cohort row misses by a constant 0.64"}
+  d372: {objects: [M-201, M-202], basis: "Empty-start formula and sign of the expansion lag stand; B1c excess reproduced"}
+  d373: {objects: [M-210, M-201], basis: "XT cross-engine check: U-scaling rerun or SLiM is the open follow-up"}
+  d374: {objects: [M-215, M-214], basis: "32.93 (1.95% off) holds on Day's own inputs; residual 1.3-1.65 at his mammalian mu"}
+  d375: {objects: [M-215, M-210], basis: "In-force values 0.743 and 32.3 point in opposite directions and measure different things"}
+  d376: {objects: [M-207, M-221], basis: "'The pipe never fills' contradicts HL abstract if dialectic; figurative closing core is B2"}
+  d377: {objects: [M-205, M-207], basis: "B2 holds on HL's abstract at current size; dispute moves to the ancestral fill state"}
+  d378: {objects: [M-209, M-217], basis: "Self-correction of N/Ne within a day; unrevised Zenodo copies still carry it"}
+  d379: {objects: [M-217], basis: "Recalibration loses its basis after the concession; 0.743 and 32.3 untouched"}
+  d380: {objects: [M-603, M-602], basis: "19,807 exact; 0.001 a defensible order of magnitude; category means keep 'faster' sentence true"}
+  d381: {objects: [M-215, M-210], basis: "B3-family correctness review applied (headline at N_anc; P6 withdrawn)"}
+  d382: {objects: [M-215], basis: "B3-family Day-side steelman applied (fidelity pending for the median 25)"}
+  d383: {objects: [M-215, M-210], basis: "B3-family critic-side steelman applied (both rows added)"}
+  d384: {objects: [M-205, M-207], basis: "B2 correctness review applied (delivered-fraction column; 6.5 My row)"}
+  d385: {objects: [M-205, M-207], basis: "B2 Day-side steelman applied (1e4 rows relabelled external)"}
+  d386: {objects: [M-205, M-207, M-221], basis: "B2 critic-side steelman applied (candidate sentence Q157 recorded; RH tag left open)"}
+  d387: {objects: [M-217, M-209], basis: "B3g review applied; no verdict change"}
+  d388: {objects: [M-603, M-601], basis: "F3a review applied; no verdict change"}
+  d389: {objects: [M-902], basis: "'80 times more variable' needs the dispersion statistic and a heterogeneous-mu neutral null"}
+  d390: {objects: [M-902, M-903], basis: "Contiguous lineage-asymmetric blocks (mesas) are a pattern shape uniform-rate neutral theory does not predict"}
+  d391: {objects: [M-903], basis: "One mesa against the MITTENS ceiling and the Haldane maximum: units not defined"}
+  d392: {objects: [M-904, M-901], basis: "FM9 hedges on sigillation; replication invited on public data (elimination step to a fourth mechanism)"}
+  d393: {objects: [M-209, M-902], basis: "k = mu holds locally for every mutation rate, so heterogeneity moves the null rather than contradicting k = mu"}
+  d394: {objects: [M-902], basis: "'80 times more variable' true on public data for every lineage; comparison null is one no one uses"}
+  d395: {objects: [M-902, M-903], basis: "E2 prediction hit (edges not soft); chimp-specific excess is larger than the human one"}
+  d396: {objects: [M-911], basis: "FM8(b) on total divergence untested (SD divergence not measured); 1.25-2.5% is not dominant"}
+  d397: {objects: [M-902, M-903], basis: "Shared-rate null is descriptive; residual phi_res 2.3-2.7 unattributed"}
+  d398: {objects: [M-902, M-903], basis: "Residual is an upper bound under a better-specified null; F0 excess a projection effect"}
+  d399: {objects: [M-902, M-903], basis: "FM correctness review applied; no verdict change"}
+  d400: {objects: [M-902, M-903], basis: "FM Day-side steelman applied; no verdict change"}
+  d401: {objects: [M-902, M-903], basis: "FM critic-side steelman applied; no verdict change"}
+  d402: {objects: [M-902, M-903], basis: "FM mirror review applied; no verdict change"}
+  d403: {objects: [M-902, M-903], basis: "FM fix-2 light review applied; no verdict change"}
+  d404: {objects: [M-214, M-215], basis: "Column is not a lineage-average rate; number and count exact (Bergeron pedigree vs fossil-calibrated rates)"}
+  d405: {objects: [M-214, M-215], basis: "B3m review applied in fix pass"}
+  d406: {objects: [M-214, M-215], basis: "k > mu of about 2 differs in magnitude from 25; gap unexplained"}
+  d407: {objects: [M-801, M-808], basis: "Day's upper bound unaffected under R1; finite-size reading predicts the low 10k point"}
+  d408: {objects: [M-808, M-801], basis: "H8 k-scale review applied in fix pass"}
+  d409: {objects: [M-104, M-006], basis: "Bias-corrected adaptive-fraction estimators vs Day's ceiling; Boyko 9.3% model residual pooled over both lineages"}
+  d410: {objects: [M-104], basis: "A2e-alpha correctness review: 29-49 row withdrawn; Boyko CL row added (adaptive fraction alpha)"}
+  d411: {objects: [M-104], basis: "A2e-alpha Day-side steelman: framing and sensitivity rows"}
+  d412: {objects: [M-104], basis: "A2e-alpha critic-side steelman: C1/C3 accepted, C2 done post hoc"}
+  d413: {objects: [M-905, M-906], basis: "0.80 not reproduced by any gene set, estimator or filter on a correct frame; codon-pair extraction/alignment problem"}
+  d414: {objects: [M-905], basis: "Day's Q176 gene-list test run by the audit; Ensembl one2one analogue gives a Consortium-like value"}
+  d415: {objects: [M-905], basis: "A curated 1:1-ortholog set is not the whole coding genome (genome-wide dN/dS and gene-set sensitivity)"}
+  d416: {objects: [M-907, M-905], basis: "dN/dS averages purifying constraint and says nothing about the adaptive fraction alpha"}
+  d417: {objects: [M-503], basis: "Day's count exact on his sign-only rule; count is of a snapshot statistic, not of fixations"}
+  d418: {objects: [M-009, M-011], basis: "410M reconstructible from the SI sheets Day names vs 'not found'; 187 Mb and 14.9% unreproduced (headline composition)"}
+  d419: {objects: [M-009, M-011], basis: "Day's new locator (sheets 14, 19, 24; three tools, three bases, no consolidated total) is accurate"}
+  d420: {objects: [M-011, M-009], basis: "Restatement repeats A3a's unit; bp-vs-events point applies unchanged"}
+  d421: {objects: [M-905], basis: "L1 correctness review applied: frame-error attribution withdrawn; unidentified extraction/alignment problem"}
+  d422: {objects: [M-905], basis: "L1 Day-side steelman: gene-set effect +31% credited to Day; DN3 external scoped to the gene-list version"}
+  d423: {objects: [M-905, M-907], basis: "L1 critic-side steelman: DN4 non-sequitur not scored contradicted merely because DN1 is"}
+  d424: {objects: [M-503], basis: "L6 review applied: 0 exits from F in 34,118 paths, so the point is definitional; 10 of 12 sign-only (counting rule)"}
+  d425: {objects: [M-009], basis: "L7 review applied: base-rate test replaced; 410M at the 92nd-100th percentile of random targets (headline reconstruction)"}
+  d426: {objects: [M-907, M-905], basis: "Most coding substitutions not selection-driven follows equally from 0.23 under neutral theory; dN/dS as selection strength"}
+  d427: {objects: [M-222], basis: "Conditional's arithmetic (relaxed-selection load, centuries to millennia) not at issue; antecedent never obtains"}
+  d428: {objects: [M-222, M-804], basis: "3:1 deleterious mutation excess far from Lynch's 1-10% deleterious share; timescale millennia not centuries"}
+  d429: {objects: [M-222], basis: "B9 review applied: 'holds' proposal withdrawn; internal reading-dependent (RD); W = 0.01 added"}
+  d430: {objects: [M-222], basis: "Case for internal holds on reading A recorded; resolved by owner RD rule"}
+  d431: {objects: [M-104, M-006], basis: "Boyko lower CL 599 and aMK baseline agree in direction; estimators would need ~4-fold error to reach 191 (adaptive fraction alpha)"}
+  d432: {objects: [M-104], basis: "Uricchio addendum: label scoped; trigger counted as a judgement (adaptive fraction)"}
+  d433: {objects: [M-104, M-006], basis: "Strong-only and fitness-weighted readings: A2e external stays contested; VIP strong-only bound a subset"}
+  d434: {objects: [M-303, M-205], basis: "C7 fixation reading most charitable to Day; non-sequitur / contradicted (conclusion)"}
+  d435: {objects: [M-221], basis: "RHclose fix pass: rhetoric finding withdrawn, per-reading tags reported (rhetoric vs dialectic tagging)"}
+  d436: {objects: [M-221, M-205], basis: "Rhetoric only on F over 6.5 My; dialectic on D, Takahata 1e5, S and 2 My"}
+  d437: {objects: [M-221, M-112, M-207], basis: "Dialectic readings of B2 and Q157/Q158 reading-dependent; pipe-fill claim"}
+  d438: {objects: [M-713, M-117], basis: "Printed formula has no selection or mutation term (G2h); applied G_f carries s and Ne; standard models accurate"}
+  d439: {objects: [M-706, M-931], basis: "Slip S-G2e-1 with both readings; PZ-03 count exact; Appendix A chain non-sequitur (serial reading)"}
+  d440: {objects: [M-221], basis: "RHclose-critics fix pass: H2 reported as k = 3 and 4, H1 split, M1 marked uninformative (rhetoric tags)"}
+  d441: {objects: [M-209], basis: "N also sets mutation supply (MF-02 uses 2N new mutations); Mansfield F1/F2 exact"}
+  d442: {objects: [M-222, M-804], basis: "Collapse of the extinction-under-drift argument; premise supported on a sourced coding DFE; noncoding unsourced"}
+  d443: {objects: [M-222], basis: "GAP-05 range reported post hoc; base k about 2.2-2.4 sits at ln 3"}
+  d444: {objects: [M-222], basis: "GAP-05 fix pass; DB2 recorded as base-dependent"}
+  d445: {objects: [M-808, M-803], basis: "Counter to the premise that selection cannot be sped up by any mechanism; s3.3.1 s_max literally true"}
+  d446: {objects: [M-801, M-803, M-808], basis: "Soft-selection result vs latency/throughput (H-C2 vs HF-a); conditional on Day-1"}
+  d447: {objects: [M-801, M-803], basis: "Scope text of H: R-scope 213-349 at R = 1.2, 50-69 at R = 2"}
+  d448: {objects: [M-803, M-808], basis: "HF correctness review applied; boundaries replaced by post hoc run ph"}
+  d449: {objects: [M-803, M-808], basis: "HF Day-side steelman applied; Day-1 clause restored"}
+  d450: {objects: [M-803, M-808], basis: "HF critic-side steelman applied; synergy and density-compensating arms open"}
+  d451: {objects: [M-803, M-808], basis: "HF ph review applied; R = 1.111 h = 0.1 calls marginal"}
+  d452: {objects: [M-905], basis: "'0.80 is a property of the genomes' contradicted on the assemblies Day names; X1 reads 0.853 pooled"}
+  d453: {objects: [M-905], basis: "Gene-set effect with Day's sign on a second pipeline (hg38 +31%, T2T +14%); size depends on annotation"}
+  d454: {objects: [M-906, M-905], basis: "Protein-guided alignment does not explain the published 0.23; CSAC removed likely alignment artefacts"}
+  d455: {objects: [M-906], basis: "Alignment bias size an order of magnitude too small at human-chimp divergence; strict protein-score filter lowers it"}
+  d456: {objects: [M-905], basis: "L1b correctness review applied: X1 breakdown (in-frame indel 55.7%, hole 28.8%); 73.6% labelled post hoc"}
+  d457: {objects: [M-905], basis: "L1b Day-side steelman: his pipeline is unseen; X1 reproduces his number in kind"}
+  d458: {objects: [M-905], basis: "L1b critic-side steelman: X1 credited to neither side"}
+  d459: {objects: [M-906, M-905], basis: "L1c correctness review applied with post hoc transfer-excl"}
+  d460: {objects: [M-906], basis: "Transfer table shows alignment can lower dN/dS at clustered divergence; prior-filter reading untested"}
+  d461: {objects: [M-906], basis: "L1c critic-side: fidelity misread first, size bound as headline; readings recorded (RD)"}
+  d462: {objects: [M-902, M-903], basis: "Planted block scenario scores DAY at 100 kb; measured F2 phi_HC 22-31x below it (shared-rate null)"}
+  d463: {objects: [M-902, M-903], basis: "Block models up to f e^2 of 0.01-0.03 not excluded; description recorded with its power statement"}
+  d464: {objects: [M-902, M-903], basis: "FMnull correctness review applied; no verdict value moves"}
+  d465: {objects: [M-902, M-903], basis: "FMnull Day-side steelman: true-at-1-Mb fact leads; power table added"}
+  d466: {objects: [M-902, M-903], basis: "FMnull critic-side steelman: cross-tabulation, W <= 10 kb extended reading, 3-10 Mb cells"}
+  d467: {objects: [M-303, M-301], basis: "L5 field flip to contradicted withheld (weak-test caveat); panel registers hundreds at s >= 0.05"}
+  d468: {objects: [M-303, M-301, M-302], basis: "Limits of the L5 test granted; arithmetic at low s does not depend on them"}
+  d469: {objects: [M-303], basis: "L5 fix pass applied with post hoc l5_posthoc_v3; no verdict value moves"}
+  d470: {objects: [M-205], basis: "Paper table puts the human ceiling at 35,000-114,000, not 10,000; where Q93 is true the 10,000 does no work"}
+  d471: {objects: [M-205], basis: "Step from a true reading to a hard limit at 10,000 stays non-sequitur"}
+  d472: {objects: [M-205], basis: "Q93close fix pass; P6 docstring slip (0.63 vs 0.606) recorded"}
+  d473: {objects: [M-204, M-223], basis: "Values the formula gives at paper inputs (0.676, 0.141, 0.085) are audit substitutions; short-time completion fraction"}
+  d474: {objects: [M-204, M-223], basis: "B2f review: whether Chalub 2022 expansion is the Kimura 1955 series (not checked)"}
+  d475: {objects: [M-204], basis: "B2f readings recorded on B1e; two conventions for 'within 25%' (x* = 44.2 and 34.3)"}
+  d476: {objects: [M-001, M-013], basis: "A4d internal holds (3.0 re-fetched); earlier wording 'clean of the d coefficient' withdrawn"}
+  d477: {objects: [], basis: "VID-01-score fix-pass bookkeeping (credit to Day under R-8): no single math object attacked"}
+  d478: {objects: [M-103, M-006], basis: "Extends d015/d181: clonal interference makes 'no recombination overhead' a handicap"}
+  d479: {objects: [], basis: "VID-01-score fix-pass bookkeeping (R-12, refinement weakened): no single math object attacked"}
+  d480: {objects: [M-702, M-701], basis: "Omission of the CV-vs-variance point (G6/Ge) recorded; Bernoulli Barrier"}
+  d481: {objects: [M-702, M-701], basis: "G6: CV of the beneficial-allele count vs variance in log fitness"}
+  d482: {objects: [], basis: "VID-01-score correctness review applied (R-9..R-13): process item, no single math object"}
+  d483: {objects: [], basis: "VID-01-score critic-side review applied (R-8, R-13..R-15): process item, no single math object"}
+  d484: {objects: [], basis: "VID-01-score R9 check applied at integration: locators and wording only"}
+  d485: {objects: [M-808, M-803], basis: "L2 placement sentence only; H8 external stays contested"}
+  d486: {objects: [M-801, M-803], basis: "L2 placement sentence only; H and H5 external stay contested"}
+  d487: {objects: [M-803], basis: "L2 correctness review applied (EVO-46): cost-of-selection budget"}
+  d488: {objects: [M-803], basis: "L2 Day-side steelman applied (EVO-46)"}
+  d489: {objects: [M-803], basis: "L2 critic-side steelman applied (EVO-46)"}
+  d490: {objects: [M-204, M-223], basis: "B1e Q2 scored under reading R-A; boundary convention carries no number (short-time completion fraction; Chalub)"}
+  d491: {objects: [M-204, M-223], basis: "Lean that frequency 1 is fixation is the audit's lean, not a value (B-R35)"}
+  d492: {objects: [M-104], basis: "L3 any-effect-size count reading of the adaptive fraction; licensed value contested"}
+  d493: {objects: [M-006, M-104], basis: "L3 does not separate Day ceiling from the critics' neutral-theory position (SC1)"}
+  d494: {objects: [M-104, M-006], basis: "L3 correctness review applied (host provenance 8a55574)"}
+  d495: {objects: [M-104, M-006], basis: "L3 Day-side steelman applied (lead rulings R1-R6)"}
+  d496: {objects: [M-104, M-006], basis: "L3 critic-side steelman applied (lead rulings R1-R6)"}
+  d497: {objects: [M-006, M-122, M-123], basis: "A2e-fidelity review applied: fidelity of Day's account of LTEE spreadsheet claims (pykF, slowing rate)"}
+forms:
+  ROOT: {objects: [M-117, M-125, M-221, M-507, M-901], defeaters: [d213, d324, d325]}
+  ROOT-M: {objects: [M-901], defeaters: [d212]}
+  A: {objects: [M-115, M-212, M-706, M-713], defeaters: [d034, d107, d321]}
+  A2e: {objects: [M-005, M-006, M-007, M-011, M-016, M-103, M-104, M-916], defeaters: [d003, d008, d010, d012, d015, d181, d248, d266, d367, d409, d431, d478, d493]}
+  A3: {objects: [M-012, M-711], defeaters: [d005]}
+  B: {objects: [M-112, M-207, M-220, M-221], defeaters: [d323, d376, d437]}
+  B1: {objects: [M-111, M-201, M-202, M-203, M-209, M-212, M-213, M-219, M-712], defeaters: [d025, d028, d030, d032, d035, d037, d039, d044, d048, d132, d203, d372]}
+  B1c: {objects: [], defeaters: []}
+  B2: {objects: [M-111, M-112, M-204, M-205, M-207], defeaters: [d026, d209, d377]}
+  B2b: {objects: [M-205, M-206], defeaters: [d215, d267, d356, d470]}
+  B3: {objects: [M-111, M-210, M-215], defeaters: [d371, d375]}
+  B3a: {objects: [M-111, M-113, M-209, M-212, M-216, M-217], defeaters: [d027, d029, d031, d033, d036, d038, d040, d041, d043, d050, d051, d052, d208, d268, d378]}
+  B3g: {objects: [], defeaters: []}
+  B4a: {objects: [], defeaters: []}
+  B5: {objects: [M-111, M-112, M-201, M-205, M-207, M-209, M-210, M-221, M-902], defeaters: [d017, d140, d141, d204, d205, d393, d441]}
+  B6: {objects: [M-109, M-201, M-202, M-219], defeaters: [d018, d046, d148]}
+  B7: {objects: [M-113, M-209, M-216], defeaters: [d019, d151]}
+  C2: {objects: [M-304], defeaters: [d157]}
+  C2a: {objects: [], defeaters: []}
+  E5: {objects: [M-503, M-929], defeaters: [d125, d354]}
+  E6: {objects: [], defeaters: []}
+  F: {objects: [M-113, M-115, M-116, M-601, M-604, M-605], defeaters: [d101, d104, d105, d202, d327, d347]}
+  F1: {objects: [M-115, M-207, M-604], defeaters: [d021, d103, d221]}
+  F1a: {objects: [M-115, M-601, M-602, M-706], defeaters: [d174, d175, d201, d355]}
+  F2: {objects: [M-604], defeaters: [d180, d247]}
+  F3a: {objects: [M-602, M-603], defeaters: [d199, d380]}
+  H: {objects: [M-106, M-218, M-801, M-803, M-804, M-808], defeaters: [d119, d121, d122, d190, d191, d259, d322, d363, d407, d446, d447, d486]}
+  H1: {objects: [], defeaters: []}
+  H2: {objects: [M-803], defeaters: [d192]}
+  H5: {objects: [M-801, M-804, M-805], defeaters: [d123, d193, d262, d362]}
+  H8: {objects: [M-106, M-218, M-803, M-808], defeaters: [d194, d195, d196, d197, d261, d361, d445, d485]}
+  ROOT-FM: {objects: [M-901, M-902, M-903, M-904, M-911], defeaters: [d389, d390, d391, d392, d394, d395, d396, d397, d462]}
+  A1: {objects: [M-002, M-110], defeaters: [d188]}
+  A2: {objects: [M-003, M-503, M-504, M-916, M-929], defeaters: [d002, d097, d098, d100, d189, d353]}
+  A2a: {objects: [M-003], defeaters: [d126]}
+  A2b: {objects: [], defeaters: []}
+  A2d: {objects: [M-005, M-115], defeaters: [d127]}
+  A3a: {objects: [M-009, M-011, M-012], defeaters: [d006, d011, d186, d187, d250, d270, d334]}
+  A3x: {objects: [M-011, M-922], defeaters: [d272]}
+  A4: {objects: [M-013, M-107, M-121], defeaters: [d007, d303, d304]}
+  A5: {objects: [M-003, M-007, M-713], defeaters: [d016, d129]}
+  A5a: {objects: [M-001, M-505, M-805], defeaters: [d131, d185]}
+  A5b: {objects: [M-007, M-017, M-505], defeaters: [d013, d014, d182, d223, d249]}
+  A5c: {objects: [M-007, M-916], defeaters: [d184]}
+  A5d: {objects: [M-015, M-505], defeaters: [d004, d183]}
+  A5e: {objects: [M-017], defeaters: [d130]}
+  A5f: {objects: [M-103], defeaters: [d128]}
+  A5g: {objects: [], defeaters: []}
+  A6: {objects: [M-018, M-019], defeaters: [d251]}
+  B1a: {objects: [M-201, M-202, M-219], defeaters: [d020, d024, d045]}
+  B2c: {objects: [M-204], defeaters: [d210]}
+  B2d: {objects: [M-115, M-207], defeaters: [d102, d133]}
+  B2e: {objects: [M-205, M-206], defeaters: [d285]}
+  B3c: {objects: [M-209, M-210], defeaters: [d206]}
+  B3d: {objects: [M-210, M-214, M-215], defeaters: [d134, d207, d374, d404]}
+  B3e: {objects: [M-209, M-212], defeaters: [d135]}
+  B3f: {objects: [M-209], defeaters: [d136]}
+  B3h: {objects: [M-211, M-215, M-307], defeaters: [d138, d139]}
+  B4: {objects: [M-209, M-217], defeaters: [d137, d379]}
+  B4d: {objects: [], defeaters: []}
+  B4g: {objects: [M-215, M-219], defeaters: [d211]}
+  B5a: {objects: [M-201, M-203, M-209, M-212, M-914], defeaters: [d022, d142, d217]}
+  B5b: {objects: [M-203, M-212], defeaters: [d143, d144, d348]}
+  B5c: {objects: [M-108, M-212, M-213, M-219], defeaters: [d146, d218, d331]}
+  B5d: {objects: [M-212], defeaters: [d145]}
+  B5e: {objects: [M-212, M-213, M-219], defeaters: [d147, d216]}
+  B5f: {objects: [M-202, M-212, M-219, M-922], defeaters: [d219, d271]}
+  B6a: {objects: [M-109, M-219], defeaters: [d047, d149]}
+  B6c: {objects: [M-115, M-712], defeaters: [d150, d345]}
+  B7c: {objects: [M-211], defeaters: [d023]}
+  B9: {objects: [M-113, M-222, M-804], defeaters: [d274, d427, d428, d442]}
+  B9chk: {objects: [], defeaters: []}
+  C7chk: {objects: [], defeaters: []}
+  Bchk: {objects: [], defeaters: []}
+  A2eU: {objects: [], defeaters: []}
+  GAP05: {objects: [], defeaters: []}
+  HFchk: {objects: [], defeaters: []}
+  RHcrit: {objects: [], defeaters: []}
+  C: {objects: [M-301, M-303], defeaters: [d054, d059, d152, d467]}
+  C1: {objects: [M-301], defeaters: [d056]}
+  C1a: {objects: [M-301], defeaters: [d153]}
+  C2c: {objects: [M-304], defeaters: [d158]}
+  C2d: {objects: [M-013, M-304], defeaters: [d159]}
+  C4: {objects: [M-302, M-307], defeaters: [d062, d344]}
+  C5: {objects: [M-211, M-303, M-307, M-308], defeaters: [d053, d058, d060, d154, d333]}
+  C5a: {objects: [M-211, M-307], defeaters: [d061, d283]}
+  C5b: {objects: [M-307], defeaters: [d284]}
+  C6: {objects: [M-119, M-301, M-302, M-308], defeaters: [d055, d155, d156, d280, d281, d343]}
+  C7: {objects: [M-205, M-303, M-307], defeaters: [d275, d282, d434]}
+  D: {objects: [M-401, M-402, M-403, M-404, M-407, M-408, M-415], defeaters: [d064, d066, d069, d071, d072, d086, d090, d094]}
+  D1: {objects: [M-221, M-404, M-405, M-415], defeaters: [d063, d067, d073, d077, d078, d079, d080, d081, d082, d085]}
+  D10: {objects: [M-403], defeaters: [d065]}
+  D1a: {objects: [M-401, M-403, M-404, M-415], defeaters: [d074, d083, d291]}
+  D1b: {objects: [M-408], defeaters: [d075, d084, d092]}
+  D2: {objects: [], defeaters: []}
+  D2a: {objects: [M-409, M-416], defeaters: [d160]}
+  D2b: {objects: [M-404, M-416], defeaters: [d161]}
+  D2f: {objects: [M-415, M-416], defeaters: [d162]}
+  D2g: {objects: [M-407, M-408, M-415], defeaters: [d165]}
+  D2h: {objects: [M-403, M-404], defeaters: [d166, d287]}
+  D2j: {objects: [M-415, M-416], defeaters: [d163]}
+  D3: {objects: [M-401, M-404, M-407], defeaters: [d068, d089, d093]}
+  D3c: {objects: [M-406, M-416], defeaters: [d164]}
+  D4: {objects: [M-409], defeaters: [d091]}
+  D4a: {objects: [M-407], defeaters: [d076]}
+  D5: {objects: [M-408], defeaters: [d070]}
+  D6: {objects: [M-405, M-407], defeaters: [d087]}
+  D9: {objects: [M-411], defeaters: [d167]}
+  D9a: {objects: [M-408, M-411], defeaters: [d168]}
+  E: {objects: [M-501], defeaters: [d244]}
+  E3: {objects: [M-501, M-505], defeaters: [d245]}
+  E4: {objects: [], defeaters: []}
+  E7: {objects: [M-503, M-505, M-929], defeaters: [d099]}
+  F3: {objects: [M-203, M-601], defeaters: [d200]}
+  F4: {objects: [M-605], defeaters: [d106]}
+  G: {objects: [M-701, M-702], defeaters: [d177, d242, d269, d481]}
+  G1: {objects: [M-101, M-115, M-706, M-710], defeaters: [d108, d111, d169]}
+  G1a: {objects: [M-115, M-710], defeaters: [d170]}
+  G2: {objects: [M-106, M-115, M-706, M-711, M-801], defeaters: [d118, d171, d172, d220, d260]}
+  G2a: {objects: [M-115, M-706], defeaters: [d173]}
+  G2g: {objects: [M-115, M-703, M-706, M-712], defeaters: [d049, d109, d112, d243, d346]}
+  G3: {objects: [M-703, M-704, M-705], defeaters: [d116, d117, d222, d290]}
+  G3b: {objects: [M-703, M-704], defeaters: [d176, d241, d288]}
+  G4: {objects: [M-221, M-703, M-704], defeaters: [d115]}
+  G4b: {objects: [M-705], defeaters: [d214]}
+  Ga: {objects: [M-703, M-704], defeaters: [d113, d114, d289]}
+  Gc: {objects: [M-604, M-707, M-708], defeaters: [d178, d179, d240, d246]}
+  H6: {objects: [], defeaters: []}
+  H7: {objects: [], defeaters: []}
+  H9: {objects: [M-203], defeaters: [d198]}
+  A4c: {objects: [M-105, M-107, M-114], defeaters: [d305, d306]}
+  A4g: {objects: [M-107, M-120], defeaters: [d301, d302]}
+  B4e: {objects: [M-002, M-119], defeaters: [d307]}
+  B4f: {objects: [M-002, M-119], defeaters: [d308]}
+  D2l: {objects: [M-415, M-417], defeaters: [d326]}
+  D8: {objects: [M-403, M-414], defeaters: [d309, d310]}
+  D14: {objects: [M-412], defeaters: [d311]}
+  D15: {objects: [M-116, M-413], defeaters: [d312, d357]}
+  G2b: {objects: [M-005, M-012, M-711], defeaters: [d318, d319]}
+  G3a: {objects: [M-703, M-704], defeaters: [d320]}
+  ROOT-H: {objects: [M-805, M-909], defeaters: [d313, d315]}
+  ROOT-K: {objects: [M-007, M-011, M-910], defeaters: [d316, d317]}
+  ROOT-T: {objects: [M-908, M-909], defeaters: [d314]}
+  A4e: {objects: [M-107], defeaters: [d330]}
+  H2a: {objects: [M-803], defeaters: [d329]}
+  B5j: {objects: [M-203, M-220], defeaters: [d328]}
+  A5h: {objects: [M-015], defeaters: [d332]}
+  FM3: {objects: [], defeaters: []}
+  FM4: {objects: [], defeaters: []}
+  FM5: {objects: [], defeaters: []}
+  FM7: {objects: [], defeaters: []}
+  FM8b: {objects: [], defeaters: []}
+  FM10: {objects: [], defeaters: []}
+  B3m: {objects: [], defeaters: []}
+  GAP07t: {objects: [], defeaters: []}
+  A2eAlpha: {objects: [], defeaters: []}
+  DN1: {objects: [M-905, M-906], defeaters: [d413, d452]}
+  DN3: {objects: [M-905], defeaters: [d414, d453]}
+  DN4: {objects: [M-905, M-907], defeaters: [d416, d426]}
+  DN5: {objects: [M-905], defeaters: [d415]}
+  DN6: {objects: [M-905, M-906], defeaters: [d454, d455]}
+  E10: {objects: [M-503], defeaters: [d417]}
+  A3z: {objects: [M-009, M-011], defeaters: [d419, d420]}
+  A3x1: {objects: [M-009, M-011], defeaters: [d418]}
+  G6: {objects: [M-701, M-702], defeaters: [d480]}
+  B1e: {objects: [M-204, M-223], defeaters: [d473, d490]}
