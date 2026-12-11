@@ -1,6 +1,8 @@
 # Milestone 15: the 230 cap on a human-length map, the mutator exponent and its DFE, gene flow, overlapping generations, serial sweeps and the panel's sign
 *2026-12-11 · stage: R4 (in progress) · F8d write-up `c0f99c1`, fix `49ee161`, integrate `e4801ca`; F8b write-up `5bf6337`, fix `738e54b`, integrate `ee51eb3`; F8c fix `5aef84f`, integrate `1d11257`; L5-C1a write-up `5b615ca`, fix `0f017db`, integrate `9ce268a`; F8e fix `2b86193`, Block R `5c7d829`, integrate `90fae1d`; F8a write-up `1064d28`, fix `c76ee7f`, integrate `a9ff56c`; refresh `7e3f986`; criticality pass viii `a57766a`; drift fixes `38c2c5c`; open questions and roadmap rows `362b67f`; board upd27 `c62a9fc`*
 
+> **Update (2026-12-11, evening):** F8f Arm L has run and is reviewed (#106): a hard-selection capacity cap exists at N = 1000 but the human map adds none beyond Haldane's cost; no field moved, the F2 / Gc decision waits for Arm S ([milestone 16](2026-12-11-3-owner-answers-and-six-verdict-moves.md)).
+
 This milestone covers the batch closed on 2026-12-11: six checks (reviews #99 to #104), the math-map work under owner decisions D-44 to D-49, the D-51 tags, the refresh of 2026-12-11 and criticality pass viii. **Not covered:** reviews #81 to #98 (Q93close, B2f, VID-01-score, L2, B1e-Q2, L3, A2e-fidelity, B3-internal, E5-external; integrated 2026-10-13 to 2026-11-26) and the weekly refreshes of 2026-10-14 to 2026-12-09 are covered by the catch-up post [milestone 15b](2026-12-11-2-catch-up-reviews-81-to-98-and-weekly-refreshes.md).
 
 **What a reader most needs first.**

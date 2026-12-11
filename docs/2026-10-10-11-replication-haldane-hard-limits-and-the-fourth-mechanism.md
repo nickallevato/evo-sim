@@ -5,6 +5,8 @@
 
 > **Update (2026-10-13):** see [milestone 14](2026-10-13-1-t2t-dnds-alignment-method-overdispersion-null-adna-power-and-hf-final.md). **Fourth Mechanism:** the null model listed below as absent has been run (FMnull); Day's overdispersion sentence is true of the data and not anomalous against a neutral band where it is true, the test is weak against small mechanisms, and no verdict value moved. **H8 / H5:** the H follow-ups are final, external still `contested`, turning on the unsourced hardness h and excess R. **A2e:** external is now `contradicted`, scoped to the any-effect-size count (Uricchio full text, 2026-10-11); strong-only and fitness-weighted readings stay `contested`.
 
+> **Update (2026-12-11, evening):** B internal is now `holds`, scoped to the census ceiling at the lineage duration (reading-dependent); A2e external is `contested`, leaning contradicted (scoped, very-low certainty); H5 fidelity is `unverifiable` (Hössjer's E. coli rate is uncited; rule F list kept closed, D-62) ([milestone 16](2026-12-11-3-owner-answers-and-six-verdict-moves.md)).
+
 This milestone covers everything since [milestone 10](2026-10-09-10-fairness-audit.md):
 - **XT:** the core results re-run in a second simulator (fwdpy11);
 - **G2c:** the standing-variation check restored after a longer rerun;

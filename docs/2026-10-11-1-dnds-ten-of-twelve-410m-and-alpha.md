@@ -5,6 +5,8 @@
 
 > **Update (2026-12-11):** A2e external went back to `pending` on 2026-10-13 (owner decision D-21: one review where three were required), not a finding that `contradicted` was wrong. L3's asymptotic-MK run (2026-11-01) gave P = -0.0200, interval [-0.0743, 48.9101], band B5, licensed value `contested`, and moved nothing. A2e fidelity is now `unverifiable`, pending the owner's approval. See [milestone 15b](2026-12-11-2-catch-up-reviews-81-to-98-and-weekly-refreshes.md).
 
+> **Update (2026-12-11, evening):** A2e external moved `pending` -> `contested`, leaning contradicted (scoped, very-low certainty; owner D-56): L3's rule steps A-R5's `contradicted` down one, the relays' 5.6x margin keeps the lean ([milestone 16](2026-12-11-3-owner-answers-and-six-verdict-moves.md)).
+
 This milestone covers what was done since [milestone 12](2026-10-10-12-mesas-replicated-median-25-and-k-to-64000.md):
 - **A2e-alpha:** published alpha estimates against the roughly 191 adaptive-substitution threshold in A2e;
 - **GAP-06 and GAP-07t:** Yoo 2025's mutation rate and generation times through Day's numbers; the divergence-event count on the T2T ape alignment;

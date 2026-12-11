@@ -5,6 +5,8 @@
 
 > **Update (2026-12-11):** two values in the "Since milestone 13" table below were reverted hours after this post, by owner decision D-21 (`2740ded`, 2026-10-13): **B internal** `non-sequitur` -> `pending` and **A2e external** `contradicted` -> `pending`, until three reviews exist. Neither revert is a finding that the value was wrong. The tallies recorded in `RESULTS.md` after the revert are internal 132 holds, 18 non-sequitur, 2 arithmetic error, 52 pending; external 34 supported, 116 contested, 17 contradicted, 6 untestable, 48 pending. They differ from the totals line below by more than the two reverted fields (holds +1, contested +1, pending unchanged); the difference was traced afterwards (2026-12-11): it is one claim, B1e, set to internal `holds` and external `contested` by the B2f integration (`1d0bf6c`) before the revert; see `RESULTS.md`. L3 (2026-11-01) later licensed `contested` for A2e external on its own evidence and moved nothing. Two items in "Next" were done: L2 found sourced proxies for h, not h, and moved nothing; B2f checked the closed-form F(T). See [milestone 15b](2026-12-11-2-catch-up-reviews-81-to-98-and-weekly-refreshes.md).
 
+> **Update (2026-12-11, evening):** C external is now `contradicted` (scoped, reading-dependent; the withheld flip landed on a different, symmetric ground after a D-54 check); B internal `holds` (scoped, reading-dependent); A2e external `contested`, leaning contradicted (scoped) ([milestone 16](2026-12-11-3-owner-answers-and-six-verdict-moves.md)).
+
 This milestone covers everything since [milestone 13](2026-10-11-1-dnds-ten-of-twelve-410m-and-alpha.md).
 
 **What a reader most needs first.**
