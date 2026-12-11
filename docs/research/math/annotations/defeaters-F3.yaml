@@ -1,4 +1,5 @@
 # F3 (D-49 W1): which math object(s) each defeater attacks. Map only; computes nothing, moves no verdict.
+# Lead spot check (seed 52: d145, d030, d458, d379, d270, d255): 6/6 tags match the defeater note and target.
 # Source: docs/research/argmap/defeaters.yaml (490 rows), docs/research/argmap/standard-forms.md; objects: docs/research/math/objects.yaml.
 # Method: for each defeater, the objects reachable from the target and attacker nodes (objects.yaml `used_by`, and `evidence: R4-<check>`
 # for chk: nodes) were taken as candidates, then kept only where the defeater's note and target_part engage the object's statement.
