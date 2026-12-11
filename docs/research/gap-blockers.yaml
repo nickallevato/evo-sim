@@ -21,9 +21,6 @@ items:
 - id: FM10
   blocker: outside
   next: "internal waits on Day releasing his method (owner decision 2026-10-10, D-09). External: the D-25 fairer-criterion check (B60) is the one permitted task."
-- id: H8
-  blocker: in-flight   # D-61 (2026-12-11): open copies only; brief 63bf86b
-  next: "Fidelity `pending`. D-61: fetch legally open copies only, record the rest inaccessible (brief 63bf86b). Next after the fetch: one fidelity check on H8 over the held works; unheld works recorded `inaccessible` (exit criterion X-GAPS)."
 - id: ROOT
   blocker: after
   next: "R5 roll-up; starts only when every child above is closed or explicitly recorded as blocked. ROADMAP B5 aggregation answered by D-59 (umbrellas pending, roll up from children); corpus frozen at 2026-12-11 by D-60 (O-7)."
@@ -39,7 +36,7 @@ items:
   done: true
 - id: X-GAPS
   blocker: owner
-  next: "Exit criterion 'gap list closed or recorded inaccessible': Probability Zero text and the paywalled papers (ROADMAP D4) need the owner."
+  next: "Exit criterion 'gap list closed or recorded inaccessible': Probability Zero text and the paywalled papers (ROADMAP D4) need the owner. Recorded inaccessible 2026-12-11 (D-63): H8's cited works (Wallace 1975, Maynard Smith 1968, Crow and Kimura 1970, Charlesworth 1994, Lynch 2010/2016, Haldane 1957), open copies not retrievable by script (07026b0)."
 - id: X-VARLIST
   blocker: after
   next: "Exit criterion 'variable list is final': the R5 sensitivity table. Starts after ROOT roll-ups."
