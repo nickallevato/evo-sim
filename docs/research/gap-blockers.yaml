@@ -18,9 +18,6 @@ items:
 - id: E6
   blocker: in-flight   # D-58 (2026-12-11): owner approved the Good 2017 fetch; fetch brief 63bf86b
   next: "External `pending`. Feasibility gate failed on held files (R4-E6-external-feasibility.md, cf577ae). D-58 approved fetching the Good 2017 clade-aware state timecourses (brief 63bf86b). Next after the fetch: one E6 external score pass on the strict count in all 12 populations (write-up-check), then one combined review."
-- id: F1a
-  blocker: owner   # F1a external integrated 2026-12-11 (review #110); F1a internal `non-sequitur` rests on a BENT probe (D-55); the node stays open for B37
-  next: "Status `reviewed`. External `contested`, leaning contradicted (scoped as K2, R-cap), integrated 2026-12-11 (review #110; composite route post hoc, as A2e). Internal `non-sequitur`, fidelity `n/a`. Open: severe probe B37 (reading probes by readers outside the audit; needs the outside seats, ROADMAP B37); whether L3 counts as probe A12 is not ruled. Band D needs a new human-lineage alpha (an owner fetch)."
 - id: B3
   blocker: after   # D-59 (2026-12-11): umbrella fields stay pending with both joinings recorded
   next: "Decided (D-59): B3 internal stays `pending` as an umbrella; both joinings recorded (R-a convergent holds via B3d; R-b conjunctive non-sequitur via B3c). R5 rolls up from the children, not the umbrella. Nothing to do before the ROOT roll-up."
