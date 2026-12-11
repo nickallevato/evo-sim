@@ -1,0 +1,7 @@
+# Brief: milestone post 2026-12-11 (analyst, skill milestone-post)
+
+Lead, 2026-12-11, owner "Do more" (D-50 run). Batch closed: F8d (#99), F8b (#100), F8c (#101), L5-C1a (#102), F8e (#103), F8a (#104); math-map work D-44..D-49 (tree/notebook/ledger maps, ELI text, F3-F6, F9, F11, F12, alias registry); D-51 tags; refresh `sources/refresh-2026-12-11.md` (thin, partial walk: say which venues were not walked); criticality pass viii `criticality/METHOD-AUDIT-2026-12-11.md` (MA-31..40; O-30..O-32 open).
+**Deliverable:** `docs/2026-12-11-1-<slug>.md`, dated, objective, from the files of record only (write-ups, REVIEW.md, claim files, board). Each result credits both sides where the write-up does; carry the MA-36 side-tally gloss (what a 0/2 tally does and does not mean when a band was unreachable); state MA-31..33 plainly as the audit's own weaknesses; note F8f (M-604 at N = 1e4 + hard load metric) is in design, not run. Update notes on older posts only where this batch changes a number they state (grep them).
+**Not:** no claim/verdict edits, no board. Commit explicit paths; push `origin research` and `origin research:master`. RAM: one local process, no browsers. Report ≤300 words.
+**Do not touch** `research/checks/f8f_m604_scale_load.py`.
+Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn` (one block).
