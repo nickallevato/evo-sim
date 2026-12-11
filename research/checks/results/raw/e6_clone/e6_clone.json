@@ -1,0 +1,507 @@
+{
+ "gates": "pass",
+ "host": "builder.allevato.io",
+ "join": {
+  "m1": {
+   "clone_avg_depth": [
+    243.0,
+    90.0
+   ],
+   "material_ties": 0,
+   "n": 4597,
+   "tie_groups": 0
+  },
+  "m2": {
+   "clone_avg_depth": [
+    243.0,
+    243.0
+   ],
+   "material_ties": 0,
+   "n": 3488,
+   "tie_groups": 0
+  },
+  "m3": {
+   "clone_avg_depth": [
+    147.0,
+    133.0
+   ],
+   "material_ties": 0,
+   "n": 3255,
+   "tie_groups": 0
+  },
+  "m4": {
+   "clone_avg_depth": [
+    244.0,
+    75.0
+   ],
+   "material_ties": 0,
+   "n": 4872,
+   "tie_groups": 0
+  },
+  "m5": {
+   "clone_avg_depth": [
+    243.0,
+    107.0
+   ],
+   "material_ties": 0,
+   "n": 406,
+   "tie_groups": 2
+  },
+  "m6": {
+   "clone_avg_depth": [
+    244.0,
+    61.0
+   ],
+   "material_ties": 0,
+   "n": 221,
+   "tie_groups": 1
+  },
+  "p1": {
+   "clone_avg_depth": [
+    118.0,
+    57.0
+   ],
+   "material_ties": 0,
+   "n": 466,
+   "tie_groups": 0
+  },
+  "p2": {
+   "clone_avg_depth": [
+    243.0,
+    115.0
+   ],
+   "material_ties": 0,
+   "n": 174,
+   "tie_groups": 0
+  },
+  "p3": {
+   "clone_avg_depth": [
+    243.0,
+    162.0
+   ],
+   "material_ties": 0,
+   "n": 6102,
+   "tie_groups": 1
+  },
+  "p4": {
+   "clone_avg_depth": [
+    243.0,
+    93.0
+   ],
+   "material_ties": 0,
+   "n": 201,
+   "tie_groups": 1
+  },
+  "p5": {
+   "clone_avg_depth": [
+    243.0,
+    90.0
+   ],
+   "material_ties": 0,
+   "n": 202,
+   "tie_groups": 0
+  },
+  "p6": {
+   "clone_avg_depth": [
+    244.0,
+    52.0
+   ],
+   "material_ties": 0,
+   "n": 10134,
+   "tie_groups": 0
+  }
+ },
+ "result": {
+  "band": "A",
+  "band_by_reading": {
+   "U1-K0": "A",
+   "U1-K1": "A",
+   "U1-K10": "A",
+   "U1-K5": "A",
+   "U2-K0": "A",
+   "U2-K1": "A",
+   "U2-K10": "A",
+   "U2-K5": "A"
+  },
+  "clones": {
+   "m1": [
+    {
+     "clone": 1050000,
+     "label": "major",
+     "m": 0.0,
+     "minN": 459
+    },
+    {
+     "clone": 1050100,
+     "label": "major",
+     "m": 0.0,
+     "minN": 459
+    }
+   ],
+   "m2": [
+    {
+     "clone": 1050000,
+     "label": "major",
+     "m": 0.0032397408207343412,
+     "minN": 926
+    },
+    {
+     "clone": 1050100,
+     "label": "minor",
+     "m": 0.9762931034482759,
+     "minN": 928
+    }
+   ],
+   "m3": "unstructured",
+   "m4": [
+    {
+     "clone": 1050000,
+     "label": "major",
+     "m": 0.006172839506172839,
+     "minN": 324
+    },
+    {
+     "clone": 1050100,
+     "label": "major",
+     "m": 0.006230529595015576,
+     "minN": 321
+    }
+   ],
+   "m5": [
+    {
+     "clone": 1050000,
+     "label": "major",
+     "m": 0.0,
+     "minN": 72
+    },
+    {
+     "clone": 1050100,
+     "label": "major",
+     "m": 0.0,
+     "minN": 71
+    }
+   ],
+   "m6": [
+    {
+     "clone": 1050000,
+     "label": "major",
+     "m": 0.0,
+     "minN": 36
+    },
+    {
+     "clone": 1050100,
+     "label": "minor",
+     "m": 1.0,
+     "minN": 36
+    }
+   ],
+   "p1": [
+    {
+     "clone": 1050000,
+     "label": "major",
+     "m": 0.0,
+     "minN": 50
+    },
+    {
+     "clone": 1050100,
+     "label": "major",
+     "m": 0.0,
+     "minN": 50
+    }
+   ],
+   "p2": "unstructured",
+   "p3": [
+    {
+     "clone": 1050000,
+     "label": "major",
+     "m": 0.0,
+     "minN": 445
+    },
+    {
+     "clone": 1050100,
+     "label": "major",
+     "m": 0.002257336343115124,
+     "minN": 443
+    }
+   ],
+   "p4": "unstructured",
+   "p5": [
+    {
+     "clone": 1050000,
+     "label": "major",
+     "m": 0.0,
+     "minN": 43
+    },
+    {
+     "clone": 1050100,
+     "label": "major",
+     "m": 0.0,
+     "minN": 43
+    }
+   ],
+   "p6": [
+    {
+     "clone": 1050000,
+     "label": "minor",
+     "m": 0.9987096774193548,
+     "minN": 775
+    },
+    {
+     "clone": 1050100,
+     "label": "major",
+     "m": 0.0,
+     "minN": 776
+    }
+   ]
+  },
+  "d": {
+   "m2:1050100": {
+    "eligible": true,
+    "implied_add": 10.023584905660378,
+    "pop": "m2",
+    "x": 0.01179245283018868,
+    "xN": 848,
+    "y": 0.9506172839506173,
+    "yN": 81
+   },
+   "m6:1050100": {
+    "eligible": true,
+    "implied_add": 2.0,
+    "pop": "m6",
+    "x": 0.038461538461538464,
+    "xN": 52,
+    "y": 1.0,
+    "yN": 26
+   },
+   "p6:1050000": {
+    "eligible": true,
+    "implied_add": 0.0,
+    "pop": "p6",
+    "x": 0.0,
+    "xN": 624,
+    "y": 0.9924385633270322,
+    "yN": 1587
+   }
+  },
+  "d_axis": "hi",
+  "fidelity_band": "F-C",
+  "nonconf_split": {
+   "borderline": 22,
+   "genuine": 12,
+   "shallow": 80
+  },
+  "nonmutator_primary": {
+   "N": 315,
+   "conf": 311,
+   "rate": 0.9873015873015873
+  },
+  "per_pop": {
+   "m1": {
+    "MAJ50": 725,
+    "MIN50": 459,
+    "N": 534,
+    "WP50": 267,
+    "conf": 532,
+    "rate": 0.9962546816479401,
+    "z": 0.0
+   },
+   "m2": {
+    "MAJ50": 850,
+    "MIN50": 929,
+    "N": 174,
+    "WP50": 94,
+    "conf": 168,
+    "rate": 0.9655172413793104,
+    "z": 0.0032397408207343412
+   },
+   "m3": {
+    "MAJ50": 0,
+    "MIN50": 0,
+    "N": 980,
+    "WP50": 514,
+    "conf": 968,
+    "rate": 0.9877551020408163
+   },
+   "m4": {
+    "MAJ50": 259,
+    "MIN50": 325,
+    "N": 1715,
+    "WP50": 872,
+    "conf": 1680,
+    "rate": 0.9795918367346939,
+    "z": 0.006201550387596899
+   },
+   "m5": {
+    "MAJ50": 72,
+    "MIN50": 72,
+    "N": 17,
+    "WP50": 9,
+    "conf": 16,
+    "rate": 0.9411764705882353,
+    "z": 0.0
+   },
+   "m6": {
+    "MAJ50": 52,
+    "MIN50": 36,
+    "N": 52,
+    "WP50": 27,
+    "conf": 51,
+    "rate": 0.9807692307692307,
+    "z": 0.0
+   },
+   "p1": {
+    "MAJ50": 0,
+    "MIN50": 50,
+    "N": 102,
+    "WP50": 54,
+    "conf": 94,
+    "rate": 0.9215686274509803,
+    "z": 0.0
+   },
+   "p2": {
+    "MAJ50": 0,
+    "MIN50": 0,
+    "N": 114,
+    "WP50": 57,
+    "conf": 114,
+    "rate": 1.0
+   },
+   "p3": {
+    "MAJ50": 0,
+    "MIN50": 447,
+    "N": 2425,
+    "WP50": 1228,
+    "conf": 2405,
+    "rate": 0.9917525773195877,
+    "z": 0.0011261261261261261
+   },
+   "p4": {
+    "MAJ50": 0,
+    "MIN50": 0,
+    "N": 104,
+    "WP50": 53,
+    "conf": 102,
+    "rate": 0.9807692307692307
+   },
+   "p5": {
+    "MAJ50": 51,
+    "MIN50": 43,
+    "N": 28,
+    "WP50": 14,
+    "conf": 28,
+    "rate": 1.0,
+    "z": 0.0
+   },
+   "p6": {
+    "MAJ50": 626,
+    "MIN50": 776,
+    "N": 3182,
+    "WP50": 1599,
+    "conf": 3155,
+    "rate": 0.9915147705845381,
+    "z": 0.0
+   }
+  },
+  "predictions": {
+   "D1 fidelity F-A": "miss",
+   "D2 external band A": "hit",
+   "D3 minor clones exactly m6,p6,m2": "hit",
+   "D4 x within 0.03 of 3/0/1%": "hit",
+   "D5 split within 5 of 67/15/12": "miss",
+   "K1c fidelity F-C": "hit",
+   "K2c external band B or C": "miss",
+   "K2c+ external band C": "miss",
+   "K3c <= 3 D-eligible populations": "hit",
+   "PA1 gates pass": "hit",
+   "PA2 primary within 5% / 1pp": "miss",
+   "PA3 F-A": "miss",
+   "PA4 = D3": "hit",
+   "PA5 band A, not reading-dependent": "hit",
+   "PA6 shallow >= 50% of non-confirmations": "hit",
+   "PA7 r(U1-K10) >= r(U1-K1)": "hit",
+   "PA8 z <= 0.10 in every structured population": "hit"
+  },
+  "reading_dependent": false,
+  "readings": {
+   "U1-K0": {
+    "N": 9576,
+    "conf": 9313,
+    "rate": 0.9725355054302423
+   },
+   "U1-K1": {
+    "N": 9427,
+    "conf": 9313,
+    "rate": 0.9879070754216612
+   },
+   "U1-K10": {
+    "N": 9327,
+    "conf": 9293,
+    "rate": 0.9963546692398413
+   },
+   "U1-K5": {
+    "N": 9336,
+    "conf": 9296,
+    "rate": 0.9957155098543273
+   },
+   "U2-K0": {
+    "N": 4788,
+    "conf": 4615,
+    "rate": 0.9638680033416875
+   },
+   "U2-K1": {
+    "N": 4749,
+    "conf": 4646,
+    "rate": 0.9783112234154558
+   },
+   "U2-K10": {
+    "N": 4698,
+    "conf": 4668,
+    "rate": 0.9936143039591315
+   },
+   "U2-K5": {
+    "N": 4701,
+    "conf": 4666,
+    "rate": 0.9925547755796639
+   }
+  }
+ },
+ "stage": "all",
+ "swaps": [
+  [
+   "m3",
+   4110239,
+   "metL",
+   "indel",
+   [
+    2
+   ]
+  ],
+  [
+   "m3",
+   4110239,
+   "metL",
+   "sv",
+   [
+    1
+   ]
+  ],
+  [
+   "p1",
+   651703,
+   "ybeB",
+   "indel",
+   [
+    2
+   ]
+  ],
+  [
+   "p1",
+   651703,
+   "ybeB",
+   "sv",
+   [
+    1
+   ]
+  ]
+ ]
+}

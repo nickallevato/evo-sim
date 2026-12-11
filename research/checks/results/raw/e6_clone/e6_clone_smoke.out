@@ -1,0 +1,16 @@
+e6_clone_validation stage=smoke host=builder.allevato.io utc=2026-12-11T21:47:28.083053+00:00 script_sha256=d8e9f3e12f54ea71f25f53bc64b016ecf91c69a616759e86b78dbb881a97f069
+gates p2 Ara+2: G0-G4 pass; rows 174; tie groups 0 (material 0)
+gates p4 Ara+4: G0-G4 pass; rows 201; tie groups 1 (material 0)
+gates p5 Ara+5: G0-G4 pass; rows 202; tie groups 0 (material 0)
+gates m5 Ara-5: G0-G4 pass; rows 406; tie groups 2 (material 0)
+gates m6 Ara-6: G0-G4 pass; rows 221; tie groups 1 (material 0)
+gates p1 Ara+1: G0-G4 pass; rows 466; tie groups 0 (material 0)
+gates p3 Ara+3: G0-G4 pass; rows 6102; tie groups 1 (material 0)
+gates p6 Ara+6: G0-G4 pass; rows 10134; tie groups 0 (material 0)
+gates m1 Ara-1: G0-G4 pass; rows 4597; tie groups 0 (material 0)
+gates m2 Ara-2: G0-G4 pass; rows 3488; tie groups 0 (material 0)
+gates m3 Ara-3: G0-G4 pass; rows 3255; tie groups 0 (material 0)
+gates m4 Ara-4: G0-G4 pass; rows 4872; tie groups 0 (material 0)
+G4 hap-state swaps (Day's Hap state differs from Good's row order at a shared position): [('m3', 4110239, 'metL', 'indel', (2,)), ('m3', 4110239, 'metL', 'sv', (1,)), ('p1', 651703, 'ybeB', 'indel', (2,)), ('p1', 651703, 'ybeB', 'sv', (1,))]
+GATES G0-G4: pass in all 12 populations; material ties 0
+wall 1.4 s; max RSS 69 MB

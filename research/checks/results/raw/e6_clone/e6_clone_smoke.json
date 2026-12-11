@@ -1,0 +1,153 @@
+{
+ "gates": "pass",
+ "host": "builder.allevato.io",
+ "join": {
+  "m1": {
+   "clone_avg_depth": [
+    243.0,
+    90.0
+   ],
+   "material_ties": 0,
+   "n": 4597,
+   "tie_groups": 0
+  },
+  "m2": {
+   "clone_avg_depth": [
+    243.0,
+    243.0
+   ],
+   "material_ties": 0,
+   "n": 3488,
+   "tie_groups": 0
+  },
+  "m3": {
+   "clone_avg_depth": [
+    147.0,
+    133.0
+   ],
+   "material_ties": 0,
+   "n": 3255,
+   "tie_groups": 0
+  },
+  "m4": {
+   "clone_avg_depth": [
+    244.0,
+    75.0
+   ],
+   "material_ties": 0,
+   "n": 4872,
+   "tie_groups": 0
+  },
+  "m5": {
+   "clone_avg_depth": [
+    243.0,
+    107.0
+   ],
+   "material_ties": 0,
+   "n": 406,
+   "tie_groups": 2
+  },
+  "m6": {
+   "clone_avg_depth": [
+    244.0,
+    61.0
+   ],
+   "material_ties": 0,
+   "n": 221,
+   "tie_groups": 1
+  },
+  "p1": {
+   "clone_avg_depth": [
+    118.0,
+    57.0
+   ],
+   "material_ties": 0,
+   "n": 466,
+   "tie_groups": 0
+  },
+  "p2": {
+   "clone_avg_depth": [
+    243.0,
+    115.0
+   ],
+   "material_ties": 0,
+   "n": 174,
+   "tie_groups": 0
+  },
+  "p3": {
+   "clone_avg_depth": [
+    243.0,
+    162.0
+   ],
+   "material_ties": 0,
+   "n": 6102,
+   "tie_groups": 1
+  },
+  "p4": {
+   "clone_avg_depth": [
+    243.0,
+    93.0
+   ],
+   "material_ties": 0,
+   "n": 201,
+   "tie_groups": 1
+  },
+  "p5": {
+   "clone_avg_depth": [
+    243.0,
+    90.0
+   ],
+   "material_ties": 0,
+   "n": 202,
+   "tie_groups": 0
+  },
+  "p6": {
+   "clone_avg_depth": [
+    244.0,
+    52.0
+   ],
+   "material_ties": 0,
+   "n": 10134,
+   "tie_groups": 0
+  }
+ },
+ "stage": "smoke",
+ "swaps": [
+  [
+   "m3",
+   4110239,
+   "metL",
+   "indel",
+   [
+    2
+   ]
+  ],
+  [
+   "m3",
+   4110239,
+   "metL",
+   "sv",
+   [
+    1
+   ]
+  ],
+  [
+   "p1",
+   651703,
+   "ybeB",
+   "indel",
+   [
+    2
+   ]
+  ],
+  [
+   "p1",
+   651703,
+   "ybeB",
+   "sv",
+   [
+    1
+   ]
+  ]
+ ]
+}
