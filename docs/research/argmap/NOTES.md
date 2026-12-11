@@ -332,6 +332,8 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-L5-C1a-combined | audit | review #102, combined (D-40) review of L5-C1a | results/REVIEW-R4-L5-C1a-combined.md (2026-12-11) |
 | chk:L5b | audit | L5b: PH-2 stage 1 (weak-s Z50 zero); inconclusive, trajectory bound not valid for kept-sweep counts (review C-1 BLOCKER accepted); no verdict field moves | results/R4-L5b.md (2026-12-11) |
 | rev:R4-L5b-combined | audit | review #105, combined (D-40) review of L5b | results/REVIEW-R4-L5b-combined.md (2026-12-11) |
+| chk:F8f-L | audit | F8f Arm L: hard-selection capacity (Haldane demand model, N 1000); MAP L-N (d = 0 or -1), count at cap 17-53% of 230 under (a), 230 reached under (b) only at R = e^2; capacity not throughput; F2/Gc decision held pending Arm S | results/R4-F8f-L.md (2026-12-11) |
+| rev:R4-F8f-L-combined | audit | review #106, combined (D-40) review of F8f Arm L | results/REVIEW-R4-F8f-L-combined.md (2026-12-11) |
 | rev:R4-RHclose-combined | audit | review #62, combined (RHclose); low-stakes tier | results/REVIEW-R4-RHclose-combined.md (2026-10-11) |
 | rev:R4-RHclose-critics-combined | audit | review #63, combined (RHclose-critics); low-stakes tier | results/REVIEW-R4-RHclose-critics-combined.md (2026-10-11) |
 | rev:R4-A2e-uricchio-combined | audit | review #64, combined (A2e-alpha Uricchio addendum); low-stakes tier | results/REVIEW-R4-A2e-uricchio-combined.md (2026-10-11) |

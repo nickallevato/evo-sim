@@ -70,6 +70,7 @@ Readings (R4 F8a, rule RD): F2#q1 ("the 'active zone' of intermediate-frequency 
 | (a) count of intermediate-frequency loci, n_mid (the quote's own words); **in the field** | S-C (no cap near 230) | H-U (no hard cell reaches n_mid 230; max 168) |
 | (b) count of open segregating loci, n_open / n_seg | S-U, leaning critic (n_seg 761-15,623, no S1 cell in 230-690) | H-C mechanically, but R_int pinned to 1: not a test of the cap |
 
+R4 F8f Arm L: see R4-F8f-L.md; F8f F2/Gc decision pending Arm S.
 
 ## Simulator variables implied
 - Pipeline capacity C as a measured output of G-sim; t_transit.
