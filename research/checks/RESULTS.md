@@ -743,3 +743,6 @@ No script, no run; held PDF sha256 9d9c8699...d7e463; D-54 check 0/1/4/3, spot c
 
 ## H8 fidelity: unverifiable (2026-12-11, owner D-63)
 No review (lookup). The works H8 cites (Wallace 1975, Maynard Smith 1968, Crow and Kimura 1970, Charlesworth 1994, Lynch 2010/2016, Haldane 1957) are not held and open copies could not be fetched by script (07026b0); `fidelity` `pending` -> `unverifiable`, recorded inaccessible for X-GAPS. No other value moves.
+
+## A24: A5a fidelity under the closed rule F list (2026-12-11)
+No script, no run. A5a `fidelity` `n/a` -> `unverifiable` (owner D-62; H5 precedent). The one uncited input, mu_E.coli "about 10^-10", is confirmed uncited in the held PDF; citation gap, immaterial under R1. Nothing else moved.

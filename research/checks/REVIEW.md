@@ -627,3 +627,6 @@ Files: `results/REVIEW-R4-E6-clone-combined.md` (9466d9e; 0 BLOCKER / 3 MAJOR / 
 
 ## 2026-12-11 - Bookkeeping (no review; lookup, D-40): H8 fidelity
 Owner D-63: H8 `verdicts.fidelity` `pending` -> `unverifiable` (cited works not held; open copies not retrievable by script, fetch note 07026b0). No review number; no other value moves.
+
+## 2026-12-11 - A24 (no review; mechanical rule application, owner D-62): A5a fidelity
+A5a `verdicts.fidelity` `n/a` -> `unverifiable` (rule F, closed list; same basis as H5, 6a627d4, and review #111 MINOR-4). Seeded spot check: held PDF (sha256 9d9c8699...) p.2 states "about 10^-10 for E. coli" with no citation; confirmed. For Day: a citation gap, 12% from the relayed 8.9e-11, immaterial under R1. For critics: the uncited input alone sets the factor 125. No other value changed.
