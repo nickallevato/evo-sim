@@ -1,0 +1,7 @@
+builder.allevato.io
+Fri Dec 11 04:54:42 UTC 2026
+W4 F1 M-301/L5-C1a; script commit 30e1302 (registered 0e6da82); 5 workers; smoke 4 parallel (0.41 GB, 20 s); cmd: research/checks/results/raw/l5b_chain.sh = main 5 raw/l5b then analyse; outdir l5b (not l5, which holds earlier workhorse partials)
+89607a4b09cb2df0c71ed467047bcd02  research/checks/l5_adna_power.py
+e2264383685e644c3b6656dc10666963  research/checks/c1c_call_depth_replacement.py
+c3b3c41f750be89fa369fb4358ee24f8  research/checks/c1e_holocene_trajectories.py
+83feb6956b569ba7806aec7990af22ca  research/checks/results/c1c_depth_table.json
