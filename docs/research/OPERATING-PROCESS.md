@@ -27,7 +27,7 @@ Every commit carries a `Gap: <ID>` trailer (the hook `.githooks/commit-msg` enfo
 | Limit | Value |
 |---|---|
 | Items in flight (any step from pre-register to integrate) | **2**. Finish and integrate one before designing a third. |
-| Agents running at once | 1 (D-22) |
+| Agents running at once | 2 local, plus recorded host runs (D-57; was 1, D-22) |
 | Rulings per conflict | **1 ruling**, in the fix-pass brief. No fresh check of it (D-38). If the worker disagrees after one round, the owner decides (`maxReviewRounds: 1`). |
 | Fix passes per check | **2.** A third means the design was wrong; tell the owner. |
 | Brief length | 60 lines. Point at files; don't paste them. |
