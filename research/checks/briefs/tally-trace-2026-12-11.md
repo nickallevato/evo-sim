@@ -1,0 +1,7 @@
+# Brief: trace the post-revert tally mismatch + record PH-2 candidate (operator)
+
+Lead, 2026-12-11, owner "Do more".
+1. **Tally trace.** The catch-up post (66fab1d) found that `research/checks/RESULTS.md`'s post-revert tallies differ from milestone 14's totals line (`docs/2026-10-13-1-*.md`) by more than the two D-21-reverted fields: internal holds +1, external contested +1. Find which claim-file field(s) and commit(s) account for the difference (`git log -S`, `lint_research.py` counts at the relevant commits via `git show <c>:path`, no checkout of old trees into the main worktree). Write the finding as a short dated note in `research/checks/RESULTS.md` next to the tallies and a one-line correction note in both 2026-12-11 posts where they mention the mismatch. No verdict field edits; if a field looks wrong, list it for the lead.
+2. **PH-2 candidate.** Add a ROADMAP row (next B-id) and a line in `docs/research/math/REMAINING.md`: "PH-2 (R4-L5-C1a, post hoc): under the bracket, Day's Z50 zero at s = 1e-3 carries about 1.4-25 expected events, against L5's ~0. Bears on L5's low-s band; needs its own pre-registered check (design-check), not a ruling." Both sides' stakes in one sentence each.
+**Do not touch** `research/checks/f8f_m604_scale_load.py`. Explicit paths; push origin research and origin research:master. RAM: one local process, no browsers. Report ≤300 words.
+Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn` (one block).
