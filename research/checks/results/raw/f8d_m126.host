@@ -1,0 +1,8 @@
+builder.allevato.io
+Fri Dec 11 05:19:34 UTC 2026
+host: builder (owner D-49), 3 workers beside L5-C1a; registration names na-workhorse/6 workers: resources only
+fc3f492e96e4c14d23c0cb8ffb06d14d  research/checks/f8d_m126_island.py
+fd3967f5d7eecc5c30f133c6e4235597  research/checks/wf.py
+finished Fri Dec 11 05:24:39 AM UTC 2026 ; collected md5:
+10eb7fecbe624bca86a40b5ea0daae7f  research/checks/results/raw/f8d_m126.json
+f5e9151fc237992dcf0e1273fe4c6cf8  research/checks/results/raw/f8d_m126.out

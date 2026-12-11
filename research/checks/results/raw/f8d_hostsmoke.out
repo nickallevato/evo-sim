@@ -1,0 +1,49 @@
+f8d M-126: 20 cells, workers=3, mode=hostsmoke
+  done Nd_4nm0.2: n=8 n_fix=0 censored=0 cpu=0.5s rss=26MB
+  done Nn_4nm0.2: n=5000 n_fix=1 censored=2 cpu=0.6s rss=27MB
+  done S4_4nm0.2: n=5000 n_fix=23 censored=3 cpu=0.9s rss=28MB
+  done S20_4nm0.2: n=5000 n_fix=89 censored=0 cpu=0.4s rss=28MB
+  done Nd_4nm1: n=8 n_fix=0 censored=0 cpu=0.4s rss=27MB
+  done S20_4nm1: n=5000 n_fix=90 censored=0 cpu=0.2s rss=29MB
+  done S4_4nm1: n=5000 n_fix=25 censored=0 cpu=0.4s rss=29MB
+  done Nd_4nm5: n=8 n_fix=2 censored=0 cpu=0.2s rss=29MB
+  done Nn_4nm1: n=5000 n_fix=4 censored=1 cpu=0.7s rss=29MB
+  done S4_4nm5: n=5000 n_fix=16 censored=0 cpu=0.3s rss=29MB
+  done Nn_4nm5: n=5000 n_fix=3 censored=0 cpu=0.3s rss=29MB
+  done Nd_4nm20: n=8 n_fix=0 censored=0 cpu=0.1s rss=29MB
+  done S20_4nm5: n=5000 n_fix=95 censored=0 cpu=0.2s rss=29MB
+  done S20_4nm20: n=5000 n_fix=101 censored=0 cpu=0.2s rss=29MB
+  done S4_4nm20: n=5000 n_fix=24 censored=0 cpu=0.3s rss=29MB
+  done Nd_pan: n=8 n_fix=1 censored=0 cpu=0.1s rss=29MB
+  done Nn_4nm20: n=5000 n_fix=6 censored=0 cpu=0.5s rss=29MB
+  done S4_pan: n=5000 n_fix=28 censored=0 cpu=0.3s rss=29MB
+  done S20_pan: n=5000 n_fix=107 censored=0 cpu=0.2s rss=29MB
+  done Nn_pan: n=10000 n_fix=4 censored=0 cpu=0.6s rss=29MB
+G1 Nd_4nm0.2: P_fix=0.0000 +- 0.0000 (target 0.1) -> FAIL
+G1 Nd_4nm1: P_fix=0.0000 +- 0.0000 (target 0.1) -> FAIL
+G1 Nd_4nm5: P_fix=0.2500 +- 0.1531 (target 0.1) -> pass
+G1 Nd_4nm20: P_fix=0.0000 +- 0.0000 (target 0.1) -> FAIL
+G1 Nd_pan: P_fix=0.1250 +- 0.1169 (target 0.1) -> pass
+G2 Nn_pan: t=4157 +- 907 vs diffusion 3999 -> pass
+G2 S4_pan: P_fix=0.00560 +- 0.00106 vs Kimura 0.00399 (pass); t=2647 vs diffusion 2510 (1.055; FAIL)
+G2 S20_pan: P_fix=0.02140 +- 0.00205 vs Kimura 0.01980 (pass); t=870 vs diffusion 847 (1.027; pass)
+engine bands: FAIL (no verdict move)
+Nn_4nm0.2: P_fix=0.0002 r_P=0.400 (tol 1.200) invariant; t=nan r_T=nan similar; n_fix 1/5000 cens 2; L=5.050
+Nn_4nm1: P_fix=0.0008 r_P=1.600 (tol 2.399) invariant; t=7378 r_T=1.775 longer; n_fix 4/5000 cens 1; L=1.810
+Nn_4nm5: P_fix=0.0006 r_P=1.200 (tol 2.078) invariant; t=5557 r_T=1.337 longer; n_fix 3/5000 cens 0; L=1.162
+Nn_4nm20: P_fix=0.0012 r_P=2.400 (tol 2.938) invariant; t=3225 r_T=0.776 shorter; n_fix 6/5000 cens 0; L=1.040
+Nn_pan: P_fix=0.0004 r_P=0.800 (tol 1.200) invariant; t=4157 r_T=1.000 similar; n_fix 4/10000 cens 0
+S4_4nm0.2: P_fix=0.0046 r_P=0.821 (tol 0.692) invariant; t=12553 r_T=4.742 longer; n_fix 23/5000 cens 3; L=5.050
+S4_4nm1: P_fix=0.005 r_P=0.893 (tol 0.735) invariant; t=3944 r_T=1.490 longer; n_fix 25/5000 cens 0; L=1.810
+S4_4nm5: P_fix=0.0032 r_P=0.571 (tol 0.536) invariant; t=3361 r_T=1.270 longer; n_fix 16/5000 cens 0; L=1.162
+S4_4nm20: P_fix=0.0048 r_P=0.857 (tol 0.713) invariant; t=2459 r_T=0.929 similar; n_fix 24/5000 cens 0; L=1.040
+S4_pan: P_fix=0.0056 r_P=1.000 (tol 0.800) invariant; t=2647 r_T=1.000 similar; n_fix 28/5000 cens 0
+S20_4nm0.2: P_fix=0.0178 r_P=0.832 (tol 0.354) invariant; t=3825 r_T=4.395 longer; n_fix 89/5000 cens 0; L=5.050
+S20_4nm1: P_fix=0.018 r_P=0.841 (tol 0.357) invariant; t=1473 r_T=1.692 longer; n_fix 90/5000 cens 0; L=1.810
+S20_4nm5: P_fix=0.019 r_P=0.888 (tol 0.372) invariant; t=975 r_T=1.120 similar; n_fix 95/5000 cens 0; L=1.162
+S20_4nm20: P_fix=0.0202 r_P=0.944 (tol 0.389) invariant; t=901 r_T=1.035 similar; n_fix 101/5000 cens 0; L=1.040
+S20_pan: P_fix=0.0214 r_P=1.000 (tol 0.406) invariant; t=870 r_T=1.000 similar; n_fix 107/5000 cens 0
+R-rate: critic; R-latency: not supported; R-flow: refuted (['flow speeds', 'flow speeds', 'flow speeds'])
+A2 hit; A3 miss; A4 miss; A5 hit; A6 miss
+Day-side prediction (R-rate Day, R-latency Day): miss; critic-side (R-rate critic): hit
+wall 3.0s; total cpu 7.2s

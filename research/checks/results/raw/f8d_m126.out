@@ -1,0 +1,72 @@
+f8d M-126: 20 cells, workers=3, mode=main
+  done Nd_4nm0.2: n=4000 n_fix=394 censored=0 cpu=16.7s rss=28MB
+  done S20_4nm0.2: n=150000 n_fix=3004 censored=0 cpu=7.4s rss=46MB
+  done Nd_4nm1: n=4000 n_fix=383 censored=0 cpu=9.4s rss=46MB
+  done S4_4nm0.2: n=750000 n_fix=3059 censored=0 cpu=51.1s rss=46MB
+  done S4_4nm1: n=750000 n_fix=3012 censored=0 cpu=23.5s rss=46MB
+  done S20_4nm1: n=200000 n_fix=4055 censored=0 cpu=5.8s rss=46MB
+  done Nd_4nm5: n=4000 n_fix=407 censored=0 cpu=6.8s rss=46MB
+  done Nn_4nm1: n=4050000 n_fix=2002 censored=0 cpu=115.4s rss=46MB
+  done S4_4nm5: n=750000 n_fix=3085 censored=0 cpu=19.3s rss=46MB
+  done S20_4nm5: n=200000 n_fix=3913 censored=0 cpu=4.6s rss=46MB
+  done Nn_4nm5: n=4050000 n_fix=2008 censored=0 cpu=87.8s rss=46MB
+  done Nd_4nm20: n=4000 n_fix=381 censored=0 cpu=6.6s rss=46MB
+  done S4_4nm20: n=800000 n_fix=3178 censored=0 cpu=18.9s rss=46MB
+  done S20_4nm20: n=200000 n_fix=3893 censored=0 cpu=4.6s rss=46MB
+  done Nd_pan: n=4000 n_fix=397 censored=0 cpu=5.3s rss=46MB
+  done Nn_4nm0.2: n=4100000 n_fix=2011 censored=0 cpu=246.3s rss=46MB
+  done Nn_4nm20: n=3950000 n_fix=2008 censored=0 cpu=79.2s rss=46MB
+  done S20_pan: n=200000 n_fix=3931 censored=0 cpu=4.1s rss=46MB
+  done S4_pan: n=800000 n_fix=3141 censored=0 cpu=17.7s rss=46MB
+  done Nn_pan: n=4000000 n_fix=2011 censored=0 cpu=82.6s rss=46MB
+G1 Nd_4nm0.2: P_fix=0.0985 +- 0.0047 (target 0.1) -> pass
+G1 Nd_4nm1: P_fix=0.0958 +- 0.0047 (target 0.1) -> pass
+G1 Nd_4nm5: P_fix=0.1017 +- 0.0048 (target 0.1) -> pass
+G1 Nd_4nm20: P_fix=0.0953 +- 0.0046 (target 0.1) -> pass
+G1 Nd_pan: P_fix=0.0993 +- 0.0047 (target 0.1) -> pass
+G2 Nn_pan: t=4002 +- 48 vs diffusion 3999 -> pass
+G2 S4_pan: P_fix=0.00393 +- 0.00007 vs Kimura 0.00399 (pass); t=2502 vs diffusion 2510 (0.997; pass)
+G2 S20_pan: P_fix=0.01965 +- 0.00031 vs Kimura 0.01980 (pass); t=845 vs diffusion 847 (0.997; pass)
+engine bands: pass
+Nn_4nm0.2: P_fix=0.00049 r_P=0.981 (tol 0.100) invariant; t=21979 r_T=5.491 longer; n_fix 2011/4100000 cens 0; L=5.050
+Nn_4nm1: P_fix=0.000494 r_P=0.989 (tol 0.100) invariant; t=7477 r_T=1.868 longer; n_fix 2002/4050000 cens 0; L=1.810
+Nn_4nm5: P_fix=0.000496 r_P=0.992 (tol 0.100) invariant; t=4765 r_T=1.190 similar; n_fix 2008/4050000 cens 0; L=1.162
+Nn_4nm20: P_fix=0.000508 r_P=1.017 (tol 0.100) invariant; t=4206 r_T=1.051 similar; n_fix 2008/3950000 cens 0; L=1.040
+Nn_pan: P_fix=0.000503 r_P=1.006 (tol 0.100) invariant; t=4002 r_T=1.000 similar; n_fix 2011/4000000 cens 0
+S4_4nm0.2: P_fix=0.00408 r_P=1.039 (tol 0.100) invariant; t=13033 r_T=5.209 longer; n_fix 3059/750000 cens 0; L=5.050
+S4_4nm1: P_fix=0.00402 r_P=1.023 (tol 0.100) invariant; t=4608 r_T=1.842 longer; n_fix 3012/750000 cens 0; L=1.810
+S4_4nm5: P_fix=0.00411 r_P=1.048 (tol 0.100) invariant; t=2961 r_T=1.183 similar; n_fix 3085/750000 cens 0; L=1.162
+S4_4nm20: P_fix=0.00397 r_P=1.012 (tol 0.100) invariant; t=2626 r_T=1.049 similar; n_fix 3178/800000 cens 0; L=1.040
+S4_pan: P_fix=0.00393 r_P=1.000 (tol 0.100) invariant; t=2502 r_T=1.000 similar; n_fix 3141/800000 cens 0
+S20_4nm0.2: P_fix=0.02 r_P=1.019 (tol 0.100) invariant; t=3821 r_T=4.525 longer; n_fix 3004/150000 cens 0; L=5.050
+S20_4nm1: P_fix=0.0203 r_P=1.032 (tol 0.100) invariant; t=1482 r_T=1.755 longer; n_fix 4055/200000 cens 0; L=1.810
+S20_4nm5: P_fix=0.0196 r_P=0.995 (tol 0.100) invariant; t=982 r_T=1.163 similar; n_fix 3913/200000 cens 0; L=1.162
+S20_4nm20: P_fix=0.0195 r_P=0.990 (tol 0.100) invariant; t=887 r_T=1.050 similar; n_fix 3893/200000 cens 0; L=1.040
+S20_pan: P_fix=0.0197 r_P=1.000 (tol 0.100) invariant; t=845 r_T=1.000 similar; n_fix 3931/200000 cens 0
+R-rate: critic; R-latency: Day; R-flow: refuted (['flow speeds', 'flow speeds', 'flow speeds'])
+A2 hit; A3 hit; A4 hit; A5 hit; A6 hit
+Day-side prediction (R-rate Day, R-latency Day): miss; critic-side (R-rate critic): hit
+wall 291.3s; total cpu 813.0s
+	Command being timed: "research/.venv/bin/python -I research/checks/f8d_m126_island.py --workers 3 --out research/checks/results/raw/f8d_m126.json"
+	User time (seconds): 811.37
+	System time (seconds): 2.70
+	Percent of CPU this job got: 279%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:51.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79620
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1887320
+	Voluntary context switches: 153
+	Involuntary context switches: 4152
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
