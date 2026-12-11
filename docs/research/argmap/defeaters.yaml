@@ -6099,7 +6099,7 @@
   audit_status: partly
   audit_basis: 'against "zero observed fixations refutes the required rate" (Q275, Q276): at Day''s required rate (15,556 completions per window, face value) the expected count of his zero-reported statistics is effectively 0 for every s <= 0.02, Q44''s 1e-3 included (no simulated sweep registers at s <= 0.01; sweep-time arithmetic, a sweep about 1,000 generations against a 280-generation window, corroborated by a direct trajectory bound); the mainstream model predicts about zero (at most 4.7e-31 at 25 y); no simulated completion at s <= 0.02 began below 50% at 7,500 BP. Reading-dependent (rule RD): contradicted (scoped) under R-a and R-b; under R-c (the source states no s) the zero excludes the rate only if its sweeps had s >= s* (0.03 to 0.05 on B10, 0.05 on Z50, 0.1 on Z10), so the field stays contested'
   counter: [d468]
-  note: 'Critic-side. The registered field flip to contradicted is withheld (weak-test caveat of the pre-run notes; R-c unresolved). Day-side credit recorded in the same result: the observation stands; at s >= 0.05 the panel registers hundreds to thousands of events and his zero excludes any strong-sweep rescue (P(0) below 1e-69).'
+  note: 'Critic-side. [Superseded as to the value 2026-12-11: claim C external is now contradicted (scoped, reading-dependent), see d500; the withholding and R-c grounds below were withdrawn, R4-L5 9b.] The registered field flip to contradicted is withheld (weak-test caveat of the pre-run notes; R-c unresolved). Day-side credit recorded in the same result: the observation stands; at s >= 0.05 the panel registers hundreds to thousands of events and his zero excludes any strong-sweep rescue (P(0) below 1e-69).'
   hierarchy_edge: false
 
 - id: d468
@@ -6548,4 +6548,32 @@
   audit_basis: 'F2 external stays contested; interference binds on the human map at high load (R_int 0.426 at n_mid 4791) and on one 1.5 M group (0.443 at n_mid 338, if the whole beneficial supply sat on it); a < 1 everywhere (M-505, A-M at DFE mean 0.01, conditional on the DFE mean, R-SENS-003)'
   counter: []
   note: 'Credit to Day (mechanism): parallelism without interference is not what the model shows at high load; sublinearity holds in every pair as E7#q3 says qualitatively. It does not support a cap near 230 at N = 1000.'
+  hierarchy_edge: false
+# ---------------------------------------------------------------- Claim C external, D-54 check (added 2026-12-11; research/checks/results/R4-C-external-resolution-2026-12-11.md, review #108)
+- id: d500
+  attacker: chk:C-ext-3
+  target: C
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-C-external-resolution-2026-12-11.md (The value, plainly); claims/C-adna-zero-fixations.md (R4 L5, external resolution; Readings)
+  audit_status: upheld
+  audit_basis: 'against "This result decisively favors the MITTENS prediction over the Modern Synthesis expectation" (Q276): the mainstream model''s own expectation on the zero statistics is about zero under every reading of the 15,556 (at most 4.7e-31 as mapped; at most 0.36 with its strong class at s = 0.1; at most 7.2e-3 with the open PH-2 bracket scaled to F = 4.49), so the zero does not discriminate; holds under admissibility tests T1, T2 and T3 and outcomes 1, 2 and 3a (D-54 F-7)'
+  counter: [d501]
+  note: 'Critic-side; moves against Day. The grounds of L-R11 and L-R12 are withdrawn (R4-L5 9b); the value rests on F-7, not on them. Outcome 3b (MA-33 read as record both, neither sets the field) would leave the value contested.'
+  hierarchy_edge: false
+
+- id: d501
+  attacker: C
+  target: chk:C-ext-3
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-11
+  locator: research/checks/results/R4-C-external-resolution-2026-12-11.md (Day-side steelman, F-2, F-4); claims/C-adna-zero-fixations.md (Readings, R-d')
+  audit_status: partly
+  audit_basis: 'against "the zero is uninformative against the comparator": the post uses one word, "fixation", for both sides of its test, and Day''s "~1,600 generations per fixation under strong selection" puts strong selection at s_L5 about 0.025, inside the crossover interval at the post''s own 20-y clock; on R-d'' the zero does exclude the comparator as Day attributes it, and the audit''s earlier grounds for refusing that reading were wrong (L-R11, L-R12 withdrawn; s convention corrected, Day''s 0.01 is the gap)'
+  counter: [d500]
+  note: 'Day-side. Granted: R-d'' is source-supplied (T3), the claim stays reading-dependent. Not granted: that R-d'' rescues the comparator; under it Q275 attributes about 15,500 strong within-window crossings per window to the Modern Synthesis, while its coding strong class is about 1.26 per window.'
   hierarchy_edge: false

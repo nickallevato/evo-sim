@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart TD
-  n_C["C: European aDNA shows ~zero fixations from intermediate freque<br/><small>day · int:non-sequitur · fid:n/a · ext:contested (scoped)</small>"]
+  n_C["C: European aDNA shows ~zero fixations from intermediate freque<br/><small>day · int:non-sequitur · fid:n/a · ext:contradicted (scoped)</small>"]
   style n_C fill:#fde2c8,stroke:#b45309
   n_C --> n_ROOT
   n_C -->|supports| n_ROOT
@@ -94,6 +94,6 @@ A value marked `(scoped)` above holds only within this ruled scope (`verdict_sco
 
 | Claim | Field | Value | Scope (verbatim) |
 |---|---|---|---|
-| C | external | contested (scoped) | Scope: reading R-c governs, in which the source states no s (zero excludes the required rate only if the sweeps had s >= s*: 0.03-0.05 on the blog statistic B10, 0.05 on Z50, 0.1 on Z10); `contradicted` under R-a and R-b (s <= 1e-2), `supported` under the extended reading R-d (s >= 0.05), which no source gives; the observation itself is not in question |
+| C | external | contradicted (scoped) | `contradicted`, scoped: the inference from the blog's zero (B10; Q276) that the zero "decisively favors" MITTENS over the Modern Synthesis expectation fails against that expectation on every reading of the comparator: under the literal reading R-e (a substitution total, Q275) the mainstream model expects about zero on the zero-reported statistics (<= 4.7e-31; <= 0.36 with its strong class at s = 0.1); under R-a, R-b and the gap (s_L5 <= 0.02, which includes Day's s = 0.001 and 0.01 in the model's units, s_L5 = 2 s_Day; provisional, L5b/L5c) the required rate itself predicts zero; under R-d′ (the 15,556 as within-window crossings, the post's own sense of "fixation"; s_L5 >= 0.025 at 350 generations, s* on B10 in (0.02, 0.03] at the post's own 20 y clock and 0.03-0.05 at 25 y) the zero does exclude the comparator, but only as Day attributes it, and Q275 then fails as an attribution. Shares its root with the internal `non-sequitur`. The observation stands. Day's reported M10 is outside this scope and bites at s_L5 = 0.02 (standing, 25 y) and 0.01 (standing, const, 20 y). reading-dependent: R-e / R-a / R-b / gap -> contradicted; R-d′ -> supported against the attributed comparator; under MA-33's "neither criterion sets the field" (not used, lead ruling 2): contested |
 | C7 | internal | non-sequitur (scoped) | Scope: the fixation reading governs - the count is true and the inference "so drift is not happening" is the non-sequitur at C; the strict allele-frequency drift reading is `n/a` (rhetoric, unscored) and the census reading is pending a sourced census (flips at about 8.2e5) |
 | C7 | external | contradicted (scoped) | Scope: the fixation reading governs - the count itself is supported (P about 1e-17 for a fixation from p0 = 0.5 in 280 generations) and the conclusion "drift isn't happening" is contradicted by R4 C1d (F_adj 0.002-0.014 between AADR bins, 28-250 generations), with attribution to drift vs admixture, structure and composition left open at B2e; strict reading `n/a` (rhetoric), census reading pending |

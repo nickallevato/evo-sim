@@ -2680,3 +2680,28 @@ Filed for `docs/research/math/described.yaml` from held raw posts on voxday.net 
 - branch: adhom
 - tag (rule RH): rhetoric
 - quote: "A significant figure in the Intelligent Design set, William Dembski of the Discovery Institute"
+
+## Integration 2026-12-11 quotes (Q343-Q345; claim C external, D-54 check 2341686)
+
+Passages cited by claim C's Readings table (the s = 0.01 illustration and the section 7.5 figures) that had no Q id. Each checked as an exact substring of the held extracted text `sources/raw/day/zenodo-18167588.txt` (sha256 ea4a51bfd8f035f2138177db8c58e392e221392b24130215f22dbd8ea310d7a5; docx fetched earlier, record modified 2026-01-07). Locators are line numbers of that text file; filed 2026-12-11.
+
+### Q343 Bernoulli Barrier section 7.5: 'a uniform selection coefficient of s = 0.01 for illustrative purposes' (Z18167588)
+- source: `Z18167588` (Zenodo pub. 2026-01-04, record modified 2026-01-07); URL: https://zenodo.org/records/18167588
+- locator: section 7.5, line 85 of extracted text
+- tag (rule RH): dialectic
+- quote: "The model presented here assumes a uniform selection coefficient of s = 0.01 for illustrative purposes."
+- note: Day's own s = 0.01 for the 157,000-locus model (the gap row's 0.01 in Day's units, s_L5 0.02; R4-L5 9a).
+
+### Q344 Bernoulli Barrier section 7.5: lactase persistence 's = 0.014-0.15' (Z18167588)
+- source: `Z18167588`; URL as Q343
+- locator: section 7.5, line 86 of extracted text
+- tag (rule RH): dialectic
+- quote: "Lactase persistence, one of the most intensively studied cases of recent human adaptation, exhibits selection coefficients estimated at s = 0.014–0.15, with most estimates clustering around s = 0.01–0.05"
+- note: Another object than the 15,556 comparator (concessive in claim C's R-d row: 0.014-0.19 in Day's units).
+
+### Q345 Bernoulli Barrier section 7.5: 'the most extreme documented selection coefficient of s = 0.19' (Z18167588)
+- source: `Z18167588`; URL as Q343
+- locator: section 7.5, line 87 of extracted text
+- tag (rule RH): dialectic
+- quote: "Even granting the most extreme documented selection coefficient of s = 0.19 (the upper bound of the 95% confidence interval for lactase persistence; Gerbault et al. 2009), the constraint on parallel fixation tightens rather than loosens."
+- note: Upper end of the 0.014-0.19 range in claim C's R-d row.

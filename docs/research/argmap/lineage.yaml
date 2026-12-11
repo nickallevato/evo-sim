@@ -4305,3 +4305,19 @@
   fate_date:
   fate_locator: "Reviewed (#104), fix-passed (c76ee7f) and integrated 2026-12-11; no verdict field moves"
 
+- id: L-audit-cext3-2026
+  label: "Audit claim C external (D-54 check, EVO-82 BLOCKER-5): the zero's inference to MITTENS fails against the mainstream expectation on every reading of the comparator; L-R11/L-R12 grounds withdrawn; value contradicted (scoped, reading-dependent), against Day"
+  side: audit
+  kind: reply
+  date: 2026-12-11
+  claim_ids: [C]
+  locator: "research/checks/results/R4-C-external-resolution-2026-12-11.md"
+  quote: "This result decisively favors the MITTENS prediction over the Modern Synthesis expectation."
+  parents:
+    - {id: L-audit-l5-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#108, D-54 check 2341686), fix-passed (3e5786e) and integrated 2026-12-11; C external contested -> contradicted (scoped, reading-dependent)"
+

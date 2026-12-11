@@ -1708,11 +1708,18 @@ nodes:
   verdicts:
     internal: non-sequitur
     fidelity: n/a
-    external: contested
+    external: contradicted
   verdict_scope:
-    external: 'Scope: reading R-c governs, in which the source states no s (zero excludes the required rate only if the sweeps had s >= s*: 0.03-0.05
-      on the blog statistic B10, 0.05 on Z50, 0.1 on Z10); `contradicted` under R-a and R-b (s <= 1e-2), `supported` under the extended reading
-      R-d (s >= 0.05), which no source gives; the observation itself is not in question'
+    external: '`contradicted`, scoped: the inference from the blog''s zero (B10; Q276) that the zero "decisively favors" MITTENS over the Modern
+      Synthesis expectation fails against that expectation on every reading of the comparator: under the literal reading R-e (a substitution total,
+      Q275) the mainstream model expects about zero on the zero-reported statistics (<= 4.7e-31; <= 0.36 with its strong class at s = 0.1); under
+      R-a, R-b and the gap (s_L5 <= 0.02, which includes Day''s s = 0.001 and 0.01 in the model''s units, s_L5 = 2 s_Day; provisional, L5b/L5c)
+      the required rate itself predicts zero; under R-d′ (the 15,556 as within-window crossings, the post''s own sense of "fixation"; s_L5 >=
+      0.025 at 350 generations, s* on B10 in (0.02, 0.03] at the post''s own 20 y clock and 0.03-0.05 at 25 y) the zero does exclude the comparator,
+      but only as Day attributes it, and Q275 then fails as an attribution. Shares its root with the internal `non-sequitur`. The observation
+      stands. Day''s reported M10 is outside this scope and bites at s_L5 = 0.02 (standing, 25 y) and 0.01 (standing, const, 20 y). reading-dependent:
+      R-e / R-a / R-b / gap -> contradicted; R-d′ -> supported against the attributed comparator; under MA-33''s "neither criterion sets the field"
+      (not used, lead ruling 2): contested'
   claim_file: docs/research/claims/C-adna-zero-fixations.md
 - id: C1
   title: The 1240k capture panel is ascertained on present-day variable sites, so near-zero fixations (and zero new-mutation substitutions) are
