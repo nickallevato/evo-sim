@@ -1,0 +1,342 @@
+# R4 L5c (PH-2 stage 2): an explicit two-locus count of Day's zero-reported statistics at weak s, with a bound valid under kept-sweep conditioning
+
+Claim C (`docs/research/claims/C-adna-zero-fixations.md`), rows R-a (s = 1e-3, Q44) and R-b (any s <= 1e-2) of its Readings table, and the audit's own post hoc figure PH-2 (R4-L5-C1a). Statements under test (verbatim, `sources/quotes-day.md`), tagged **dialectic** as in R4-L5:
+- Q53 (Z23046531 p.6, 2026-09-29): "Across 1.14 million autosomal loci and 7,000 years of European prehistory, zero alleles moved from below 50% starting frequency to regional fixation, and zero moved from below 10% to fixation, in either run."
+- Q55 (blog 2026-01-14, para 5): "The observed fixation count was zero. Not a single allele in 1.2 million crossed from rare (<10% frequency) to fixed (>90% frequency) in seven thousand years."
+- Q44 (blog 2026-01-19, para 5): "... s = 0.001 (selection coefficient, Zeng et al 2021) t ≈ 19,800 generations per fixation".
+
+The audit's own figure under test is PH-2 (R4-L5-C1a, post hoc): "Under the Day-favourable bracket, at Day's own Q44 value s = 1e-3, Day's zero-reported Z50 would carry about 1.4 to 25 expected events" (D2_tp Z50 v62, hard: 1.428 / 3.148 / 1.663 / 24.71 for const1e4 / Gravel / Gazave / Nelson).
+
+## Result in brief
+
+1. **Nothing is settled at any s, so the registration licenses no verdict move.** Each s fails on at least two of the settling conditions in s6:
+   - **V-pos FAILED** at every s. Its control s = 0.1 was **not run**, because the gate's registered cost fallback dropped it (see 2). The control that did run, s = 0.05, gave L_X = 635.6 against the 3 required.
+   - The **gy20 sensitivity was NOT RUN** (INCOMPLETE in s5's terms) at every s.
+   - At s = 3e-3 the **readings also disagree**: Rd-P-90 gives MIXED, the others CRITIC.
+
+   Under s7, a failed V-pos means "no DAY band is credited anywhere (and no CRITIC band, both sides alike)". So the band labels below are **as computed, not credited**. R-a and R-b keep `contradicted` (scoped) with "not settled". The C field, C1 and C1a do not move.
+2. **Why 13 of 38 cells were not run (registered order, mechanical).** The gate projected 10.63 h for all 38 cells at W = 3, against the 5 h cap. It then dropped cells in the registered order:
+   - gy20 at 1e-2: 9.66 h
+   - gy20 at 3e-3: 8.67 h
+   - gy20 at 1e-3: 7.70 h
+   - control s = 0.1: 4.58 h. The light-cell RSS projection fell from 2,456 to 1,458 MB, which allowed W = 5.
+
+   25 cells ran (24 main, plus the s = 0.05 control). The main run took 5,054 s (1.40 h), against the projected 4.58 h.
+3. **Bands as computed** (all from validated main cells; V-order true in all 25):
+
+   | s | Rd-S | Rd-P-fix | Rd-P-90 | Rd-F |
+   |---|---|---|---|---|
+   | 1e-3 | CRITIC (U_B max 0.001355) | CRITIC (2.209e-05) | CRITIC (0.01335) | CRITIC (2.571e-60) |
+   | 3e-3 | CRITIC (0.1617) | CRITIC (0.2071) | MIXED (2.218) | CRITIC |
+   | 1e-2 | MIXED (1551) | MIXED (1.287e4) | MIXED (6.215e4) | CRITIC |
+
+   L_X min is 0 in every reading at every s, so DAY is not reached anywhere. ci99 gives the same labels everywhere. The readings are not ranked (MA-33 is open).
+4. **PH-2: all four figures EXCLUDED against U_B, by 8.7e4x (const1e4), 4.1e12x (Gravel), 1.8e5x (Gazave) and 1.1e62x (Nelson).** The 16 B10 blog brackets at s <= 3e-3 are all above U_B, the smallest by 4.9e16x. Unlike L5b's withdrawn TB claim, U_B is a bound built for counts summed over **kept** sweeps:
+   - It conditions on the realized focal path and on the realized LD at 6,500 BP.
+   - V-cond passed in all three settings, and it had teeth: TB failed on the same kept paths at z >= 0.10.
+
+   Per s6, PH-2 is recorded under "Both / the audit's own errors": an audit post hoc figure read a bracket as a count. Two caveats belong with it:
+   - **Independent sweeps only.** The overlap rule fired. Under 3 superposed pushes, the const1e4 and Gazave figures are within U_B.
+   - **The model's own tau-state law.** PCB, which is valid for every tau-law including the bracket's two-point law, does not exclude the const1e4 figure (bracket / PCB = 0.90). Both caveats are post hoc and below.
+5. **The explicit count sees nothing at weak s.** E_X <= 3.3e-35 in every main cell at s <= 3e-3, and L_X = 0 in all four hard cells at s = 1e-3. No simulated link moved >= 0.85 between sampling dates in any cell. The largest move was 0.377 at s <= 3e-3 and 0.462 at 1e-2.
+6. **Predictions:**
+   - Day side **miss**. Critic side **miss**, on one sub-clause: Rd-P-90 at 3e-3 is MIXED.
+   - A1 to A5 and A7 to A9 hit.
+   - A6 **miss**: s = 0.1 was not run.
+   - A10 **miss**: overlap is not bounded (max k_tight 34.9 >= k\* = 3).
+
+## Files
+
+- Registration `research/checks/l5c_ph2_stage2.py`, a8ce294 (2026-12-11 09:29 -0700; script alone, before any real-size run). Post hoc e6d3b6f (10:11 -0700) is a JSON serialisation fix only (`_json_np`; diff checked: two `default=` arguments and the helper). Run md5 efe8c0f8… matches the working tree.
+- Raw outputs, all in `research/checks/results/raw/`; md5s are in `l5c.host`, and the five checked here match:
+  - `l5c_hostsmoke.out`, `l5c_gate.out`, `l5c_main.out`, `l5c_analysis.txt`, `l5c_chain.out`
+  - `l5c/l5c_plan.json`, plus 25 cell jsons `l5c/l5c_<cell>.json`
+  - `l5c/l5c_tables.npz`: local only, md5 a4806fc3…
+- Host: builder (`l5c.host`), W = 5 from the gate plan, RAM argument 7 GB.
+- Parents, imported unchanged: L5 (0e6da82), L5-C1a (1c6e983), L5b (7f56d86).
+
+## What was registered (summary; the docstring governs)
+
+The registration replays L5-C1a's own forward passes with their seeds (V-replay), so the kept sweeps, n_wc and the scale are C1a's. It draws C1a's linked SNPs by C1a's law and simulates each sampled link exactly along the realized focal path with a two-locus Wright-Fisher step. Given the path, this is exact, because a neutral SNP does not change the focal's law. Objects:
+- **E_X** is the explicit expected count. Only its lower limit is reliable, so it is used for DAY.
+- **E_B** is the path-conditional bound, averaged over the simulated tau-states. Its shift is A = (x_T - x_tau) D_tau + r sum |x_T - xs_t|, with a sub-Gaussian tail in Vc. It is used for CRITIC (U_B is its upper limit).
+- **PCB** is the same bound taken as a sup over the tau-state. It is valid for every tau-law and is reported only.
+- **E_X^TP and E_X^F** are window-only explicit counts from the bracket's two-point tau-law and from the formula's mean law.
+
+Estimation is Hansen-Hurwitz over 1,200 sampled kept sweeps per cell, with one-sided 95% limits.
+
+Bands: DAY needs L_X >= 3 in all 8 main cells, and CRITIC needs U_B <= 1 in all 8. The same form applies to both sides.
+
+Readings (rule RD; not ranked, MA-33 open):
+- **Rd-S:** sample statistics Z50 v62, Z50 v66 and B10 blog.
+- **Rd-P-fix:** fixation at 1.0.
+- **Rd-P-90:** > 90% at present (the Q55 threshold; L5b review C-2).
+- **Rd-F:** focal sites only. It is reported but is not part of the agreement test.
+
+Sensitivities are gy20 and ci99. "Settled" at an s needs all of these:
+- the readings agree;
+- not SENSITIVE;
+- not INCOMPLETE or INVALID;
+- the gate and V-pos passed.
+
+The mirror move table is in s6 (MA-31). Side predictions and A1 to A10 are criterion-only, not blind (s8 disclosure).
+
+## Run record
+
+- **Hostsmoke:** every one of the 38 cells completed at smoke sizes ("hostsmoke cells ok in 71.1s").
+- **Gate, first launch:** crashed in `json.dump` on a numpy bool. Per the e6d3b6f docstring, it had printed only validations, timings and the cost plan, with no result value. The fix is serialisation only, and it was committed before main.
+- **Gate relaunch (as printed):** every validation PASS (next section). Anchors: const1e4_hard_s0.01 pass 1 took 25.2 s at 144 MB, and Nelson_standing_s0.01 took 27.7 s at 212 MB. Explicit simulation ran at 5.83e6 SNP-generations/s. The plan steps were:
+
+  | Plan step | Cells | W | Projected makespan |
+  |---|---|---|---|
+  | None (all) | 38 | 3 | 10.63 h |
+  | ('gy20', 0.01) | 34 | 3 | 9.66 h |
+  | ('gy20', 0.003) | 30 | 3 | 8.67 h |
+  | ('gy20', 0.001) | 26 | 3 | 7.70 h |
+  | ('pos', 0.1) | 25 | 5 | 4.58 h |
+
+  The gate ended "GATE PASS (55.2s)".
+- **Main:** 25 cells, "main done, 5053.9s", no error lines. The largest cell was Nelson_standing_s0.001 at 3,512 s wall and **5,658 MB RSS**. The gate's projected heavy-cell peak was 1,406 MB (see Looked wrong 6).
+- **Chain:** `chain-exit 1` at 17:04:55 (the crashed gate), then `chain-exit 0` at 18:36:42 UTC.
+
+## Validations (REGISTERED)
+
+| Validation | Result (as printed) |
+|---|---|
+| V-keys | 38 C1a jsons; PH-2 figures within 0.1%: PASS |
+| V-replay (reduced, 4 cells) | identical (const1e4 hard and standing 3e-3, Nelson hard 1e-2, Gravel standing 1e-3): PASS |
+| V-replay-full (anchors) | replay vs meta True for both anchors: PASS |
+| V-neutral | r = 0: mean 0.4993, var 0.04511 vs WF 0.04534. r = 0.01: mean 0.4989, var 0.04519 vs WF 0.04534. PASS |
+| V-LD | mean D_T 0.1331 vs (1 - r)^T 0.1326; r = 0 tracking ok: PASS |
+| **V-cond** (the C-1 test) | Setting 1 (kept 517 of 200,000): every z and both directions within the bound. Empirical tails reach at most 0.2070 (dir -1, z = 0.05) against bound 0.9673, and 0.0077 against 0.3031 at z = 0.30. **Teeth ok:** TB was exceeded on the kept paths at z = 0.10 to 0.30 (0.9420 vs 0.8187 up to 0.4391 vs 0.1653) and held only at z = 0.05. Setting 2 (kept 32,890) and setting 3 (kept 524, random y1 and y0): all ok. PASS |
+| V-tab | monotone, sup >= value, for all three candidates: PASS |
+| Per cell: replay_meta, path, links | True in all 25 cells |
+| V-order (E_X_hat <= U_B) | True in all 25 cells |
+| **V-pos** (A6) | s = 0.05: L_X (S\*) 635.6 (>= 3). s = 0.1: **cell not run** (dropped by the gate). **FAIL** |
+
+V-cond tests validity, not tightness. Its margins are wide (factor 4.7 to 39 in setting 1, direction -1). It is the test that would have caught L5b's C-1, and here its teeth fired.
+
+## Results (REGISTERED, lines as printed in `l5c_analysis.txt`)
+
+### Bands per s
+```
+s=0.001  Rd-S      CRITIC    L_X min 0  U_B max 0.001355  sens {'ci99': 'CRITIC', 'gy20': 'NOT RUN'}
+s=0.001  Rd-P-fix  CRITIC    L_X min 0  U_B max 2.209e-05  sens {'ci99': 'CRITIC', 'gy20': 'NOT RUN'}
+s=0.001  Rd-P-90   CRITIC    L_X min 0  U_B max 0.01335  sens {'ci99': 'CRITIC', 'gy20': 'NOT RUN'}
+s=0.001  Rd-F      CRITIC    L_X min 0  U_B max 2.571e-60  sens {'ci99': 'CRITIC', 'gy20': 'NOT RUN'}
+s=0.001  overlap: k* 3, max k_tight 34.9, max weighted links per panel SNP 280 -> independent sweeps
+s=0.001  readings agree: True; settled: False
+s=0.003  Rd-S      CRITIC    L_X min 0  U_B max 0.1617  sens {'ci99': 'CRITIC', 'gy20': 'NOT RUN'}
+s=0.003  Rd-P-fix  CRITIC    L_X min 0  U_B max 0.2071  sens {'ci99': 'CRITIC', 'gy20': 'NOT RUN'}
+s=0.003  Rd-P-90   MIXED     L_X min 0  U_B max 2.218  sens {'ci99': 'MIXED', 'gy20': 'NOT RUN'}
+s=0.003  Rd-F      CRITIC    L_X min 0  U_B max 7.676e-59  sens {'ci99': 'CRITIC', 'gy20': 'NOT RUN'}
+s=0.003  overlap: k* 2, max k_tight 41.7, max weighted links per panel SNP 333 -> independent sweeps
+s=0.003  readings agree: False; settled: False
+s=0.01   Rd-S      MIXED     L_X min 0  U_B max 1551  sens {'ci99': 'MIXED', 'gy20': 'NOT RUN'}
+s=0.01   Rd-P-fix  MIXED     L_X min 0  U_B max 1.287e+04  sens {'ci99': 'MIXED', 'gy20': 'NOT RUN'}
+s=0.01   Rd-P-90   MIXED     L_X min 0  U_B max 6.215e+04  sens {'ci99': 'MIXED', 'gy20': 'NOT RUN'}
+s=0.01   Rd-F      CRITIC    L_X min 2.71e-57  U_B max 1.042e-30  sens {'ci99': 'CRITIC', 'gy20': 'NOT RUN'}
+s=0.01   overlap: k* 1, max k_tight 39.7, max weighted links per panel SNP 317 -> independent sweeps
+s=0.01   readings agree: True; settled: False
+```
+These labels are as computed. Under s7, V-pos failed, so no DAY or CRITIC band is credited at any s.
+
+### PH-2 and the B10 brackets (printed)
+```
+const1e4  bracket 1.428  E_X 0 (L 0)  E_X^TP 0  U_B 1.634e-05  PCB 1.589  ratio bracket/U_B 8.736e+04 -> EXCLUDED
+Gravel    bracket 3.148  E_X 0 (L 0)  E_X^TP 0  U_B 7.685e-13  PCB 3.523e-06  ratio bracket/U_B 4.097e+12 -> EXCLUDED
+Gazave    bracket 1.663  E_X 0 (L 0)  E_X^TP 0  U_B 9.235e-06  PCB 1.24  ratio bracket/U_B 1.8e+05 -> EXCLUDED
+Nelson    bracket 24.71  E_X 0 (L 0)  E_X^TP 0  U_B 2.282e-61  PCB 6.06e-55  ratio bracket/U_B 1.083e+62 -> EXCLUDED
+B10 blog brackets at s <= 3e-3: 16 of 16 above U_B; min ratio 4.864e+16
+```
+
+### Per main cell (S\* over candidates; cell totals including the focal part; printed, rounded here)
+
+| Cell | E_X | L_X | U_B | PCB | E_X^TP | max jump | max focal net |
+|---|---|---|---|---|---|---|---|
+| const1e4 hard 1e-3 | 0 | 0 | 0.00136 | 6.62 | 0 | 0.246 | 0.219 |
+| const1e4 standing 1e-3 | 0 | 0 | 0.000538 | 6.73 | 0 | 0.246 | 0.224 |
+| Gravel hard 1e-3 | 0 | 0 | 1.06e-08 | 0.000798 | 0 | 0.197 | 0.169 |
+| Gravel standing 1e-3 | 0 | 0 | 2.65e-09 | 0.276 | 0 | 0.167 | 0.178 |
+| Gazave hard 1e-3 | 0 | 0 | 0.000901 | 5.06 | 0 | 0.301 | 0.240 |
+| Gazave standing 1e-3 | 2.57e-60 | 2.57e-60 | 0.000607 | 7.34 | 2.57e-60 | 0.269 | 0.308 |
+| Nelson hard 1e-3 | 0 | 0 | 3.42e-29 | 5.77e-24 | 0 | 0.076 | 0.073 |
+| Nelson standing 1e-3 | 0 | 0 | 1.18e-28 | 1.35 | 0 | 0.059 | 0.053 |
+| const1e4 hard 3e-3 | 0 | 0 | 0.00651 | 478 | 0 | 0.255 | 0.264 |
+| const1e4 standing 3e-3 | 9.1e-64 | 9.1e-64 | 0.0382 | 695 | 3.16e-60 | 0.298 | 0.311 |
+| Gravel hard 3e-3 | 0 | 0 | 2.92e-06 | 0.849 | 0 | 0.212 | 0.212 |
+| Gravel standing 3e-3 | 0 | 0 | 6.43e-06 | 0.605 | 0 | 0.233 | 0.234 |
+| Gazave hard 3e-3 | 0 | 0 | 0.0122 | 257 | 0 | 0.300 | 0.271 |
+| Gazave standing 3e-3 | 3.32e-35 | 0 | 0.162 | 340 | 3.11e-38 | 0.377 | 0.359 |
+| Nelson hard 3e-3 | 0 | 0 | 1.71e-25 | 1.16e-13 | 0 | 0.121 | 0.132 |
+| Nelson standing 3e-3 | 0 | 0 | 6.61e-24 | 0.622 | 0 | 0.089 | 0.111 |
+| const1e4 hard 1e-2 | 4.99e-30 | 0 | 1.55e3 | 2.28e6 | 7.9e-30 | 0.462 | 0.511 |
+| const1e4 standing 1e-2 | 5.31e-32 | 5.31e-32 | 216 | 9.26e5 | 5.98e-32 | 0.461 | 0.494 |
+| Gravel hard 1e-2 | 2.38e-46 | 2.32e-46 | 200 | 2.49e6 | 7.19e-44 | 0.414 | 0.429 |
+| Gravel standing 1e-2 | 1.16e-42 | 1.16e-42 | 25.9 | 8.85e5 | 1.16e-42 | 0.405 | 0.462 |
+| Gazave hard 1e-2 | 7.42e-35 | 0 | 848 | 3.03e6 | 8.78e-39 | 0.459 | 0.548 |
+| Gazave standing 1e-2 | 4.37e-28 | 1.97e-46 | 135 | 1.21e6 | 1.04e-30 | 0.442 | 0.474 |
+| Nelson hard 1e-2 | 1.04e-56 | 0 | 8.09 | 1e7 | 1.71e-56 | 0.354 | 0.366 |
+| Nelson standing 1e-2 | 2.41e-50 | 2.41e-50 | 0.152 | 3.68e6 | 2.41e-50 | 0.351 | 0.383 |
+
+No cell has a link jump >= 0.85 (`n_jump_ge_085` = 0 in all 24).
+
+## Predictions versus results (every registered prediction)
+
+The predictions scored here are the audit's construction from each side's position. Neither side prediction is taken from that side's own quote: the Day-side prediction is the audit's steelman of PH-2, an audit figure. A tally does not count checks where a side's band was unreachable (MA-32). Here both bands were reachable in principle: the registered BRK pre-check gave DAY at every s, and localsmoke showed CRITIC reachable. Scores are as printed and are not rescored. All are criterion-only, not blind (s8).
+
+| Id | Registered prediction (short) | Result | Score |
+|---|---|---|---|
+| **Day side** (audit's construction; not a Day quote) | L_X (S\*) >= 3 in all four hard main cells at 1e-3 under Rd-S, and the 1e-3 Rd-S band not CRITIC | L_X = 0 in all four. Band CRITIC (as computed) | **miss** |
+| **Critic side** (audit's construction; not a critic quote) | Rd-S, Rd-P-fix and Rd-P-90 all CRITIC at 1e-3 and at 3e-3, and every PH-2 figure EXCLUDED | Five of six labels CRITIC. **Rd-P-90 at 3e-3 MIXED** (U_B 2.218, Gazave standing). PH-2: 4 of 4 EXCLUDED | **miss** |
+| A1 | E_X_hat (S\*) < 0.01 in every main cell at s <= 3e-3 | max 3.32e-35 | hit |
+| A2 | Rd-S CRITIC at 1e-3 and 3e-3 | CRITIC, CRITIC (U_B max 0.001355, 0.1617) | hit |
+| A3 | Rd-S at 1e-2 MIXED | MIXED (U_B max 1551) | hit |
+| A4 | Rd-P-90 at 1e-3 CRITIC | CRITIC (U_B max 0.01335; L5b's TB gave MIXED, 28.6) | hit |
+| A5 | Every main cell at s <= 3e-3: max link move between dates < 0.5, none reaches 0.85 | max 0.377 (Gazave standing 3e-3); 0 links >= 0.85 | hit |
+| A6 | V-pos: max_S L_X >= 3 at s = 0.05 **and** at s = 0.1 (const1e4 hard) | 635.6 at 0.05; s = 0.1 not run (gate drop) | **miss** |
+| A7 | Every PH-2 figure EXCLUDED by >= 10x | min ratio 8.736e4 (const1e4) | hit |
+| A8 | E_X^TP_hat (S\*) < 0.1 in every main hard cell at 1e-3 | 0 in all four | hit |
+| A9 | PCB (S\*) > 1 in at least one main cell at 1e-3 | > 1 in 5 of 8 (max 7.34, Gazave standing) | hit |
+| A10 | Overlap at 1e-3: k\* >= 3 and k_tight < k\* | k\* = 3; max k_tight 34.9 (Nelson hard) | **miss** |
+
+Scoring notes:
+- **Day side.** Both clauses fail. The second clause is read on the computed label, which s7 does not credit. The first clause fails on L_X alone, so the miss holds either way. V-pos's failure does not rescue it. The pipeline is not blind to events: the s = 0.05 control returned L_X = 635.6.
+- **Critic side.** The one failing sub-clause is Rd-P-90 at 3e-3, which is Q55's own > 90% threshold. It fails under ci99 too (2.496). Every other clause held as computed. Because no CRITIC band is credited (s7), even the holding clauses are labels as computed.
+- **A6.** Half of it is unscorable rather than failed. As worded, "any part missed = miss", so the script's MISS stands. The cause is the audit's own registration (see Both).
+- **A10.** k\* >= 3 holds; k_tight < k\* fails. The rule pools across cells: max k_tight comes from Nelson hard, while k\* is set by the cells with the largest U_B (const1e4, Gazave). A per-cell reading, post hoc, is in Open 2.
+
+## Why nothing is settled (exactly)
+
+s6: settled = the readings agree (Rd-S, Rd-P-fix, Rd-P-90), not SENSITIVE, not INCOMPLETE or INVALID, and the gate and V-pos passed. In the code, `settled` requires `vpos`, and `incomplete` is true when the gy20 sensitivity is "NOT RUN".
+
+| s | Readings agree | ci99 | gy20 | V-pos | Settled | Reasons, each sufficient |
+|---|---|---|---|---|---|---|
+| 1e-3 | yes (CRITIC) | same | NOT RUN | FAIL | no | V-pos; gy20 incomplete |
+| 3e-3 | **no** (Rd-P-90 MIXED) | same | NOT RUN | FAIL | no | readings; V-pos; gy20 incomplete |
+| 1e-2 | yes (MIXED) | same | NOT RUN | FAIL | no | V-pos; gy20 incomplete |
+
+Both registered gaps come from the same plan step sequence. The gy20 cells (12) and the s = 0.1 control were the first four entries in the registered drop order. The gate reached the fourth to fit the 5 h cap. The overlap rule ("independent sweeps") is a scope, not a settling condition, and it fired at every s.
+
+## Stop: what the registration licenses (proposed moves only; the lead rules)
+
+The script prints, and this write-up proposes, the following:
+- **R-a (s = 1e-3):** no move (unsettled). It keeps `contradicted` (scoped). Every reading's label is recorded above: CRITIC under Rd-S, Rd-P-fix, Rd-P-90 and Rd-F, as computed and not credited. The lead rules under RD (MA-33 open). Proposed comment: "not settled by R4 L5c (V-pos control s = 0.1 and gy20 sensitivity not run; labels as computed CRITIC under all readings, independent sweeps)".
+- **R-b (s <= 1e-2):** no move (unsettled at 1e-3, 3e-3 and 1e-2).
+- **C external field:** no move. **C1, C1a:** no move.
+- **PH-2:** all four EXCLUDED, so it goes under "Both / the audit's own errors" (s6).
+
+The mirror moves (MA-31), as registered, are listed for completeness. None fires, because nothing is settled:
+
+| Settled outcome | R-a | R-b | C field |
+|---|---|---|---|
+| DAY | `supported` (scoped) | that value, if all three s agree | proposal: re-derive R-c |
+| CRITIC | `contradicted` (scoped; value unchanged; "settled by R4 L5c") | as R-a | no move (argued in s6: CRITIC at s <= 1e-2 confirms R-c's premise and says nothing about s >= s\*) |
+| MIXED | `contested` (scoped) | as R-a | no move |
+| CONFLICT | no move | no move | no move |
+
+The script proposes none of these.
+
+**R1 materiality.** No verdict value moves, and no Day or critic figure is corrected, so R1 has nothing to score for either side. PH-2 is an audit post hoc figure, not an author's statement. Recording it is s6's registered consequence, not an R1 slip.
+
+## Consequences for other files (proposed only; the operator edits, one at a time)
+
+- **Claim C, rows R-a and R-b:** the "not settled" comment above, replacing "stage 2 needed" with the stage-2 status.
+- **R4-L5-C1a.md, PH-2 paragraph and the "PH-2 bears on L5" bullet.** Proposed dated note: "R4 L5c (2026-12-11): the four s = 1e-3 Z50 v62 bracket counts lie above the conditioned bound U_B (built for kept-sweep counts; V-cond passed with teeth) by 8.7e4x to 1.1e62x, and the explicit count is 0 in all four cells. PH-2 read a bracket as a count (audit's own error, independent sweeps). Under 3 superposed pushes the const1e4 and Gazave figures are within U_B, and PCB (valid for every tau-law) does not exclude the const1e4 figure."
+- **ROADMAP B71:** stage 2 ran; nothing settled (V-pos s = 0.1 and gy20 not run). Whether to run the 13 dropped cells is for the lead.
+
+## Who this helps
+
+### Day side
+- **No verdict moves against him, and nothing is settled at any s (registered).** R-a and R-b stay "not settled". The Day-favourable gy20 sensitivity was not run at any s, so the result has not been tested against 20-year generations.
+- **At Q55's own threshold (> 90%), s = 3e-3 is MIXED (registered).** The bound does not certify a zero expectation there (U_B 2.218 in Gazave standing; 2.496 under ci99). At s = 1e-2 every population and sample reading is MIXED, with U_B up to 6.2e4. These are bounds, not counts, but they leave the question open at those s.
+- **The overlap rule fires at every s (registered; A10 miss).** At F_DAY, max k_tight is 34.9 to 41.7 tightly linked kept sweeps per panel SNP (Nelson), at or above k\* (3, 2, 1). Every label therefore holds for independent sweeps only, the scope R-d already carries. F_DAY is Day's own rate, so under his premise the independence assumption is strained.
+- **PH-2's exclusion is not robust to superposed pushes (post hoc, descriptive).** The smallest k at which U_B(v62 Z50) reaches the bracket, with each cell's own k_tight:
+
+  | Cell | k needed | U_B at k = 2 / 3 | Own k_tight |
+  |---|---|---|---|
+  | const1e4 | 3 | 0.122 / 31.4 | 2.12 |
+  | Gazave | 3 | 0.132 / 16.8 | 2.32 |
+  | Gravel | 5 | | 4.33 |
+  | Nelson | > 10 | | 34.9 |
+
+  In const1e4 and Gazave the expected tight-linked count per SNP (about 2.1 to 2.3) is close to the 3 needed. This is not a count: k pushes all aligned with the allele is a worst case.
+- **PH-2's const1e4 exclusion rests on the model's own tau-state law (post hoc, descriptive).** PCB is valid for every tau-state law, including the bracket's two-point law. It is 1.589 against the bracket's 1.428 (bracket / PCB 0.90), so it does not exclude that figure. In Gazave the PCB margin is only 1.34x. The exclusion by E_B uses the tau-states the explicit simulation produced: founder state Bernoulli(p), hard sweeps from one chromosome. A9 (registered) predicted exactly that PCB alone would not certify CRITIC.
+- **Not reached (registered, both sides).** These lie outside the model:
+  - admixture and migration, which can move Holocene frequencies a lot;
+  - Hill-Robertson interference beyond the k-push bound;
+  - genotype error and capture heterogeneity;
+  - non-additive dominance.
+
+### Critic side
+- **The explicit count of Day's statistics at weak s is zero (registered).** E_X <= 3.3e-35 in all 16 main cells at s <= 3e-3 (A1). L_X = 0 in all four hard cells at Day's s = 1e-3, against the registered DAY threshold of 3 (Day-side miss). The pipeline does find events where the model has them: the s = 0.05 control gave L_X = 635.6.
+- **A bound valid under kept-sweep conditioning puts every reading at s = 1e-3 far below 1 (registered; as computed, not credited under s7).** U_B max is 0.00136 (Rd-S), 2.2e-5 (Rd-P-fix) and 0.0134 (Rd-P-90), in every main cell, and the labels are unchanged under ci99. At s = 3e-3, Rd-S and Rd-P-fix are CRITIC (0.162, 0.207). This is the conditioning L5b's TB lacked, tested with teeth by V-cond.
+- **The bracket's figures are excluded by the conditioned bound (registered; A7).** The four PH-2 figures are excluded by 8.7e4x to 1.1e62x, and all 16 B10 blog brackets at s <= 3e-3 by at least 4.9e16x. For the rest of the bracket: the registered BRK pre-check gave bracket S\* totals of at least 9.43 in every main cell at 1e-3, while U_B is at most 0.00136 (post hoc comparison: >= 6,900x per cell).
+- **The mechanism the bracket needs does not occur (registered; A5, A8).** At full size, no simulated link moved >= 0.85 between sampling dates in any cell; the maximum was 0.377 at s <= 3e-3 and 0.462 at 1e-2. With the bracket's own tau-law and the model's window dynamics, E_X^TP = 0 in all four hard cells at 1e-3. This replaces L5b's reduced-size stage D evidence with a full-size one. E_X^TP is an explicit count, so only its lower side is reliable.
+- **Overlap cuts both ways (L5b review K-4, still applies).** The bracket figures were computed for independent sweeps too, and overlapping sweeps interfere, which lowers hitchhiking.
+
+### Both / the audit's own errors
+- **PH-2 read a bracket as a count (registered consequence, s6; audit's own error).** R4-L5-C1a's post hoc PH-2 put "about 1.4 to 25 expected events" on Day's Z50 zero at s = 1e-3. Against a bound designed for the kept-sweep conditioning, all four figures are excluded. This differs from L5b's TB claim, which was withdrawn (review C-1) because TB ignored that conditioning: E_B conditions on the realized focal path and LD, and V-cond showed it holds on kept paths where TB fails. The exclusion holds for independent sweeps and under the model's tau-state law (Day side, above). It pointed toward Day; Day's own statements are unaffected.
+- **The registration's cost fallback disabled its own validation (audit's own design error).** V-pos needs both controls, and s7 withholds every band if it fails. Yet s8's drop order put control s = 0.1 among the cells the gate may drop, ahead of the M_DRAW cuts. Once the gate reached step ('pos', 0.1), V-pos was unpassable, A6 was a miss by construction, and no band could be credited at any s, whatever the main cells showed.
+- **The gate's projection was pessimistic on time and optimistic on memory (post hoc).** Main took 1.40 h against the projected 4.58 h, about 3.3x. At that ratio, the 38-cell plan's 10.63 h would have been about 3.2 h, inside the cap, so the drops may not have been needed. On memory, Nelson_standing_s0.001 peaked at 5,658 MB against a projected heavy peak of 1,406 MB, on a 7.9 GB host running W = 5. The run did not fail.
+- **Missed audit predictions: A6 (above) and A10 (overlap not bounded: max k_tight 34.9 >= k\* = 3).** L5b had already shown the overlap proxy above k\*, so A10 was a risky prediction, and it missed.
+- **Both side predictions missed, but not alike.** The Day clause missed outright: L_X = 0 against 3, and the BRK pre-check had given DAY at every s. The critic clause missed on one of seven sub-parts, Rd-P-90 at 3e-3, by 2.2x. Both were criterion-only and written after reading the bracket figures and L5b's kept-path table.
+- **Weak or near-certain tests (for the review).**
+  - A1 and A8 can fail only through events the explicit count happens to see, since the upper side of E_X is unreliable by design. They are weak against a too-low count.
+  - A9 was a low-risk prediction. PCB takes the sup over tau-states, and localsmoke's worst synthetic state already gave 4.6e-8 per link, against the 2.2e-8 to 7.7e-8 per link that U_B <= 1 needs outside Nelson.
+  - V-cond checks validity with wide margins; it does not check tightness.
+- **Gate crash (bug, fixed post hoc before main).** JSON serialisation of numpy scalars (e6d3b6f). No computation, cell, seed or prediction changed (diff checked).
+
+## Open
+1. **Settling needs the 13 dropped cells** (12 gy20 cells, plus control s = 0.1). Run under the registered rules, they would decide V-pos and the gy20 sensitivity at every s. If V-pos passed and gy20 matched, s = 1e-3 would settle CRITIC. Under s6 that leaves R-a's value unchanged (`contradicted`, scoped, "independent sweeps"), with the comment "settled by R4 L5c". s = 3e-3 would stay unsettled (readings disagree), and s = 1e-2 would settle MIXED. This is conditional only. Whether to run them, and under what amendment label, is for the lead.
+2. **The overlap rule pools across cells.** Post hoc, per cell at 1e-3: own k_tight is below own k\* in 5 of 8 cells (const1e4 and Gazave hard and standing, Gravel standing). It is not below in Gravel hard (4.33 vs 4), Nelson hard (34.9 vs 10) or Nelson standing (34.5 vs > 10). At 3e-3, 2 of 8 are below (const1e4 standing 1.87 vs 2; Gazave standing 1.79 vs 2). The registered rule is the governing one. The true distribution of aligned pushes is not stored.
+3. **Which reading governs at s = 3e-3** (Rd-P-90 MIXED vs Rd-S and Rd-P-fix CRITIC): blocked on MA-33.
+4. **Tau-law dependence of PH-2's exclusion** in const1e4 (PCB does not exclude) and Gazave (1.34x under PCB). It is not tested which tau-law is right beyond the model's own.
+5. **C field grounds.** s6's C-field argument assumes "R-c governs". Claim C's scope comment carries a lead note that this ground is stale (K-2 / L-R2; ROADMAP B72, EVO-82). No field move is proposed here, so nothing turns on it now.
+
+## Looked wrong (for the review to rule on)
+1. **Band labels are printed although V-pos failed.** s7 says that if V-pos fails, no DAY or CRITIC band is credited. The analyse output still prints CRITIC and MIXED labels. The script's `settled` honours s7, and this write-up reports the labels as "as computed, not credited". Confirm that reading.
+2. **gy20 is printed "NOT RUN", not the band label INCOMPLETE** as s5 words it. The consequence (no move) is the same.
+3. **A6 is scored MISS for a part that was not run.** As worded ("any part missed = miss"), this is correct, but it records a design gap as a failed prediction.
+4. **A10 and the overlap rule compare across cells** (max k_tight from Nelson, k\* from const1e4 and Gazave). As registered, but conservative for both sides' labels alike (Open 2).
+5. **The V-cond printout labels its bound "PCB mean bound".** The code (lines 1045-1050) uses the signed shift with the simulated D at the start, which is the E_B form, not the sup-over-state PCB. This is a label only. E_B is the form the registration says V-cond tests.
+6. **RSS projection.** Nelson_standing_s0.001 peaked at 5.66 GB against a projected heavy peak of 1.41 GB, on a 7.9 GB host. A host-safety point for the operator, not a result.
+7. **hostsmoke prints "children peak RSS 0 MB".** This looks like a measurement that did not capture the worker processes.
+8. **Disclosure wording.** The brief says the crashed gate "printed timings only". The e6d3b6f docstring says "validations, timings and the cost plan (no result value)". Both say no result value was seen.
+
+## Appendix: post hoc recompute (descriptive; the analyst, 2026-12-11)
+
+The analyst wrote an independent re-implementation of `lim`, `reading_vals` and `band` (constants copied from the script: z 1.645 / 2.326, percentiles 5/95 and 1/99, LO = 1, HI = 3). It reads the 25 cell jsons. It ran as one local process, under 1 s and under 100 MB. It reproduces, to the printed precision:
+- every band line (labels, L_X min, U_B max) at all three s, under ci95 and ci99;
+- k\* (3, 2, 1) and max k_tight (34.94, 41.66, 39.67; all Nelson hard);
+- the four PH-2 ratios (8.736e4, 4.097e12, 1.8e5, 1.083e62);
+- the B10 count (16 of 16) and its minimum ratio (4.864e16, at const1e4 standing 3e-3);
+- V-pos s = 0.05, L_X 635.6, with the s = 0.1 file absent.
+
+It also finds which cell sets each U_B maximum:
+- s = 1e-3: Rd-S const1e4 hard; Rd-P-fix and Rd-P-90 Gazave hard.
+- s = 3e-3: Gazave standing in every reading.
+- s = 1e-2: Rd-S and Rd-P-fix const1e4 hard; Rd-P-90 Gazave hard.
+
+Other values it computed: Rd-P-90 U_B at 3e-3 per cell (the post hoc values used above), the PH-2 ratios against PCB and under k pushes (Day-side table above), and per-cell overlap (Open 2).
+
+Core of the recompute:
+```python
+def lim(c, key, side, ci):
+    h = c["hh"][key]; z = ZQ[ci]; lo, hi = PQ[ci]
+    return min(h["est"] - z*h["se"], h["p%d" % lo]) if side == "lo" else max(h["est"] + z*h["se"], h["p%d" % hi])
+def rv(c, rd, ci="ci95", k=1):          # (L_X, U_B) at S* for one cell and reading
+    sc = c["meta"]["scale"]
+    if rd == "Rd-S":
+        return (max(sc*(lim(c, "X|"+ck, "lo", ci) + c["focal_S"][ck]) for ck in CKEY),
+                max(sc*(lim(c, "B%d|%s" % (k, ck), "hi", ci) + c["focal_S"][ck]) for ck in CKEY))
+    if rd in READ_P:                    # Rd-P-fix: Pz1, Pb9; Rd-P-90: Pz9, Pb9
+        return (max(sc*(lim(c, "XP|"+p, "lo", ci) + c["focal_P"][p]) for p in READ_P[rd]),
+                max(sc*(lim(c, "BP|"+p, "hi", ci) + c["focal_P"][p]) for p in READ_P[rd]))
+    v = max(sc*c["focal_S"][ck] for ck in CKEY); return v, v
+def band(lx, ub):
+    d = all(x >= 3 for x in lx); cr = all(u <= 1 for u in ub)
+    return "CONFLICT" if d and cr else "DAY" if d else "CRITIC" if cr else "MIXED"
+# PH-2: ratio = bracket['v62|Z50'] / (scale * (lim(B1|v62|Z50, hi, ci95) + focal_S)), hard, s = 1e-3
+# PH-2 vs PCB: bracket / (scale * (pcb['v62|Z50'] + focal_S)); under k pushes: B<k>|v62|Z50 in place of B1
+```
