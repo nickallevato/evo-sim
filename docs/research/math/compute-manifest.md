@@ -140,8 +140,8 @@ Brief: `research/checks/briefs/owner-D49-batch.md` (W7). Two of the ten rows nee
 
 | Script (registration commit) | Objects | What it tests | Local smoke | Main estimate |
 |---|---|---|---|---|
-| `research/checks/f8c_m105_overlap_sweep.py` (c86e4e8) | M-105 | Age-structured stochastic sweep (e0 = 32 Siler table, d = 0.789, T = 29.7 y) from one new copy: is the fixation time the discrete time / d (Day) or the Ne-scaled diffusion at the per-generation s (Hancock)? Hazard-scale and per-generation arms at 2Ns 3 (Day's own case), 30 and 300 | 52 s, 81 MB (small B; analysis exercised) | about 2.3 CPU-h, wall about 40 min at 6 workers, under 150 MB per worker |
-| `research/checks/f8d_m126_island.py` (ba67cf9) | M-126 | Island WF (10 demes x 100): P_fix and conditional fixation time against migration (4nm 0.2-20 and panmixia), neutral and s = 0.002, 0.01; scores the rate, latency and flow readings of "pace" | 10 s, 80 MB (all 20 cells) | about 0.35 CPU-h, wall about 5 min at 6 workers, under 100 MB per worker |
+| `research/checks/f8c_m105_overlap_sweep.py` (bd1ff93) | M-105 | Age-structured stochastic sweep (e0 = 32 Siler table, d = 0.789, T = 29.7 y) from one new copy: is the fixation time the discrete time / d (Day) or the Ne-scaled diffusion at the per-generation s (Hancock)? Hazard-scale and per-generation arms at 2Ns 3 (Day's own case), 30 and 300 | 52 s, 81 MB (small B; analysis exercised) | about 2.3 CPU-h, wall about 40 min at 6 workers, under 150 MB per worker |
+| `research/checks/f8d_m126_island.py` (adb7838) | M-126 | Island WF (10 demes x 100): P_fix and conditional fixation time against migration (4nm 0.2-20 and panmixia), neutral and s = 0.002, 0.01; scores the rate, latency and flow readings of "pace" | 10 s, 80 MB (all 20 cells) | about 0.35 CPU-h, wall about 5 min at 6 workers, under 100 MB per worker |
 
 Launch (after `git push`; host smoke first, read it, then the main; either host fits, at most 11 busy processes on na-workhorse):
 ```sh
