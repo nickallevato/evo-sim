@@ -134,3 +134,31 @@ Engines: four rows share the `b3_N_vs_Ne.py` / `b1_start_state.py` neutral WF, a
   - Next: a record and the object's status move, through a write-up.
 - **M-301 (§3):** not launched. Builder's venv lacks scipy; installing the pinned requirements there waits on the owner. The alternative is na-workhorse.
 - **M-505 + M-604 (§1-§2):** design and run in progress (F8a).
+
+## Queue note 2026-12-10 (D-49 W7, roadmap F8): part 2 designed and registered, mains not launched
+Brief: `research/checks/briefs/owner-D49-batch.md` (W7). Two of the ten rows need a simulation and are registered; eight are answered by an existing computed check or by arithmetic, and none is designed for them. No main has run: na-workhorse is busy with F8a and builder with L5-C1a. The lead launches when a host frees up.
+
+| Script (registration commit) | Objects | What it tests | Local smoke | Main estimate |
+|---|---|---|---|---|
+| `research/checks/f8c_m105_overlap_sweep.py` (c86e4e8) | M-105 | Age-structured stochastic sweep (e0 = 32 Siler table, d = 0.789, T = 29.7 y) from one new copy: is the fixation time the discrete time / d (Day) or the Ne-scaled diffusion at the per-generation s (Hancock)? Hazard-scale and per-generation arms at 2Ns 3 (Day's own case), 30 and 300 | 52 s, 81 MB (small B; analysis exercised) | about 2.3 CPU-h, wall about 40 min at 6 workers, under 150 MB per worker |
+| `research/checks/f8d_m126_island.py` (ba67cf9) | M-126 | Island WF (10 demes x 100): P_fix and conditional fixation time against migration (4nm 0.2-20 and panmixia), neutral and s = 0.002, 0.01; scores the rate, latency and flow readings of "pace" | 10 s, 80 MB (all 20 cells) | about 0.35 CPU-h, wall about 5 min at 6 workers, under 100 MB per worker |
+
+Launch (after `git push`; host smoke first, read it, then the main; either host fits, at most 11 busy processes on na-workhorse):
+```sh
+rsync -a research/checks/f8c_m105_overlap_sweep.py research/checks/f8d_m126_island.py research/checks/wf.py research/checks/wf_hc.py na-workhorse:projects/evo-sim/research/checks/
+ssh -o BatchMode=yes na-workhorse 'cd ~/projects/evo-sim && uptime && nohup research/.venv/bin/python -I research/checks/f8d_m126_island.py --hostsmoke --workers 6 > research/checks/results/raw/f8d_hostsmoke.out 2>&1 < /dev/null &'
+ssh -o BatchMode=yes na-workhorse 'cd ~/projects/evo-sim && nohup research/.venv/bin/python -I research/checks/f8c_m105_overlap_sweep.py --hostsmoke --workers 6 > research/checks/results/raw/f8c_hostsmoke.out 2>&1 < /dev/null &'
+ssh -o BatchMode=yes na-workhorse 'cd ~/projects/evo-sim && nohup /usr/bin/time -v research/.venv/bin/python -I research/checks/f8d_m126_island.py --workers 6 --out research/checks/results/raw/f8d_m126.json > research/checks/results/raw/f8d_m126.out 2>&1 < /dev/null &'
+ssh -o BatchMode=yes na-workhorse 'cd ~/projects/evo-sim && nohup /usr/bin/time -v research/.venv/bin/python -I research/checks/f8c_m105_overlap_sweep.py --workers 6 --out research/checks/results/raw/f8c_m105.json > research/checks/results/raw/f8c_m105.out 2>&1 < /dev/null &'
+```
+Collect: `rsync -a 'na-workhorse:projects/evo-sim/research/checks/results/raw/f8[cd]_*' research/checks/results/raw/`, then write `raw/f8c_m105.host` and `raw/f8d_m126.host` (hostname, md5 of each script, `wf.py`, `wf_hc.py`). Never commit from the host.
+
+**Rows with no simulation (arithmetic or an existing computed check suffices):**
+- **M-120:** the dispute is what the threshold means (the readings), not the numbers. P_fix over the neutral value is Kimura's formula, already simulated in B0.3 (`baseline_textbook.py`; RESULTS B0 rows, z within 1.22). At fixed s the ratio depends only on Ns, so a scaled simulation repeats B0.3, and Ne = 1e7 cannot be brute-forced. Arithmetic: `wf.kimura_u` over the Ne grid.
+- **M-205:** R4-B2b (`b2b_ceiling_vk.py`) already simulated Ne against (4N - 2)/(Vk + 2) at Vk 1-10 (0.998-1.022) and the ceiling. k = mu at any offspring variance is `b3_N_vs_Ne.py` P3. What is left in dispute is the inputs (Vk, G, census N), which is data. Goes to the P6a link pass.
+- **M-208:** `b1b_demography.py` (`raw/b1b.out`) already gives k(t)/mu in 500-generation windows over 12 N0 after each size step (expansion, contraction, bottleneck, founder), and R4 XT repeats it on fwdpy11. That is the manifest's proposed output. Link pass.
+- **M-212:** `required_tier: T2+R3` is already set in objects.yaml: a product of supplied inputs. Its dynamic factor (k = U at any N) is B0.5 and `b3_N_vs_Ne.py` P3.
+- **M-216:** `b3_N_vs_Ne.py` P1 already simulated P_fix = 1/M under high-variance Cannings families (Dirichlet alpha down to 0.1, sigma^2 10.7: 0.00257 +- 0.00005 against 1/M = 0.00250 and Day's 1/(2Ne) = 0.02676). The R4 E exact chains give i/2N to 1e-12. No covariance level is stated (variables_missing; rule F), and a nonzero genotype-reproduction covariance is selection, which Kimura's formula covers. Link pass.
+- **M-217:** `required_tier: T2+R3` is already set. The dynamic premise of eq. 7 (rate scales with N/Ne) is refuted by `b3_N_vs_Ne.py` P3. Link pass.
+- **M-507:** the exact chain (`e4_relictation_chain.py`, R4 E) reproduces all 27 table cells to 0.00042. A Monte Carlo of the same chain is strictly weaker than solving it exactly.
+- **M-606:** the simulation exists: `baseline_textbook.py` B0.2, seed 20261007, `raw/baseline_textbook.out` lines 3 and 6 (SD t_fix/N = 2.105 with 3,957 fixed, 2.108 with 984 fixed). Linking it closes the provenance gap TR-9. The 2% gap to 2.154 is discreteness, which the exact Wright-Fisher chain (2N + 1 states) gives by arithmetic.
