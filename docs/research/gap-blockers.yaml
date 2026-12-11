@@ -15,9 +15,6 @@
 # row is to confirm or correct it (one operator task for all of them, see OPERATING-PROCESS.md).
 
 items:
-- id: B
-  blocker: none   # B internal set by D-56 integration 2026-12-11 (internal holds, scoped); all three verdict fields now carry values
-  next: "Status field is stale: `extracted` since R4 B2 although internal, fidelity and external now carry values (ROADMAP B31). One task: set `status` to the value the lead rules (one-line change in the claim file), then delete this row. Severe probe B37 (D-55) stays a ROADMAP item."
 - id: E6
   blocker: owner   # E6-analyst-1 (EVOA-64) feasibility gate failed, cf577ae, lead-approved 2026-11-26
   next: "External `pending`. Feasibility gate failed (results/R4-E6-external-feasibility.md, cf577ae): the held Good 2017 files carry only the well-mixed state, so the strict (clade-aware state 2) count can be applied as written in 3 of 12 populations (935 of 5,496); no Day-side band is reachable from held material. Owner: approve fetching (1) Good 2017 clade-aware HMM state timecourses for the 9 clade populations from LTEE-metagenomic data_files/ and (2) re-placing the Z23105291 text and xlsx (bib-day.md l.55-56), given the corpus freeze (O-7)? Yes: one fetch task, then E6-analyst-2 pre-registers. No: row goes to `outside`."

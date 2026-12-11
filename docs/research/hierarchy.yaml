@@ -763,7 +763,7 @@ nodes:
     target: B7
   load_bearing: true
   sourcing: firsthand
-  status: extracted
+  status: reviewed
   verdicts:
     internal: holds
     fidelity: partial
