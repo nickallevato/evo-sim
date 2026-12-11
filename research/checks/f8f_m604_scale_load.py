@@ -307,6 +307,13 @@ LOCWIN = (77.0, 690.0)
 F8A_BRACKET = (3006.0, 4791.0)
 DFE_MEAN, S_MAX = 0.01, 0.1
 NPROC_MAX, COST_MARGIN, RSS_MARGIN, WALL_MAX_H = 6, 1.3, 1.25, 5.0
+# POST HOC (lead, 2026-12-11 16:35 UTC, after the Arm S gate exited 3 and before any Arm S main task ran; no
+# result value seen, only the gate's cost projection: 14.85 h wall at drop level 0 on 6 procs).  The s7 rule says
+# "the lead shrinks the grid in a separate post hoc commit".  Instead of shrinking it, the lead lifts the wall cap
+# for Arm S only, because CPU time on na-workhorse is free (owner: compute pace not a constraint) and every
+# registered cell then runs.  Arm L is unchanged (its gate passed at drop level 1 under the 5.0 h cap and is
+# running).  Nothing else changes: same cells, drop order, nproc rule, margins, seeds, bands and predictions.
+WALL_MAX_H_ARM = {"S": 15.5, "L": WALL_MAX_H}
 RSS_BUDGET = {"S": 8000.0, "L": 6000.0}
 DROP = {"S": [["S|S10|line36.8|M20000|MU1024"], ["S|S03|line36.8|M20000|MU16"], ["S|S10|line36.8|M20000|MU8"]],
         "L": ["N10000", "sv0.5"]}
@@ -808,7 +815,7 @@ def gate(arm):
     for lvl in range(len(DROP[arm]) + 1):
         wall, cpu, n = _project(arm, per, max(nproc, 1), lvl)
         out.update(drop_level=lvl, dropped=sorted(dropped_labels(arm, lvl)), wall_h=wall, cpu_h=cpu, ntasks=n,
-                   fits=bool(nproc >= 2 and wall <= WALL_MAX_H))
+                   fits=bool(nproc >= 2 and wall <= WALL_MAX_H_ARM[arm]))
         print("gate %s: drop_level %d: %d tasks, CPU %.1f h, wall %.2f h on %d procs; max RSS %.0f MB; fits %s" % (
             arm, lvl, n, cpu, wall, nproc, rss, out["fits"]), flush=True)
         if out["fits"]:
