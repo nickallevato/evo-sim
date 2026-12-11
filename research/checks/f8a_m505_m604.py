@@ -134,6 +134,9 @@ so a partial run is readable), f8a_analysis.json.  Seeds: SeedSequence([SEED, cr
   Commands (na-workhorse; rsync this file, wf_f2.py, wf.py, h2_hard_selection_multilocus.py first; check md5):
     ssh -o BatchMode=yes na-workhorse 'cd ~/projects/evo-sim && nohup research/.venv/bin/python -I \
       research/checks/f8a_m505_m604.py main 4 > research/checks/results/raw/f8a_main.out 2>&1 < /dev/null &'
+  Post hoc (pre-run, after hostsmoke; see the commit message): the main run is split in two phases so that
+  NPROC x peak RSS stays <= 3 GB.  Phase 1 `main 4 skip:S1|line36.8|M2000|MU1024`; phase 2, queued behind it,
+  `main 2 only:S1|line36.8|M2000|MU1024`.  Both append to f8a_main.jsonl; seeds, grid, predictions and bands unchanged.
   Collect: rsync -a na-workhorse:projects/evo-sim/research/checks/results/raw/f8a_\\* research/checks/results/raw/
 """
 import os
@@ -375,12 +378,16 @@ def validate_mask(n=200000):
     return dict(VM=ok, rows=out)
 
 
-def run_stage(stage, nproc):
+def run_stage(stage, nproc, sel=None):
     os.makedirs(RAW, exist_ok=True)
     path = os.path.join(RAW, "f8a_%s.jsonl" % stage)
     vm = validate_mask(20000 if stage == "localsmoke" else 200000)
     print("VM", json.dumps(vm), flush=True)
     tasks = tasks_for(stage)
+    if sel:                                          # post hoc (pre-run): "only:<label>" or "skip:<label>"
+        how, lab = sel.split(":", 1)
+        assert how in ("only", "skip") and lab in {c["label"] for c in cells()}, sel
+        tasks = [x for x in tasks if (x[0]["label"] == lab) == (how == "only")]
     tasks.sort(key=lambda t: -est_cost(t))           # heavy first
     print("%s: %d tasks, nproc %d, start %s" % (stage, len(tasks), nproc, time.strftime("%Y-%m-%dT%H:%M:%S%z")),
           flush=True)
@@ -624,7 +631,7 @@ if __name__ == "__main__":
     stage = sys.argv[1] if len(sys.argv) > 1 else "localsmoke"
     nproc = int(sys.argv[2]) if len(sys.argv) > 2 else (1 if stage == "localsmoke" else 4)
     if stage in ("localsmoke", "hostsmoke", "main"):
-        run_stage(stage, nproc)
+        run_stage(stage, nproc, sys.argv[3] if len(sys.argv) > 3 else None)
         if stage != "main":
             analyse(stage)
     elif stage == "analyse":

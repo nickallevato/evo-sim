@@ -1,0 +1,14 @@
+na-workhorse.allevato.io
+Fri Dec 11 12:39:34 AM UTC 2026
+commit 9c10abb (pre-registration); stage hostsmoke, 4 workers; cmd: research/.venv/bin/python -I research/checks/f8a_m505_m604.py hostsmoke 4
+ 17:39:34 up 15:12,  2 users,  load average: 5.04, 4.71, 4.21
+147fff37f38d8eba729571270f64b35d  research/checks/f8a_m505_m604.py
+a5f41748832793109eba360eb93b4530  research/checks/wf_f2.py
+fd3967f5d7eecc5c30f133c6e4235597  research/checks/wf.py
+6c9f320f15a401b5a5b25c46a6b09136  research/checks/h2_hard_selection_multilocus.py
+187ea7e079f85ae1f23cf1afd0c4a1b0  research/checks/results/raw/f8a_analysis_hostsmoke.json
+6653cb6e772ef62528162ed87a0a6ff9  research/checks/results/raw/f8a_hostsmoke.host
+a528aecb8ddec542739393545d254607  research/checks/results/raw/f8a_hostsmoke.jsonl
+fb8e5cc26b8e4c2a0da777c744d67936  research/checks/results/raw/f8a_hostsmoke.out
+000563c31176b0bc17c351f002e125db  research/checks/results/raw/f8a_hostsmoke_project.txt
+collected 2026-12-11T02:06:01Z; smoke finished in 5119 s on 4 workers
