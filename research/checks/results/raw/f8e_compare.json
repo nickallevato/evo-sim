@@ -1,0 +1,32 @@
+{
+ "f8a": [
+  0.8748662028761895,
+  0.011755784988518026,
+  "A-M resolved"
+ ],
+ "letters": {
+  "m0003": "A-C",
+  "m001": "A-M",
+  "m003": "A-M"
+ },
+ "band_R": "R-SENS-003",
+ "anchor": [
+  0.8682337407571764,
+  0.0050023396810535475,
+  -0.5191413072227493,
+  true
+ ],
+ "predictions": {
+  "DAY-E1": false,
+  "DAY-E2": false,
+  "CRIT-E1": true,
+  "CRIT-E2": true,
+  "PE1": true,
+  "PE2": true,
+  "PE3": true,
+  "PE4": true,
+  "PE5": true,
+  "PE6": true,
+  "PE7": true
+ }
+}
