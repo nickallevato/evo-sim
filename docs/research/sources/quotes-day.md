@@ -2733,3 +2733,45 @@ Passages cited by claim C's Readings table (the s = 0.01 illustration and the se
 - tag (rule RH): dialectic
 - quote: "The six-fixation figure (now seven at updated parameters) comes from the beneficial fixation time at s = 0.001, not from neutral drift."
 - note: Claim F1a quote 5. Verbatim match in the held text.
+
+### Q350 Z23105291 inputs: three files per population (claim E6)
+- source: `Z23105291` (Zenodo pub. 2026-10-02); URL: https://zenodo.org/records/23105291; held `sources/raw/day/zenodo-23105291.txt` (sha256 1de8c859...; pdf fe55acd1...)
+- locator: p.2, "Source"; filed 2026-12-11
+- tag (rule RH): dialectic
+- quote: "For each population we use three files: the annotated time-course (per-mutation pooled allele counts and read depths), the well-mixed state time-course (the authors' model ignoring lineages), and the haplotype state time-course (the authors' lineage-aware model)."
+- note: Claim E6 (R4 E6 external, source text). Verbatim match in the held text (whitespace-normalised across the line break).
+
+### Q351 Z23105291 primary definition of fixation (claim E6)
+- source: `Z23105291`; as Q350
+- locator: p.2, "Primary definition of fixation"; filed 2026-12-11
+- tag (rule RH): dialectic
+- quote: "A mutation is fixed when the whole population carries it. Operationally this is the authors' haplotype-model state 2 at the final sampled time point, dated from the first generation of the final contiguous run of state 2."
+- note: Claim E6. Verbatim match; the sentence that follows in the source (state 2 as inference) is Q352.
+
+### Q352 Z23105291: state 2 is an inference, not a per-cell observation (claim E6)
+- source: `Z23105291`; as Q350
+- locator: p.2, "Primary definition of fixation"; filed 2026-12-11
+- tag (rule RH): dialectic
+- quote: "State 2 is the authors' lineage-aware inference that every cell carries the mutation, not a direct per-cell observation"
+- note: Claim E6; the reason external stays pending. Verbatim match (the sentence continues after "observation;").
+
+### Q353 Z23105291: Ara+1 / Ara+3 major-branch rule and within-lineage sweeps (claim E6)
+- source: `Z23105291`; as Q350
+- locator: p.2, "Primary definition of fixation"; filed 2026-12-11
+- tag (rule RH): dialectic
+- quote: "In the two populations whose minor branch fell below 1% and stayed there (Ara+1 from generation 52,000; Ara+3 from generation 30,000), a mutation fixed in the surviving major branch (state 3) is also a whole-population fixation, dated from the generation of minor-branch extinction, never backdated to its earlier sweep of the major branch. A mutation fixed within one of two persisting lineages (states 3 or 4) is not a whole-population fixation; it is recorded separately as a within-lineage sweep."
+- note: Claim E6. Verbatim match; the 1% rule is the published basis of the 1,022 added mutations in Ara+1/Ara+3 (R4 E6 external).
+
+### Q354 Z23105291: within-lineage sweeps preserved in a separate column (claim E6)
+- source: `Z23105291`; as Q350
+- locator: p.3; filed 2026-12-11
+- tag (rule RH): dialectic
+- quote: "The within-lineage sweeps are real biological events and are preserved in a separate column; they are simply not fixations of the population."
+- note: Claim E6. Verbatim match in the held text.
+
+### Q355 Z23105291: reconciliation with haplotype state-2 assignments (claim E6)
+- source: `Z23105291`; as Q350
+- locator: p.4, "Reconciliation"; filed 2026-12-11
+- tag (rule RH): dialectic
+- quote: "The whole-population counts match the authors' haplotype state-2 assignments exactly for all twelve populations under the stated endpoint convention."
+- note: Claim E6; the statement R4 E6 external tested (all 12 exact; 9 registered, 3 post hoc). Verbatim match in the held text.

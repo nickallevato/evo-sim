@@ -4385,3 +4385,19 @@
   fate: alive
   fate_date:
   fate_locator: "Reviewed (#111) and integrated 2026-12-11; H5 fidelity pending -> unverifiable (rule F, closed list; D-62)"
+
+- id: L-audit-e6ext-2026
+  label: "Audit E6 external re-count (review #112): the strict count 5,496 re-derived exactly from Good 2017's haplotype state calls (all 12 populations); fidelity unverifiable -> accurate, scoped; external pending (the calls are the model's output)"
+  side: audit
+  kind: reply
+  date: 2026-12-11
+  claim_ids: [E6]
+  locator: "research/checks/results/R4-E6-external.md sections Results, Proposed moves"
+  quote: "The whole-population counts match the authors' haplotype state-2 assignments exactly for all twelve populations under the stated endpoint convention."
+  parents:
+    - {id: L-audit-e5-external-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#112), fix-passed (156c1dc, 9dde4b2) and integrated 2026-12-11; E6 fidelity unverifiable -> accurate (scoped); external pending"

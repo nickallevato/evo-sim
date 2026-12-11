@@ -2986,8 +2986,14 @@ nodes:
   status: reviewed
   verdicts:
     internal: holds
-    fidelity: unverifiable
+    fidelity: accurate
     external: pending
+  verdict_scope:
+    fidelity: 'Scope: the final-state per-population strict and within-lineage counts of Table 1 (Z23105291) and N5 = 189 (so 1,587 gen/fix),
+      re-derived from Good 2017''s haplotype state files, all 12 populations exact (S2 = 5,496; W = 7,166). In the registered run 9 of 12 populations
+      (4,561 strict) came from the haplotype files Day cites and Ara+2, Ara+4, Ara-3 (935, 17.0%) from Good''s well-mixed calls as a stand-in;
+      a post hoc run on their haplotype files gives the same counts. Not tested: the dating rule (first generation of the final contiguous run),
+      the clone-genome validation (4,025 of 4,119, p.4), the naive 8,679, the event and interval section, and per-mutation identities.'
   claim_file: docs/research/claims/E6-strict-vs-95-counts.md
 - id: E7
   title: A 100-fold higher mutation rate raises LTEE fixation throughput only 8.5-17-fold (mean 12.75), so fixation is bottlenecked by sweep dynamics,

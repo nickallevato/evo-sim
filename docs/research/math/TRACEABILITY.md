@@ -29,7 +29,7 @@ Gaps against the standard (an object can have several): reproduce 130, search 75
 Load-bearing nodes: 33; by tier T3 2, T4 31.
 Objects with `variables:` filled: 81 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 82; computed (name a script): 76; stochastic: 49. Computed R4 checks with no object-level link: 21. R4 write-ups linked nowhere (no object, no claim file): 9.
+R4 write-ups: 82; computed (name a script): 76; stochastic: 49. Computed R4 checks with no object-level link: 21. R4 write-ups linked nowhere (no object, no claim file): 8.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -80,7 +80,7 @@ R4 write-ups: 82; computed (name a script): 76; stochastic: 49. Computed R4 chec
 | C2 | non-sequitur | unverifiable | contested | T4 (T4 / T4) |  | R4-H-C2, R4-X1-rescore, R4-X1-verdict-rule |
 | C2a | holds | unverifiable | contested | T4 (T4 / T4) |  | R4-H-C2 |
 | E5 | holds | accurate | supported (scoped) | T3 (T3 / T3) | M-503 | R4-X1-rescore, R4-X1-verdict-rule, R4-E5E6, R4-E5-external |
-| E6 | holds | unverifiable | pending | T4 (T3 / T4) | M-503, M-505 | R4-E5E6, R4-F8e, R4-F8a |
+| E6 | holds | accurate (scoped) | pending | T4 (T3 / T4) | M-503, M-505 | R4-E5E6, R4-F8e, R4-F8a, R4-E6-external |
 | F | holds | partial | contested | T4 (T4 / T4) |  | R4-F2-A, R4-X1-rescore, R4-X1-verdict-rule |
 | F1 | holds | n/a | contested | T4 (T4 / T4) |  | R4-F1b |
 | F1a | non-sequitur | n/a | contested (scoped, leaning contradicted, very-low certainty) | T4 (T4 / T4) |  | R4-F1a-external, R4-F1b, R4-F1a |
@@ -106,6 +106,7 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | A2e | external | contested (scoped, leaning contradicted, very-low certainty) | contested, leaning contradicted, for the per-generation any-effect-size adaptive count (A2e's formal statement): bias-corrected relays clear Day's flip of 191 by 5.6x (Uricchio lower HPD, N2; 1.57x at the narrowest stacked sensitivity), the audit's own aMK (L3) puts the point below it (band B5); very-low certainty (M0), a reproduction; strong-only and fitness-weighted readings contested |
 | B | internal | holds (scoped) | holds ONLY for the census ceiling at G = the lineage duration (B2's content), reading S_L of Q157 (B-R13); B's title claim over the lineage is asserted by no governing reading (RH3); reading-dependent (C: non-sequitur) |
 | E5 | external | supported (scoped) | Scope: A2 / G5 as registered. The -906 is the n = 2 clone-pair correction, not a fixation count; Ara-2 is positive under every rule on record (s3.2 snapshot 708 at 50K / 730 at 60K, Good HMM 939 / 977, Day's Z23105291 strict 94 and first-crossing 1,094). Day's pair is likely a cross-clade pair (Z23105291 Ara-2 94 whole-population / 1,816 within-lineage), so this is not a finding that Ara-2's sub-population structure is an artefact. Ara+5's 0 at 60K is beyond the last sample (57,500, F95 14); that diagnosis is the audit's, not RE-04's. |
+| E6 | fidelity | accurate (scoped) | Scope: the final-state per-population strict and within-lineage counts of Table 1 (Z23105291) and N5 = 189 (so 1,587 gen/fix), re-derived from Good 2017's haplotype state files, all 12 populations exact (S2 = 5,496; W = 7,166). In the registered run 9 of 12 populations (4,561 strict) came from the haplotype files Day cites and Ara+2, Ara+4, Ara-3 (935, 17.0%) from Good's well-mixed calls as a stand-in; a post hoc run on their haplotype files gives the same counts. Not tested: the dating rule (first generation of the final contiguous run), the clone-genome validation (4,025 of 4,119, p.4), the naive 8,679, the event and interval section, and per-mutation identities. |
 | F1a | external | contested (scoped, leaning contradicted, very-low certainty) | contested, leaning contradicted, for the per-generation any-effect-size, coding-only adaptive count on the human lineage against the 19,800-divisor cap (R-cap; K2): bias-corrected relays clear the cap 3T/19,807 = 38.17 by 27.9x (Uricchio lower HPD on N2; 6.1x at the narrowest stacked sensitivity, T = 325,000), the audit's own aMK (L3) puts the point below it (band B5); composite route post hoc; very-low certainty (M0), a reproduction |
 | F2 | external | contested (scoped) | Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote's own words, gives S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested; value unchanged |
 | H | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
