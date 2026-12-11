@@ -5,3 +5,5 @@ W4 F1 M-301/L5-C1a; script commit 30e1302 (registered 0e6da82); 5 workers; smoke
 e2264383685e644c3b6656dc10666963  research/checks/c1c_call_depth_replacement.py
 c3b3c41f750be89fa369fb4358ee24f8  research/checks/c1e_holocene_trajectories.py
 83feb6956b569ba7806aec7990af22ca  research/checks/results/c1c_depth_table.json
+
+ABORTED 2026-12-11 ~00:05 UTC by the lead: wrong script. F1 is L5-C1a (l5_c1a_randsnp.py, 1c6e983), not a re-run of L5 main. Killed before any task result was read; raw/l5b on builder is not a result of record.

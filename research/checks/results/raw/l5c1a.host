@@ -1,0 +1,8 @@
+builder.allevato.io
+Fri Dec 11 05:04:54 UTC 2026
+host change disclosed before the main run: builder (8 vCPU, 7 GB) instead of na-workhorse (busy with F8a); workers 4 instead of 7 (RAM 6 GB available; hostsmoke peak RSS printed 0 MB, so the docstring L5 figure ~1 GB/worker, up to 1.5 GB, is used). Owner approval D-49.
+592baec774b9ae24fe32e5e70be1b19d  research/checks/l5_c1a_randsnp.py
+89607a4b09cb2df0c71ed467047bcd02  research/checks/l5_adna_power.py
+e2264383685e644c3b6656dc10666963  research/checks/c1c_call_depth_replacement.py
+c3b3c41f750be89fa369fb4358ee24f8  research/checks/c1e_holocene_trajectories.py
+83feb6956b569ba7806aec7990af22ca  research/checks/results/c1c_depth_table.json
