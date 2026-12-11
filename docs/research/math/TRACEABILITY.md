@@ -9,9 +9,9 @@ Heuristics: an input is a *study* input when its cite names a dated author, a `p
 |---|---|---|---|
 | T0 | mapped only (open/blocked) | 25 | 6 |
 | T1 | record, speaker inputs only | 34 | 25 |
-| T2 | record rooted in a study/parameter | 30 | 13 |
+| T2 | record rooted in a study/parameter | 29 | 13 |
 | T3 | computed R4 check linked | 15 | 26 |
-| T4 | stochastic simulation linked | 58 | 164 |
+| T4 | stochastic simulation linked | 59 | 164 |
 | | total | 162 | 234 |
 
 Rooting in published work (owner, D-44: a paper with the maths, a paper with experiments or data, and a search for other related research):
@@ -23,13 +23,13 @@ Rooting in published work (owner, D-44: a paper with the maths, a paper with exp
 | R2 | cites at least one paper held in full text | 103 |
 | R3 | `literature:` complete: maths paper (and experiment paper for quantities) held, record reproduces it, search recorded | 1 |
 
-Gaps against the standard (an object can have several): reproduce 129, search 73, variables 55, papers 37, settle 25, sim 14, link 2. Objects meeting the standard: 6 of 162.
+Gaps against the standard (an object can have several): reproduce 129, search 73, variables 55, papers 37, settle 25, sim 13, link 2. Objects meeting the standard: 6 of 162.
 
 
 Load-bearing nodes: 33; by tier T3 3, T4 30.
-Objects with `variables:` filled: 81 of 162. Objects with an object-level computed-check link: 77.
-Parameters: 66 entries, 29 verified; literature (non-speaker) entries unverified: 11.
-R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 checks with no object-level link: 16. R4 write-ups linked nowhere (no object, no claim file): 9.
+Objects with `variables:` filled: 81 of 162. Objects with an object-level computed-check link: 78.
+Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
+R4 write-ups: 71; computed (name a script): 66; stochastic: 40. Computed R4 checks with no object-level link: 17. R4 write-ups linked nowhere (no object, no claim file): 10.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -125,7 +125,7 @@ R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 chec
 | M-123 | inference | lookup | resolved | T2 | R2 | T2+R3 | reproduce, variables | 2/1/0/0 |  | Barrick2009, Good2017*, Tenaillon2016* | A2e |
 | M-124 | inference | lookup | blocked | T0 | R2 | T2+R3 | settle, reproduce, variables | 0/0/0/0 |  | Tenaillon2016* |  |
 | M-125 | formula | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search, variables | 1/2/1/0 |  |  | E4 |
-| M-126 | model-choice | derivation | resolved | T2 | R1 | T4+R3 | papers, reproduce, variables, sim | 1/3/2/0 |  | Maruyama1970, Maruyama1974 |  |
+| M-126 | model-choice | derivation | resolved | T4 | R1 | T4+R3 | papers, reproduce, variables | 1/3/2/0 | R4-F8d | Maruyama1970, Maruyama1974 |  |
 | M-201 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/3/0/0 | R4-B1c-B4a, R4-XT, R4-P1, R4-B2f | BallouxLehmann2012*, Chalub2022*, Kimura1968, KimuraOhta1969*, fwdpy11* | B1, B1a, B6a |
 | M-202 | inference | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search | 0/0/0/0 | R4-B1c-B4a | Chalub2022*, PradoMartinez2013, Yoo2025* | B1, B6, B1c, B1d, B5f |
 | M-203 | parameter | lookup | resolved | T4 | R2 | T2+R3 |  | 2/4/0/0 | R4-XT, R4-P1, R4-B2 | Chalub2022*, CrowKimura1970, Kimura1983, KimuraOhta1969* | B1, B1a, B1b, B1d, B5f, B7b |
@@ -179,7 +179,7 @@ R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 chec
 | M-503 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-E5-external, R4-L6 | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E5, E6, E7, E9, E10 |
 | M-504 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E8, A2g |
 | M-505 | inference | simulation | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-F2-A | Barrick2009, DesaiFisher2007, Good2017*, Tenaillon2016* | E, E3, E6, E7, E9, A5b |
-| M-506 | formula | simulation | blocked | T0 | R1 | T4+R3 | settle, papers, reproduce, variables, sim | 0/0/0/0 |  | DesaiFisher2007 | E2 |
+| M-506 | formula | simulation | blocked | T0 | R1 | T4+R3 | settle, papers, reproduce, variables, sim | 0/2/3/0 |  | DesaiFisher2007 | E2 |
 | M-507 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, variables, sim | 0/5/2/0 |  | Cannings1974, KimuraOhta1969* | E4, F6 |
 | M-601 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/2/0/0 | R4-F1b, R4-F3a | Good2017*, Kimura1962*, KimuraOhta1969* | F, F1a, F3 |
 | M-602 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 4/1/0/0 | R4-F1a, R4-F1b, R4-F3a | Kimura1962* | F1a |
@@ -265,7 +265,7 @@ R4 write-ups: 69; computed (name a script): 64; stochastic: 39. Computed R4 chec
 
 ## Computed R4 checks with no object-level link
 
-R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
+R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-F8b, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
 
 ## Parameters not verified against raw text
 
@@ -273,14 +273,23 @@ R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-sc
 |---|---|---|
 | `divergence.t_div_years.day_2019` | B2019-02-07 | speaker |
 | `divergence.t_div_years.day_2026_mittens3` | Z23003785 | speaker |
+| `divergence.t_div_years.day_2025` | Day 2025 | speaker |
+| `divergence.t_div_years.scally_2012` | Scally 2012 (held): THC 3.7 Mya at 1e-9/bp/y, 5.5 to 7 Mya allowing mutation-rate variation | literature |
+| `divergence.t_div_years.day_2026_05_07_revision` | Day 2026-05-07 (revision, as in the object) | speaker |
 | `divergence.required_fixations.day_2019` | B2019-02-07 | speaker |
 | `divergence.required_fixations.day_2025` | Z18165980 | speaker |
 | `divergence.required_fixations.day_2026` | Z23003785 | speaker |
+| `divergence.cross_ape_total_bp` | Day, evo006 | literature |
+| `divergence.relictation_share_ratio_to_ns` | Day (about half the natural-selection share) | literature |
+| `divergence.ns_plus_relictation_share_max` | Day | literature |
+| `divergence.t2_ancestral_split_years` | CSAC2005 p.71 (held); also reproduced in annotations/reproduce-F2.yaml for M-219 | literature |
 | `generation_time_years.day_2019` | B2019-02-07 | speaker |
 | `generation_time_years.day_2026` | Z23003785 | speaker |
 | `generation_time_years.day_alt` | B2025-01-18 | speaker |
 | `generation_time_years.day_alt_provenance` | B2025-01-18 | speaker |
 | `generation_time_years.a2e_per_year_range` | R4-A2e | speaker |
+| `generation_time_years.m602_sex_specific` | Day (F1a) | literature |
+| `generation_time_years.day_q_and_a` | Day (Q&A) | speaker |
 | `generations_available.day_2019` | B2019-02-07 | speaker |
 | `generations_available.day_2025_effective` | Z18165980 | speaker |
 | `generations_available.day_2026` | Z23003785 | speaker |
@@ -289,11 +298,34 @@ R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-sc
 | `ltee.gens_per_fixation.audit_cross_estimator_2887` | R4-A2e | speaker |
 | `ltee.generations_per_day` | standard (log2 of the 100-fold daily dilution) | literature |
 | `ltee.whole_pop_fixations_lineage_aware.day_23105291` | Z23105291 | speaker |
+| `ltee.is_element_mutator_ara_plus1_rate_ratio` | Day (about 5x); Tenaillon 2016 gives IS150 insertions as 31.8 percent of Ara+1 mutations against 12.3 percent elsewhere, not a 5x rate | literature |
+| `ltee.nonmutator_mean_10k_pooled` | Day (E5, pooled >=95 percent snapshot) | literature |
+| `ltee.ara_plus5_counts` | Day (E6) | literature |
+| `ltee.clone_pair_correction_ara_minus2` | Day (E5) | literature |
+| `ltee.mutator_fixation_counts_M505` | Day (E7; Z23003785, Z23105291) | literature |
+| `ltee.mutator_rate_multiplier` | Day (E7) | literature |
+| `ltee.m705_time_to_fixation_day` | Day (25x) | literature |
+| `ltee.m710_sequential_fixations` | Day (G1a) | literature |
+| `ltee.m710_neutral_per_selective_fixation` | Day (G1a) | literature |
+| `ltee.m711_book_G_f` | Duffy 180 (book; not held) | literature |
+| `ltee.m808_generations` | Day (H8) | literature |
+| `ltee.m018_bonobo_loci` | Day (A6) | literature |
+| `ltee.m924_barrick_45_mutations` | Barrick 2009 (held: abstract only, no number) | literature |
 | `mutation.new_mutations_per_haploid_genome` | Z23003785 | speaker |
 | `mutation.supply_ratio_kappa` | R4-A2e | speaker |
 | `mutation.mu_per_site_per_gen.pedigree_human` | Kong2012 | literature |
-| `mutation.mu_per_site_per_gen.keightley_2012` | Keightley2012 | literature |
+| `mutation.mu_per_site_per_gen.rimmer_2e_8` | Rimmer (named in the object); Kong 2012 gives 1.2e-8, not 2e-8; Nachman and Crowell 2000 not held | literature |
+| `mutation.mu_per_site_per_gen.nachman_crowell_2000` | Nachman and Crowell 2000 (named in the object; paper not held) | literature |
 | `mutation.new_mutations_per_genome.common_citation` | Kong2012; critics | literature |
+| `mutation.new_mutations_per_haploid_genome_with_sv` | Perubski et al. (named in the object; paper not held) | literature |
+| `mutation.m409_per_individual` | D2a | literature |
+| `mutation.m506_F_sv` | Day (E2) | literature |
+| `mutation.m506_P` | Day (E2) | literature |
+| `mutation.m506_K_total` | Day (E2) | literature |
+| `mutation.m704_M_mccarthy` | McCarthy (as named; not held) | literature |
+| `mutation.m707_new_mutations` | Z18167588 | speaker |
+| `mutation.m805_hossjer_rate_ratio` | Hossjer (eq. 3, 1.25e-8 / 1e-10; paper not held) | literature |
+| `mutation.m913_kappa` | paul | literature |
 | `population.Ne_modern_human` | textbook | literature |
 | `population.Ne_ancestral_hc.old_placeholder` |  | literature |
 | `population.Ne_ancestral_hc.yoo_2025_mu_rescaling` | Yoo2025 | literature |
@@ -301,10 +333,93 @@ R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-sc
 | `population.Ne_histories.takahata_1995` | Takahata, Satta & Klein 1995, Theor Popul Biol 48:198-221, doi 10.1006/tpbi.1995.1026 | literature |
 | `population.Ne_histories.charlesworth_2009` | Charlesworth 2009, Nat Rev Genet 10:195 | literature |
 | `population.Ne_over_N` | Frankham1995 | literature |
+| `population.Ne_scenarios_M105` | Day scenarios, evo005/evo006 | literature |
+| `population.census_N_day_M120` | Day, evo010 | literature |
+| `population.census_human_2026` | Day (29 billion = 4 Ne in the object) | literature |
+| `population.offspring_variance_Vk_ancestral` | Day (B-series quote) | literature |
+| `population.Ne_over_T_M204` | Day (10^-77 million calculation) | literature |
+| `population.Ne_over_census_day` | Day: 1/19 to 1/46 | literature |
+| `population.census_human_generations_M210` | Day (four census generations) | literature |
+| `population.speaker_counts_M212` | speakers named in the object | literature |
+| `population.census_68kya` | Day (68 kya reading) | literature |
+| `population.m501_carrier_frequency` | Day (1/280) | literature |
+| `population.m501_founder_group_N` | Day (E3) | literature |
+| `population.m501_founder_events_n` | Day (E3) | literature |
+| `population.m506_Ne` | Day (E2) | literature |
+| `population.m507_gene_copies_2N` | Day (E4) | literature |
+| `population.m604_F2_grid_N` | R4-F2 grid (audit) | speaker |
+| `population.m606_N_simulated` | existing simulation (compute-manifest M-606) | literature |
+| `population.m804_offspring_per_female` | Day (H7) | literature |
 | `selection.turnover_d` | Z18166234 | speaker |
+| `selection.alpha_adaptive_fraction_hominid` | McDonald-Kreitman, hominids (as named in the object) | literature |
+| `selection.s_plus_tataru` | Tataru et al. (named in the object; paper not held) | literature |
+| `selection.turnover_d_chart` | Day's chart (uncited) | literature |
+| `selection.ccr5_delta32_day` | Day (uncited) | literature |
+| `selection.global_rescaling_factors_generations` | Day (cf4 p.17) | literature |
+| `selection.m409_population` | D2a | literature |
+| `selection.m409_gamma` | D2a | literature |
+| `selection.m409_ulam_series` | Ulam, as cited in D2 | literature |
+| `selection.m411_weasel` | Dawkins weasel model as in D9 | literature |
+| `selection.m411_weasel_text` | Dawkins (D9) | literature |
+| `selection.m604_sweep_cap` | Z18167588, worked backward in the object | speaker |
+| `selection.m701_inputs` | Z18167588 s3.1 | speaker |
+| `selection.m703_Ga` | Z18167588 (Ga) | speaker |
+| `selection.m704_p_initial` | derived 1/(2Ne) at Ne = 1e4 | literature |
+| `selection.m704_flip_threshold_lambda50` | R4-D1 result (audit) | speaker |
+| `selection.m707_C_and_Pescape` | Z18167588 | speaker |
+| `selection.m708_s_and_ln9` | Z18167588 | speaker |
+| `selection.m708_C_concurrent_sweeps` | worked backward | literature |
+| `selection.m712_hancock_falsifier` | Hancock (as quoted by Day) | literature |
+| `selection.m807_bits_per_substitution` | Day (about 300 for equality) | literature |
+| `selection.m808_s_max` | Day (H8) | literature |
+| `selection.m905_dNdS_day` | Day (GENCODE v46) | literature |
+| `selection.m905_single_snv_split` | Day (DN1) | literature |
+| `selection.m907_adaptive_share_bias_corrected` | R4 A2e-alpha (audit) | literature |
+| `selection.m018_sweeps_day_2025` | Day 2025 | literature |
 | `haldane.gens_per_substitution` | Haldane1957 | literature |
+| `rates.cross_ape_mean_bp_per_year` | Day, evo006 | literature |
 | `genetic_map_morgans.human_w_b_regime` | R4-F2-A | speaker |
 | `day_stated_figures.fixation_probability_modern_humans_hard_limits_corrected` | B2026-10-13-shot-fired | speaker |
+| `day_stated_figures.older_shortfall` | quotes-day.md row 14 (single mention) | literature |
 | `hardness_h.declared_bracket` | R4-L2 | speaker |
 | `hardness_h.l2_route_a_A1` | R4-L2 | speaker |
 | `hardness_h.l2_route_b_Mb1` | R4-L2 | speaker |
+| `genome.unconstrained_fraction` | Hancock, Day (uncited in the object) | literature |
+| `genome.panel_snps_1240k` | Mathieson2015 / Mallick2024 (held) | literature |
+| `genome.functional_sites_day` | Day (C-series) | literature |
+| `genome.m805_hossjer_length_ratio` | Hossjer (eq. 4, 3e9 / 4.6e6; paper not held) | literature |
+| `genome.m808_L` | Day (H8) | literature |
+| `genome.m912_L_aligned` | Rimmer inputs (paul) | literature |
+| `genome.m913_L` | paul | literature |
+| `genome.m921_L_hal` | HAL alignment (cre) | literature |
+| `genome.m922_hal_composition` | HAL (cre) | literature |
+| `species.lifespan_years` | Gemini (uncited) | literature |
+| `time.hl_window_years` | Day, Hard Limits (HL) | literature |
+| `time.window_M302` | Day (C-series) | literature |
+| `time.window_generations_M303` | Day | literature |
+| `time.m413_window_years` | Hossjer scenario (D15) | literature |
+| `time.m707_transit` | Z18167588 | speaker |
+| `time.m708_T_generations` | Z18167588 | speaker |
+| `time.m018_sweep_window_generations` | Day (A6) | literature |
+| `time.m912_t_years` | Rimmer inputs (paul) | literature |
+| `time.m913_tau_hours` | paul (corrected from 30 min) | literature |
+| `aadr.counts_M308` | Day, from AADR (aadr-anno-2026-10-09 held) | literature |
+| `biosphere.eden_inputs_M402` | Eden (Wistar 1967, held) | literature |
+| `biosphere.molecules_ever_1e52` | Day (see M-402) | literature |
+| `sequence.eden_nondistinct_sequences` | Eden ("say 10^40"; Wistar 1967 held) | literature |
+| `protein.axe2004_prevalence` | Axe 2004 (held: abstract only, no numbers) | literature |
+| `protein.keefe_szostak_2001_frequency` | Keefe and Szostak 2001 (held: abstract only) | literature |
+| `protein.dms_single_residue_tolerance` | DMS meta-analysis (not named in the variable text) | literature |
+| `protein.gb1_connected_component` | GB1 (as in the object) | literature |
+| `protein.m406_point_mutations` | Day (D3c scenario) | literature |
+| `protein.m406_sequence` | D3c | literature |
+| `protein.m406_generations_per_conversion` | D3c | literature |
+| `protein.m406_population` | D3c | literature |
+| `protein.m407_residues` | D4a | literature |
+| `protein.m410_step_probabilities` | D7a (1/600, 1/500) | literature |
+| `protein.m410_steps` | D7a | literature |
+| `protein.m410_candidate_beneficial` | D7b | literature |
+| `protein.m412_transfer_probabilities` | D14 | literature |
+| `protein.m412_eden` | Eden (Wistar) | literature |
+| `protein.m414_stated_figures` | Milton; Schutzenberger (stated figures, no model) | literature |
+| `cosmology.age_universe_years` | standard (13.8e9 y as in the object) | literature |

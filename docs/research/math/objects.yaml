@@ -629,12 +629,15 @@ objects:
   - gene-flow
   positions:
     day: Gene flow adds a stage to every fixation and works against divergence, so it cannot close the accounting gap
-    critic: 'Not addressed first-hand. Open: the neutral substitution rate is unchanged by structure (Maruyama invariance, Day''s own Hard Limits paper; M-209), and a latency effect is not held (no structured-population fixation time in any held file); the post gives no transit-time formula; the LTEE is a set of isolated, unstructured flasks'
+    critic: 'Not addressed first-hand. Open: the neutral substitution rate is unchanged by structure (Maruyama invariance, Day''s own Hard Limits paper; M-209), and a latency effect was not held when first mapped (R4 F8d, 2026-12-11, now computes it: species-wide fixation time rises about 1/(1 - F_ST), 1.2x to 5x over 4nm 5 to 0.2, and more gene flow speeds it); the post gives no transit-time formula; the LTEE is a set of isolated, unstructured flasks'
   resolution: derivation
   status: resolved
   resolved_by: docs/research/math/records/M-126.json
   family: 14
   variables_missing: [migration rate and deme structure of the human and chimpanzee lineages]
+  evidence: [R4-F8d]
+  evidence_loc: {R4-F8d: '''Results'' and ''Predictions versus results'': 10-deme island WF (f8d_m126_island.py, adb7838); r_P 0.981-1.048, 15/15 invariant in rate (4nm 0.2-20, neutral and s = 0.002 and 0.01); r_T 1.76-1.87 at 4nm 1, 4.53-5.49 at 4nm 0.2, 1.16-1.19 at 4nm 5; more gene flow shortens species-wide fixation (z -31 to -92, 4nm 1 vs 20)'}
+  # reading-dependent: field reading L-a (latency, "limited gene flow adds a stage"): supported inside the model's scope, material under R1 only when 4nm < ~0.6 with an empty start (M-201), whether human demes were that isolated is outside the check. L-b (literal subject, gene flow itself a hindrance): contradicted (more gene flow speeds fixation; at m = 0 species-wide fixation is impossible), rule N candidate on Day's step I -> C. R-rate (structure lowers the substitution rate): critic hit, scoped to soft additive selection, conservative migration, no extinction (Maruyama's domain; Barton 1993: extinction-recolonization can lower P_fix). Untested: hard selection, extinction-recolonization, unequal demes, non-conservative migration, K4 post-split flow. Not re-checked against held text: the gene-flow quote (held page absent on every host).
   literature:
     math: [Maruyama1970, Maruyama1974]
     candidates: ['Barton 1993, Genet Res 62:149 (literature-candidates.md §14, S)', 'Slatkin 1981, Evolution 35:477 (§14, S)', 'Whitlock 2003, Genetics 164:767 (§14, S)']
