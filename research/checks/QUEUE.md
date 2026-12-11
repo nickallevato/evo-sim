@@ -167,8 +167,10 @@ The old company (prefix EVO) had these chains pre-created on 2026-10-13. None se
 
 - **FMnull-S4** (ROOT-FM external, already `contested`): written up; correctness and steelman-day reviews done (c2ae429, 9cf7521); steelman-critic review, fix pass and integration not done.
 - **L1c-b** (codon aligner): pre-registered (cc5fa6f); not run.
-- **L5-C1a** (C1a, not load-bearing): pre-registered (1c6e983), local smoke only; not run.
+- **L5-C1a** (C1a, not load-bearing): pre-registered (1c6e983); run and integrated 2026-12-11 (see the DONE entry below; superseded).
 - **C1d-fu / D-fu** (C1d, D): pre-registered (3f40a4c, f32dc14); not run.
 - **L2 Open 7** (EVO-77): tool-validation of mappings A1 and M-b1; not started.
 - **B-R33 adoption / B1e split** (EVO-95, EVO-96): design done (R4-X1-b1e-split.md), nothing applied.
 - **Close batch 15** (EVO-6): becomes the next milestone post under `close-batch` (upkeep; due, since the last post was 2026-10-13).
+
+- **L5-C1a (M-301, C1a reading (iv)): DONE 2026-12-11**, reviewed (#102, D-40 combined), fix-passed (0f017db), integrated; **no verdict field moved** (C1a external `contested`, C1 `supported`; Readings row (iv) `pending` under both readings of "such bias", lead rulings L1 and D1). `results/R4-L5-C1a.md`. Result: band CRITIC reported SENSITIVE (rho 0.21 to 0.72 at s >= 0.03, B10, D2 against R), validation V-iw FAILED so the comparator is not validated and nothing moves; Rd-2 (Day's wording) MIXED with UP at s = 0.03. M-301 evidence `R4-L5-C1a`, status open (sign not settled). **Open:** repair of the V-iw comparator (heavy-tailed per-sweep contributions); statistic primacy (Z50 against B10) is out of scope; K2 tilt of the sensitivity set recorded in the methods ledger; board patch, milestone post, count refreshes and ROADMAP row batched by the lead.

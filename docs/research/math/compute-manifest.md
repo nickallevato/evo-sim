@@ -93,7 +93,7 @@ So compute here closes objects for X-MATHRESOLVE and refines fields on nodes tha
 |---|---|---|---|---|---|
 | M-505 | yes (E6 only; E6's open field is not moved) | yes, residual only (human-scale map and DFE); asexual/free contrast in R4-F2-A | 4 | na-workhorse | 1 |
 | M-604 | yes (F2; field set, `contested`) | yes, residual only (human-scale n_mid, hard selection with linkage); N = 1,000 soft in R4-F2-A, R4-GAPS-04-07-02, R4-H2-hard | 8 | na-workhorse | 2 |
-| M-301 | no | yes, launch of registered L5-C1a (1c6e983) | 0 (wrong; script estimate at most 12) | na-workhorse | 3 |
+| M-301 | no | done 2026-12-11: registered L5-C1a (1c6e983) ran on builder, 4 workers, 4.57 h task time (`R4-L5-C1a.md`; band CRITIC, SENSITIVE, V-iw failed) | measured 4.57 h task time on 4 workers (the 0 and the 12 estimates were wrong) | builder | 3 |
 | M-506 | no | yes (reachability pre-check first) | 2 | na-workhorse (smoke decides) | 4 |
 | M-405 | no | no: blocked (no held landscape at Eden's scale; reads as data-check); viability leg cite R4-D1-spike.md | 0 | — | — |
 | M-501 | no | no: cite R4-E.md | 1 | — | — |
@@ -132,7 +132,7 @@ Engines: four rows share the `b3_N_vs_Ne.py` / `b1_start_state.py` neutral WF, a
   - Possible Day slip (slip ledger): the 1,000-generation wait counts arising mutations, not established ones, so it is about 1/(2s) too short. The correction strengthens his conclusion.
   - For the critics: the limit is the inputs (Ne 500, new mutations only, mu_b ≤ 1e-6), not the s zones.
   - Next: a record and the object's status move, through a write-up.
-- **M-301 (§3):** not launched. Builder's venv lacks scipy; installing the pinned requirements there waits on the owner. The alternative is na-workhorse.
+- **M-301 (§3): done 2026-12-11** (F1 / L5-C1a). Ran on builder with 4 workers, 4.57 h task time; write-up `R4-L5-C1a.md` (review #102, fix pass 0f017db). Band CRITIC, SENSITIVE; V-iw failed; no verdict field moves. The earlier note that builder's venv lacked scipy is superseded.
 - **M-505 + M-604 (§1-§2):** design and run in progress (F8a).
 
 ## Queue note 2026-12-10 (D-49 W7, roadmap F8): part 2 designed and registered, mains not launched

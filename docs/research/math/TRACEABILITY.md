@@ -29,7 +29,7 @@ Gaps against the standard (an object can have several): reproduce 129, search 73
 Load-bearing nodes: 33; by tier T3 3, T4 30.
 Objects with `variables:` filled: 81 of 162. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 73; computed (name a script): 68; stochastic: 42. Computed R4 checks with no object-level link: 17. R4 write-ups linked nowhere (no object, no claim file): 10.
+R4 write-ups: 73; computed (name a script): 68; stochastic: 42. Computed R4 checks with no object-level link: 16. R4 write-ups linked nowhere (no object, no claim file): 9.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -149,7 +149,7 @@ R4 write-ups: 73; computed (name a script): 68; stochastic: 42. Computed R4 chec
 | M-221 | inference | rhetoric | resolved | T1 | R0 | none |  | 0/0/0/0 |  |  | B, B5, B5j, D2k, D8, D13 |
 | M-222 | inference | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 4/2/0/0 | R4-B9 | Charlesworth2013, Kimura1962*, Kondrashov1995, Lynch2016* | B9, H10 |
 | M-223 | empirical | lookup | resolved | T4 | R2 | T2+R3 | reproduce, variables | 4/6/0/0 | R4-B1e-Q2 | Chalub2022* | B1e |
-| M-301 | inference | simulation | blocked | T0 | R2 | T2+R3 | link, settle, reproduce, variables | 0/0/0/0 | R4-B3b-C1 | Mallick2024* | C1, C1a, C |
+| M-301 | inference | simulation | open | T0 | R2 | T2+R3 | link, settle, reproduce, variables | 0/0/0/0 | R4-B3b-C1, R4-L5-C1a | Mallick2024* | C1, C1a, C |
 | M-302 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/3/0/0 | R4-B3b-C1, R4-C1b, R4-C1c, R4-C1e | Mallick2024*, Mathieson2015* | C, C1, C6 |
 | M-303 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/4/1/0 | R4-B3b-C1, R4-L5 | Kimura1983, KimuraOhta1969*, Mathieson2015*, MathiesonTerhorst2022* | C, C5, C7, C5a |
 | M-304 | model-choice | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 1/5/0/0 | R4-H-C2 | MathiesonTerhorst2022* | C2, C2c, C2d, A4a |
@@ -265,7 +265,7 @@ R4 write-ups: 73; computed (name a script): 68; stochastic: 42. Computed R4 chec
 
 ## Computed R4 checks with no object-level link
 
-R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-L5-C1a, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
+R4-A2e-alpha, R4-B-internal, R4-D15-status, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
 
 ## Parameters not verified against raw text
 

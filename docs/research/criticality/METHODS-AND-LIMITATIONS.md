@@ -100,6 +100,7 @@ None of the authors on either side has been contacted. Verdicts on named living 
 - The rhetoric/dialectic distinction is Day's own framework, adopted by owner directive. The ledger also drafts counter-rhetoric, which is persuasion and not audit (MA-02).
 - Review depth is set by a token budget, and the tier of a check is chosen by the agent that writes it. One check's tier was lowered after registration (L5) (MA-18).
 - The verdict rule is not frozen. A freeze and a cooling-off rule are open decisions (`DECISIONS.md`, O-6).
+- The sensitivity rule registered for L5-C1a is tilted against a CRITIC band (K2, review of `R4-L5-C1a.md`, 2026-12-11). A CRITIC band had to survive two brackets the registration itself calls Day-favourable, (d) the SFS-tail and (e) the two-point bracket; a DAY band would have faced one critic-favourable bracket, (c) R+, which changes only hard mode by construction; (a) and (b) are neutral. The rule was registered before the run and binds that check, but wherever its SENSITIVE label is cited as a ground, this asymmetry belongs beside it. The check moved no verdict.
 
 ## No aggregation rule and no stopping rule yet
 

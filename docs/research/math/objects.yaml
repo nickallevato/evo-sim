@@ -1023,8 +1023,7 @@ objects:
   positions: {day: 'Ascertainment toward modern European polymorphism favors detecting recent fixations, so a count of about 0 is conservative (C1a)', critic: 'Panel sites cannot register most new substitutions;
       the discovery step is African, not European; the sign of the bias is not calculated (R4 C1c, C1d, L5 model the swept-site share)'}
   resolution: simulation
-  status: blocked
-  blocked_on: "after: X-VARLIST (R5 sensitivity table); not run, because no open field on a load-bearing node moves (compute-manifest.md §3)"
+  status: open   # R4 L5-C1a ran (2026-12-10, builder): registered band CRITIC, SENSITIVE; validation V-iw FAILED, so the comparator is not validated and the registration licenses no move. The sign of the bias is therefore not settled; not resolved, no record
   compute: {host: na-workhorse, est_cpu_h: 12, est_ram_gb: 7, measured: false}
   family: 13
   variables_missing: ['discovery-set composition of the 1240k panel (arrays, Yoruba and San heterozygotes, functional SNPs)']
@@ -1032,8 +1031,8 @@ objects:
     experiment: [Mallick2024]
     candidates: ['Lazaridis et al. 2016, Nature 536:419 (1240k capture panel) (literature-candidates.md §13, M)']
     search: literature-candidates.md §13 (2026-12-10)
-  evidence: [R4-B3b-C1]
-  evidence_loc: {R4-B3b-C1: '''C1 / C1a / C6'' l.35-54: panel designs D1 (same-population MAF >= 5%), D2 (African single male heterozygote), D3 (African MAF >= 5%) on the 1,143,671-SNP panel; enrichment of 10-90% starts 1.2-3.4x but suppression of >= 90% starts 5-30x; new-in-window mutations 5e-151 per site'}
+  evidence_loc: {R4-L5-C1a: '''Result in brief'' and ''Proposed verdict moves'' (l5_c1a_randsnp.py, 1c6e983; fix pass 0f017db): D2 vs random-SNP panel R, S* = B10, 25-y cells: all six informative (s, mode) points DOWN, rho 0.21-0.72 at s >= 0.03, every 95% upper limit below 1; band CRITIC reported SENSITIVE (D3, SFS-tail and two-point brackets MIXED); V-iw FAILED (L5 D2 missed in all four standing s = 0.05 cells), so comparator not validated and nothing moves. Rd-2 (D_EU, Day''s wording): MIXED, UP at s = 0.03. Post hoc: on Z50 under the two-point bracket the sign is Day''s at s >= 0.05 (rho 1.84-2.60, labels not computed)', R4-B3b-C1: '''C1 / C1a / C6'' l.35-54: panel designs D1 (same-population MAF >= 5%), D2 (African single male heterozygote), D3 (African MAF >= 5%) on the 1,143,671-SNP panel; enrichment of 10-90% starts 1.2-3.4x but suppression of >= 90% starts 5-30x; new-in-window mutations 5e-151 per site'}
+  evidence: [R4-B3b-C1, R4-L5-C1a]
 - id: M-302
   kind: formula
   statement: 'Expected neutral substitutions in a ~7,000-year window against a panel: genome-wide count (20e6/9e6 y x 7,000 = 15,556; 1.2e-8 x 1.5e8 x 350 = 630; 1.2e-8 x 3.1e9 x 350 = 13,020) compared

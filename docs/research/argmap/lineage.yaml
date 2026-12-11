@@ -4029,6 +4029,22 @@
   fate_date:
   fate_locator: "Reviewed (#80), fix-passed (0b0431c) and integrated 2026-10-13; C external stays contested (reading-dependent); C1a sign untested"
 
+- id: L-audit-l5c1a-2026
+  label: "Audit L5-C1a (M-301): against a random-SNP panel the ascertained panel gives fewer B10 events (rho 0.21-0.72 at s >= 0.03), band CRITIC but SENSITIVE and the comparator failed its validation; the sign is not settled and no verdict field moves"
+  side: audit
+  kind: reply
+  date: 2026-12-11
+  claim_ids: [C1a, C1]
+  locator: "research/checks/results/R4-L5-C1a.md"
+  quote: "Registered band: CRITIC, reported SENSITIVE; it moves no verdict."
+  parents:
+    - {id: L-audit-l5-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#102), fix-passed (0f017db) and integrated 2026-12-11; no verdict field moves (C1a external contested, C1 supported; Readings row (iv) pending)"
+
 - id: L-audit-q93close-2026
   label: "Audit Q93close: Q93 tag depends on the reading; dialectic on the 7,000-year-window and the N_e / 2 My readings, false at every N with no window"
   side: audit

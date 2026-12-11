@@ -324,6 +324,8 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-F8b-combined | audit | review #100, combined (D-40) review of F8b | results/REVIEW-R4-F8b-combined.md (2026-12-10) |
 | chk:F8c | audit | F8c: age-structured WF for M-105; per-generation s band C (rho_obs 0.979-1.011), hazard s at Day's 2Ns 3 band C (1.0926 against 1.2674), "/ d" moves 18,310 by 20.0% under R1; no verdict field moves | RESULTS §F8c; results/R4-F8c.md (added 2026-12-11) |
 | rev:R4-F8c-combined | audit | review #101, combined (D-40) review of F8c | results/REVIEW-R4-F8c-combined.md (2026-12-11) |
+| chk:L5-C1a | audit | L5-C1a: random-SNP comparator for C1a's sign (M-301, reading (iv)); band CRITIC, SENSITIVE (D2 vs R, rho 0.21-0.72 at s >= 0.03), V-iw FAILED so comparator not validated; no verdict field moves | RESULTS §L5-C1a; results/R4-L5-C1a.md (added 2026-12-11) |
+| rev:R4-L5-C1a-combined | audit | review #102, combined (D-40) review of L5-C1a | results/REVIEW-R4-L5-C1a-combined.md (2026-12-11) |
 | rev:R4-RHclose-combined | audit | review #62, combined (RHclose); low-stakes tier | results/REVIEW-R4-RHclose-combined.md (2026-10-11) |
 | rev:R4-RHclose-critics-combined | audit | review #63, combined (RHclose-critics); low-stakes tier | results/REVIEW-R4-RHclose-critics-combined.md (2026-10-11) |
 | rev:R4-A2e-uricchio-combined | audit | review #64, combined (A2e-alpha Uricchio addendum); low-stakes tier | results/REVIEW-R4-A2e-uricchio-combined.md (2026-10-11) |
@@ -397,3 +399,6 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## F8c: M-105 overlap fixation time (reviewed #101, fix-passed 5aef84f, integrated 2026-12-11; no verdict field moves)
 `results/R4-F8c.md`; registered `f8c_m105_overlap_sweep.py` (bd1ff93). Registry: chk:F8c, rev:R4-F8c-combined (review #101). Lineage L-audit-f8c-2026. No new claim, so no mini-form; no defeater, because the write-up and the fix-pass ruling license none (A4c verdicts unmoved; both readings of s are recorded in the claim's Readings table and slips S-F8c-1/2).
+
+## L5-C1a: M-301 random-SNP comparator (reviewed #102, fix-passed 0f017db, integrated 2026-12-11; no verdict field moves)
+`results/R4-L5-C1a.md`; registered `l5_c1a_randsnp.py` (1c6e983). Registry: chk:L5-C1a, rev:R4-L5-C1a-combined (review #102). Lineage L-audit-l5c1a-2026. No new claim, so no mini-form; no defeater, because the write-up and the fix-pass rulings license none (band SENSITIVE and V-iw failed: C1a external stays `contested`, C1 `supported`; both readings of "such bias" are recorded in the C1a Readings table).

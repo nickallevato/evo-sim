@@ -53,3 +53,19 @@ Earlier note: Script: shared with C1 (`research/checks/c1_ascertainment_sim.py`,
 
 ## Simulator variables implied
 Ascertainment rule (discovery ancestry and size), start-frequency spectrum of panel sites.
+
+<!-- reading-dependent: row (iv) of the Readings table below takes `pending` under both readings of "such bias" (R4 L5-C1a; lead rulings L1, D1). The verdict fields above do not move: external stays `contested`. -->
+
+### Readings (rule RD; R4 L5, R4 L5-C1a)
+| Reading | Comparator, statistic | Result | Status |
+|---|---|---|---|
+| (i) "not obscure", absolute (governing for that clause, L-R8) | not computed here (L5) | | L5: supported |
+| (ii) random base pairs | rho x 252.4 | 54.9 to 182.5 at s >= 0.05 | cross-check, moves nothing |
+| (iii) whole-genome data | not computed here (L5) | | L5: wrong sign |
+| **(iv), Rd-1, R, S\* = B10; reading (a) of "such bias", generic ascertainment bias** | D2 vs R | CRITIC, SENSITIVE, V-iw FAIL | `pending` |
+| (iv), Rd-1, R, Z50 (post hoc) | D2 vs R, Z50 | formula: DOWN at s <= 0.05, UP hard 0.1; two-point bracket: UP at s >= 0.05 | descriptive |
+| (iv), Rd-2, D_EU; reading (b) of "such bias", Day's own wording and its grammatical referent ("alleles that are polymorphic in modern Europeans") | D_EU vs R | MIXED: UP at s = 0.03 (both modes), FLAT hard 0.05 and 0.1, MIXED standing 0.05, DOWN standing 0.1 | `pending` under this reading too |
+
+Row (iv) note: "Registered band CRITIC, SENSITIVE; V-iw failed; the registration licenses no move." rho < 1 in every formula-based Rd-1 variant at s >= 0.03 (main, (a) to (d); maximum 0.926); SENSITIVE comes through magnitude thresholds ((a), (d)) and the Day-favourable two-point bracket ((e)); comparator not validated. Post hoc: on Z50 under the two-point bracket the sign is Day's at s >= 0.05 (rho 1.84 to 2.60 on v66/Z50; labels not computed). The registered mapping would have been CRITIC -> "(iv) contradicted" and MIXED -> "(iv) contested"; neither applies, because both stops (SENSITIVE, V-iw FAIL) block any move. The `pending` value is the lead's ruling L1 (the earlier "not settled" is not in the verdict vocabulary).
+
+R4 L5-C1a (research/checks/results/R4-L5-C1a.md; review #102, `REVIEW-R4-L5-C1a-combined.md`, fix pass 0f017db, 2026-12-11): the random-SNP comparator that L5 left open ("Open: the random-SNP comparator" above), registered `l5_c1a_randsnp.py` (1c6e983). **No C1a verdict field moves** (external stays `contested`; C1 stays `supported`). Critic side: on the governing comparison (D2 against a random SNP panel R, statistic B10) all six informative (s, mode) points are DOWN, rho 0.21 to 0.72 at s >= 0.03 with every 95% upper limit below 1, and the mechanism is the spectrum shift (the panel under-weights the low-frequency sites that carry most B10 events), not the post-split dropping that C1 point 1 names. Day side: the band is reported SENSITIVE (D3, the SFS-tail and the two-point brackets give MIXED); validation V-iw failed (the importance-weighted D2 missed L5's own D2 in all four standing s = 0.05 cells), so the comparator is not validated; on Z50, the statistic of Day's paper, the panel gives more events than R in hard mode at s = 0.1 and, under the two-point bracket, at every s >= 0.05 (post hoc, labels not computed); and under Rd-2, the bias exactly as Day words it, the band is MIXED with UP at s = 0.03 in both modes (rho 1.35 to 1.54). The sensitivity set was tilted against a CRITIC band (K2, methods ledger). Because V-iw failed, the sign is not settled.
