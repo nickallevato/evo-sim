@@ -2,7 +2,7 @@
   "id": "M-109",
   "date": "2026-11-26",
   "script": "docs/research/math/records/M-109.py",
-  "script_sha256": "306e840d613dce443a7e83905ddb832efd22ab480ee32ea10ed927b136326930",
+  "script_sha256": "3d826bb5371d04dc84ec0e26e6b20c4ff7f329da04ad9d2d8933f120e08b36c0",
   "object": "M-109",
   "inputs": [
     {
@@ -40,7 +40,8 @@
     "whole_genome_count_one_lineage": 15482880,
     "divergent_share": 0.0109375,
     "wd_scaled": 169344,
-    "wd_scaled_with_38_4": 84672,
+    "wd_scaled_two_lineages_at_38_4": 169344,
+    "wd_scaled_one_lineage_at_38_4": 84672,
     "hancock_38M": 38707200,
     "whole_genome_two_lineages_at_201600": 30965760,
     "ratio_to_observed": {
@@ -52,7 +53,7 @@
   "positions": {
     "wd": {
       "reading": "only 1.09% of the neutral substitutions land in the divergent sites, so the prediction to set against them is 169,344",
-      "holds": "the arithmetic reproduces exactly (15,482,880 x 35e6/3.2e9); his first correction (38.4) is not used in it (84,672 with it)"
+      "holds": "the arithmetic reproduces exactly (15,482,880 x 35e6/3.2e9); his first correction (haploid 38.4) is used in it as 2 lineages x 38.4 = 76.8 (one lineage alone would give 84,672)"
     },
     "day": {
       "reading": "the neutral expectation applies to the entire genome (evo009@L58); Hancock put all of it on the 1.09%",

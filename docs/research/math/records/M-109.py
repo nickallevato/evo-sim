@@ -5,8 +5,8 @@ Object: docs/research/math/objects.yaml M-109 (formula, derivation). Duffy (evo0
 neutral count by the divergent-site share: 76.8 x 201,600 x 35e6/3.2e9 = 169,344. Asserted: the whole-genome count
 it is scaled from, 76.8 x 201,600 = 15,482,880 (the post's "15-some-odd-million"), the share 35e6/3.2e9 = 1.09375%
 (M-108), and the product 169,344 exactly. Also asserted: Hancock's "38 million" is 2 x 252,000 x 76.8 = 38,707,200
-(claim file B5c), and Duffy's first reason (haploid 38.4, evo008@L88) is not carried into his own formula; with 38.4
-it gives 84,672. 201,600 is M-110 (cited); u = 76.8/3.2e9 and the like-for-like question are M-108 (cited).
+(claim file B5c), and Duffy's first reason (haploid 38.4, evo008@L88) is carried into his own formula as 2 lineages x 38.4 = 76.8:
+2 x 38.4 x 201,600 x 35e6/3.2e9 = 169,344 (one lineage alone would give 84,672). 201,600 is M-110 (cited); u = 76.8/3.2e9 and the like-for-like question are M-108 (cited).
 The two positions: WD multiplies the expected count of substitutions by the chance that a site is one of the
 35M that did diverge; Hancock (evo009@L57) and Day (evo009@L58) both say the neutral expectation applies to the whole
 genome. The 35M divergent sites are the realised substitutions themselves (a single-copy count, polymorphism
@@ -111,7 +111,8 @@ assert wd == 169_344                                                 # exact, as
 h38 = 2 * G_NOM * R
 assert h38 == 38_707_200                                             # B5c: "about 38 million"
 hap = Fr(384, 10)
-assert hap * 2 == R and hap * G_EFF * Fr(SNV, L) == 84_672           # with the haploid 38.4 Duffy calls for
+assert hap * 2 == R and 2 * hap * G_EFF * Fr(SNV, L) == 169_344      # 2 lineages x the haploid 38.4 Duffy calls for = his 76.8
+assert hap * G_EFF * Fr(SNV, L) == 84_672                            # one lineage only: the factor 2 dropped
 assert G_NOM * Fr(80, 100) == G_EFF                                  # 201,600 = 252,000 x 0.80 (M-110)
 
 # ---- the comparison each position implies ----------------------------------------------------------------
@@ -136,7 +137,7 @@ finish({
     ],
     "values": {
         "whole_genome_count_one_lineage": int(whole), "divergent_share": float(Fr(SNV, L)),
-        "wd_scaled": int(wd), "wd_scaled_with_38_4": 84_672, "hancock_38M": int(h38),
+        "wd_scaled": int(wd), "wd_scaled_two_lineages_at_38_4": 169_344, "wd_scaled_one_lineage_at_38_4": 84_672, "hancock_38M": int(h38),
         "whole_genome_two_lineages_at_201600": int(both_eff),
         "ratio_to_observed": {"two_lineages_201600": round(float(both_eff / SNV), 4),
                               "two_lineages_252000": round(float(both_nom / SNV), 4),
@@ -145,8 +146,8 @@ finish({
     "positions": {
         "wd": {"reading": "only 1.09% of the neutral substitutions land in the divergent sites, so the prediction to set "
                           "against them is 169,344",
-               "holds": "the arithmetic reproduces exactly (15,482,880 x 35e6/3.2e9); his first correction (38.4) is "
-                        "not used in it (84,672 with it)"},
+               "holds": "the arithmetic reproduces exactly (15,482,880 x 35e6/3.2e9); his first correction (haploid 38.4) is "
+                        "used in it as 2 lineages x 38.4 = 76.8 (one lineage alone would give 84,672)"},
         "day": {"reading": "the neutral expectation applies to the entire genome (evo009@L58); Hancock put all of it on "
                            "the 1.09%",
                 "holds": "the whole-genome reading is the one Hancock also states; Day does not restate 169,344 in "

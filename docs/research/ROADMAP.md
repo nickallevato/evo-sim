@@ -205,7 +205,7 @@ Source: [`math/REVIEW-2026-12-10-traceability.md`](math/REVIEW-2026-12-10-tracea
 | F10 | **Automation**: weekly digest runs `arg_map index/cards`; `exit_gap.py` counts open objects (TR-5) | ready | X-TRACE needs owner yes | edit skill and tool | lead | tokens S |
 | F11 | **Person pages with maths**: arguments, `AR-` ids, objects, rooting per person | done: person pages show AR-ids and tier/rooting (270a317) | — | extend `people_pages.py` | agent | tokens S |
 | F12 | **Status board panel**: tier and rooting counts | done: board panel in upd25 (2fdb988); published with upd26 | — | `updN.py` patch, publish via master | operator | tokens S |
-| F13 | **Owner decisions** | needs owner | — | (a) X-TRACE gap item; (b) required level per kind of maths (README); (c) non-math categories for 31 arguments (7 proposals); (d) speaker sides: keruru, 4 Reddit users marked ally, jnpha unknown; (e) F1/F2 go; (f) F7 fetches | owner | owner min |
+| F13 | **Owner decisions** | needs owner | — | (a) X-TRACE gap item; (b) required level per kind of maths (README); (c) non-math categories for 31 arguments (7 proposals); (d) speaker sides: keruru, 4 Reddit users marked ally, jnpha unknown; and John_Harshman, OkHoneydew6808 and Square_Ring3208, set to unknown pending your call; (e) F1/F2 go; (f) F7 fetches | owner | owner min |
 
 **Order:** F13(e) → F1 ∥ F2 → F3 → F4 → F5 → F6 → F8 → F9 to F12. F1 runs on na-workhorse while F2 runs locally. F3 to F6 run one Sonnet agent at a time, because they share `objects.yaml`. Each step updates `math/WORKLIST.md`, and progress is the card count.
 

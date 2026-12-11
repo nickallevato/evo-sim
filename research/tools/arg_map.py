@@ -105,7 +105,8 @@ def who(speaker, alias):
     if s in alias:
         return alias[s] + (relay,)
     for a, v in alias.items():
-        if a and len(a) > 2 and a in s:
+        # whole-token match only (a substring match let "Jon" catch "John_Harshman")
+        if a and len(a) > 2 and re.search(r"(?<![\w.'])" + re.escape(a) + r"(?![\w.'])", s):
             return v + (relay,)
     return ("unregistered:" + speaker.split("(")[0].strip()[:30], "?", relay)
 

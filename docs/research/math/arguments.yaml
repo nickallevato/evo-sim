@@ -25996,7 +25996,7 @@ arguments:
   locator: ps3#p2
   speaker: Harshman (John_Harshman on Peaceful Science)
   person: john-harshman
-  side: critic
+  side: unknown
   relay: false
   rh: dialectic
   quote: '"I believe 35 million is the number of point mutations by which a given human and a given chimp will differ (which is of course somewhat more than the number of fixations)." (RF-23)'
@@ -30021,7 +30021,7 @@ arguments:
   locator: rd25@p2
   speaker: OkHoneydew6808
   person: okhoneydew6808
-  side: critic
+  side: unknown
   relay: false
   rh: dialectic
   quote: '"I could not grasp the problems with Will''s cars on a road model from last session, which seems to take into account parallel fixation." (RF-25)'
@@ -30039,7 +30039,7 @@ arguments:
   locator: rd25@p4
   speaker: OkHoneydew6808
   person: okhoneydew6808
-  side: critic
+  side: unknown
   relay: false
   rh: dialectic
   quote: '"This means that other mutations B which happened at the same time as A in other bacteria at the start are probably not present in the population at fixation, except due to gene transfers."'
@@ -30058,7 +30058,7 @@ arguments:
   locator: rd25@p6
   speaker: OkHoneydew6808
   person: okhoneydew6808
-  side: critic
+  side: unknown
   relay: false
   rh: dialectic
   quote: '"In the same example as before, assuming both A and B are neutral the probability of one achieving fixation does not affect as much the probability of the other."'
@@ -30080,7 +30080,7 @@ arguments:
   locator: rd26@p1
   speaker: Square_Ring3208
   person: square-ring3208
-  side: critic
+  side: unknown
   relay: false
   rh: dialectic
   quote: '"Any supported scientific truth can withstand an individual being cast aside." (RF-26)'
@@ -30096,7 +30096,7 @@ arguments:
   locator: rd26@p1
   speaker: Square_Ring3208
   person: square-ring3208
-  side: critic
+  side: unknown
   relay: false
   rh: rhetoric
   quote: '"Will should absolutely cast vox aside based on his horrible views."'
