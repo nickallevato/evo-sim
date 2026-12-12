@@ -17,7 +17,7 @@
 items:
 - id: X-SEVERE
   blocker: none   # D-72 (2026-12-12): owner-opened; reviews pending (no subagents), so no value moves this run
-  next: "Severe-test pass on verdicts whose falsifier could not fire (ST-02..ST-06, ST-11, MA-32): A22 B3 base-rate control; A19 XT U-scaling rerun; F8f reading-(b) Day-band control at N 1e4; A21 linked-site probe (G2c/B6c/F1b); A20 ancestral-pipeline data probe (B6). Each: pre-register, run on builder, write up; review pending (D-72)."
+  next: "Run of 2026-12-12 stopped by the owner (summary in research/checks/briefs/RUN-2026-12-12-inline-plan.md). Next: collect A21 and the A20 --diploid rerun from na-workhorse and write them up; launch F8g main on builder; then fresh combined reviews (F8f-b first, it reopens F2/Gc), record-only integration, board."
 - id: X-TRACE
   blocker: none   # D-72 (2026-12-12): owner-opened
   next: "Math-map P6b (fill `variables:` with parameters.yaml keys, add missing keys unverified) and P6a (link computed R4 checks to the objects they test, located sections only); then refresh REMAINING.md counts."
