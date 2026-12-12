@@ -48,3 +48,6 @@ The lead accepts R1-R4 in full. This revision **supersedes grounds 1-3 above**. 
 - (iii) **Comment:** start from R4-F8f-S's draft comment text (the one text; R4-F8f-L's l.109 draft contributes only its Arm L clause: MAP L-N toward `contradicted`, low severity, held; LOC and S61 comment-only; the (b) count support listed above). Add D2's wording: R_int < 0.5 is the audit's F2 l.32 falsifier, not Day's. Add C6: the CRIT-S hit is the audit's construction (B66), not Good et al. 2017's; AR-17b727 is a relay (rule U).
 - (iv) **ROADMAP:** annotate B64 / MA-33 "now decides F2 and Gc (F8f, 2026-12-12)". Add the open item: a registered reading (b) Day-band control at N 1e4.
 - (v) No recount of reading-dependent verdicts.
+
+## Owner decision D-71 (2026-12-12): MA-33 answered, "Record both, neither"
+"Held pending MA-33" becomes **final under D-71**: (a) and (b) disagree, so neither sets the field; F2 and Gc external stay `contested`, reading-dependent. Integrator: in (i), (ii) and (iv) read "held pending MA-33" as "neither reading sets the field (D-71)"; the ROADMAP annotation is "MA-33 resolved by D-71; F2/Gc stay `contested`". The open item (registered reading-(b) Day-band control at N 1e4) stays: it could bring (a) and (b) into agreement. R5's withhold default stays listed for the owner card, unadopted.
