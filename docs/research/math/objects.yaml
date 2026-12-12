@@ -181,7 +181,7 @@ objects:
     related: [Haldane1957, Nunney2003, ReMine2005]
     candidates: ['Weissman and Barton 2012, PLoS Genet 8:e1002740 (literature-candidates.md §8, S)', 'Barton 1995, Genetics 140:821 (§8, M)', 'Hill and Robertson 1966, Genet Res 8:269 (§8, S)']
     search: literature-candidates.md §8 (2026-12-10)
-  evidence: [R4-H3-human, R4-H8, R4-HF]
+  evidence: [R4-H3-human, R4-H8, R4-HF, R4-HF-ph2-scoring]
   evidence_loc: {R4-H3-human: '''Headline'' l.7-22 and ''6. Adjudication'' l.433-437: tests the shared reproductive budget (sum s_i <= s_max) with concurrent sweeps in individual-based runs; structure held, the parameter is ln R not a fixed 10%', R4-H8: '''3. Main results'' l.26-59 and ''5. Interpretation'' l.88-91: measures open loci and sum s_i in hard and soft arms; with free recombination a bounded differential does not bound sum s_i (bears on whether the budget sets the throughput)', R4-HF: '''HF-a soft-selection rate limit'' l.60-102 and ''HF-b truncation and synergistic epistasis'' l.103-135 (scoring table l.120-127): s_max under truncation is R by construction; Term 3 as a rate bound tested across selection mechanisms'}
 - id: M-107
   kind: model-choice
@@ -680,7 +680,7 @@ objects:
     related: [BallouxLehmann2012]
     candidates: ['Kimura 1970, Genet Res 15:131 (literature-candidates.md §1, S)']
     search: literature-candidates.md §3 (2026-12-10)
-  evidence: [R4-B1c-B4a, R4-XT, R4-P1, R4-B2f]
+  evidence: [R4-B1c-B4a, R4-XT, R4-P1, R4-B2f, R4-A19]
   evidence_loc: {R4-B1c-B4a: '''1.4 Reading'' l.87-91: new-mutation column 0.84 (0.77) confirms Day''s (T - 4Ne)/T = 0.84 at Ne = 1e4 as correct accounting for post-split mutations from an empty start; the ancestral-allele term is what an empty-start count omits', R4-XT: '''Results'' rows B1 empty-start counts and equilibrium counts, l.20-21: fwdpy11 empty-start counts 2.75 / 37.1 / 249 / 639 vs targets 2.53 / 41.1 / 304 / 802 (miss from T = 400, 10-20% low)', R4-P1: 'Result table row A4, l.26: empty start gives a deficit tending to mu E[tau], exact WF chain at M = 20', R4-B2f: '''Results against predictions'' row P7, l.50: empty-start flux/mu = chain F(T), within 5% of diffusion at x >= 4'}
 - id: M-202
   kind: inference
@@ -898,6 +898,7 @@ objects:
   kind: formula
   statement: 'Human-chimp substitution rate vs pedigree mutation rate: Day k = 32.3 mu (Bergeron pedigree rate vs Yoo required count; reconstructs only from base-pair totals, 205M/252,000 over Bergeron mammal mean times 3.1e9 = 32.9, R4 B3); keruru: fossil-calibrated rate about twice the pedigree rate (~1.2e-8), unreconciled'
   used_by: [B3, B3d, B4g, H7]
+  evidence: [R4-A22]
   sources: [B3#q3, B3d#q1, B4g#q1]
   positions: {day: 'k = 32.3 mu, not mu', critic: The factor is ~2 once the calibration is consistent; 32.3 treats base-pair totals as events}
   resolution: data-check
@@ -1091,7 +1092,7 @@ objects:
     math: [KimuraOhta1969, Kimura1983]
     related: [MathiesonTerhorst2022, Mathieson2015]
     search: literature-candidates.md §13 (2026-12-10)
-  evidence: [R4-B3b-C1, R4-L5, R4-L5b]
+  evidence: [R4-B3b-C1, R4-L5, R4-L5b, R4-L5c, R4-L5d]
   evidence_loc: {R4-B3b-C1: '''C1 / C1a / C6'' l.35-54: exact neutral WF chain at Ne = 1e4, 280 generations: 50-90% starts expected 0.04 (v62) and 0.11 (v66), observed 1 and 3; equals expectation at Ne about 7,000; blog-style < 10% to > 90% event about 1e-48', R4-L5: '''5. Results: mainstream model (ii) and neutral model (i)'' l.190-217: neutral drift expectation for Z50, Z10, B10 is 0 and for M10 is 0.0196 (v62) / 0.83 (v66) at constant Ne 1e4', R4-L5b: '''Result in brief'' 1, 5 (l5b_ph2_weak_s.py 7f56d86; fix pass 2e92382): stage 1 at weak s inconclusive; the single-link bound is not valid for kept-sweep counts, so PH-2 (1.4 to 25 expected Z50 events at s = 1e-3) stays open; status of this object unchanged'}
 - id: M-304
   kind: model-choice
@@ -1359,6 +1360,7 @@ objects:
   kind: formula
   statement: 'Hössjer, Bechly and Gauger 2021 waiting time for coordinated regulatory mutations: for several genes, a specific new site and non-beneficial intermediates the waiting time far exceeds 9 My; R4 D15 reproduces the model (about 0.3%) and finds the answer flips under beneficial intermediates, redundant sites or a non-specific gene set'
   used_by: [D15]
+  evidence: [R4-D15-status]
   sources: [D15#q1, D15#q2]
   positions: {day: 'Waiting time far exceeds 9 million years for several genes and many orders more for an orphan gene', critic: 'The result holds only under the stated premises, which no source in the corpus supplies; outside them the answer flips (R4 D15)'}
   resolution: simulation
@@ -1504,7 +1506,7 @@ objects:
     experiment: [Good2017, Tenaillon2016, Barrick2009]
     candidates: ['Wiser, Ribeck, Lenski 2013, Science 342:1364 (literature-candidates.md §8/§9, M)']
     search: literature-candidates.md §9 (2026-12-10)
-  evidence: [R4-E5E6, R4-E5-external, R4-L6]
+  evidence: [R4-E5E6, R4-E5-external, R4-L6, R4-E6-clone, R4-E6-external]
   evidence_loc: {R4-E5E6: '''Results'' table l.12-20 and ''What this does and does not settle'' l.27-29: recounts the LTEE fixation count under four rules (snapshot 227 / 45.4 / G_f 1,322; naive 95% first crossing 364 / 824; strict 189 / 1,587; within-lineage 574 / 523), per-population disagreement (Ara+5 0 vs 14, Ara-5 60 vs 9); the clone-pair ''-906'' formula was not recomputed', R4-E5-external: '''Result (REGISTERED, as printed)'' l.15-30 and ''Predictions scorecard'' l.52-74: recomputes Ara-2 F95 = 708 and D_min = 480.5 (against -906) and shows Ara+5 has no sample within 500 generations of 60K (last 57,500, F95 14); tests whether the ''-906'' and ''Ara+5 = 0 at 60K'' cells are estimator artefacts', R4-L6: '''Results'' table l.17-41: recount of the >= 95% snapshot counts 10K-60K for all twelve populations from Good 2017 trajectories against the HMM ''fixed'' counts; 28 of 29 comparable Day cells match, Ara+5 has no sample near 60K (l.35); tests the snapshot counting rule'}
   evidence_rejected: {R4-F2-A: 'simulation, not a count of LTEE fixations under a rule', R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-504
@@ -1674,7 +1676,7 @@ objects:
     related: [Kimura1962]
     candidates: ['Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)']
     search: literature-candidates.md §2 (2026-12-10)
-  evidence: [R4-F1a, R4-F1b, R4-F3a]
+  evidence: [R4-F1a, R4-F1b, R4-F3a, R4-F1a-external]
   evidence_loc: {R4-F1a: '''Method'' l.9-12 and ''Results'' l.14-21: tests the serial division W / latency (7 at any supply) against supply-set counts (7.1, 71.9, 702 at k = 1, 10, 100) with Day''s latency formula 1,520 at the scaled inputs (19,807 at his scale); the divisor use is the object', R4-F1b: '''Results'' l.13-23 and ''What this does and does not settle'' l.25-29: measured in-transit count (333, 17.1, 0.98 against serial cap 24.8): the window / latency cap is violated where supply exceeds one per latency (the object''s divisor use)', R4-F3a: '''Results against predictions'' l.14 (P3): recomputes (2/s) ln(2Ne) = 19,807 at s = 0.001, Ne = 1e4 (not on the objinfo near list; added because it recomputes the 19,807 itself)'}
 - id: M-603
   kind: parameter
@@ -1735,7 +1737,7 @@ objects:
     experiment: [Good2017]
     candidates: ['Weissman and Barton 2012, PLoS Genet 8:e1002740 (literature-candidates.md §8, S)', 'Hill and Robertson 1966, Genet Res 8:269 (§8, S)', 'Gerrish and Lenski 1998, Genetica 102/103:127 (§8, S)', 'Good, Rouzine, Balick, Hallatschek, Desai 2012, PNAS 109:4950 (§8, S)']
     search: literature-candidates.md §8 (2026-12-10)
-  evidence: [R4-F2-A, R4-H2-hard, R4-G1, R4-GAPS-04-07-02, R4-F8a]
+  evidence: [R4-F2-A, R4-H2-hard, R4-G1, R4-GAPS-04-07-02, R4-F8a, R4-F8f-S, R4-F8f-L]
   evidence_loc: {R4-F8a: '''Results'' and ''Readings'' (f8a_m505_m604.py, 2e902fa; review #104, fix pass c76ee7f): soft arm, N = 1000, s = 0.01, one 36.8 M line: R_int 0.943 at n_mid 267 and 0.900 at 526, crossing 0.5 only between n_mid 3006 and 4791 (soft S-C under reading (a) n_mid, reading-dependent; S-U leaning critic under reading (b) n_seg). Hard arm H-U: R_int pinned to 1 by the engine bookkeeping, not a test of the 230 cap; use only: under reading (b), at R >= 10, linkage on a human-length map did not change persistence or load. N = 1e4, other DFEs, epistasis untested', R4-F2-A: '''F2 results'' l.10-26 and ''F2 interpretation'' l.27-33: R_int by supply and recombination mode; free recombination keeps R_int = 0.975 at 272 active-zone loci, above the claimed ~230 cap; 1.5 M map gives 0.57 at 208 loci', R4-H2-hard: '''Results'' table l.14-23 and Findings 1 l.25: with free recombination and hard selection k_obs = lam up to about 260 simultaneous open loci (lam = 0.4, 256 open, k = 0.397); ''nothing saturates near 230 concurrent sweeps''', R4-G1: 'Headline l.43 and section 5 ''Mechanism, dilution'' l.177-243 (table l.185): ''no cap appears near 230''; fitness-dilution at 230 concurrent loci is 0.85x (add_excl) or 0.83x (add_incl), best/mean fitness 1.33 at 230 loci', R4-GAPS-04-07-02: '''1. GAP-04: Weissman & Barton finite-map limit'' l.50-247 (headline l.52-74, F2 grid vs W&B l.101-120, ''Concurrency (POST HOC)'' l.191-203): W&B soft-selection ceiling at R/2 is 33-72x higher than 230 at s = 0.01; reaches only with the supply of l.159-190'}
   evidence_rejected: {R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-605
@@ -2339,7 +2341,7 @@ objects:
     related: [Haldane1957, KimuraMaruyama1969, ReMine2005]
     candidates: ['Matheson, Exposito-Alonso, Masel 2025, Genetics 229:iyaf011 (literature-candidates.md §7, F)', 'Van Valen 1963, Am Nat 97:185 (§7, F)']
     search: literature-candidates.md §7 (2026-12-10)
-  evidence: [R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8, R4-HF, R4-L2]
+  evidence: [R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8, R4-HF, R4-L2, R4-HF-ph2-scoring]
   evidence_loc: {R4-H-C2: '''(b) Individual-based hard vs soft selection'' l.13-49: reconstruction of Nunney 2003 (T50 against M, R = 2.2 reaches hard T50 170 against Nunney''s about 300); soft selection did not remove the cost at equal mutation supply (l.46); ''M undetermined for humans'' l.47', R4-H2-hard: '''Results'' table l.14-23 and Findings 1-3 l.25-27: hard persistence limit ln R / D and soft vs hard convergence within about 15% (Validation l.8-12), D = ln M-type scaling', R4-H3-human: 'l.33, l.53 and l.125 (Nunney quote table): finite supply raises D to about 15 + 1/M at M <= 0.03 (40-160), M = 0.01 even R = 2 sustains only about 1/430; the M-dependence figures the object cites are this check''s', R4-H8: 'Section 3 l.26-44: ''softJ: all 15 cells 0/3 failures'' (l.44) and the hard arm lam50 table: hard vs soft arms of the cost-of-selection budget', R4-HF: '''HF-a: soft-selection rate limit'' l.60-102: soft-selection and truncation sustain lam_max of 0.8-1.6+ at R >= 1.111 (>= 217x the hard cap), mix h = 0.1 gives 1.7-4.7x; tests whether soft selection removes the cap', R4-L2: '''Result in one line'' l.5-14 and ''Results (REGISTERED)'' l.64-172: sourced hardness h for humans (route (a) 0.125-0.256, route (b) 0.284-0.641, disjoint); bears on whether the cost budget applies (hard share) rather than computing the budget (flagged uncertain)'}
   evidence_rejected: {R4-GAP05: deleterious fixations under a DFE; not the cost-of-selection budget}
 - id: M-804
@@ -2448,7 +2450,7 @@ objects:
     related: [DesaiFisher2007]
     candidates: ['Weissman and Barton 2012, PLoS Genet 8:e1002740 (literature-candidates.md §8, S)', 'Barton 1995, Genetics 140:821 (§8, M)', 'Hill and Robertson 1966, Genet Res 8:269 (§8, S)']
     search: literature-candidates.md §8 (2026-12-10)
-  evidence: [R4-H-C2, R4-HF]
+  evidence: [R4-H-C2, R4-HF, R4-HF-ph2-scoring]
   evidence_loc: {R4-H-C2: '''(c) Day''s cost figures'' l.51-53: 0.45 / (2 ln 6600) = 8.25e-12 per site, 0.0256 per genome per generation (one per 39.1), 6,652 over 260,000 generations; correction: 17.1x Haldane + d, not 7.7x; implied D = 2 ln(2Ne) = 17.6 against budget 1.0', R4-HF: '''HF-b: truncation and synergistic epistasis vs Term 3'' l.103-135 (table l.124-128) and l.175: simulates Term 3 (lam_T3 = ln R / (2 ln 2K)) as a rate bound; truncation exceeds it >= 22-231x, synergy stays within it; holds in-model for hard selection and h = 0.3 (l.390)'}
   evidence_rejected: {R4-H3-human: general cost model; Term 3 not recomputed, R4-H8: Haldane regime in-model; Term 3 formula not recomputed, R4-L2: Term 3 appears only as a comparison value (l.188-190) in the hardness h analysis, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-901
