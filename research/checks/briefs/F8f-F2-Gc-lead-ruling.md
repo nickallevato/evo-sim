@@ -24,3 +24,27 @@ The one-time F8f decision (both arms), taken after the Arm S fix pass (ff52527) 
 ## Objections recorded, not ruled against on the merits
 - **Critic side (Arm S review C1):** the s6 proviso is met as worded, and the band exists on this engine. Move 2 should be a move.
 - **Day side (Arm S review D1):** no (b) control at N 1e4 exists. Separately, N 1e4 lowered R_int by 0.7-3.3% (5.5% on the 1.5 M control), in Day's direction but not material under R1.
+
+---
+
+## Revision after the D-54 check (REVIEW-F8f-F2-Gc-ruling.md, af0b893: UPHOLD WITH CHANGES), 2026-12-12
+The lead accepts R1-R4 in full. This revision **supersedes grounds 1-3 above**. The value is unchanged, the grounds are not. (Adopting the reviewer's dispositions serves as the D-54 check, as for L5d.)
+
+**Revised ruling.** F2 and Gc external stay `contested`, reading-dependent, **held pending the owner's answer to MA-33**. Rule RD's two criteria disagree here, and neither the lead nor any agent may settle MA-33. Both outcomes are recorded:
+- **"Closest to literally true" sets the field: reading (a).** Move 1 is licensed: toward `contradicted` for the 230-cap leg, at the Arm S scope. Both bands were reached in-run, and R1 gives >1000%. This matches F8a C-1, which put (a) in the field by the quote's text.
+- **"Best supported" sets the field: arguably reading (b).** No move. The throughput test under (b) was never shown able to fail for Day (K1, D1). The count support under (b) favours Day (Arm L, all comment-only and low severity): the count at the hard-selection cap is C-in at all four R (95-283); n_seg* is 296-302 at N 1e4; S61 agrees within 3x; the one N 1e4 MAP pair has d = +1. That support comes from the cost of selection (branch H), not from the throughput mechanism F2#q1 names.
+
+**Withdrawn:**
+- my "not shown false by a test that could fail for Day" test (R1). It is neither of RD's criteria.
+- ground 2's "evidence runs one way (critic) under every reading" (R2). That holds for the mechanism (every soft window is S-C), not for the count under (b).
+
+**Recorded:**
+- **R4:** the F8a C-1 precedent points to (a). Neither placement is final until MA-33 is answered.
+- **R5:** the withhold-when-not-shown-able-to-fail default lives only in briefs (precedent: F8a hard H-U). It is listed for the owner card beside MA-33, not adopted as a rule here.
+
+**For the integrator (R3):**
+- (i) Remove the "**in the field**" marker from (a) in both Readings tables (F2 l.68, Gc l.70). Each row instead carries its verdict and status; the note above the table reads "field held `contested` pending MA-33 (owner); (a) licenses a move toward `contradicted` at scope, (b) licenses none".
+- (ii) **Scope line** (both files): "Scope: R4 F8a (review #104) + F8f Arm S (N 1e4, s 0.003/0.01/0.03 and exponential DFE, one 36.8 M line, soft, haploid) + F8f Arm L (hard selection, N 1000; N 1e4 addendum post hoc, unscored); reading (a) S-C at both N, both bands reached in-run; reading (b) S-C, Day band not shown reachable in-run; value held `contested` pending MA-33; diploidy, epistasis, other DFEs untested".
+- (iii) **Comment:** start from R4-F8f-S's draft comment text (the one text; R4-F8f-L's l.109 draft contributes only its Arm L clause: MAP L-N toward `contradicted`, low severity, held; LOC and S61 comment-only; the (b) count support listed above). Add D2's wording: R_int < 0.5 is the audit's F2 l.32 falsifier, not Day's. Add C6: the CRIT-S hit is the audit's construction (B66), not Good et al. 2017's; AR-17b727 is a relay (rule U).
+- (iv) **ROADMAP:** annotate B64 / MA-33 "now decides F2 and Gc (F8f, 2026-12-12)". Add the open item: a registered reading (b) Day-band control at N 1e4.
+- (v) No recount of reading-dependent verdicts.
