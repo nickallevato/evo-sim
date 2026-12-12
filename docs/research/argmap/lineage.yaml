@@ -4061,6 +4061,22 @@
   fate_date:
   fate_locator: "Reviewed (#105), fix-passed (2e92382) and integrated 2026-12-11; no verdict field moves (C external contested; R-a, R-b contradicted (scoped), not settled by stage 1)"
 
+- id: L-audit-l5c-2026
+  label: "Audit L5c (PH-2 stage 2): the post hoc two-date rerun settles CRITIC at s_L5 1e-3 (s_Day 5e-4, independent sweeps), leaves 3e-3 unsettled and settles 1e-2 MIXED; PH-2 excluded under the model's LD law; no verdict field moves"
+  side: audit
+  kind: reply
+  date: 2026-12-12
+  claim_ids: [C]
+  locator: "research/checks/results/R4-L5c.md"
+  quote: "**s_L5 = 1e-3 (s_Day 5e-4): settled CRITIC for independent sweeps, under every reading, ci99 and gy20.**"
+  parents:
+    - {id: L-audit-l5b-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#115, #116), fix-passed (0aa31b7, 8bc0239) and integrated 2026-12-12; no verdict field moves (R-a, R-b contradicted (scoped); Q44's s_L5 2e-3 not in the grid; L5d pending)"
+
 - id: L-audit-q93close-2026
   label: "Audit Q93close: Q93 tag depends on the reading; dialectic on the 7,000-year-window and the N_e / 2 My readings, false at every N with no window"
   side: audit

@@ -29,7 +29,7 @@ Gaps against the standard (an object can have several): reproduce 130, search 75
 Load-bearing nodes: 33; by tier T3 2, T4 31.
 Objects with `variables:` filled: 81 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 84; computed (name a script): 77; stochastic: 49. Computed R4 checks with no object-level link: 22. R4 write-ups linked nowhere (no object, no claim file): 8.
+R4 write-ups: 84; computed (name a script): 77; stochastic: 49. Computed R4 checks with no object-level link: 22. R4 write-ups linked nowhere (no object, no claim file): 7.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 

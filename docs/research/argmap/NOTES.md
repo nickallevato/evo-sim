@@ -352,6 +352,9 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-L5-C1a-combined | audit | review #102, combined (D-40) review of L5-C1a | results/REVIEW-R4-L5-C1a-combined.md (2026-12-11) |
 | chk:L5b | audit | L5b: PH-2 stage 1 (weak-s Z50 zero); inconclusive, trajectory bound not valid for kept-sweep counts (review C-1 BLOCKER accepted); no verdict field moves | results/R4-L5b.md (2026-12-11) |
 | rev:R4-L5b-combined | audit | review #105, combined (D-40) review of L5b | results/REVIEW-R4-L5b-combined.md (2026-12-11) |
+| chk:L5c | audit | L5c: PH-2 stage 2 (explicit two-locus count, kept-sweep bound); post hoc two-date rerun: s_L5 1e-3 settled CRITIC (independent sweeps), 3e-3 unsettled, 1e-2 settled MIXED; no verdict field moves | results/R4-L5c.md (2026-12-12) |
+| rev:R4-L5c-combined | audit | review #115, combined (D-40) review of L5c (registered run; C-1 BLOCKER accepted) | results/REVIEW-R4-L5c-combined.md (2026-12-12) |
+| rev:R4-L5c-rerun-check | audit | review #116, combined (D-40) D-54 check of the L5c post hoc rerun | results/REVIEW-R4-L5c-rerun-check.md (2026-12-12) |
 | chk:F8f-L | audit | F8f Arm L: hard-selection capacity (Haldane demand model, N 1000); MAP L-N (d = 0 or -1), count at cap 17-53% of 230 under (a), 230 reached under (b) only at R = e^2; capacity not throughput; F2/Gc decision held pending Arm S | results/R4-F8f-L.md (2026-12-11) |
 | rev:R4-F8f-L-combined | audit | review #106, combined (D-40) review of F8f Arm L | results/REVIEW-R4-F8f-L-combined.md (2026-12-11) |
 | rev:R4-RHclose-combined | audit | review #62, combined (RHclose); low-stakes tier | results/REVIEW-R4-RHclose-combined.md (2026-10-11) |
@@ -433,6 +436,9 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## L5b: PH-2 stage 1 (reviewed #105, fix-passed 2e92382, integrated 2026-12-11; no verdict field moves)
 `results/R4-L5b.md`; registered `l5b_ph2_weak_s.py` (7f56d86). Registry: chk:L5b, rev:R4-L5b-combined (review #105). Lineage L-audit-l5b-2026. No new claim, so no mini-form; no defeater, because the write-up and the fix-pass rulings license none (C-1: the trajectory bound is not valid for kept-sweep counts, so stage 1 is inconclusive and R-a, R-b stay `contradicted` (scoped) with "not settled by stage 1").
+
+## L5c: PH-2 stage 2 (reviewed #115 and #116, fix-passed 0aa31b7 and 8bc0239, integrated 2026-12-12; no verdict field moves)
+`results/R4-L5c.md`; registered `l5c_ph2_stage2.py` (a8ce294, e6d3b6f); post hoc fix dc15167, rerun 08a22bf. Registry: chk:L5c, rev:R4-L5c-combined (review #115), rev:R4-L5c-rerun-check (review #116). Lineage L-audit-l5c-2026. No new claim, so no mini-form. No defeater: the write-up and the lead rulings (D-70) license none. K-3 (the registered s6 mapping MIXED -> `contested`) is recorded with the critic objection and the Day-side mirror objection side by side, not ruled, so it is not entered as a defeater pair. R-a and R-b stay `contradicted` (scoped).
 
 ## F8e: M-505 DFE-mean sensitivity (reviewed #103, fix-passed 2b86193, integrated 2026-12-11; no verdict field moves)
 `results/R4-F8e.md`; registered `f8e_m505_dfe.py` (33f744e). Registry: chk:F8e, rev:R4-F8e-combined (review #103). Lineage L-audit-f8e-2026. No new claim, so no mini-form; no defeater, because "Proposed" in the write-up licenses none (registration s5: no verdict moves; Block R R-SENS-003 qualifies F8a's band only).
