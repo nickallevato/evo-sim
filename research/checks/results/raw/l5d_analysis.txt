@@ -1,0 +1,55 @@
+== cells present: 14 of 14
+  Gazave_hard_s0.002                 {'replay_meta': True, 'path': True, 'links': True} V-order True
+  Gazave_standing_s0.002             {'replay_meta': True, 'path': True, 'links': True} V-order True
+  Gravel_hard_s0.002                 {'replay_meta': True, 'path': True, 'links': True} V-order True
+  Gravel_standing_s0.002             {'replay_meta': True, 'path': True, 'links': True} V-order True
+  Gravel_gy20_hard_s0.002            {'replay_meta': True, 'path': True, 'links': True} V-order True
+  Gravel_gy20_standing_s0.002        {'replay_meta': True, 'path': True, 'links': True} V-order True
+  Nelson_hard_s0.002                 {'replay_meta': True, 'path': True, 'links': True} V-order True
+  Nelson_standing_s0.002             {'replay_meta': True, 'path': True, 'links': True} V-order True
+  const1e4_hard_s0.002               {'replay_meta': True, 'path': True, 'links': True} V-order True
+  const1e4_standing_s0.002           {'replay_meta': True, 'path': True, 'links': True} V-order True
+  const1e4_gy20_hard_s0.002          {'replay_meta': True, 'path': True, 'links': True} V-order True
+  const1e4_gy20_standing_s0.002      {'replay_meta': True, 'path': True, 'links': True} V-order True
+  const1e4_hard_s0.05                {'replay_meta': True, 'path': True, 'links': True} V-order True
+  const1e4_hard_s0.1                 {'replay_meta': True, 'path': True, 'links': True} V-order True
+  V-pos s=0.05: L_X (S*) 635.6
+  V-pos s=0.1: L_X (S*) 1.359e+04
+V-pos: PASS
+V-repro-pos (controls equal L5c fix-run jsons): {0.05: True, 0.1: True}
+s=0.002 Rd-S      CRITIC    L_X min 0  U_B max 0.1149 (ci99 0.1386)  sens {'ci99': 'CRITIC', 'gy20': 'MIXED', 'gy20_max_ub': 1.69826665027661}
+s=0.002 Rd-P-fix  CRITIC    L_X min 0  U_B max 6.963e-05 (ci99 8.232e-05)  sens {'ci99': 'CRITIC', 'gy20': 'CRITIC', 'gy20_max_ub': 0.0072929773754017635}
+s=0.002 Rd-P-90   CRITIC    L_X min 0  U_B max 0.07087 (ci99 0.08697)  sens {'ci99': 'CRITIC', 'gy20': 'MIXED', 'gy20_max_ub': 1.9282575881495694}
+s=0.002 Rd-F      CRITIC    L_X min 0  U_B max 4.949e-63 (ci99 4.949e-63)  sens {'ci99': 'CRITIC', 'gy20': 'CRITIC', 'gy20_max_ub': 8.689420955838286e-60}
+s=0.002 overlap: k* 2, max k_tight 39.5, max weighted links per panel SNP 316 -> independent sweeps
+s=0.002 readings agree: True; settled: False
+== per cell at s_L5 = 2e-3 (S*; cell totals incl. focal): E_X, L_X, U_B, PCB, TP, F; C1a formula D2 and bracket D2_tp (stage C); mech
+  const1e4_hard_s0.002           E_X 0  L_X 0  U_B 0.0124  PCB 407  TP 0  F 0  D2 0  bracket(v62 Z50) 3.134  mech {'max_jump': 0.25875, 'n_jump_ge_085': 0, 'max_focal_net': 0.24249999999999994}
+  const1e4_standing_s0.002       E_X 1.67e-40  L_X 0  U_B 0.0525  PCB 1.37e+03  TP 0  F 0  D2 0  bracket(v62 Z50) 0.0007149  mech {'max_jump': 0.31010000000000004, 'n_jump_ge_085': 0, 'max_focal_net': 0.30965}
+  Gravel_hard_s0.002             E_X 0  L_X 0  U_B 1.17e-05  PCB 0.975  TP 0  F 0  D2 0  bracket(v62 Z50) 4.884  mech {'max_jump': 0.21150277359278702, 'n_jump_ge_085': 0, 'max_focal_net': 0.20180691560189967}
+  Gravel_standing_s0.002         E_X 0  L_X 0  U_B 9.02e-06  PCB 2.52  TP 0  F 0  D2 0  bracket(v62 Z50) 0.001663  mech {'max_jump': 0.20890905491591472, 'n_jump_ge_085': 0, 'max_focal_net': 0.1845424627983675}
+  Gazave_hard_s0.002             E_X 6.43e-62  L_X 0  U_B 0.0735  PCB 725  TP 4.95e-63  F 4.95e-63  D2 4.95e-63  bracket(v62 Z50) 2.924  mech {'max_jump': 0.2815496272609551, 'n_jump_ge_085': 0, 'max_focal_net': 0.28675906527677497}
+  Gazave_standing_s0.002         E_X 0  L_X 0  U_B 0.115  PCB 855  TP 0  F 0  D2 0  bracket(v62 Z50) 0.0004017  mech {'max_jump': 0.2658639295081681, 'n_jump_ge_085': 0, 'max_focal_net': 0.2754299793428282}
+  Nelson_hard_s0.002             E_X 0  L_X 0  U_B 1.03e-20  PCB 3.08e-13  TP 0  F 0  D2 0  bracket(v62 Z50) 41.19  mech {'max_jump': 0.09039518736495777, 'n_jump_ge_085': 0, 'max_focal_net': 0.10166697129738755}
+  Nelson_standing_s0.002         E_X 0  L_X 0  U_B 5.4e-20  PCB 140  TP 0  F 0  D2 0  bracket(v62 Z50) 0.04246  mech {'max_jump': 0.06440891902376744, 'n_jump_ge_085': 0, 'max_focal_net': 0.08184069868395205}
+  const1e4_gy20_hard_s0.002      E_X 1.07e-66  L_X 0  U_B 0.419  PCB 5.56e+03  TP 2.03e-44  F 0  D2 0  bracket(v62 Z50) 2.243  mech {'max_jump': 0.30945, 'n_jump_ge_085': 0, 'max_focal_net': 0.2584000000000001}
+  const1e4_gy20_standing_s0.002  E_X 8.69e-60  L_X 8.69e-60  U_B 1.7  PCB 1.44e+04  TP 8.69e-60  F 8.69e-60  D2 8.69e-60  bracket(v62 Z50) 0.001357  mech {'max_jump': 0.28905000000000003, 'n_jump_ge_085': 0, 'max_focal_net': 0.32209999999999994}
+  Gravel_gy20_hard_s0.002        E_X 0  L_X 0  U_B 0.00103  PCB 57.6  TP 0  F 0  D2 0  bracket(v62 Z50) 5.367  mech {'max_jump': 0.2468780562082688, 'n_jump_ge_085': 0, 'max_focal_net': 0.22319581387146203}
+  Gravel_gy20_standing_s0.002    E_X 0  L_X 0  U_B 0.0014  PCB 9.94e+03  TP 0  F 0  D2 0  bracket(v62 Z50) 0.006005  mech {'max_jump': 0.20009793846689777, 'n_jump_ge_085': 0, 'max_focal_net': 0.20418295847557155}
+== predictions (section 3)
+Day side (steelman, audit's construction): hit
+Critic side (audit's construction): MISS
+DAY band reachable in-run (PCB Nelson hard >= 3): False
+P1: hit
+P2: hit
+P3: hit
+P4: hit
+P5: hit
+P6: hit
+P7: hit
+P8: hit
+P9: hit
+== proposed moves (the lead rules; mirror table, section 6)
+  R-a: no move (s_L5 = 2e-3 unsettled); labels: {'Rd-S': ('CRITIC', {'ci99': 'CRITIC', 'gy20': 'MIXED', 'gy20_max_ub': 1.69826665027661}), 'Rd-P-fix': ('CRITIC', {'ci99': 'CRITIC', 'gy20': 'CRITIC', 'gy20_max_ub': 0.0072929773754017635}), 'Rd-P-90': ('CRITIC', {'ci99': 'CRITIC', 'gy20': 'MIXED', 'gy20_max_ub': 1.9282575881495694}), 'Rd-F': ('CRITIC', {'ci99': 'CRITIC', 'gy20': 'CRITIC', 'gy20_max_ub': 8.689420955838286e-60})}; the lead rules under RD (MA-33 open)
+  R-b: no move under any L5d outcome (3e-3 unsettled, not run; section 5b). Record: D-2 (any 3e-3 settlement -> `contested`); 2e-3 label unsettled
+  C field: no move; C1, C1a, PH-2: no move
