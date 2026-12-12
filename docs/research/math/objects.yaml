@@ -628,6 +628,7 @@ objects:
   kind: formula
   statement: 'In humans relictation accounts for about half the base pairs natural selection does, and the two together account for under 8% of total divergence ("tens of millions of divergent base pairs" unaccounted); hitchhiking and relictation named as other routes to neutral substitution'
   used_by: [E4]
+  variables: [divergence.relictation_share_ratio_to_ns, divergence.ns_plus_relictation_share_max]
   sources:
   - smokescreen
   - gene-flow
@@ -733,6 +734,7 @@ objects:
     candidates: ['Kimura 1970, Genet Res 15:131 (literature-candidates.md §1, S)']
     search: literature-candidates.md §3 (2026-12-10)
   evidence: [R4-B2, R4-B2f, R4-B1e-Q2, R4-XT, R4-P1]
+  variables: [population.Ne_over_T_M204]
   evidence_loc: {R4-B2: '''Results against predictions'' rows P2-P4, l.14-16: exact chain F(T) vs exp(-pi^2 Ne / T) (ratio 19 to 4,850), human exponent pi^2 x 1.825e7 / ln 10 = 7.823e7 decimal orders, Day''s WF demonstration of six fixations', R4-B2f: '''Results against predictions'' l.36-67 (P1-P7) and the table of exact F against C = exp(-pi^2 Ne / T) at T / Ne = 0.05 to 25.2', R4-B1e-Q2: '''Results against predictions'' rows P6c and P7, l.39-40: exact chain vs the Chalub-derived closed form F_C within 0.02, and its value against B2f at six x', R4-XT: '''Results'' row B2a exact-chain F_cond, l.19: fwdpy11 within 1.5% of the exact chain at G / N = 1-4; Day''s exp(-pi^2/r) 1-2 orders below at r = 1 to 2', R4-P1: 'Result table row E-B2a, l.39 (the arccos transform gives the exponent -pi^2 N / G; Varadhan''s theorem cited, prefactor not proved) and Block E row Q30, l.53 (pi^2 x 1.8e7 / ln 10 = 77.15 million decades vs printed 78 million)'}
 - id: M-205
   kind: formula
@@ -916,6 +918,7 @@ objects:
   kind: model-choice
   statement: 'Reproductive covariance between genotype and reproduction (sweepstakes): does P(fix) = 1/(2N) or = x0 hold in real populations; Day 08-27: keruru''s chains set the covariance to zero by fiat; Day 09-21 (Athos, relayed): P(fix) = x0 is the frictionless-coin answer; vs keruru exact chains 1/(2N_census); Day Z23188201: 1/(2N) holds under any offspring distribution by the martingale property'
   used_by: [B3g, B7c, E4]
+  variables: [population.offspring_variance_Vk_ancestral]
   sources: [B3g#q3, B3g#q4, B3g#q5, B3g#q6, B7c#q2]
   positions: {day: Covariance is the disputed parameter; the maths without it answers the wrong question, critic: 'The neutral case has no covariance by definition: 1/(2N) is exact for neutral alleles under any offspring distribution (martingale)'}
   resolution: derivation
@@ -1053,6 +1056,7 @@ objects:
     search: literature-candidates.md §13 (2026-12-10)
   evidence_loc: {R4-L5-C1a: '''Result in brief'' and ''Proposed verdict moves'' (l5_c1a_randsnp.py, 1c6e983; fix pass 0f017db): D2 vs random-SNP panel R, S* = B10, 25-y cells: all six informative (s, mode) points DOWN, rho 0.21-0.72 at s >= 0.03, every 95% upper limit below 1; band CRITIC reported SENSITIVE (D3, SFS-tail and two-point brackets MIXED); V-iw FAILED (L5 D2 missed in all four standing s = 0.05 cells), so comparator not validated and nothing moves. Rd-2 (D_EU, Day''s wording): MIXED, UP at s = 0.03. Post hoc: on Z50 under the two-point bracket the sign is Day''s at s >= 0.05 (rho 1.84-2.60, labels not computed)', R4-B3b-C1: '''C1 / C1a / C6'' l.35-54: panel designs D1 (same-population MAF >= 5%), D2 (African single male heterozygote), D3 (African MAF >= 5%) on the 1,143,671-SNP panel; enrichment of 10-90% starts 1.2-3.4x but suppression of >= 90% starts 5-30x; new-in-window mutations 5e-151 per site'}
   evidence: [R4-B3b-C1, R4-L5-C1a]
+  variables: [genome.panel_snps_1240k]
 - id: M-302
   kind: formula
   statement: 'Expected neutral substitutions in a ~7,000-year window against a panel: genome-wide count (20e6/9e6 y x 7,000 = 15,556; 1.2e-8 x 1.5e8 x 350 = 630; 1.2e-8 x 3.1e9 x 350 = 13,020) compared
@@ -1171,6 +1175,7 @@ objects:
     Z18525185 timing of 16,299 of 22,428 alleles (99.8% claimed in one 2,000-year window vs 53.6%; 99.86% over three bins before 7,000 BP) and Day''s reading that they are completions of near-fixed alleles,
     not new substitutions'
   used_by: [C, C6, C1]
+  variables: [aadr.counts_M308]
   sources: [C#q1, C#q2, C#q3, C6#q1, C6#q3]
   positions: {day: 'Zero (or 1 and 3) completions from intermediate frequency; 99.8% of fixation events fall before 7,000 BP and the rest are completions, so the clock stopped', critic: 'Counts depend on
       the SNP filter, sample sizes, annotation format and fixation definition and do not overlap between v62 and v66; the 99.8% in a single window is the three-bin share; the observed 1 and 3 are mildly
@@ -1197,6 +1202,7 @@ objects:
   kind: parameter
   statement: 'Count of protein molecules that ever existed: Eden''s printed biosphere inputs (1 cm layer, 30% protein, density 1, 10^10 y, 1 s lifetime) give 10^55.0 and the working paper says less than 10^55, against the printed 10^52; Day''s ch.6 inputs reproduce 3.5e51 only if 1e-4 is a mass fraction; molecules are not distinct sequences (Eden''s own ''say 10^40'')'
   used_by: [D, D3, D3a]
+  variables: [biosphere.eden_inputs_M402, biosphere.molecules_ever_1e52, sequence.eden_nondistinct_sequences]
   sources: [D#q1, D3#q2, D3#q3, D3a#q1, D3a#q2, D3a#q3]
   positions: {day: 'About 10^52 molecules ever; the figure covers all useful proteins existing to date (Eden p.7), and Day states it as functional proteins', critic: 'The inputs do not reproduce 10^52 as printed; the figure counts molecules, not functional sequences; the 273-order comparison is insensitive to it'}
   resolution: derivation
@@ -1211,6 +1217,7 @@ objects:
   kind: empirical
   statement: 'Prevalence of function in random sequences and what it implies for search: Axe 1e-64 per signature-consistent sequence and 1e-77 overall (10^52 x 10^-77 = 1e-25 expected hits), Taylor 5.04e23 library for a 100-mer chorismate mutase (about 2e-24, 20^100 = 1.27e130), Keefe and Szostak 4 binders in 6e12 (6.7e-13); different proteins, lengths and functions; the spread of about 53 orders of magnitude covers Axe (1e-77) against Taylor (about 2e-24) only, and is about 65 with Keefe and Szostak (6.7e-13)'
   used_by: [D, D2e, D2h, D10, D11, D12]
+  variables: [protein.axe2004_prevalence, protein.taylor2001_library_100mer_cm, protein.keefe_szostak_2001_frequency, biosphere.molecules_ever_1e52]
   sources: [D#q3, D2e#q3, D2h#q1, D10#q1, D10#q2, D11#q1, D11#q2, D11#q3, D11#q4, D12#q1]
   positions: {day: 'Functional sequences are so rare that random search from a 1e52 budget fails (Axe), and Taylor says one-step isolation is impossible', critic: 'Frequencies measured in random libraries differ by many orders and are for different functions; binding is not catalysis; per-sequence prevalence is not connectivity (R4 D1 leaves it untouched)'}
   resolution: data-check
@@ -1228,6 +1235,7 @@ objects:
   kind: empirical
   statement: 'Local landscape ruggedness: the fraction of single-residue or single-nucleotide changes that keep function (Wald ''hard put to find'' a neutral hemoglobin change; Lewontin ''a very large proportion'' do not render the molecule meaningless; Waddington a large fraction of the single-step space); R4 D1 measures 53% of singles below 0.8 of the WT-like level in 114 DMS sets, 71% keeping at least half, GB1 one connected component (99.8%)'
   used_by: [D, D1a, D1d, D2b, D2c, D2e, D2h, D3b]
+  variables: [protein.dms_single_residue_tolerance, protein.gb1_connected_component]
   sources: [D#q3, D1a#q1, D1d#q1, D2b#q2, D2b#q4, D2b#q6, D2c#q1, D2c#q2, D2c#q3, D2e#q1, D2e#q3, D2h#q1, D3b#q1]
   positions: {day: 'Single changes mostly reduce or destroy function, the landscape is rugged and DMS confirms Eden (D2h, unsourced)', critic: 'Most single changes keep some function and the functional set is connected (R4 D1, local level); ''confirmed'' and cross-family connectivity are untested'}
   resolution: data-check
@@ -1259,6 +1267,7 @@ objects:
   kind: formula
   statement: 'Eden''s hemoglobin conversion time: 120 point mutations by a unique path, 420 nucleotides, 8-9 amino acids reachable per step, 20 generations per conversion, mutation rate 1e-6, population 1e6 gives 2.7e6 generations, ''not implausible'' (Day: ''vastly exceeds the time available''); printed inputs give 120 x (420 x 8.5 + 20) = 430,800 and 1,287,600 with a factor 3'
   used_by: [D3b, D3c]
+  variables: [protein.m406_point_mutations, protein.m406_sequence, protein.m406_generations_per_conversion, protein.m406_population]
   sources: [D3b#q4, D3c#q1, D3c#q2]
   positions: {day: 'Day: Eden calculated that the time required vastly exceeds the time available', critic: 'Eden: 2.7e6 generations is ''a little large but not implausible''; his printed inputs do not reproduce it'}
   resolution: derivation
@@ -1274,6 +1283,7 @@ objects:
   kind: inference
   statement: 'Twenty questions against random assembly: 250 residues x 5 yes-or-no answers = 1250 questions (information bound log2(20^250) = 1080.5 bits) to specify a protein with a per-step signal, against Eden''s 10^325 random typing; Wright also gives 3e9 x 1e-5 = 3e4 new mutants per locus per generation'
   used_by: [D2g, D4a, D6]
+  variables: [protein.m407_residues, protein.wright_wistar_3e4]
   sources: [D2g#q3, D2g#q4, D4a#q1, D4a#q2, D6#q1]
   positions: {day: 'Wright''s analogy needs a fitness signal at each step and Eden replied that he misunderstood the path-length argument; cumulative selection is not random typing', critic: 'Cumulative selection over small steps needs about 1250 steps, not 10^325 (Wright); Ulam: random construction ''is not the problem at all'''}
   resolution: derivation
@@ -1300,6 +1310,7 @@ objects:
   kind: formula
   statement: 'Ulam''s serial improvement time: 1e11 individuals, 1e-10 per individual, gamma = 1e-6 gives 1e6 generations to spread, 1e7 to near fixation (logistic ln(1e10)/gamma = 2.3e7), times 1e6 improvements in succession = 1e13 generations; whether improvements are serial or simultaneous and whether gamma = 1e-6 is realistic (Mayr: mutants with 30 percent advantage; Ulam: ''very optimistic'')'
   used_by: [D2, D2a, D2d, D4, D4b]
+  variables: [selection.m409_population, mutation.m409_per_individual, selection.m409_gamma, selection.m409_ulam_series]
   sources: [D2#q2, D2a#q2, D2a#q5, D2d#q4, D4#q1, D4#q2, D4#q3, D4b#q1, D4b#q2, D4b#q3, gg4@02:39:10, gg4@02:40:12]
   positions: {day: 'Ulam''s rate calculation stands: no one calculated a faster rate', critic: 'Mayr: gamma is unreasonably low and improvements can go on simultaneously; the shared-pool table (R4 D1) shows stepping-stone success for k = 10'}
   resolution: derivation
@@ -1315,6 +1326,7 @@ objects:
   kind: formula
   statement: 'Spetner chain: per step 1/600 x 1/500 = 1/300,000, over 500 steps 300,000^500 = 10^2738.56 (3.64e2738 to 1), and the p = 0.9727 per step (1,080,000 candidate beneficial mutations) needed for a 1e-6 overall chance; single specific path assumed, which the same post disowns'
   used_by: [D7a, D7b]
+  variables: [protein.m410_step_probabilities, protein.m410_steps, protein.m410_candidate_beneficial]
   sources: [D7a#q1, D7a#q2, D7b#q1, D7b#q2]
   positions: {day: 'The chain shows that sequential specific mutations are vanishingly improbable', critic: 'Day''s post says one cannot assume a single mutation is available at each step; the single-path model is not a model of evolution'}
   resolution: derivation
@@ -1329,6 +1341,7 @@ objects:
   kind: formula
   statement: 'Weasel under population genetics: per-letter fixation time (2/s) ln(2N) = 396 at s = 0.05 and 19,807 at s = 0.001 for N = 10,000, times 27 letters = 10,692 and 540,000 (Day rounds 11,000 and 540,000), against Dawkins''s 50 generations (ratio 10,800); serial letters assumed; claim-file scratch run gives conditional means 332 and 8,525 and a parallel maximum near 13,092'
   used_by: [D2i, D9, D9a]
+  variables: [selection.m411_weasel, selection.m411_weasel_text]
   sources: [D2i#q2, D9#q1, D9#q2, D9#q3, D9#q4, D9a#q1, D9a#q2]
   positions: {day: 'Applying fixation times to the Weasel gives 540,000 generations, so the program shows the opposite of its purpose', critic: 'Weasel is truncation selection with a known target, a different model; serial letters overstate the time (parallel completion is far shorter)'}
   resolution: derivation
@@ -1345,6 +1358,7 @@ objects:
   kind: formula
   statement: 'Eden''s genetic-transfer count: 1/(1e-15 x 1e-21) = 1e36 transfers for one ordered pair of genes, population needed 1e36/(1e12 x 1e-6) = 1e30; unsourced probabilities in an operon-transposition model, Eden''s ''very rough estimate'''
   used_by: [D14]
+  variables: [protein.m412_transfer_probabilities, protein.m412_eden]
   sources: [D14#q1, D14#q2]
   positions: {day: 'About 10^36 genetic transfers are needed to form one ordered pair of genes (Davis, relaying Eden)', critic: 'The inputs are unsourced and the mechanism is transposition, not point mutation'}
   resolution: derivation
@@ -1361,6 +1375,7 @@ objects:
   statement: 'Hössjer, Bechly and Gauger 2021 waiting time for coordinated regulatory mutations: for several genes, a specific new site and non-beneficial intermediates the waiting time far exceeds 9 My; R4 D15 reproduces the model (about 0.3%) and finds the answer flips under beneficial intermediates, redundant sites or a non-specific gene set'
   used_by: [D15]
   evidence: [R4-D15-status]
+  variables: [time.m413_window_years]
   sources: [D15#q1, D15#q2]
   positions: {day: 'Waiting time far exceeds 9 million years for several genes and many orders more for an orphan gene', critic: 'The result holds only under the stated premises, which no source in the corpus supplies; outside them the answer flips (R4 D15)'}
   resolution: simulation
@@ -1378,6 +1393,7 @@ objects:
   kind: parameter
   statement: 'Stated probability figures with no model: Milton''s 1 in 10^65 for one protein forming by chance (relayed by Day, no derivation) and Schützenberger''s under 10^-1000 for a self-correcting mechanism arising spontaneously and under 10^-100 for meaning-preserving changes (hypothetical program class, no derivation in the volume)'
   used_by: [D5a, D8]
+  variables: [protein.m414_stated_figures]
   sources: [D5a#q1, D8#q1]
   positions: {day: 'The figures show astronomical odds against chance formation', critic: 'No model, inputs or derivation are given; the figures cannot be checked or tied to a biological quantity'}
   resolution: lookup
@@ -1430,6 +1446,7 @@ objects:
   kind: formula
   statement: 'Founder-event hazard: P(at least one CMMRD-equivalent homozygote) per founder event, analytic 0.06 x 0.39 = 2.34% (P(>= 2 carriers) at N = 100, carrier frequency 1/280 per diploid, times P(homozygote | >= 2 copies) = 1 - exp(-0.5) = 0.3935) against Wright-Fisher simulation 2.33% (literal reading 2.75%, exact models 2.0-2.75%), and cumulative risk 1 - (1 - p)^n = 90.5% at n = 100 (assumes independent events); the figure covers Z23020792 and Z23034852 only, and the analytic and simulated decompositions differ (0.0509 x 0.147 = 0.75% from Table 2)'
   used_by: [E, E3]
+  variables: [population.m501_carrier_frequency, population.m501_founder_group_N, population.m501_founder_events_n]
   sources:
   - E#q2
   - E3#q1
@@ -1448,6 +1465,7 @@ objects:
   kind: empirical
   statement: 'Which LTEE populations are mutators and by what route: six at 50,000 generations (Ara-1, -2, -3, -4, +3, +6; 96.5% of point mutations, Tenaillon 2016), seven at 60,000 (adds Ara+1, an IS-element mutator about 5x, Z23003785 and Z23105291), and Day''s split of the six into four mutS/mutL and two mutT; 6 of 12 gives a Clopper-Pearson 95% interval of 21-79%; the six-versus-seven figures come from different generation endpoints and classifiers, not from one count'
   used_by: [E, E8]
+  variables: [ltee.mutator_share_point_mutations, ltee.is_element_mutator_ara_plus1_rate_ratio]
   sources:
   - E#q1
   - E8#q1
@@ -1594,12 +1612,14 @@ objects:
     candidates: ['Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)', 'Weissman and Barton 2012, PLoS Genet 8:e1002740 (§8, S; interference leg)']
     search: literature-candidates.md §2 (2026-12-10), sweep-time part only; the s_min zones are the audit's construction
   evidence: [R4-F8b]
+  variables: [mutation.m506_F_sv, mutation.m506_P, mutation.m506_K_total, population.m506_Ne]
   evidence_loc: {R4-F8b: '''Results'' and ''The stop decision and what it licenses'': reachability pre-check (f8b_m506_reachability.py, 836ab5c), 180-cell grid; max bound-A completion probability at s < 0.01, K_new >= 10 is 3.64e-05 (8.23e-05 at the open edge s -> 0.01; 2.49e-14 at mu_b 1e-7); critic band (0.05) not reachable, so no simulation registered; margin about 3x in supply at T 25,000, 14-26x at T 5,000'}
   # scope (B-R21/B-R28, value and scope together): resolved by arithmetic, not simulation, WITHIN E2's model only (new mutations only, hard sweeps, Ne <= 500, mu_b <= 1e-6 per specific locus, T <= 25,000, independent loci, parallelism granted twice): the s_min arithmetic holds and multi-locus completion at s < 0.01 is bounded (<= 8.23e-05). NOT resolved: the zone boundaries (0.01, 0.10) as external facts, the LTEE-to-mammal transfer, out-of-model supply (standing variation, soft sweeps, polygenic shifts, larger Ne, mutational target size, size of P and K_total). No E2 verdict field moves. Day's waiting-time wording (1/(2 Ne mu_b) counts arising, not fixing, copies) is a slip-ledger entry S-F8b-1, readings A and B recorded (R1, lead ruling).
 - id: M-507
   kind: formula
   statement: 'Relictation (Cannings jackpot model): one family replaces a fraction f of 2N gene copies per jackpot generation; exact chain gives t/4Ne above the Wright-Fisher baseline by 14.9%, 20.6% and 28.8% at 2N = 20, 30, 50 (peak ratios 1.071, 1.148, 1.249 at f = 50-60%; the 2N = 30 peak is 1.148 at f = 60%, not 1.146 at f = 50% (20.4%)), no deviation below about 10% replacement (at a +5% cut: true at 2N = 20 and 30, not at 50, +6.6% at f = 10%), and P_fix = 1/(2N) unchanged; the table covers 2N = 20-50 only, so "keeps growing with N" is an extrapolation'
   used_by: [E4, F6]
+  variables: [population.m507_gene_copies_2N]
   sources:
   - E4#q1
   - E4#q2
@@ -1769,6 +1789,7 @@ objects:
   kind: formula
   statement: 'Spread of the neutral fixation time: SD of the conditional neutral fixation time = 0.538 x 4Ne (0.538 = sqrt(pi^2/3 - 3), about 2.15 Ne), against mean 4Ne; simulated SD of t_fix/N = 2.105 (N = 50) and 2.108 (N = 200); the figure is not in Kimura and Ohta 1969, which derives the first moment only'
   used_by: [F5]
+  variables: [population.m606_N_simulated]
   sources:
   - F5#q1
   - Q294
@@ -1805,6 +1826,7 @@ objects:
   family: none
   variables_missing: ['n = 157,000 loci, p = 0.5, N = 10,000, s = 0.01 (Z18167588 s3.1)']
   evidence: [R4-G1]
+  variables: [selection.m701_inputs]
   evidence_loc: {R4-G1: '''2. Arithmetic'' l.71-82: SD = 198.12, CV = 0.252%, the paper''s 1,474 = 2 z SD with z = 3.719 (1,473.6), the ''14.7x'' as 1,474 x 0.01 = 14.74 or 1,474 x ln 1.01 = 14.667; (1.01)^1474 = 2.34e6 so the printed equation is wrong'}
   evidence_rejected: {R4-F2-A: interference scaling at 2N U_b <= 32; does not compute the binomial count differential, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-702
@@ -1840,6 +1862,7 @@ objects:
   literature:
     candidates: ['Barton, Etheridge, Veber 2017, Theor Popul Biol 118:50 (the infinitesimal model; named as unchecked in the object statement, not in bib; not from literature-candidates.md; evidence M)']
   evidence: [R4-G1]
+  variables: [selection.m701_inputs]
   evidence_loc: {R4-G1: 'Headline l.32 and ''2. Arithmetic'' l.76, section 5 l.207 and l.243: CV of the beneficial-allele count falls as 1/sqrt(n) (Day correct), absolute variance grows; under multiplicative fitness the per-locus response does not fall with n (l.279)'}
   evidence_rejected: {R4-F2-A: interference scaling at 2N U_b <= 32; does not compute CV against variance, R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-703
@@ -1925,6 +1948,7 @@ objects:
   kind: inference
   statement: 'Does a longer fixation time enter the Darwillion: Day says raising the time to fixation from 1,600 to 40,000 increases the Darwillion by 25x (40,000/1,600 = 25); the Darwillion as rendered, (1/20,000)^(2e7), has no time input, a x25 on P moves log10 by 1.4 of 86,020,600 and a x25 on the exponent moves it 25-fold, and the harvested text does not say which; the formula connecting a fixation time to the Darwillion is in the paywalled book'
   used_by: [G4b]
+  variables: [ltee.m705_time_to_fixation_day]
   sources:
   - G4b#q1
   - mc1c#337302874
@@ -2059,6 +2083,7 @@ objects:
     candidates: ['Haldane 1927, Proc Camb Phil Soc 23:838 (literature-candidates.md §2, S)']
     search: literature-candidates.md §2 (2026-12-10)
   evidence: [R4-G1]
+  variables: [selection.m707_C_and_Pescape, time.m707_transit, mutation.m707_new_mutations]
   evidence_loc: {R4-G1: '''2. Arithmetic'' l.92 (''Gd''): 230 / 0.02 = 11,500 and the total 7.84e6 = 157,000 / 0.02 = 7.85e6 for ''any'' 157,000 fixations; section 3 table l.101-103'}
 - id: M-708
   kind: formula
@@ -2081,6 +2106,7 @@ objects:
     candidates: ['Stephan, Wiehe, Lenz 1992, Theor Popul Biol 41:237 (literature-candidates.md §2, M)', 'Weissman and Barton 2012, PLoS Genet 8:e1002740 (§8, S; cap on parallel sweeps)']
     search: literature-candidates.md §2 (2026-12-10), sweep-time part only; the cap C is not derived in any source found
   evidence: [R4-G1, R4-GAPS-04-07-02]
+  variables: [selection.m708_s_and_ln9, time.m708_T_generations, selection.m708_C_concurrent_sweeps]
   evidence_loc: {R4-G1: '''2. Arithmetic'' l.85-86: t_transit = (2/s) ln 9 = 439.44, (300,000/440) x 230 = 156,818, and 230 equals target x t_transit / T to 0.01% (back-solved)', R4-GAPS-04-07-02: '''1.7 Concurrency (POST HOC)'' l.191-203 and ''Gc as a cap / as a number'' l.201-202: W&B gives no ceiling near 230, but 230 is of the same order as the concurrency implied by K_a = 1e5 (s = 0.01) or 1e4 (s = 0.001)'}
   evidence_rejected: {R4-F2-A: 'tests whether a cap exists (M-604), not the arithmetic of the 230 derivation', R4-H2-hard: 'tests whether a cap exists (M-604), not the arithmetic of the 230 derivation', R4-X1-rescore: rule/scoring note, R4-X1-verdict-rule: rule/scoring note}
 - id: M-709
@@ -2582,6 +2608,7 @@ objects:
     experiment: [CSAC2005, CSAC2005-S23]
     related: [Nielsen2005, Bakewell2007, Galtier2016]
   evidence: [R4-L1, R4-L1b, R4-L1c]
+  variables: [selection.m905_dNdS_day, selection.m905_ka_ks_csac, selection.m905_single_snv_split]
   evidence_loc: {R4-L1: '''Results'' table l.22-39 and ''Interpretation'' l.103-111: pooled dN/dS 0.271 (23,183 genes), 0.207 (one2one), 0.447 (non-one2one), single-difference codon nonsynonymous share 45.8% against Day''s 71.6%, 32 filter stacks give 0.23-0.28; no stack reproduces 0.80', R4-L1b: '''Results'' table l.29-42, ''Band'' l.70-80: T2T hs1 vs mPanTro3, pooled dN/dS 0.271 (ALL, 19,310 genes), 0.238 (one2one), 0.209 (synteny-passing), nonsynonymous share 44.9%; band CRITIC (Day''s 0.80 not reproduced by any variant)', R4-L1c: '''Target'' l.11-20, ''Results'' l.39-277 and ''Bands and readings'' l.278-310: tests Day''s protein-guided alignment explanation (excluded codons enriched for nonsynonymous change) on the L1b codons, with a synthetic transfer table (l.384-493); band CRITIC on every registered rule'}
 - id: M-906
   kind: empirical
@@ -2604,6 +2631,7 @@ objects:
   kind: inference
   statement: "dN/dS as a measure of selection strength: Day reads 0.80 as purifying selection removing 'only about 20%' of nonsynonymous mutations (1 - 0.80 = 0.20) and concludes 'selection is not the primary mechanism of adaptive evolution'; the genome-wide ratio averages purifying removal over all coding sites and does not measure the adaptive share (A2e-alpha, bias-corrected about 9-13%); the charitable reading 'most coding substitutions are not selection-driven' follows from 0.80 and equally from 0.23 under neutral theory, so it does not carry the stated words (rule N2d, own source: DN4 ¶6 defines the ratio as purifying removal, ¶21 concludes about adaptive evolution)"
   used_by: [DN4]
+  variables: [selection.m905_dNdS_day, selection.m907_adaptive_share_bias_corrected]
   sources:
   - DN4#q1
   - DN4#q2
@@ -3369,6 +3397,7 @@ objects:
     experiment: [Yoo2025]
     candidates: [Voight et al. 2006; Sabeti et al. 2007; Pickrell et al. 2009 (named in the object statement; not in bib; citation details not verified), 'Maynard Smith and Haigh 1974, Genet Res 23:23 (literature-candidates.md §2, S)', 'Kaplan, Hudson, Langley 1989, Genetics 123:887 (§2, M)']
   evidence: [R4-GAPS-04-07-02]
+  variables: [selection.m018_sweeps_day_2025, time.m018_sweep_window_generations, ltee.m018_bonobo_loci]
   evidence_loc: {R4-GAPS-04-07-02: '''3. GAP-02: sweep-scan detection window'' l.388-536 (3.1 headline l.390-399, 3.4 model E_detect = K x W / T l.447-459, 3.5 results l.460-495): 3,200 sweeps over 325,000 generations give about 98 detectable in a 10,000-generation window at power 1; 32,000 or N_e 33,000 gives 1,000-3,250'}
 - id: M-019
   kind: model-choice

@@ -10,8 +10,8 @@ Heuristics: an input is a *study* input when its cite names a dated author, a `p
 | T0 | mapped only (open/blocked) | 26 | 5 |
 | T1 | record, speaker inputs only | 34 | 24 |
 | T2 | record rooted in a study/parameter | 28 | 12 |
-| T3 | computed R4 check linked | 16 | 26 |
-| T4 | stochastic simulation linked | 60 | 167 |
+| T3 | computed R4 check linked | 15 | 24 |
+| T4 | stochastic simulation linked | 61 | 169 |
 | | total | 164 | 234 |
 
 Rooting in published work (owner, D-44: a paper with the maths, a paper with experiments or data, and a search for other related research):
@@ -23,13 +23,13 @@ Rooting in published work (owner, D-44: a paper with the maths, a paper with exp
 | R2 | cites at least one paper held in full text | 103 |
 | R3 | `literature:` complete: maths paper (and experiment paper for quantities) held, record reproduces it, search recorded | 1 |
 
-Gaps against the standard (an object can have several): reproduce 130, search 75, variables 56, papers 38, settle 26, sim 12, link 4. Objects meeting the standard: 6 of 164.
+Gaps against the standard (an object can have several): reproduce 130, search 75, papers 38, variables 27, settle 26, sim 12, link 4. Objects meeting the standard: 6 of 164.
 
 
 Load-bearing nodes: 33; by tier T3 2, T4 31.
-Objects with `variables:` filled: 81 of 164. Objects with an object-level computed-check link: 80.
+Objects with `variables:` filled: 110 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 85; computed (name a script): 78; stochastic: 50. Computed R4 checks with no object-level link: 23. R4 write-ups linked nowhere (no object, no claim file): 7.
+R4 write-ups: 88; computed (name a script): 81; stochastic: 53. Computed R4 checks with no object-level link: 15. R4 write-ups linked nowhere (no object, no claim file): 5.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -84,7 +84,7 @@ R4 write-ups: 85; computed (name a script): 78; stochastic: 50. Computed R4 chec
 | F | holds | partial | contested | T4 (T4 / T4) |  | R4-F2-A, R4-X1-rescore, R4-X1-verdict-rule |
 | F1 | holds | n/a | contested | T4 (T4 / T4) |  | R4-F1b |
 | F1a | non-sequitur | n/a | contested (scoped, leaning contradicted, very-low certainty) | T4 (T4 / T4) |  | R4-F1a-external, R4-F1b, R4-F1a |
-| F2 | holds | n/a | contested (scoped) | T4 (T0 / T4) | M-604 | R4-F2-A, R4-H2-hard, R4-GAPS-04-07-02, R4-F8a, R4-F8f-L |
+| F2 | holds | n/a | contested (scoped) | T4 (T0 / T4) | M-604 | R4-F2-A, R4-H2-hard, R4-GAPS-04-07-02, R4-F8a, R4-F8f-S, R4-F8f-L |
 | F3a | holds | misread | contested | T3 (T3 / T3) |  | R4-F3a |
 | FM10 | pending | n/a | contested | T4 (T4 / T4) |  | R4-FM, R4-FMnull, R4-FMnull-S4 |
 | H | holds | partial | contested (scoped) | T4 (T4 / T4) |  | R4-H-C2, R4-H2-hard, R4-GAPS-04-07-02, R4-H3-human, R4-H8, R4-HF |
@@ -109,7 +109,7 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | E6 | fidelity | accurate (scoped) | Scope: the final-state per-population strict and within-lineage counts of Table 1 (Z23105291) and N5 = 189 (so 1,587 gen/fix), re-derived from Good 2017's haplotype state files, all 12 populations exact (S2 = 5,496; W = 7,166). In the registered run 9 of 12 populations (4,561 strict) came from the haplotype files Day cites and Ara+2, Ara+4, Ara-3 (935, 17.0%) from Good's well-mixed calls as a stand-in; a post hoc run on their haplotype files gives the same counts. Not tested: the dating rule (first generation of the final contiguous run), the clone-genome validation (4,025 of 4,119, p.4), the naive 8,679, the event and interval section, and per-mutation identities. Update 2026-12-11 (lead, no value change): the clone validation listed above as untested has since been tested for the external field (review #113, R4-E6-clone.md); Day's 4,025/4,119 reproduces within 2 only under a post hoc per-mutation reading excluding the Ara+1/Ara+3 promotions (registered readings do not). |
 | E6 | external | supported (scoped) | Scope: whole-population calls fixed by 50,000 present in both 50,000 clones at rate r [0.9879]; the whole-population vs single-lineage distinction confirmed by a minor-lineage clone in the D-eligible populations only [m6, p6, m2]; in the others it rests on Good's model (C7); calls after 50,000, the 8,679, and the dating rule not tested. Post hoc: presence at 50,000 was largely implied by pooled frequencies (98.4% of calls at pooled f >= 0.9 at 50,000), so the discriminating evidence is the minor-clone test in Ara-6, Ara+6 and Ara-2 (1,720 of 4,788 calls, 35.9%); the Ara+1/Ara+3 promotions are present in both major clones, but their promotion (minor extinction) is not tested by the clones; post hoc evidence sensitivity: the minor clones of Ara-2 and Ara+6 have no reads in 20-40 kb blocks (13 of 94 and 12 of 1,599 `WP50` sites), possibly deletions; counting those sites as absent gives Ara-2 y = 77/94 = 0.819 and band B in 2 of 8 readings (U1-K0, U2-K0); this is not a reading of a quoted statement, so the value stays at the registered A. |
 | F1a | external | contested (scoped, leaning contradicted, very-low certainty) | contested, leaning contradicted, for the per-generation any-effect-size, coding-only adaptive count on the human lineage against the 19,800-divisor cap (R-cap; K2): bias-corrected relays clear the cap 3T/19,807 = 38.17 by 27.9x (Uricchio lower HPD on N2; 6.1x at the narrowest stacked sensitivity, T = 325,000), the audit's own aMK (L3) puts the point below it (band B5); composite route post hoc; very-low certainty (M0), a reproduction |
-| F2 | external | contested (scoped) | Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote's own words, gives S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested; value unchanged |
+| F2 | external | contested (scoped) | Scope: R4 F8a (review #104) + F8f Arm S (N 1e4, s 0.003/0.01/0.03 and exponential DFE, one 36.8 M line, soft, haploid) + F8f Arm L (hard selection, N 1000; N 1e4 addendum post hoc, unscored); reading (a) S-C at both N, both bands reached in-run; reading (b) S-C, Day band not shown reachable in-run; neither reading sets the field (owner D-71); value held `contested`; diploidy, epistasis, other DFEs untested |
 | H | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
 | H5 | internal | holds (scoped) | under R-bound (eq. (3) read as the upper bound it is labelled); the cost cap is Hossjer's cited Haldane 1957 (not held; 1/300 via the Nunney relay, H2) and Day's argument he credits (held Z18168236, Q47, same 1/300); the bound holds for any cap up to 10.5x looser than 1/300; Hossjer computes no cost; whether hard selection applied is external (N1); reading-dependent (R-estimate: non-sequitur) |
 | H5 | external | contested (scoped) | 'slower than 1/300' stays conditional on K (tested to 64,000) and on the survival horizon |
@@ -124,7 +124,7 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | M-103 | model-choice | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 1/2/2/0 | R4-A2e, R4-F2-A | DesaiFisher2007, Good2017*, HermissonPennings2005, MesserPetrov2013* | A2e, A2d, ROOT, A, A5, A5f |
 | M-104 | parameter | lookup | resolved | T2 | R2 | T2+R3 | reproduce | 3/1/0/0 |  | CSAC2005* |  |
 | M-105 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/3/0/0 | R4-F8c | Kimura1962*, KimuraOhta1969* | A4c |
-| M-106 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 1/3/2/0 | R4-H3-human, R4-H8, R4-HF | DesaiFisher2007, Haldane1957, Nunney2003*, ReMine2005 | D4b, H, H5, H8 |
+| M-106 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 1/3/2/0 | R4-H3-human, R4-H8, R4-HF, R4-HF-ph2-scoring | DesaiFisher2007, Haldane1957, Nunney2003*, ReMine2005 | D4b, H, H5, H8 |
 | M-107 | model-choice | derivation | resolved | T4 | R0 | T4+R3 | papers, reproduce, search | 3/1/2/0 | R4-H-C2 |  | A4, A4e, A4f, B5h, C2, C2a |
 | M-108 | model-choice | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 2/4/0/0 | R4-GAPS-04-07-02, R4-GAP07b-alignment, R4-GAP07c, R4-GAP07t | Jonsson2017, Kong2012* | A3b, A3x |
 | M-109 | formula | derivation | resolved | T2 | R1 | T4+R3 | papers, reproduce, search, sim | 2/4/0/0 |  | Kimura1968 | A3c, B6a |
@@ -143,12 +143,12 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | M-122 | parameter | lookup | blocked | T0 | R2 | T2+R3 | settle, reproduce, variables | 0/0/0/0 |  | Barrick2009, Good2017*, Tenaillon2016* | A2e |
 | M-123 | inference | lookup | resolved | T2 | R2 | T2+R3 | reproduce, variables | 2/1/0/0 |  | Barrick2009, Good2017*, Tenaillon2016* | A2e |
 | M-124 | inference | lookup | blocked | T0 | R2 | T2+R3 | settle, reproduce, variables | 0/0/0/0 |  | Tenaillon2016* |  |
-| M-125 | formula | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search, variables | 1/2/1/0 |  |  | E4 |
+| M-125 | formula | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search | 1/2/1/0 |  |  | E4 |
 | M-126 | model-choice | derivation | resolved | T4 | R1 | T4+R3 | papers, reproduce, variables | 1/3/2/0 | R4-F8d | Maruyama1970, Maruyama1974 |  |
-| M-201 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/3/0/0 | R4-B1c-B4a, R4-XT, R4-P1, R4-B2f | BallouxLehmann2012*, Chalub2022*, Kimura1968, KimuraOhta1969*, fwdpy11* | B1, B1a, B6a |
+| M-201 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/3/0/0 | R4-B1c-B4a, R4-XT, R4-P1, R4-B2f, R4-A19 | BallouxLehmann2012*, Chalub2022*, Kimura1968, KimuraOhta1969*, fwdpy11* | B1, B1a, B6a |
 | M-202 | inference | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search | 0/0/0/0 | R4-B1c-B4a | Chalub2022*, PradoMartinez2013, Yoo2025* | B1, B6, B1c, B1d, B5f |
 | M-203 | parameter | lookup | resolved | T4 | R2 | T2+R3 |  | 2/4/0/0 | R4-XT, R4-P1, R4-B2 | Chalub2022*, CrowKimura1970, Kimura1983, KimuraOhta1969* | B1, B1a, B1b, B1d, B5f, B7b |
-| M-204 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce, variables | 1/5/0/0 | R4-B2, R4-B2f, R4-B1e-Q2, R4-XT, R4-P1 | Chalub2022*, KimuraOhta1969*, fwdpy11* | B1e, B2a, B2c |
+| M-204 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 1/5/0/0 | R4-B2, R4-B2f, R4-B1e-Q2, R4-XT, R4-P1 | Chalub2022*, KimuraOhta1969*, fwdpy11* | B1e, B2a, B2c |
 | M-205 | formula | derivation | resolved | T4 | R1 | T4+R3 | papers, reproduce | 0/5/0/0 | R4-B2b, R4-B2, R4-P1 | CrowKimura1970, Wright1938 | B, B2, B1d, B2b, C7 |
 | M-206 | empirical | data-check | blocked | T0 | R1 | T2+R3 | link, settle, papers, reproduce | 0/0/0/0 | R4-C1d | Frankham1995 | B3, B2e, C5b |
 | M-207 | inference | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 1/5/0/0 | R4-B2, R4-B2f | Chalub2022*, KimuraOhta1969* | B, B2d |
@@ -159,8 +159,8 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | M-212 | formula | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 0/9/0/0 | R4-B5b | BallouxLehmann2012*, Kimura1968, Kimura1983 | B3e, B5a, B5b, B5c, B5d, B5e |
 | M-213 | identity | derivation | resolved | T2 | R2 | T1 | search | 2/4/0/0 |  | CSAC2005* | B5c, B5e, B5f, B6b |
 | M-214 | empirical | data-check | resolved | T3 | R2 | T2+R3 | reproduce | 0/0/0/0 | R4-B3m | Bergeron2023* | B3d, B3m, H1 |
-| M-215 | formula | data-check | resolved | T3 | R2 | T2+R3 | reproduce | 0/0/0/0 | R4-B3 | Bergeron2023*, Moorjani2016, Scally2012*, Yoo2025* | B3, B3d, B4g, H7 |
-| M-216 | model-choice | derivation | resolved | T1 | R1 | T4+R3 | papers, reproduce, variables, sim | 0/4/1/0 |  | Cannings1974 | B3g, B7c, E4 |
+| M-215 | formula | data-check | resolved | T4 | R2 | T2+R3 | reproduce | 0/0/0/0 | R4-A22, R4-B3 | Bergeron2023*, Moorjani2016, Scally2012*, Yoo2025* | B3, B3d, B4g, H7 |
+| M-216 | model-choice | derivation | resolved | T1 | R1 | T4+R3 | papers, reproduce, sim | 0/4/1/0 |  | Cannings1974 | B3g, B7c, E4 |
 | M-217 | formula | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 2/4/0/0 | R4-B3g | Frankham1995, Yoo2025* | B4, B4b, B4c, H1 |
 | M-218 | inference | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search, variables | 1/4/0/0 |  |  | B4c, H1, H6, H8 |
 | M-219 | formula | derivation | resolved | T4 | R3 | T4+R3 |  | 3/3/0/0 | R4-B1c-B4a | CSAC2005*, Hobolth2007*, PradoMartinez2013 | B6, B4a, B6a, B6b |
@@ -168,52 +168,52 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | M-221 | inference | rhetoric | resolved | T1 | R0 | none |  | 0/0/0/0 |  |  | B, B5, B5j, D2k, D8, D13 |
 | M-222 | inference | derivation | resolved | T3 | R2 | T2+R3 | reproduce | 4/2/0/0 | R4-B9 | Charlesworth2013, Kimura1962*, Kondrashov1995, Lynch2016* | B9, H10 |
 | M-223 | empirical | lookup | resolved | T4 | R2 | T2+R3 | reproduce, variables | 4/6/0/0 | R4-B1e-Q2 | Chalub2022* | B1e |
-| M-301 | inference | simulation | open | T0 | R2 | T2+R3 | link, settle, reproduce, variables | 0/0/0/0 | R4-B3b-C1, R4-L5-C1a | Mallick2024* | C1, C1a, C |
+| M-301 | inference | simulation | open | T0 | R2 | T2+R3 | link, settle, reproduce | 0/0/0/0 | R4-B3b-C1, R4-L5-C1a | Mallick2024* | C1, C1a, C |
 | M-302 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/3/0/0 | R4-B3b-C1, R4-C1b, R4-C1c, R4-C1e | Mallick2024*, Mathieson2015* | C, C1, C6 |
-| M-303 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/4/1/0 | R4-B3b-C1, R4-L5, R4-L5b | Kimura1983, KimuraOhta1969*, Mathieson2015*, MathiesonTerhorst2022* | C, C5, C7, C5a |
+| M-303 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/4/1/0 | R4-B3b-C1, R4-L5, R4-L5b, R4-L5c, R4-L5d | Kimura1983, KimuraOhta1969*, Mathieson2015*, MathiesonTerhorst2022* | C, C5, C7, C5a |
 | M-304 | model-choice | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 1/5/0/0 | R4-H-C2 | MathiesonTerhorst2022* | C2, C2c, C2d, A4a |
 | M-305 | formula | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search | 1/4/0/0 |  |  | C2b |
 | M-306 | formula | derivation | blocked | T0 | R0 | T2+R3 | settle, papers, reproduce, search | 0/0/0/0 |  |  | C3 |
 | M-307 | formula | data-check | resolved | T4 | R2 | T4+R3 | reproduce, search | 0/0/0/0 | R4-C1d | Mathieson2015* | C4, C5a, C5b |
-| M-308 | empirical | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search, variables | 0/0/0/0 | R4-C1d | Mallick2024* | C, C6, C1 |
+| M-308 | empirical | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search | 0/0/0/0 | R4-C1d | Mallick2024* | C, C6, C1 |
 | M-401 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/5/0/0 |  |  | D, D1a, D2, D3 |
-| M-402 | parameter | derivation | resolved | T2 | R2 | T2+R3 | reproduce, search, variables | 2/2/0/0 |  | Wistar1967* | D, D3, D3a |
-| M-403 | empirical | data-check | resolved | T1 | R2 | T2+R3 | reproduce, variables | 0/5/0/0 |  | Axe2004*, KeefeSzostak2001*, Taylor2001 | D, D2e, D2h, D10, D11, D12 |
-| M-404 | empirical | data-check | resolved | T4 | R2 | T2+R3 | reproduce, variables | 0/0/0/0 | R4-D1-spike | Axe2004* | D, D1a, D1d, D2b, D2c, D2e |
+| M-402 | parameter | derivation | resolved | T2 | R2 | T2+R3 | reproduce, search | 2/2/0/0 |  | Wistar1967* | D, D3, D3a |
+| M-403 | empirical | data-check | resolved | T1 | R2 | T2+R3 | reproduce | 0/5/0/0 |  | Axe2004*, KeefeSzostak2001*, Taylor2001 | D, D2e, D2h, D10, D11, D12 |
+| M-404 | empirical | data-check | resolved | T4 | R2 | T2+R3 | reproduce | 0/0/0/0 | R4-D1-spike | Axe2004* | D, D1a, D1d, D2b, D2c, D2e |
 | M-405 | inference | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce, variables | 0/0/0/0 |  | Axe2004* | D2d, D3b |
-| M-406 | formula | derivation | resolved | T1 | R2 | T2+R3 | reproduce, variables | 0/4/0/0 |  | BeheSnoke2004, DurrettSchmidt2008, Wistar1967* | D3b, D3c |
-| M-407 | inference | derivation | resolved | T1 | R2 | T2+R3 | reproduce, search, variables | 0/5/0/0 |  | Wistar1967* | D2g, D4a, D6 |
+| M-406 | formula | derivation | resolved | T1 | R2 | T2+R3 | reproduce | 0/4/0/0 |  | BeheSnoke2004, DurrettSchmidt2008, Wistar1967* | D3b, D3c |
+| M-407 | inference | derivation | resolved | T1 | R2 | T2+R3 | reproduce, search | 0/5/0/0 |  | Wistar1967* | D2g, D4a, D6 |
 | M-408 | inference | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search, variables | 0/0/0/0 | R4-D1-spike | Wistar1967* | D1b, D1c, D2g, D2i, D5, D9a |
-| M-409 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, variables, sim | 0/5/0/0 |  | Wistar1967* | D2, D2a, D2d, D4, D4b |
-| M-410 | formula | derivation | resolved | T1 | R0 | T2+R3 | papers, reproduce, variables | 0/5/0/0 |  |  | D7a, D7b |
-| M-411 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, variables, sim | 0/5/1/0 |  | Kimura1962* | D2i, D9, D9a |
-| M-412 | formula | derivation | resolved | T1 | R2 | T2+R3 | reproduce, search, variables | 0/5/0/0 |  | Wistar1967* | D14 |
-| M-413 | formula | simulation | resolved | T4 | R2 | T4+R3 | reproduce, variables | 0/0/0/0 | R4-D15 | BeheSnoke2004, DurrettSchmidt2007*, DurrettSchmidt2008, Hossjer2021, Lynch2010 | D15 |
-| M-414 | parameter | lookup | resolved | T1 | R2 | T2+R3 | reproduce, search, variables | 0/0/0/3 |  | Wistar1967* | D5a, D8 |
+| M-409 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, sim | 0/5/0/0 |  | Wistar1967* | D2, D2a, D2d, D4, D4b |
+| M-410 | formula | derivation | resolved | T1 | R0 | T2+R3 | papers, reproduce | 0/5/0/0 |  |  | D7a, D7b |
+| M-411 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, sim | 0/5/1/0 |  | Kimura1962* | D2i, D9, D9a |
+| M-412 | formula | derivation | resolved | T1 | R2 | T2+R3 | reproduce, search | 0/5/0/0 |  | Wistar1967* | D14 |
+| M-413 | formula | simulation | resolved | T4 | R2 | T4+R3 | reproduce | 0/0/0/0 | R4-D15-status, R4-D15 | BeheSnoke2004, DurrettSchmidt2007*, DurrettSchmidt2008, Hossjer2021, Lynch2010 | D15 |
+| M-414 | parameter | lookup | resolved | T1 | R2 | T2+R3 | reproduce, search | 0/0/0/3 |  | Wistar1967* | D5a, D8 |
 | M-415 | empirical | lookup | resolved | T1 | R2 | T2+R3 | reproduce, variables | 0/13/0/0 |  | Wistar1967* | D, D1, D1c, D1d, D2, D2e |
 | M-416 | empirical | lookup | resolved | T1 | R2 | T2+R3 | reproduce, search, variables | 0/0/0/10 |  | Wistar1967* | D2a, D2b, D2d, D2f, D2j, D3a |
 | M-417 | empirical | lookup | blocked | T0 | R1 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  | Haldane1957, Wright1938 | D2k, D2l |
-| M-501 | formula | simulation | resolved | T4 | R0 | T4+R3 | papers, reproduce, search, variables | 0/0/0/0 | R4-E |  | E, E3 |
-| M-502 | empirical | lookup | resolved | T2 | R2 | T2+R3 | reproduce, variables | 1/6/0/0 |  | Barrick2009, Good2017*, Tenaillon2016* | E, E8 |
-| M-503 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-E5-external, R4-L6 | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E5, E6, E7, E9, E10 |
+| M-501 | formula | simulation | resolved | T4 | R0 | T4+R3 | papers, reproduce, search | 0/0/0/0 | R4-E |  | E, E3 |
+| M-502 | empirical | lookup | resolved | T2 | R2 | T2+R3 | reproduce | 1/6/0/0 |  | Barrick2009, Good2017*, Tenaillon2016* | E, E8 |
+| M-503 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-E5-external, R4-L6, R4-E6-clone, R4-E6-external | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E5, E6, E7, E9, E10 |
 | M-504 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Barrick2009, Good2017*, Good2017-SI*, Tenaillon2016* | E1, E8, A2g |
 | M-505 | inference | simulation | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6, R4-F2-A, R4-F8e, R4-F8a | Barrick2009, DesaiFisher2007, Good2017*, Tenaillon2016* | E, E3, E6, E7, E9, A5b |
-| M-506 | formula | derivation | resolved | T3 | R1 | T4+R3 | papers, reproduce, variables, sim | 0/2/3/0 | R4-F8b | DesaiFisher2007 | E2 |
-| M-507 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, variables, sim | 0/5/2/0 |  | Cannings1974, KimuraOhta1969* | E4, F6 |
+| M-506 | formula | derivation | resolved | T3 | R1 | T4+R3 | papers, reproduce, sim | 0/2/3/0 | R4-F8b | DesaiFisher2007 | E2 |
+| M-507 | formula | derivation | resolved | T1 | R2 | T4+R3 | reproduce, sim | 0/5/2/0 |  | Cannings1974, KimuraOhta1969* | E4, F6 |
 | M-601 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/2/0/0 | R4-F1b, R4-F3a | Good2017*, Kimura1962*, KimuraOhta1969* | F, F1a, F3 |
-| M-602 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 4/1/0/0 | R4-F1a, R4-F1b, R4-F3a | Kimura1962* | F1a |
+| M-602 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 4/1/0/0 | R4-F1a, R4-F1b, R4-F3a, R4-F1a-external | Kimura1962* | F1a |
 | M-603 | parameter | lookup | resolved | T3 | R2 | T2+R3 | reproduce | 2/1/1/0 | R4-F3a | EyreWalker2006, Zeng2021* | F1a, F3a |
-| M-604 | empirical | simulation | open | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-F2-A, R4-H2-hard, R4-G1, R4-GAPS-04-07-02, R4-F8a | DesaiFisher2007, Good2017* | F2, Gc, Gd, H9 |
+| M-604 | empirical | simulation | open | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-F2-A, R4-H2-hard, R4-G1, R4-GAPS-04-07-02, R4-F8a, R4-F8f-S, R4-F8f-L | DesaiFisher2007, Good2017* | F2, Gc, Gd, H9 |
 | M-605 | inference | derivation | resolved | T4 | R2 | T2+R3 | reproduce, variables | 1/4/0/0 | R4-F2-A | Kimura1962*, Kimura1968 | F, F4a |
-| M-606 | formula | lookup | resolved | T2 | R2 | T4+R3 | reproduce, variables, sim | 1/2/1/0 |  | KimuraOhta1969* | F5 |
-| M-701 | formula | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search, variables | 0/3/0/0 | R4-G1 |  | G, Ge |
-| M-702 | inference | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search, variables | 0/2/1/0 | R4-G1 |  | G, G5, G6 |
+| M-606 | formula | lookup | resolved | T2 | R2 | T4+R3 | reproduce, sim | 1/2/1/0 |  | KimuraOhta1969* | F5 |
+| M-701 | formula | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search | 0/3/0/0 | R4-G1 |  | G, Ge |
+| M-702 | inference | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search | 0/2/1/0 | R4-G1 |  | G, G5, G6 |
 | M-703 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce, search | 1/2/1/0 | R4-G1 | Kimura1962* | G2g, G3, G3b, G4, Ga, Gb |
 | M-704 | inference | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search | 1/1/1/0 | R4-G1 |  | G2f, G3, G3a, G3b, G4 |
-| M-705 | inference | lookup | blocked | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  | G4b |
+| M-705 | inference | lookup | blocked | T0 | R0 | T2+R3 | settle, papers, reproduce, search | 0/0/0/0 |  |  | G4b |
 | M-706 | inference | derivation | resolved | T4 | R0 | T2+R3 | papers, reproduce, search | 1/1/1/0 | R4-G1, R4-F1a, R4-F1b |  | G2, G2a, G2c, G2d, G2e, G2f |
-| M-707 | formula | derivation | resolved | T4 | R2 | T2+R3 | reproduce, variables | 3/0/1/0 | R4-G1 | Kimura1962* | Gd |
-| M-708 | formula | derivation | resolved | T4 | R0 | T4+R3 | papers, reproduce, variables | 1/2/0/0 | R4-G1, R4-GAPS-04-07-02 |  | Gc |
+| M-707 | formula | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 3/0/1/0 | R4-G1 | Kimura1962* | Gd |
+| M-708 | formula | derivation | resolved | T4 | R0 | T4+R3 | papers, reproduce | 1/2/0/0 | R4-G1, R4-GAPS-04-07-02 |  | Gc |
 | M-709 | empirical | lookup | resolved | T1 | R0 | T2+R3 | papers, reproduce, search, variables | 0/2/0/0 |  |  | Ge |
 | M-710 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 | R4-E5E6 | Good2017*, Good2017-SI*, Tenaillon2016* | G1a |
 | M-711 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/1/0/0 | R4-P1, R4-GAP06 | Barrick2009, Good2017*, Haldane1957, Nunney2003*, ReMine2005, Tenaillon2016* | G2b, G2g, ROOT, A2d, A2j |
@@ -221,19 +221,19 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | M-713 | inference | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 2/1/1/0 | R4-F2-A, R4-A2e | Barrick2009, Good2017*, Haldane1957, Nunney2003*, ReMine2005, Tenaillon2016* | G2h, H5, ROOT-H, ROOT-PG, A, A5 |
 | M-801 | formula | derivation | resolved | T4 | R2 | T4+R3 |  | 3/0/0/0 | R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8 | Haldane1957, KimuraMaruyama1969, Nunney2003*, ReMine2005 | H, H2, H4, H5, H6, ROOT-FM |
 | M-802 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 3/1/0/0 | R4-H-C2, R4-H3-human, R4-P1 | Haldane1957, Nunney2003* | H, H3 |
-| M-803 | model-choice | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/2/0/0 | R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8, R4-HF, R4-L2 | Haldane1957, Keightley2012*, KimuraMaruyama1969, Nunney2003*, ReMine2005 | H2, H2a, H7 |
+| M-803 | model-choice | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/2/0/0 | R4-H-C2, R4-H2-hard, R4-H3-human, R4-H8, R4-HF, R4-L2, R4-HF-ph2-scoring | Haldane1957, Keightley2012*, KimuraMaruyama1969, Nunney2003*, ReMine2005 | H2, H2a, H7 |
 | M-804 | formula | derivation | resolved | T4 | R2 | T4+R3 | reproduce | 2/1/0/0 | R4-H-C2, R4-H2-hard, R4-H3-human | Charlesworth2013, Haldane1957, Keightley2012*, Kondrashov1995, Lesecque2012, Lynch2016* | H7, H4 |
 | M-805 | inference | derivation | resolved | T4 | R1 | T2+R3 | papers, reproduce | 1/2/0/0 | R4-H-C2, R4-H8 | Haldane1957 | H5, ROOT-H, A5a |
 | M-806 | identity | derivation | resolved | T2 | R0 | T1 | search | 2/1/0/0 |  |  | H3 |
 | M-807 | inference | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search | 2/0/0/0 |  |  | H4 |
-| M-808 | formula | derivation | resolved | T4 | R1 | T4+R3 | papers, reproduce | 2/2/0/0 | R4-H-C2, R4-HF | DesaiFisher2007 | H8, H1 |
+| M-808 | formula | derivation | resolved | T4 | R1 | T4+R3 | papers, reproduce | 2/2/0/0 | R4-H-C2, R4-HF, R4-HF-ph2-scoring | DesaiFisher2007 | H8, H1 |
 | M-901 | inference | derivation | resolved | T2 | R0 | T2+R3 | papers, reproduce, search | 2/2/2/0 |  |  | ROOT, ROOT-M, ROOT-COV, ROOT-FM, FM10 |
 | M-902 | empirical | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search, variables | 0/0/0/0 | R4-FMnull | DuretArndt2008*, Hobolth2007*, HodgkinsonEyreWalker2011, HwangGreen2004, MasseyKoren2022*, McVicker2009*, Phung2016*, Smith2018*, Yoo2025* | ROOT-FM, FM3, FM4 |
 | M-903 | inference | derivation | resolved | T4 | R2 | T2+R3 | reproduce | 2/1/1/0 | R4-FM | Haldane1957, Nunney2003*, Yoo2025* | ROOT-FM, FM5 |
 | M-904 | inference | derivation | resolved | T4 | R2 | T2+R3 | reproduce, search, variables | 2/2/0/0 | R4-FM | Yoo2025* | ROOT-FM, FM7, FM10 |
-| M-905 | empirical | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search, variables | 3/2/2/0 | R4-L1, R4-L1b, R4-L1c | Bakewell2007, CSAC2005*, CSAC2005-S23*, Nielsen2005* | DN1, DN2, DN3, DN4, DN5, DN6 |
+| M-905 | empirical | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search | 3/2/2/0 | R4-L1, R4-L1b, R4-L1c | Bakewell2007, CSAC2005*, CSAC2005-S23*, Nielsen2005* | DN1, DN2, DN3, DN4, DN5, DN6 |
 | M-906 | empirical | data-check | resolved | T4 | R2 | T2+R3 | reproduce, search, variables | 0/0/0/0 | R4-L1c | CSAC2005* | DN6 |
-| M-907 | inference | derivation | resolved | T1 | R2 | T2+R3 | reproduce, search, variables | 0/1/1/0 |  | Bakewell2007, Nielsen2005* | DN4 |
+| M-907 | inference | derivation | resolved | T1 | R2 | T2+R3 | reproduce, search | 0/1/1/0 |  | Bakewell2007, Nielsen2005* | DN4 |
 | M-908 | inference | rhetoric | resolved | T1 | R0 | none |  | 0/0/0/0 |  |  | ROOT-T |
 | M-909 | inference | lookup | resolved | T1 | R1 | T2+R3 | papers, reproduce, search, variables | 0/0/4/0 |  | Hossjer2021 | ROOT-T, ROOT-EP, ROOT-DE, ROOT-H, ROOT-K |
 | M-910 | formula | derivation | resolved | T2 | R0 | T1 | search | 2/1/1/0 |  |  | ROOT-K |
@@ -254,7 +254,7 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | M-015 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/5/0/0 |  |  | A2h, A5h |
 | M-016 | inference | derivation | resolved | T2 | R0 | T1 | search | 1/3/0/0 |  |  | A2i |
 | M-017 | identity | derivation | resolved | T4 | R0 | T1 | search | 0/2/0/0 | R4-P1 |  | A5e |
-| M-018 | inference | derivation | resolved | T3 | R2 | T2+R3 | reproduce, search, variables | 2/5/0/0 | R4-GAPS-04-07-02 | Yoo2025* | A6, A6a |
+| M-018 | inference | derivation | resolved | T3 | R2 | T2+R3 | reproduce, search | 2/5/0/0 | R4-GAPS-04-07-02 | Yoo2025* | A6, A6a |
 | M-019 | model-choice | derivation | resolved | T3 | R2 | T4+R3 | reproduce, search, variables, sim | 0/6/0/0 | R4-GAPS-04-07-02 | HermissonPennings2005, MesserPetrov2013* | A6, A6a |
 | M-911 | empirical | data-check | blocked | T0 | R2 | T2+R3 | settle, reproduce, search | 0/0/0/0 |  | CSAC2005*, Yoo2025* | FM8b |
 | M-912 | formula | derivation | resolved | T2 | R2 | T4+R3 | reproduce, sim | 1/0/4/0 |  | Kong2012*, Zhao2000* | B4a, B5 |
@@ -286,7 +286,7 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 
 ## Computed R4 checks with no object-level link
 
-R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-D15-status, R4-E6-clone, R4-E6-external, R4-F1a-external, R4-F8f-L, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-L5c, R4-L5d, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
+R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-FMnull-S4, R4-GAP05, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
 
 ## Parameters not verified against raw text
 
