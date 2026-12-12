@@ -849,3 +849,5 @@ Applied: one review page per critic source under `docs/reviews/`, one analyst is
 
 **D-69 (2026-12-11), host choice.** The owner answered by picking options in a multiple-choice question from the lead (2026-12-11 ~22:50 UTC); the option label chosen is quoted verbatim, the question as put is summarised. Owner: "Prefer builder (Recommended)". Applied: new runs go to builder first (at most 6 workers, ~5 GB RAM); na-workhorse only for jobs needing more RAM, within its caps.
 
+
+**D-70 (2026-12-12).** The owner, verbatim, after the lead explained the D-52 stop: "Let's do a new run. Two subagents. Use the assigned computer to run your math". Applied: a new run starts now (supersedes the D-52 stop); at most 2 subagents at once (D-57); all computation on the assigned hosts (builder first, D-69; na-workhorse for large RAM), none on the workstation beyond trivial checks. No end time was given: the lead works the queue and stops when nothing workable remains, reporting as it goes.
