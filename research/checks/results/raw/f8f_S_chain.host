@@ -15,10 +15,11 @@ Fri Dec 11 04:30:17 PM UTC 2026
 Mem:           14872        3358        7420          14        4456       11513
 b6b6c8fbd3563fe1376a633ac8b48fc0  research/checks/f8f_m604_scale_load.py
 
---- collected 2026-12-12 21:33 UTC to workstation (rsync); S main 65 tasks, finished 2026-12-12 00:59 UTC (55730 s), valid True; 0 processes on host
+--- collected 2026-12-12 21:33 UTC to workstation (rsync); S main 65 tasks, finished 2026-12-12 07:59 UTC (00:59 -0700 host time; 55730 s), valid True; 0 processes on host
 aa266327654de8c916e8c749c9c0e7e7  f8f_S_main.jsonl
 f0a6f9763f0c2797542409829af2bde3  f8f_S_analysis.json
 b9bae8b6cc4b100c87dd09e42e287061  f8f_S_chain.out
 2750f272d004d93069b160ae1131d1d0  f8f_S_gate.json
 dda7136e7478206c940ab262352e9a35  f8f_S_hostsmoke.jsonl
 1e18d0f0bdc40d9ec99d004f2ccea71c  f8f_S_analysis_hostsmoke.json
+--- correction 2026-12-12 21:54 UTC (review K3): finish time was first recorded as 00:59 UTC; that was host local time (-0700). Main jsonl mtime 2026-12-12 07:59:34 UTC. The 091cfb2 commit message carries the same error.
