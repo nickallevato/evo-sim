@@ -47,6 +47,12 @@ VERDICT MOVES: none in this run (review pending, D-72). Under FULL-band, B6's ex
 "model plus a published data share", which answers ST-03's BENT label. The selection caveat is Scally's own: ILS is
 rarer near genes, so local N_e varies. That cuts toward variance across the genome, not toward an empty pipe.
 """
+# POST HOC (2026-12-12, after the registered run 50338d7 was seen: band OTHER, P1/P3/P4 miss). Diagnosis: the
+# registered run sampled haploid genomes (ploidy=1), whose pair coalescence rate in msprime is 1/N, while the
+# registered analytic formula and the N_HC labels use the diploid rate 1/(2N). Simulated values match
+# (2/3) exp(-dT/N) (e.g. 29.69% vs 29.95% at N 2e5). Flag --diploid reruns the same arms with ploidy=2 samples (one
+# genome drawn per species), so the labels mean diploid N_HC as registered. Labelled post hoc; it does not re-score
+# the registered predictions. Output a20_ancestral_pipe_diploid.json.
 import json
 import math
 import os
@@ -61,6 +67,9 @@ L = 10_000_000
 RREC = 1e-8
 
 
+PLOIDY = 2 if "--diploid" in sys.argv else 1
+
+
 def run(N_HC, t_hc_y, t_hcg_y, seed, N_HCG=1e5):
     t1, t2 = t_hc_y / G, t_hcg_y / G
     d = msprime.Demography()
@@ -71,9 +80,9 @@ def run(N_HC, t_hc_y, t_hcg_y, seed, N_HCG=1e5):
     d.add_population(name="HCG", initial_size=N_HCG)
     d.add_population_split(time=t1, derived=["H", "C"], ancestral="HC")
     d.add_population_split(time=t2, derived=["HC", "G"], ancestral="HCG")
-    ts = msprime.sim_ancestry(samples={"H": 1, "C": 1, "G": 1}, ploidy=1, demography=d, sequence_length=L,
+    ts = msprime.sim_ancestry(samples={"H": 1, "C": 1, "G": 1}, ploidy=PLOIDY, demography=d, sequence_length=L,
                               recombination_rate=RREC, random_seed=seed)
-    h, c, g = 0, 1, 2
+    h, c, g = (0, 2, 4) if PLOIDY == 2 else (0, 1, 2)
     ils = 0.0
     for tr in ts.trees():
         t_hc = tr.time(tr.mrca(h, c))
@@ -108,7 +117,7 @@ def main():
     print(f"FULL range {min(full)*100:.2f}-{max(full)*100:.2f}%; published 30%; EMPTY {out['EMPTY']['sim']*100:.3f}%")
     print("PREDICTIONS: P1=%s P2=%s P3=%s P4=%s" % tuple("hit" if x else "miss" for x in (p1, p2, p3, p4)))
     print("BAND:", band)
-    json.dump(dict(arms=out, P=dict(P1=p1, P2=p2, P3=p3, P4=p4), band=band), open(os.path.join(RAW, "a20_ancestral_pipe.json"), "w"),
+    json.dump(dict(arms=out, P=dict(P1=p1, P2=p2, P3=p3, P4=p4), band=band), open(os.path.join(RAW, "a20_ancestral_pipe%s.json" % ("_diploid" if PLOIDY == 2 else "")), "w"),
               indent=1)
 
 
