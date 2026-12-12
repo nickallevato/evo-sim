@@ -1,0 +1,10 @@
+na-workhorse.allevato.io
+Sat Dec 12 10:35:59 PM UTC 2026
+A19b main; commit HEAD a19b; 6 workers
+80c7afac01e8a82eef5aa15d0e269dcb  research/checks/a19b_xt_low_u.py
+dcea547f663589c3019482a07f21a154  research/checks/a19_xt_u_scaling.py
+dceff1ec8de71a5f8769e986dc22ce49  research/checks/xt_cross_tool.py
+ 15:35:59 up 2 days, 13:08,  3 users,  load average: 1.30, 1.49, 0.80
+--- finished, collected Sat Dec 12 10:44:57 PM UTC 2026
+63cbdd58a3638f2fb83eb88c66bd5c5f  research/checks/results/raw/a19b_xt_low_u.out
+6ec30bdca6d123d6158980e2b8f90b38  research/checks/results/raw/a19b_xt_low_u.json
