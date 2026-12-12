@@ -1,6 +1,6 @@
 # R4 F8f Arm L / M-604: is there a hard-selection cap of ~230 simultaneous sweeps, and does the human map set it?
 
-Status: write-up, 2026-12-11 (brief `research/checks/briefs/F8f-L-write-up.md`, 8138dbe; Gap: owner, D-52). Reviewed: `REVIEW-R4-F8f-L-combined.md` (5c8b4df; 0 BLOCKER, MAJOR K1 and D1). Fix pass 2026-12-11 (brief `F8f-L-fix-pass.md`, 4389ffb): see "Review resolution" at the end. No number changed; no verdict value changes in a fix pass. This file covers **Arm L only**. Arm S (soft selection at N = 1e4) is still running on na-workhorse (ETA ~07:30 UTC 2026-12-12) and gets its own write-up, `R4-F8f-S.md`; nothing here depends on it, and the lead combines the two arms' moves. No claim file, ledger, argmap or `objects.yaml` is edited here; everything under "Proposed" is a proposal for the lead and the review.
+Status: write-up, 2026-12-11 (brief `research/checks/briefs/F8f-L-write-up.md`, 8138dbe; Gap: owner, D-52). Reviewed: `REVIEW-R4-F8f-L-combined.md` (5c8b4df; 0 BLOCKER, MAJOR K1 and D1). Fix pass 2026-12-11 (brief `F8f-L-fix-pass.md`, 4389ffb): see "Review resolution" at the end. No number changed; no verdict value changes in a fix pass. Addendum 2026-12-12: "Extension (N 1e4, post hoc, not blind)" at the end (unscored; no call or move changes). This file covers **Arm L only**. Arm S (soft selection at N = 1e4) is still running on na-workhorse (ETA ~07:30 UTC 2026-12-12) and gets its own write-up, `R4-F8f-S.md`; nothing here depends on it, and the lead combines the two arms' moves. No claim file, ledger, argmap or `objects.yaml` is edited here; everything under "Proposed" is a proposal for the lead and the review.
 
 ## Files
 - Script and registration: `research/checks/f8f_m604_scale_load.py`, commit `c2a8853` (2026-12-11T08:13:28-07:00 = 15:13:28 UTC; the remote-tracking reflog records the push at 15:13:29 UTC). The host record (`raw/f8f_L_chain.host`) starts at 15:14:36 UTC with "commit c2a8853 (F8f registration); arm L". md5 of the script at c2a8853 = `0ce68724…`, equal to the host record. Two later commits change the script, both post hoc and neither touching an engine, band or prediction: `943e7e8` (16:30:07 UTC) changes Arm S's wall cap only (`WALL_MAX_H_ARM = {"S": 15.5, "L": WALL_MAX_H}`); `3e0079b` (17:16:31 UTC, after this write-up's first commit; not blind) lifts Arm L's gate cap `WALL_MAX_H_ARM["L"]` 5.0 -> 15.5 so that the dropped N 1e4 pair can run as an extension. Arm L's main run had started at 15:24:58 UTC with the c2a8853 file, so the current script's md5 is no longer the run's; the run is blind to both changes. Imported engines match the host record: `f8a_m505_m604.py` `a772c6d8…`, `wf_f2.py` `a5f41748…`, `wf.py` `fd3967f5…`, `h2_hard_selection_multilocus.py` `6c9f320f…`.
@@ -149,7 +149,7 @@ Readings (a)-(d) of F2#q1 and (i)/(ii) of s_max are all reported above; the regi
 1. Which reading of F2#q1 enters the verdict field (MA-33, owner).
 2. How Arm L's L-N combines with Arm S's soft-selection bands for the F2 / Gc 230-cap leg (lead, after `R4-F8f-S.md`).
 3. ~~Whether PL7's miss should qualify LOC and S61 counts~~ Answered by the review (K7, post hoc): not materially. L / lam* at k* is 6.5-7.3, close to ln Ncap = 6.9; the count at the cap follows n_seg ~ ln R / l and l depends on N only through ln N, so a 20% shortfall in N changes ln N by about 3%.
-4. The dropped N 1e4 pair now runs as a post hoc, unscored extension (3e0079b; outputs `f8f_L_ext_*`, see Files).
+4. The dropped N 1e4 pair ran as a post hoc, unscored extension (3e0079b; outputs `f8f_L_ext_*`); written up in "Extension (N 1e4, post hoc, not blind)" below.
 
 ## Looked wrong (for the review to rule on; rulings in the review's "Rulings on 'Looked wrong' 1-5")
 Rulings in brief: 1 confirmed (the lead corrected the host record, 17:16Z); 2 Arm L followed s7 as written, the deviation was Arm S's, acceptable as labelled post hoc; 3 one rung up is +25%, not "> 25%", so not material, wording fixed in the claim comment only; 4 the claim comment says "equals or exceeds"; 5 PL7 covers clonal as registered, and the miss stands either way (10 of the other 12 series miss).
@@ -185,3 +185,76 @@ Review `REVIEW-R4-F8f-L-combined.md` (5c8b4df); brief `F8f-L-fix-pass.md` (4389f
 | Engine finding (Part 1) | — | applied (lead ruling) | "What this does and does not settle": Arm L tests capacity (load), not throughput interference (throughput / demand 0.94-1.02 in all 13 series; realised N 0.58-1.00 of Ncap; VL0 tests only the K branch). The registration's MAP heading and this write-up's first "engine is valid" sentence claimed more: recorded under the audit's own errors |
 
 Credit corrections both ways: toward the critics, C1 (a Day credit is a critic concession), C2 (clonal credit moved to Both) and C3 ((b) includes the re-seeded queue); toward Day, D1 (L-N held, severity comparable to H6-D), D2 (the mechanism is the audit's reading, not Day's words) and D3 (230 inside Day's s_max range under (b)/(i)), plus the review's finding against the critics' "no fixed 230" at this scope.
+
+## Extension (N 1e4, post hoc, not blind)
+Addendum 2026-12-12 (brief `research/checks/briefs/F8f-L-ext-write-up.md`, d1c5778; lead ruling D-70). **Post hoc and not blind**: the script change that let it run (3e0079b, gate cap for Arm L 5.0 -> 15.5 h) was committed after Arm L's N 1000 results had been seen. **Nothing in this section is scored, changes a registered call, or licenses a verdict move.** The files of record for Arm L stay the 2909ac4 files; every section above is unchanged.
+
+**Provenance.** Outputs `raw/f8f_L_ext_main.jsonl`, `f8f_L_ext_analysis.json`, `f8f_L_ext_gate.json`, `f8f_L_ext.out`, `f8f_L_ext.host` (collected in d17374e); md5s recomputed here match `f8f_L_ext.host`. Host builder; gate drop level 0, 718 tasks, 8.43 h projected on 6 procs, `fits True` under the lifted cap; main ran the 42 N 1e4 tasks only (676 done tasks skipped), started 2026-12-11T13:37:07-0500, finished in 17930 s (4.98 h), ext-exit 0. Validations VS1, VS2 (max diff 2.2e-15), VL0 `true`. Checks (one local process, 15 MB, < 1 s; scratch, not committed): the first 677 lines of `f8f_L_ext_main.jsonl` are byte-identical to the 2909ac4 `f8f_L_main.jsonl` (`cmp`), followed by a second header (`ntasks 42`, `drop_level 0`) and 42 task lines; a key-by-key comparison of `f8f_L_ext_analysis.json` with `f8f_L_analysis.json` finds exactly three differences: the two N 1e4 capacity entries (`null` -> values) and the added MAP pair `N10000|Re2|inf`. LOC, S61, the clonal control, every N 1000 capacity and the `predictions` block are identical. I recomputed both N 1e4 capacities from the jsonl with the registered rule (>= 2 of 3 replicates at N 1e4; s1 l.102) and they agree with the printout.
+
+**Results (as printed, `f8f_L_ext.out`; N = Ncap = 1e4, R = e^2, supply inf, rungs 4-10, 3 reps, burn 4000 + T 3000):**
+
+| series | k* | lam* | n_mid* | n_seg* | L at k* | minfrac | same series at N 1000 (registered) |
+|---|---|---|---|---|---|---|---|
+| free N1e4 | 8 | 0.2384 | 100.3 | 302.0 | 1.880 | 0.724 | k* 8, n_mid* 100.3, n_seg* 255.6, L 1.727 |
+| line36.8 N1e4 | 7 | 0.1907 | 87.9 | 295.7 | 1.818 | 0.899 | k* 9, n_mid* 121.0, n_seg* 283.5, L 1.933 |
+
+Persisting replicates per rung (recomputed from the jsonl; all three persist at k4-k6 on both maps):
+
+| rung | k7 | k8 | k9 | k10 |
+|---|---|---|---|---|
+| free | 2/3 | 3/3 | 1/3 | 0/3 |
+| line36.8 | 3/3 | **1/3** | 1/3 | 0/3 |
+
+**Bands.** MAP pair `N10000|Re2|inf`: d = 8 - 7 = **+1**, testable. All seven pairs: -1, 0, 0, -1, -1, 0, **+1**; d <= 1 in every pair, so **MAP stays L-N**. L-I needed d >= 2 in two pairs or d >= 3 in one (s5); not met. The seven pairs average d = -0.29 (six N 1000 pairs: -0.5). LOC and S61 are defined on the N 1000 series only and are unchanged; ctrl d stays 3.
+
+**Predictions, registered vs extension** (the script's `PREDICTIONS` line is identical in both):
+
+| id | registered (2909ac4) | with the N 1e4 pair (post hoc) | changed? |
+|---|---|---|---|
+| PL1 (MAP L-N) | hit | hit (d = +1 <= 1) | no |
+| PL2-PL5 | hit | hit (N 1000 only) | no |
+| PL6 | hit | hit (N 1e4 has no sv series) | no |
+| PL7 | miss (2 of 13 series >= 0.95) | miss (2 of 15; the N 1e4 series add 0.724 and 0.899) | no; two more series below 0.95 |
+| DAY-L | miss | miss (still L-N) | no |
+| DAY-61 | hit | hit (S61 uses N 1000 counts; N 1e4 does not enter it) | no |
+| CRIT-L | hit | hit (L-N; ratio clause on N 1000, 3.09) | no |
+| CRIT-61 | no prediction | no prediction | — |
+
+**Does the N 1e4 pair change the L-N band or DAY-61?** No to both. The outcome rule stated before the extension ran (review ruling 2, Files above) applies in its "d <= 1" branch: *a post hoc, non-scored observation that L-N also held at N 1e4 in one pair.* That sentence must carry the sign: the N 1e4 pair is the **only pair in Day's direction** (the human map's capacity one rung below free recombination's), not "no difference".
+
+**How much the +1 weighs (both directions stated).** One rung is x1.25 in demand (+25%, not "> 25%" under R1; ruling 3), so the effect is not material by itself. The +1 is decided by a single rung, k8, where line36.8 kept 1 of 3 replicates and free 3 of 3; free itself passed k7 with 2 of 3 and both maps kept 1 of 3 at k9. Over k7-k9, line36.8 kept 5 of 9 replicates and free 6 of 9. With 3 replicates and a 2-of-3 rule the per-pair resolution is about one rung, as at N 1000 (caveat 3), where three pairs went one rung the other way on the same kind of margin.
+
+**Post hoc, descriptive only (from `f8f_L_ext_main.jsonl`; no band or verdict depends on these):**
+- At matched demand the human map carries slightly more load than free at N 1e4: L at k4 0.948 vs 0.933 (+2%), k5 1.259 vs 1.177 (+7%), k6 1.516 vs 1.453 (+4%), k7 1.818 vs 1.814 (0%). At N 1000 the same comparison went either way by a few percent (k8 +6%, k6 0%).
+- Capacity in demand does not rise with N; it held (free, k* 8) or fell two rungs (line36.8, lam* 0.298 -> 0.191, -36%). At k*, L / lam* is 7.9 (free) and 9.5 (line36.8) against ln 1e4 = 9.2 (N 1000: 6.5-7.3 against ln 1000 = 6.9). Haldane's cost per substitution grows like ln N, so a fall of about 1.3 rungs is what the cost of selection alone predicts; line36.8 fell 2, free 0. The two maps' movements straddle that figure, so the pair cannot separate a linkage effect from replicate noise.
+- Counts at matched demand rise with N: at k7, n_seg 213 -> 296 (line36.8) and 210 -> 293 (free), +39% for 10x N (ln 1e4 / ln 1e3 = 1.33); n_mid 82 -> 88 and 81 -> 81. At k*, n_seg* = 296-302 (1.29-1.31 x 230; line36.8 inside Q26's "200–300", free just above it) and n_mid* = 88-100 (0.38-0.44 x 230).
+- At k* the free N 1e4 series survived while shrinking (minfrac 0.724, mean N / Ncap 0.77 at k8); persistence is N >= 20, which is 0.2% of Ncap at N 1e4 against 2% at N 1000.
+
+**Who this helps (extension only)**
+*Day side*
+- The one pair run at the largest N in the grid, the closest to Day's case, is the only pair that points his way: the human map sustains one rung (20%) less demand than free recombination, and at matched demand it carries 2-7% more load at k4-k6. That is the direction of an active-zone linkage cost, recorded as such.
+- Under hard selection the cap does not relax with N: the human map's sustainable demand fell 36% from N 1000 to N 1e4, and the segregating count at matched demand rose 39%. Under reading (b) the count at the cap is 296-302 at R = e^2, at Q26's "200–300", so Day's order of magnitude does not shrink as N grows toward his case.
+
+*Critic side*
+- L-N holds across all seven pairs. The +1 is below the registered L-I bar (d >= 2 in two pairs or d >= 3 in one), rests on one rung with 1 of 3 vs 3 of 3 replicates, is no larger than the -1 pairs at N 1000, and is not material under R1. The seven pairs average d = -0.29.
+- Under reading (a), the quote's own words, the count at the cap at N 1e4 is 88-100, below 230 (0.38-0.44x), as at N 1000.
+- The N-scaling seen (demand capacity flat or falling, counts rising roughly like ln N) is what the cost of selection alone predicts (branch H). Nothing in the pair needs an active zone to explain it.
+
+*Both / the audit's own errors*
+- **The K11 / D4 estimate was wrong.** The Run disclosures above say drop level 0 "would have taken about 4.5 h, under the 5.0 h cap" and that the N 1e4 pair "was lost to the gate's conservative cost rule". The extension alone took 4.98 h wall (29.3 CPU-h, against the registration's ~22 CPU-h guess). With the N 1000 tasks' 9.7 CPU-h, the full grid is 38.9 CPU-h, or at least 6.5 h on 6 procs, over the 5.0 h cap. The gate's drop was correct as registered. That sentence above is left as written (files-of-record write-up) and corrected here.
+- **Not blind, and one pair.** The run followed a cap lift made after the N 1000 results were seen. Its single pair has 3 replicates and a looser persistence rule than N 1000 (2 of 3 = 67% vs 3 of 4 = 75%). Both outcome branches were stated before it ran, which limits but does not remove the post hoc problem.
+- PL7's miss widens (2 of 15 series reach 0.95), which affects both sides' counts equally.
+- The brief and `f8f_L_ext.host` give the cap-lift commit as "3e3ab0f". No such commit exists; the script's history shows 3e0079b (Files above). This is a typo in the audit's record only.
+
+**What it cannot do.** The extension cannot license any move on its own. It is post hoc and not blind, it is one pair, and its d sits within one rung of noise. Under the D1 ruling the L-N move stays held. The F2 / Gc decision is taken once for F8f, after Arm S is written up, and this pair enters that decision only as the observation above. No verdict field, claim file or ledger is edited here.
+
+**Draft claim-comment addition (for the lead; not applied):**
+> Post hoc, not blind, unscored (F8f Arm L extension, `f8f_L_ext_*`, d17374e): at N 1e4, R = e^2, the pair gave d = +1 (free k* 8, line36.8 k* 7). L-N also held at N 1e4 in this one pair, the only pair of seven in Day's direction: one rung (+25% demand, not material under R1), decided by 1 of 3 vs 3 of 3 replicates at one rung. Count at the cap at N 1e4: n_seg* 296-302, n_mid* 88-100.
+
+**Open (extension)**
+1. Whether the Day-direction sign at N 1e4 is a trend with N or noise. One pair with 3 replicates cannot tell. Idea only: more replicates or a third N, which would need its own registration.
+
+**Looked wrong (extension)**
+1. The commit hash "3e3ab0f" in the brief and the ext host record; the script commit is 3e0079b.
+2. The Run disclosures' K11 / D4 sentence ("about 4.5 h, under the 5.0 h cap"; "conservative cost rule") is contradicted by the extension's own timing (see the audit's own errors above).
+3. The persistence rule differs by N (2 of 3 vs 3 of 4; N >= 20 is 0.2% vs 2% of Ncap). This was registered, but it makes N 1e4 rungs easier to pass, which weighs on both maps alike.
