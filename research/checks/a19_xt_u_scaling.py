@@ -1,6 +1,7 @@
 """A19 (ST-06): XT discordance, a U-scaling rerun in fwdpy11 (D-72 inline run, 2026-12-12).
 
-PRE-REGISTERED: committed and pushed before any run. Host: na-workhorse (fwdpy11 0.24.7 is not on builder),
+PRE-REGISTERED: committed and pushed before any run (dcbad38). POST HOC (pre-run, no task result seen): numpy bools
+cast to bool for json; the failed smoke printed only its traceback. Host: na-workhorse (fwdpy11 0.24.7 is not on builder),
 at most 6 workers, under 2 GB.
   research/.venv/bin/python -I research/checks/a19_xt_u_scaling.py [smoke] > research/checks/results/raw/a19_xt_u_scaling.out
 Output: research/checks/results/raw/a19_xt_u_scaling.json. Reuses xt_cross_tool.py's engine (run_const, S_NEUTRAL;
@@ -106,9 +107,9 @@ def main():
         z2 = (K - sat) / Kse if Kse > 0 else float("inf")
         z3 = (K - A) / math.hypot(Kse, Ase)
         zn = (A - 1) / Ase if Ase > 0 else float("inf")
-        verdict["P1"] &= abs(z1) < 3
-        verdict["P2"] &= abs(z2) < 3
-        verdict["P3"] &= abs(z3) < 3
+        verdict["P1"] = bool(verdict["P1"] and abs(z1) < 3)
+        verdict["P2"] = bool(verdict["P2"] and abs(z2) < 3)
+        verdict["P3"] = bool(verdict["P3"] and abs(z3) < 3)
         print(f"U={U:<7g} sat={sat:.4f} | M: A={A:.4f}+-{Ase:.4f} z_sat={z1:+.2f} z_null={zn:+.2f} (n={len(m)}) | "
               f"E: k/U={K:.4f}+-{Kse:.4f} z_sat={z2:+.2f} (fix={sum(r['nfix'] for r in e)}) | z_E-M={z3:+.2f}")
         out.append(dict(U=U, sat=sat, A=A, Ase=Ase, K=K, Kse=Kse, z_sat_M=z1, z_null_M=zn, z_sat_E=z2, z_EM=z3,
