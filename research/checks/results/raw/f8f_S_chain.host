@@ -1,0 +1,24 @@
+na-workhorse.allevato.io
+Fri Dec 11 03:14:35 PM UTC 2026
+ 08:14:35 up 1 day,  5:47,  2 users,  load average: 0.24, 0.23, 0.45
+Mem:           14872        3353        7462          13        4419       11519
+commit c2a8853 (F8f registration); arm S
+0ce687243c3e7bbb554a2cf9798804c2  research/checks/f8f_m604_scale_load.py
+a772c6d81c40a240972cc49ef91f9f6c  research/checks/f8a_m505_m604.py
+a5f41748832793109eba360eb93b4530  research/checks/wf_f2.py
+fd3967f5d7eecc5c30f133c6e4235597  research/checks/wf.py
+6c9f320f15a401b5a5b25c46a6b09136  research/checks/h2_hard_selection_multilocus.py
+
+--- relaunch after post hoc 943e7e8 (Arm S wall cap 15.5 h)
+Fri Dec 11 04:30:17 PM UTC 2026
+ 09:30:17 up 1 day,  7:02,  2 users,  load average: 0.36, 0.81, 1.70
+Mem:           14872        3358        7420          14        4456       11513
+b6b6c8fbd3563fe1376a633ac8b48fc0  research/checks/f8f_m604_scale_load.py
+
+--- collected 2026-12-12 21:33 UTC to workstation (rsync); S main 65 tasks, finished 2026-12-12 00:59 UTC (55730 s), valid True; 0 processes on host
+aa266327654de8c916e8c749c9c0e7e7  f8f_S_main.jsonl
+f0a6f9763f0c2797542409829af2bde3  f8f_S_analysis.json
+b9bae8b6cc4b100c87dd09e42e287061  f8f_S_chain.out
+2750f272d004d93069b160ae1131d1d0  f8f_S_gate.json
+dda7136e7478206c940ab262352e9a35  f8f_S_hostsmoke.jsonl
+1e18d0f0bdc40d9ec99d004f2ccea71c  f8f_S_analysis_hostsmoke.json

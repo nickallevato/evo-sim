@@ -1,0 +1,137 @@
+validations {"VS1": true, "VS2_maxdiff": 2.220446049250313e-15, "VS2": true, "VL0": true}
+S hostsmoke: 19 tasks to run (0 done), nproc 6, drop_level 0, start 2026-12-11T08:15:02-0700
+done S|S03|line36.8|M20000|MU64 rep 0 cpu 561.0 s rss 297 MB
+done S|S10|line36.8|M20000|MU64 rep 0 cpu 707.8 s rss 253 MB
+done S|S10|line36.8|M20000|MU128 rep 0 cpu 1118.0 s rss 206 MB
+done S|S30|line36.8|M20000|MU64 rep 0 cpu 770.9 s rss 201 MB
+done S|SD|line36.8|M20000|MU64 rep 0 cpu 720.1 s rss 303 MB
+done S|SP|line1.5|M20000|MU64 rep 0 cpu 388.0 s rss 100 MB
+done S|S10|line36.8|M20000|MU256 rep 0 cpu 1914.2 s rss 293 MB
+done S|S03|line36.8|M20000|MU32 rep 0 cpu 422.2 s rss 184 MB
+done S|S10|line36.8|M20000|MU32 rep 0 cpu 515.0 s rss 337 MB
+done S|SN|free|M20000|MU64 rep 0 cpu 640.5 s rss 658 MB
+done S|S03|line36.8|M20000|MU16 rep 0 cpu 309.7 s rss 178 MB
+done S|S10|line36.8|M20000|MU16 rep 0 cpu 370.4 s rss 250 MB
+done S|SD|line36.8|M20000|MU32 rep 0 cpu 500.5 s rss 274 MB
+done S|S30|line36.8|M20000|MU32 rep 0 cpu 549.5 s rss 283 MB
+done S|SD|line36.8|M20000|MU16 rep 0 cpu 344.3 s rss 235 MB
+done S|S30|line36.8|M20000|MU16 rep 0 cpu 388.0 s rss 224 MB
+done S|S10|line36.8|M20000|MU8 rep 0 cpu 256.0 s rss 149 MB
+done S|S10|line36.8|M20000|MU512 rep 0 cpu 2967.6 s rss 371 MB
+done S|S10|line36.8|M20000|MU1024 rep 0 cpu 4345.8 s rss 597 MB
+S hostsmoke finished in 4347 s
+ARM S hostsmoke: valid True; families {'S10': ('S-X', 'S-D'), 'S03': ('S-U', 'S-D'), 'S30': ('S-X', 'S-X'), 'SD': ('S-X', 'S-X')}; SUM a SUM-0, b SUM-D; CC CC-C; crossing {'band': 'X-down', 'lo': 65.25, 'hi': 146.25, 'n_mid_star': 89.74031302649549}; SP day-band False; SN crit-band False
+  S|S03|line36.8|M20000|MU16         R 0.000 +- nan  n_mid 30  n_seg 271  cpu 0.09 h  rss 178 MB
+  S|S03|line36.8|M20000|MU32         R 0.000 +- nan  n_mid 64  n_seg 585  cpu 0.12 h  rss 184 MB
+  S|S03|line36.8|M20000|MU64         R 0.000 +- nan  n_mid 132  n_seg 1195  cpu 0.16 h  rss 297 MB
+  S|S10|line36.8|M20000|MU1024       R 0.350 +- nan  n_mid 5205  n_seg 20540  cpu 1.21 h  rss 597 MB
+  S|S10|line36.8|M20000|MU128        R 0.529 +- nan  n_mid 1007  n_seg 3732  cpu 0.31 h  rss 206 MB
+  S|S10|line36.8|M20000|MU16         R 0.347 +- nan  n_mid 146  n_seg 518  cpu 0.10 h  rss 250 MB
+  S|S10|line36.8|M20000|MU256        R 0.467 +- nan  n_mid 1895  n_seg 6972  cpu 0.53 h  rss 293 MB
+  S|S10|line36.8|M20000|MU32         R 0.568 +- nan  n_mid 280  n_seg 1062  cpu 0.14 h  rss 337 MB
+  S|S10|line36.8|M20000|MU512        R 0.426 +- nan  n_mid 3282  n_seg 12260  cpu 0.82 h  rss 371 MB
+  S|S10|line36.8|M20000|MU64         R 0.537 +- nan  n_mid 525  n_seg 1967  cpu 0.20 h  rss 253 MB
+  S|S10|line36.8|M20000|MU8          R 0.600 +- nan  n_mid 65  n_seg 238  cpu 0.07 h  rss 149 MB
+  S|S30|line36.8|M20000|MU16         R 0.826 +- nan  n_mid 121  n_seg 501  cpu 0.11 h  rss 224 MB
+  S|S30|line36.8|M20000|MU32         R 0.824 +- nan  n_mid 224  n_seg 968  cpu 0.15 h  rss 283 MB
+  S|S30|line36.8|M20000|MU64         R 0.677 +- nan  n_mid 384  n_seg 1638  cpu 0.21 h  rss 201 MB
+  S|SD|line36.8|M20000|MU16          R 0.797 +- nan  n_mid 88  n_seg 406  cpu 0.10 h  rss 235 MB
+  S|SD|line36.8|M20000|MU32          R 0.669 +- nan  n_mid 168  n_seg 765  cpu 0.14 h  rss 274 MB
+  S|SD|line36.8|M20000|MU64          R 0.721 +- nan  n_mid 308  n_seg 1446  cpu 0.20 h  rss 303 MB
+  S|SN|free|M20000|MU64              R 0.462 +- nan  n_mid 543  n_seg 1995  cpu 0.18 h  rss 658 MB
+  S|SP|line1.5|M20000|MU64           R 0.233 +- nan  n_mid 354  n_seg 1468  cpu 0.11 h  rss 100 MB
+PREDICTIONS: PS1=miss PS2=hit PS3=hit PS4=miss PS5=miss PS6=miss PS7=miss PS8=hit DAY-S(a)=miss CRIT-S(a)=miss DAY-S(b)=hit CRIT-S(b)=miss
+gate S: drop_level 0: 65 tasks, CPU 88.2 h, wall 14.85 h on 6 procs; max RSS 658 MB; fits False
+gate S: drop_level 1: 61 tasks, CPU 68.9 h, wall 11.60 h on 6 procs; max RSS 658 MB; fits False
+gate S: drop_level 2: 58 tasks, CPU 66.2 h, wall 11.11 h on 6 procs; max RSS 658 MB; fits False
+gate S: drop_level 3: 54 tasks, CPU 64.7 h, wall 10.89 h on 6 procs; max RSS 658 MB; fits False
+gate S: drop_level 0: 65 tasks, CPU 88.2 h, wall 14.85 h on 6 procs; max RSS 658 MB; fits True
+validations {"VS1": true, "VS2_maxdiff": 2.220446049250313e-15, "VS2": true, "VL0": true}
+S main: 65 tasks to run (0 done), nproc 6, drop_level 0, start 2026-12-11T09:30:44-0700
+done S|S10|line36.8|M20000|MU512 rep 1 cpu 13759.1 s rss 422 MB
+done S|S10|line36.8|M20000|MU512 rep 0 cpu 13831.7 s rss 428 MB
+done S|S10|line36.8|M20000|MU1024 rep 0 cpu 23964.4 s rss 624 MB
+done S|S10|line36.8|M20000|MU1024 rep 1 cpu 24143.9 s rss 611 MB
+done S|S10|line36.8|M20000|MU1024 rep 3 cpu 24432.1 s rss 623 MB
+done S|S10|line36.8|M20000|MU1024 rep 2 cpu 24629.0 s rss 600 MB
+done S|S03|line36.8|M20000|MU16 rep 0 cpu 3057.7 s rss 270 MB
+done S|S10|line36.8|M20000|MU512 rep 2 cpu 15848.9 s rss 371 MB
+done S|S03|line36.8|M20000|MU64 rep 0 cpu 6170.3 s rss 323 MB
+done S|S03|line36.8|M20000|MU64 rep 1 cpu 6051.8 s rss 250 MB
+done S|S10|line36.8|M20000|MU512 rep 3 cpu 16610.1 s rss 369 MB
+done S|S03|line36.8|M20000|MU64 rep 2 cpu 6086.9 s rss 227 MB
+done S|S03|line36.8|M20000|MU16 rep 1 cpu 3354.6 s rss 225 MB
+done S|S03|line36.8|M20000|MU16 rep 2 cpu 3383.7 s rss 273 MB
+done S|S03|line36.8|M20000|MU32 rep 0 cpu 3971.1 s rss 326 MB
+done S|S03|line36.8|M20000|MU32 rep 1 cpu 4030.7 s rss 303 MB
+done S|S03|line36.8|M20000|MU32 rep 2 cpu 3896.2 s rss 462 MB
+done S|S10|line36.8|M20000|MU256 rep 1 cpu 7713.2 s rss 277 MB
+done S|S10|line36.8|M20000|MU256 rep 0 cpu 8285.5 s rss 261 MB
+done S|S10|line36.8|M20000|MU128 rep 0 cpu 4786.3 s rss 236 MB
+done S|S10|line36.8|M20000|MU128 rep 1 cpu 4756.6 s rss 209 MB
+done S|S10|line36.8|M20000|MU256 rep 2 cpu 7838.7 s rss 274 MB
+done S|S10|line36.8|M20000|MU64 rep 0 cpu 2881.2 s rss 276 MB
+done S|S10|line36.8|M20000|MU256 rep 3 cpu 7837.4 s rss 267 MB
+done S|S10|line36.8|M20000|MU64 rep 1 cpu 2848.9 s rss 263 MB
+done S|S10|line36.8|M20000|MU128 rep 2 cpu 4574.6 s rss 207 MB
+done S|S10|line36.8|M20000|MU128 rep 3 cpu 4529.8 s rss 219 MB
+done S|S10|line36.8|M20000|MU64 rep 2 cpu 2839.1 s rss 264 MB
+done S|SD|line36.8|M20000|MU64 rep 1 cpu 2790.7 s rss 359 MB
+done S|SD|line36.8|M20000|MU64 rep 0 cpu 2827.5 s rss 257 MB
+done S|S10|line36.8|M20000|MU64 rep 3 cpu 2910.1 s rss 261 MB
+done S|SP|line1.5|M20000|MU64 rep 0 cpu 1507.9 s rss 97 MB
+done S|SP|line1.5|M20000|MU64 rep 1 cpu 1519.6 s rss 96 MB
+done S|SD|line36.8|M20000|MU64 rep 2 cpu 3012.0 s rss 301 MB
+done S|SP|line1.5|M20000|MU64 rep 2 cpu 1613.4 s rss 94 MB
+done S|S10|line36.8|M20000|MU8 rep 0 cpu 1406.3 s rss 196 MB
+done S|S10|line36.8|M20000|MU8 rep 1 cpu 1437.9 s rss 206 MB
+done S|S10|line36.8|M20000|MU8 rep 2 cpu 1417.8 s rss 215 MB
+done S|SN|free|M20000|MU64 rep 0 cpu 3233.5 s rss 679 MB
+done S|S10|line36.8|M20000|MU8 rep 3 cpu 1434.2 s rss 184 MB
+done S|SN|free|M20000|MU64 rep 1 cpu 3334.0 s rss 632 MB
+done S|SN|free|M20000|MU64 rep 2 cpu 3318.7 s rss 627 MB
+done S|S10|line36.8|M20000|MU32 rep 0 cpu 1949.7 s rss 233 MB
+done S|S10|line36.8|M20000|MU32 rep 1 cpu 1951.2 s rss 221 MB
+done S|S10|line36.8|M20000|MU32 rep 2 cpu 1936.2 s rss 334 MB
+done S|S10|line36.8|M20000|MU32 rep 3 cpu 1925.4 s rss 377 MB
+done S|SD|line36.8|M20000|MU32 rep 1 cpu 1873.0 s rss 285 MB
+done S|SD|line36.8|M20000|MU32 rep 0 cpu 1906.0 s rss 359 MB
+done S|S10|line36.8|M20000|MU16 rep 0 cpu 1368.0 s rss 269 MB
+done S|S10|line36.8|M20000|MU16 rep 1 cpu 1379.7 s rss 163 MB
+done S|S10|line36.8|M20000|MU16 rep 2 cpu 1389.9 s rss 244 MB
+done S|SD|line36.8|M20000|MU16 rep 0 cpu 1357.1 s rss 301 MB
+done S|S10|line36.8|M20000|MU16 rep 3 cpu 1367.5 s rss 234 MB
+done S|SD|line36.8|M20000|MU32 rep 2 cpu 1887.5 s rss 300 MB
+done S|SD|line36.8|M20000|MU16 rep 1 cpu 1350.7 s rss 252 MB
+done S|SD|line36.8|M20000|MU16 rep 2 cpu 1370.0 s rss 225 MB
+done S|S30|line36.8|M20000|MU32 rep 0 cpu 1433.3 s rss 275 MB
+done S|S30|line36.8|M20000|MU64 rep 0 cpu 2016.5 s rss 208 MB
+done S|S30|line36.8|M20000|MU64 rep 1 cpu 2013.7 s rss 223 MB
+done S|S30|line36.8|M20000|MU64 rep 2 cpu 2026.9 s rss 235 MB
+done S|S30|line36.8|M20000|MU32 rep 1 cpu 1377.4 s rss 331 MB
+done S|S30|line36.8|M20000|MU32 rep 2 cpu 1326.1 s rss 275 MB
+done S|S30|line36.8|M20000|MU16 rep 0 cpu 975.6 s rss 168 MB
+done S|S30|line36.8|M20000|MU16 rep 1 cpu 859.9 s rss 176 MB
+done S|S30|line36.8|M20000|MU16 rep 2 cpu 863.4 s rss 198 MB
+S main finished in 55730 s
+ARM S main: valid True; families {'S10': ('S-C', 'S-C'), 'S03': ('S-C', 'S-C'), 'S30': ('S-C', 'S-C'), 'SD': ('S-C', 'S-C')}; SUM a SUM-C, b SUM-C; CC CC-C; crossing {'band': 'X-same', 'lo': 2938.7916666666665, 'hi': 4692.375, 'n_mid_star': 3526.253264660819}; SP day-band True; SN crit-band True
+  S|S03|line36.8|M20000|MU16         R 0.973 +- 0.017  n_mid 141  n_seg 509  cpu 0.91 h  rss 273 MB
+  S|S03|line36.8|M20000|MU32         R 0.986 +- 0.035  n_mid 282  n_seg 1015  cpu 1.10 h  rss 462 MB
+  S|S03|line36.8|M20000|MU64         R 0.966 +- 0.005  n_mid 571  n_seg 2042  cpu 1.70 h  rss 323 MB
+  S|S10|line36.8|M20000|MU1024       R 0.412 +- 0.002  n_mid 4692  n_seg 20297  cpu 6.75 h  rss 624 MB
+  S|S10|line36.8|M20000|MU128        R 0.812 +- 0.003  n_mid 961  n_seg 3808  cpu 1.29 h  rss 236 MB
+  S|S10|line36.8|M20000|MU16         R 0.926 +- 0.010  n_mid 129  n_seg 518  cpu 0.38 h  rss 269 MB
+  S|S10|line36.8|M20000|MU256        R 0.695 +- 0.002  n_mid 1727  n_seg 6947  cpu 2.20 h  rss 277 MB
+  S|S10|line36.8|M20000|MU32         R 0.937 +- 0.010  n_mid 267  n_seg 1043  cpu 0.54 h  rss 377 MB
+  S|S10|line36.8|M20000|MU512        R 0.556 +- 0.002  n_mid 2939  n_seg 12128  cpu 4.17 h  rss 428 MB
+  S|S10|line36.8|M20000|MU64         R 0.892 +- 0.007  n_mid 508  n_seg 2005  cpu 0.80 h  rss 276 MB
+  S|S10|line36.8|M20000|MU8          R 0.983 +- 0.006  n_mid 69  n_seg 270  cpu 0.40 h  rss 215 MB
+  S|S30|line36.8|M20000|MU16         R 0.876 +- 0.008  n_mid 122  n_seg 508  cpu 0.25 h  rss 198 MB
+  S|S30|line36.8|M20000|MU32         R 0.780 +- 0.007  n_mid 221  n_seg 930  cpu 0.38 h  rss 331 MB
+  S|S30|line36.8|M20000|MU64         R 0.653 +- 0.004  n_mid 383  n_seg 1634  cpu 0.56 h  rss 235 MB
+  S|SD|line36.8|M20000|MU16          R 0.958 +- 0.022  n_mid 120  n_seg 485  cpu 0.38 h  rss 301 MB
+  S|SD|line36.8|M20000|MU32          R 0.871 +- 0.017  n_mid 221  n_seg 909  cpu 0.52 h  rss 359 MB
+  S|SD|line36.8|M20000|MU64          R 0.823 +- 0.003  n_mid 399  n_seg 1685  cpu 0.80 h  rss 359 MB
+  S|SN|free|M20000|MU64              R 0.948 +- 0.023  n_mid 534  n_seg 2075  cpu 0.92 h  rss 679 MB
+  S|SP|line1.5|M20000|MU64           R 0.419 +- 0.002  n_mid 323  n_seg 1472  cpu 0.43 h  rss 97 MB
+PREDICTIONS: PS1=hit PS2=hit PS3=hit PS4=hit PS5=hit PS6=hit PS7=hit PS8=hit DAY-S(a)=miss CRIT-S(a)=hit DAY-S(b)=miss CRIT-S(b)=hit
