@@ -1,0 +1,5 @@
+F8f Arm L N 1e4 extension (post hoc, NOT blind; script 3e3ab0f... per 3e3ab0f commit), builder, ext-exit 0 at 2026-12-11T23:35:57Z; builder overwrote f8f_L_{main,analysis,gate} in place; collected here renamed f8f_L_ext_*; files of record for the registered Arm L stay the 2909ac4 files (= builder *_dl1 copies). md5:
+5c1cac25e0d0b959f932aa3a67eb2daf  f8f_L_ext_main.jsonl
+d53e4ec6e7c9d20526a856ea9d875362  f8f_L_ext_analysis.json
+9fb1a55913d44b904304eacd8dcb398c  f8f_L_ext_gate.json
+f2534ca3b25dae6b72c70d9dd89fa198  f8f_L_ext.out

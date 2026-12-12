@@ -1,0 +1,66 @@
+Fri Dec 11 18:36:42 UTC 2026
+gate L: drop_level 0: 718 tasks, CPU 50.6 h, wall 8.43 h on 6 procs; max RSS 240 MB; fits True
+validations {"VS1": true, "VS2_maxdiff": 2.220446049250313e-15, "VS2": true, "VL0": true}
+L main: 42 tasks to run (676 done), nproc 6, drop_level 0, start 2026-12-11T13:37:07-0500
+done L|line36.8|N10000|Re2|inf|k10 rep 2 cpu 310.9 s rss 254 MB
+done L|line36.8|N10000|Re2|inf|k9 rep 1 cpu 347.1 s rss 243 MB
+done L|line36.8|N10000|Re2|inf|k9 rep 2 cpu 367.4 s rss 254 MB
+done L|line36.8|N10000|Re2|inf|k10 rep 1 cpu 722.4 s rss 342 MB
+done L|line36.8|N10000|Re2|inf|k8 rep 1 cpu 546.3 s rss 360 MB
+done L|line36.8|N10000|Re2|inf|k8 rep 0 cpu 666.9 s rss 349 MB
+done L|line36.8|N10000|Re2|inf|k10 rep 0 cpu 1155.7 s rss 348 MB
+done L|line36.8|N10000|Re2|inf|k9 rep 0 cpu 3639.2 s rss 366 MB
+done L|line36.8|N10000|Re2|inf|k8 rep 2 cpu 4371.2 s rss 410 MB
+done L|line36.8|N10000|Re2|inf|k7 rep 0 cpu 4944.8 s rss 394 MB
+done L|line36.8|N10000|Re2|inf|k7 rep 1 cpu 4888.0 s rss 408 MB
+done L|free|N10000|Re2|inf|k10 rep 0 cpu 155.3 s rss 276 MB
+done L|line36.8|N10000|Re2|inf|k7 rep 2 cpu 4877.0 s rss 400 MB
+done L|free|N10000|Re2|inf|k10 rep 1 cpu 86.4 s rss 198 MB
+done L|free|N10000|Re2|inf|k10 rep 2 cpu 90.7 s rss 200 MB
+done L|line36.8|N10000|Re2|inf|k6 rep 0 cpu 4846.1 s rss 389 MB
+done L|free|N10000|Re2|inf|k9 rep 0 cpu 1825.0 s rss 344 MB
+done L|free|N10000|Re2|inf|k9 rep 1 cpu 573.8 s rss 322 MB
+done L|line36.8|N10000|Re2|inf|k6 rep 1 cpu 4790.7 s rss 365 MB
+done L|free|N10000|Re2|inf|k9 rep 2 cpu 615.5 s rss 297 MB
+done L|line36.8|N10000|Re2|inf|k6 rep 2 cpu 4805.6 s rss 381 MB
+done L|line36.8|N10000|Re2|inf|k5 rep 0 cpu 4422.1 s rss 315 MB
+done L|line36.8|N10000|Re2|inf|k5 rep 1 cpu 4460.0 s rss 316 MB
+done L|line36.8|N10000|Re2|inf|k5 rep 2 cpu 4415.0 s rss 321 MB
+done L|free|N10000|Re2|inf|k8 rep 0 cpu 2224.3 s rss 322 MB
+done L|free|N10000|Re2|inf|k8 rep 1 cpu 2233.8 s rss 286 MB
+done L|free|N10000|Re2|inf|k8 rep 2 cpu 2438.6 s rss 290 MB
+done L|line36.8|N10000|Re2|inf|k4 rep 0 cpu 4374.4 s rss 283 MB
+done L|line36.8|N10000|Re2|inf|k4 rep 1 cpu 4497.2 s rss 288 MB
+done L|line36.8|N10000|Re2|inf|k4 rep 2 cpu 4386.1 s rss 292 MB
+done L|free|N10000|Re2|inf|k7 rep 0 cpu 1451.1 s rss 238 MB
+done L|free|N10000|Re2|inf|k6 rep 0 cpu 2362.5 s rss 237 MB
+done L|free|N10000|Re2|inf|k7 rep 1 cpu 2959.6 s rss 283 MB
+done L|free|N10000|Re2|inf|k7 rep 2 cpu 3225.4 s rss 286 MB
+done L|free|N10000|Re2|inf|k6 rep 1 cpu 2587.4 s rss 249 MB
+done L|free|N10000|Re2|inf|k5 rep 0 cpu 2291.4 s rss 201 MB
+done L|free|N10000|Re2|inf|k6 rep 2 cpu 2781.6 s rss 242 MB
+done L|free|N10000|Re2|inf|k5 rep 1 cpu 2266.8 s rss 200 MB
+done L|free|N10000|Re2|inf|k4 rep 1 cpu 1652.5 s rss 181 MB
+done L|free|N10000|Re2|inf|k5 rep 2 cpu 2242.0 s rss 202 MB
+done L|free|N10000|Re2|inf|k4 rep 0 cpu 1806.7 s rss 203 MB
+done L|free|N10000|Re2|inf|k4 rep 2 cpu 1683.3 s rss 188 MB
+L main finished in 17930 s
+ARM L main: valid True; MAP L-N (pairs {'N1000|R2|inf': {'d': -1, 'testable': True}, 'N1000|Re|inf': {'d': 0, 'testable': True}, 'N1000|R3|inf': {'d': 0, 'testable': True}, 'N1000|Re2|inf': {'d': -1, 'testable': True}, 'N1000|R2|sv0.5': {'d': -1, 'testable': True}, 'N1000|Re2|sv0.5': {'d': 0, 'testable': True}, 'N10000|Re2|inf': {'d': 1, 'testable': True}}); ctrl d 3; LOC {'2': {'a': 'C-below', 'b': 'C-in', 'd_a': 'C-below'}, 'e': {'a': 'C-below', 'b': 'C-in', 'd_a': 'C-below'}, '3': {'a': 'C-below', 'b': 'C-in', 'd_a': 'C-below'}, 'e2': {'a': 'C-in', 'b': 'C-in', 'd_a': 'C-in'}}; S61 H6-D rho [0.9453966666666668, 1.2939341666666666, 0.7408558333333333, 1.4172900000000002]
+  free|N1000|R2|inf          {'kstar': 3, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.078125, 'n_mid': 32.02583333333333, 'n_seg': 79.603, 'n_open': 79.603, 'L': 0.5333444693559833, 'minfrac': 0.9413789999999999}
+  free|N1000|Re|inf          {'kstar': 5, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.12207, 'n_mid': 51.913333333333334, 'n_seg': 131.67233333333334, 'n_open': 131.67233333333334, 'L': 0.8929780961160629, 'minfrac': 0.934512}
+  free|N1000|R3|inf          {'kstar': 6, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.152588, 'n_mid': 62.36555555555555, 'n_seg': 150.07555555555555, 'n_open': 150.07555555555555, 'L': 1.013239110317926, 'minfrac': 0.8402256666666669}
+  free|N1000|Re2|inf         {'kstar': 8, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.238419, 'n_mid': 100.28416666666668, 'n_seg': 255.582, 'n_open': 255.582, 'L': 1.7266936901301813, 'minfrac': 0.9999896666666667}
+  free|N1000|R2|sv0.5        {'kstar': 2, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.0625, 'n_mid': 27.5325, 'n_seg': 67.39975, 'n_open': 75.63833333333334, 'L': 0.5324179188735506, 'minfrac': 1.0}
+  free|N1000|Re2|sv0.5       {'kstar': 8, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.238419, 'n_mid': 100.34555555555555, 'n_seg': 239.90966666666668, 'n_open': 269.1898888888889, 'L': 1.8888789194478506, 'minfrac': 0.9486989999999993}
+  free|N10000|Re2|inf        {'kstar': 8, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.238419, 'n_mid': 100.27333333333333, 'n_seg': 301.9848888888889, 'n_open': 301.9848888888889, 'L': 1.880120694380554, 'minfrac': 0.7236848666666678}
+  line36.8|N1000|R2|inf      {'kstar': 4, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.097656, 'n_mid': 39.2, 'n_seg': 94.53966666666668, 'n_open': 94.53966666666668, 'L': 0.6369036387301272, 'minfrac': 0.891721666666668}
+  line36.8|N1000|Re|inf      {'kstar': 5, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.12207, 'n_mid': 51.321666666666665, 'n_seg': 129.39341666666667, 'n_open': 129.39341666666667, 'L': 0.8896599308766792, 'minfrac': 0.9091946666666666}
+  line36.8|N1000|R3|inf      {'kstar': 6, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.152588, 'n_mid': 61.215, 'n_seg': 148.17116666666666, 'n_open': 148.17116666666666, 'L': 1.0032762895378953, 'minfrac': 0.8789666666666663}
+  line36.8|N1000|Re2|inf     {'kstar': 9, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.298023, 'n_mid': 120.99888888888889, 'n_seg': 283.458, 'n_open': 283.458, 'L': 1.9329942857331446, 'minfrac': 0.8159766666666677}
+  line36.8|N1000|R2|sv0.5    {'kstar': 3, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.078125, 'n_mid': 34.120000000000005, 'n_seg': 80.09733333333332, 'n_open': 89.60908333333333, 'L': 0.621071938948969, 'minfrac': 0.9361103333333334}
+  line36.8|N1000|Re2|sv0.5   {'kstar': 8, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.238419, 'n_mid': 98.1375, 'n_seg': 234.89425, 'n_open': 264.1536666666667, 'L': 1.8641238648894776, 'minfrac': 0.8941083333333333}
+  line36.8|N10000|Re2|inf    {'kstar': 7, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.190735, 'n_mid': 87.9211111111111, 'n_seg': 295.7163333333333, 'n_open': 295.7163333333333, 'L': 1.8179624123251574, 'minfrac': 0.8994278999999993}
+  clonal|N1000|Re2|inf       {'kstar': 5, 'status': 'in', 'nonmonotone': False, 'lam_star': 0.12207, 'n_mid': 39.52666666666667, 'n_seg': 219.95833333333334, 'n_open': 219.95833333333334, 'L': 1.9798110425230417, 'minfrac': 0.5760306666666674}
+PREDICTIONS: PL1=hit PL2=hit PL3=hit PL4=hit PL5=hit PL6=hit PL7=miss DAY-L=miss DAY-61=hit CRIT-L=hit CRIT-61=no prediction
+ext-exit 0
+Fri Dec 11 23:35:57 UTC 2026
