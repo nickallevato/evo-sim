@@ -1,12 +1,14 @@
 ---
 name: republish-board
-description: Republish the evo-sim status board Artifact in place at its existing URL after a board patch. Use after research/tools/board/updN.py has been run and committed.
+description: Republish the evo-sim status board on GitHub Pages after a board patch. Use after research/tools/board/updN.py has been run and committed.
 ---
-# Republish the status board (same file, same URL)
 
-The board is `docs/research/status.html`, published privately as the Artifact "Probability Zero Audit": https://claude.ai/artifact/AsRA58LU6Uw174xPcUsdHL. The owner wants the same Artifact updated every time; never create a second one, never use `force`.
+# Republish the board (Pages, D-26)
 
-1. Confirm nothing published would be lost: the live page should equal the last committed version of the file before the new patch. `Artifact action=read url=<URL>` saves the live source locally; `diff <(tail -n +2 <saved copy>) <(git show <commit before patch>:docs/research/status.html)` should show only the hosting wrapper's closing lines.
-2. The Artifact tool refuses to publish until every line of the saved live copy has been Read. That is about 50,000 tokens (two lines are long base64 data URIs). **Delegate it to a fresh `operator` agent** with these instructions: read the artifact; Read the saved copy completely in chunks of about 60 lines (limit 1 for any oversize line); Read `docs/research/status.html` completely; check it holds no credentials or private data; publish with `file_path`, `url` and a short `label`, passing no `icon`, `title`, `capabilities` or `force`; on refusal do what the refusal says and retry at most twice; report the version string.
-3. The page stays private. Sharing is the owner's action.
-4. Ask the publishing agent to list any stale numbers it noticed on the page; fix them in the next `updN.py`, not by hand.
+The board is `docs/research/status.html`. GitHub Pages serves it from `master` `/docs` at https://nickallevato.github.io/evo-sim/research/status.html. The claude.ai Artifact is abandoned and is not updated again (AGENTS.md).
+
+1. Write `research/tools/board/upd<N+1>.py` against the current files of record: counts from `research/checks/lint_research.py` output (scoped values split), the reading-dependent count from `research/tools/rd_count.py`, REVIEW.md numbers. Never take numbers from memory.
+2. Run it, then `research/tools/board/scope_guard.py`. It must exit 0 (B-R21 / B-R28): a scoped verdict must carry its scope, and no value may be pulled back to `pending`. Check the new REVIEW lines it prints by hand.
+3. Never publish a board written before a verdict field moved: rerun the patch if any claim file changed after it.
+4. Commit explicit paths (message in a file, `git commit -F`; `Gap:`, `Co-Authored-By:` and `Claude-Session:` as ONE final block). Push `origin research` and `origin research:master`.
+5. After about 3 minutes, check once that the Pages URL returns 200 and shows the new counts (`curl -s -o /dev/null -w '%{http_code}'`, then grep the page for the new review number). Do not poll.
