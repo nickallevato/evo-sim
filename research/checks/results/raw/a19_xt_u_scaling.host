@@ -1,0 +1,11 @@
+na-workhorse.allevato.io
+Sat Dec 12 10:33:01 PM UTC 2026
+A19 main; commits dcbad38 + post hoc 10c9008; 6 workers; research/.venv/bin/python -I research/checks/a19_xt_u_scaling.py
+dcea547f663589c3019482a07f21a154  research/checks/a19_xt_u_scaling.py
+dceff1ec8de71a5f8769e986dc22ce49  research/checks/xt_cross_tool.py
+fd3967f5d7eecc5c30f133c6e4235597  research/checks/wf.py
+a0dbba44c60a8ca958d12a8031d60e59  research/checks/wf2.py
+ 15:33:01 up 2 days, 13:05,  3 users,  load average: 0.90, 0.45, 0.32
+--- finished Sat Dec 12 10:35:00 PM UTC 2026 (collected by lead)
+7ca7b4f0ea08ea113a5ca02a71da4d96  a19_xt_u_scaling.out
+70609321c8988446ac3181a247d48728  a19_xt_u_scaling.json
