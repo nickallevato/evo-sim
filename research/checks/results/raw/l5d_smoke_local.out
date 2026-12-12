@@ -1,0 +1,24 @@
+bb73868cd6ecc81e1f46beb090ffc2f1  research/checks/l5d_day_s.py
+localsmoke: md5 ok at import; keys [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011]
+== reach (5a): neighbours 1e-3 and 3e-3 (L5c fix run), projection to 2e-3 (log-s weight 0.631 on 3e-3)
+  main Rd-S     1e-3 max U_B 0.02746 (Gazave hard; ci99 0.03204)  3e-3 0.9873 (Gazave standing; ci99 1.055)  -> 2e-3 proj 0.263 CRITIC
+  main Rd-P-fix 1e-3 max U_B 2.209e-05 (Gazave hard; ci99 2.79e-05)  3e-3 0.2071 (Gazave standing; ci99 0.2415)  -> 2e-3 proj 0.00708 CRITIC
+  main Rd-P-90  1e-3 max U_B 0.01335 (Gazave hard; ci99 0.01505)  3e-3 2.218 (Gazave standing; ci99 2.496)  -> 2e-3 proj 0.336 CRITIC
+  gy20 Rd-S     1e-3 max U_B 0.1414 (const1e4_gy20 hard; ci99 0.1667)  3e-3 7.261 (const1e4_gy20 hard; ci99 7.581)  -> 2e-3 proj 1.7 MIXED
+  gy20 Rd-P-fix 1e-3 max U_B 0.00125 (const1e4_gy20 hard; ci99 0.001511)  3e-3 0.923 (const1e4_gy20 hard; ci99 0.9807)  -> 2e-3 proj 0.0806 CRITIC
+  gy20 Rd-P-90  1e-3 max U_B 0.2036 (const1e4_gy20 hard; ci99 0.2209)  3e-3 29.74 (const1e4_gy20 hard; ci99 30.73)  -> 2e-3 proj 4.73 MIXED
+  PCB (S*, law-free) Gravel hard: 1e-3 0.0326, 3e-3 43.5 (DAY needs L_X >= 3 <= PCB)
+  PCB (S*, law-free) Nelson hard: 1e-3 4.89e-18, 3e-3 6.7e-07 (DAY needs L_X >= 3 <= PCB)
+== reach (5b): can more replicates settle 3e-3? (est +- 3 SE per cell and candidate, fix run)
+  main Rd-S     reachable labels ['CRITIC', 'MIXED']; governing Gazave standing v66|Z50 est 0.84 SE 0.088 (-1.8 SE from 1)
+  main Rd-P-fix reachable labels ['CRITIC']; governing Gazave standing Pz1 est 0.137 SE 0.0402 (-21.5 SE from 1)
+  main Rd-P-90  reachable labels ['CRITIC', 'MIXED']; governing Gazave standing Pz9 est 1.64 SE 0.338 (1.9 SE from 1)
+  gy20 Rd-S     reachable labels ['MIXED']; governing const1e4_gy20 hard v66|Z50 est 6.57 SE 0.402 (13.9 SE from 1)
+  gy20 Rd-P-fix reachable labels ['CRITIC', 'MIXED']; governing const1e4_gy20 hard Pz1 est 0.813 SE 0.065 (-2.9 SE from 1)
+  gy20 Rd-P-90  reachable labels ['MIXED']; governing const1e4_gy20 hard Pz9 est 26.9 SE 1.56 (16.6 SE from 1)
+  3e-3 settlement reachable by replicates: False (common label: none)
+  V-replay const1e4 hard s=0.002: kept 36, n_wc 2: identical
+  V-replay Gravel_gy20 standing s=0.002: kept 629, n_wc 9: identical
+  V-route (tiny): True 10.9s
+  end-to-end tiny cells (values discarded): {'const1e4_hard_s0.002': ('ok', 11.0, {'replay_meta': True, 'path': True, 'links': True}, 'route', True), 'Gravel_gy20_standing_s0.002': ('ok', 5.3, {'replay_meta': True, 'path': True, 'links': True}, 'route', True), 'analyse': 'ok'}
+localsmoke total 30.0s, peak RSS 144 MB

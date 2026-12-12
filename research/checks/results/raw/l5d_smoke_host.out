@@ -1,0 +1,127 @@
+hostsmoke: host builder.allevato.io, W 4, keys [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011]
+== reach (5a): neighbours 1e-3 and 3e-3 (L5c fix run), projection to 2e-3 (log-s weight 0.631 on 3e-3)
+  main Rd-S     1e-3 max U_B 0.02746 (Gazave hard; ci99 0.03204)  3e-3 0.9873 (Gazave standing; ci99 1.055)  -> 2e-3 proj 0.263 CRITIC
+  main Rd-P-fix 1e-3 max U_B 2.209e-05 (Gazave hard; ci99 2.79e-05)  3e-3 0.2071 (Gazave standing; ci99 0.2415)  -> 2e-3 proj 0.00708 CRITIC
+  main Rd-P-90  1e-3 max U_B 0.01335 (Gazave hard; ci99 0.01505)  3e-3 2.218 (Gazave standing; ci99 2.496)  -> 2e-3 proj 0.336 CRITIC
+  gy20 Rd-S     1e-3 max U_B 0.1414 (const1e4_gy20 hard; ci99 0.1667)  3e-3 7.261 (const1e4_gy20 hard; ci99 7.581)  -> 2e-3 proj 1.7 MIXED
+  gy20 Rd-P-fix 1e-3 max U_B 0.00125 (const1e4_gy20 hard; ci99 0.001511)  3e-3 0.923 (const1e4_gy20 hard; ci99 0.9807)  -> 2e-3 proj 0.0806 CRITIC
+  gy20 Rd-P-90  1e-3 max U_B 0.2036 (const1e4_gy20 hard; ci99 0.2209)  3e-3 29.74 (const1e4_gy20 hard; ci99 30.73)  -> 2e-3 proj 4.73 MIXED
+  PCB (S*, law-free) Gravel hard: 1e-3 0.0326, 3e-3 43.5 (DAY needs L_X >= 3 <= PCB)
+  PCB (S*, law-free) Nelson hard: 1e-3 4.89e-18, 3e-3 6.7e-07 (DAY needs L_X >= 3 <= PCB)
+== reach (5b): can more replicates settle 3e-3? (est +- 3 SE per cell and candidate, fix run)
+  main Rd-S     reachable labels ['CRITIC', 'MIXED']; governing Gazave standing v66|Z50 est 0.84 SE 0.088 (-1.8 SE from 1)
+  main Rd-P-fix reachable labels ['CRITIC']; governing Gazave standing Pz1 est 0.137 SE 0.0402 (-21.5 SE from 1)
+  main Rd-P-90  reachable labels ['CRITIC', 'MIXED']; governing Gazave standing Pz9 est 1.64 SE 0.338 (1.9 SE from 1)
+  gy20 Rd-S     reachable labels ['MIXED']; governing const1e4_gy20 hard v66|Z50 est 6.57 SE 0.402 (13.9 SE from 1)
+  gy20 Rd-P-fix reachable labels ['CRITIC', 'MIXED']; governing const1e4_gy20 hard Pz1 est 0.813 SE 0.065 (-2.9 SE from 1)
+  gy20 Rd-P-90  reachable labels ['MIXED']; governing const1e4_gy20 hard Pz9 est 26.9 SE 1.56 (16.6 SE from 1)
+  3e-3 settlement reachable by replicates: False (common label: none)
+  V-keys: 38 C1a jsons, PH-2 figures within 0.1%: True
+  V-replay const1e4 hard s=0.002: kept 697, n_wc 65: identical
+  V-replay const1e4 standing s=0.002: kept 676, n_wc 21: identical
+  V-replay Nelson hard s=0.002: kept 735, n_wc 2: identical
+  V-replay Gravel standing s=0.002: kept 684, n_wc 15: identical
+  V-neutral r=0: mean 0.4984 (f0 0.50) ok; var 0.04542 vs WF 0.04534 ok
+  V-neutral r=0.01: mean 0.4991 (f0 0.50) ok; var 0.04587 vs WF 0.04534 ok
+  V-LD: mean D_T 0.1308 vs (1-r)^T 0.1326 ok; r = 0 tracking ok
+  V-cond[0] z=0.05 dir +1: kept 93, empirical 0.0000, PCB mean bound 0.9679 ok
+  V-cond[0] z=0.05 dir -1: kept 93, empirical 0.2473, PCB mean bound 0.9679 ok
+  V-cond[0] z=0.05 TB (unconditioned bound) on kept: 0.9355 vs 0.9512 held
+  V-cond[0] z=0.10 dir +1: kept 93, empirical 0.0000, PCB mean bound 0.8776 ok
+  V-cond[0] z=0.10 dir -1: kept 93, empirical 0.1720, PCB mean bound 0.8776 ok
+  V-cond[0] z=0.10 TB (unconditioned bound) on kept: 0.9032 vs 0.8187 held
+  V-cond[0] z=0.15 dir +1: kept 93, empirical 0.0000, PCB mean bound 0.7455 ok
+  V-cond[0] z=0.15 dir -1: kept 93, empirical 0.0860, PCB mean bound 0.7455 ok
+  V-cond[0] z=0.15 TB (unconditioned bound) on kept: 0.8172 vs 0.6376 exceeded
+  V-cond[0] z=0.20 dir +1: kept 93, empirical 0.0000, PCB mean bound 0.5935 ok
+  V-cond[0] z=0.20 dir -1: kept 93, empirical 0.0645, PCB mean bound 0.5935 ok
+  V-cond[0] z=0.20 TB (unconditioned bound) on kept: 0.7527 vs 0.4493 exceeded
+  V-cond[0] z=0.30 dir +1: kept 93, empirical 0.0000, PCB mean bound 0.3100 ok
+  V-cond[0] z=0.30 dir -1: kept 93, empirical 0.0215, PCB mean bound 0.3100 ok
+  V-cond[0] z=0.30 TB (unconditioned bound) on kept: 0.4731 vs 0.1653 exceeded
+  V-cond[0] teeth (TB must fail on kept paths): ok
+  V-cond[1] z=0.05 dir +1: kept 6617, empirical 0.0482, PCB mean bound 0.9277 ok
+  V-cond[1] z=0.05 dir -1: kept 6617, empirical 0.1925, PCB mean bound 0.9277 ok
+  V-cond[1] z=0.05 TB (unconditioned bound) on kept: 0.4490 vs 0.9200 held
+  V-cond[1] z=0.10 dir +1: kept 6617, empirical 0.0103, PCB mean bound 0.7407 ok
+  V-cond[1] z=0.10 dir -1: kept 6617, empirical 0.0657, PCB mean bound 0.7407 ok
+  V-cond[1] z=0.10 TB (unconditioned bound) on kept: 0.2391 vs 0.7165 held
+  V-cond[1] z=0.15 dir +1: kept 6617, empirical 0.0009, PCB mean bound 0.5092 ok
+  V-cond[1] z=0.15 dir -1: kept 6617, empirical 0.0224, PCB mean bound 0.5092 ok
+  V-cond[1] z=0.15 TB (unconditioned bound) on kept: 0.0916 vs 0.4724 held
+  V-cond[1] z=0.20 dir +1: kept 6617, empirical 0.0002, PCB mean bound 0.3015 ok
+  V-cond[1] z=0.20 dir -1: kept 6617, empirical 0.0056, PCB mean bound 0.3015 ok
+  V-cond[1] z=0.20 TB (unconditioned bound) on kept: 0.0251 vs 0.2636 held
+  V-cond[1] z=0.30 dir +1: kept 6617, empirical 0.0000, PCB mean bound 0.0677 ok
+  V-cond[1] z=0.30 dir -1: kept 6617, empirical 0.0000, PCB mean bound 0.0677 ok
+  V-cond[1] z=0.30 TB (unconditioned bound) on kept: 0.0000 vs 0.0498 held
+  V-cond[2] z=0.05 dir +1: kept 111, empirical 0.0811, PCB mean bound 0.9673 ok
+  V-cond[2] z=0.05 dir -1: kept 111, empirical 0.0901, PCB mean bound 0.9673 ok
+  V-cond[2] z=0.05 TB (unconditioned bound) on kept: 0.1622 vs 0.9512 held
+  V-cond[2] z=0.10 dir +1: kept 111, empirical 0.0541, PCB mean bound 0.8755 ok
+  V-cond[2] z=0.10 dir -1: kept 111, empirical 0.0450, PCB mean bound 0.8755 ok
+  V-cond[2] z=0.10 TB (unconditioned bound) on kept: 0.1261 vs 0.8187 held
+  V-cond[2] z=0.15 dir +1: kept 111, empirical 0.0270, PCB mean bound 0.7416 ok
+  V-cond[2] z=0.15 dir -1: kept 111, empirical 0.0270, PCB mean bound 0.7416 ok
+  V-cond[2] z=0.15 TB (unconditioned bound) on kept: 0.0811 vs 0.6376 held
+  V-cond[2] z=0.20 dir +1: kept 111, empirical 0.0180, PCB mean bound 0.5881 ok
+  V-cond[2] z=0.20 dir -1: kept 111, empirical 0.0180, PCB mean bound 0.5881 ok
+  V-cond[2] z=0.20 TB (unconditioned bound) on kept: 0.0360 vs 0.4493 held
+  V-cond[2] z=0.30 dir +1: kept 111, empirical 0.0000, PCB mean bound 0.3036 ok
+  V-cond[2] z=0.30 dir -1: kept 111, empirical 0.0000, PCB mean bound 0.3036 ok
+  V-cond[2] z=0.30 TB (unconditioned bound) on kept: 0.0000 vs 0.1653 held
+  V-cond2[0] kept 108: pooled 0.1795 vs two-date bound 1.058 (mean diff -0.879, 3 SE 0.0698) held
+  V-cond2[0] kept 108: pooled 0.1795 vs one-date bound 0.0583 (mean diff 0.121, 3 SE 0.0698) exceeded
+  V-cond2[0] teeth (one-date form must fail): ok
+  V-cond2[1] kept 6643: pooled 0.0007874 vs two-date bound 0.2048 (mean diff -0.204, 3 SE 0.00213) held
+  V-cond2[1] kept 6643: pooled 0.0007874 vs one-date bound 0.02438 (mean diff -0.0236, 3 SE 0.00195) held
+  V-cond2[2] kept 104: pooled 0.01113 vs two-date bound 0.7736 (mean diff -0.763, 3 SE 0.116) held
+  V-cond2[2] kept 104: pooled 0.01113 vs one-date bound 0.08836 (mean diff -0.0772, 3 SE 0.04) held
+  V-cond2 (two-date bound, post hoc C-1): PASS
+pre-run validations (reduced replicates): {'V-keys': True, 'V-route': True, 'V-neutral': True, 'V-LD': True, 'V-cond': True}; secs {'V-keys': 0.0, 'V-route': 24.1, 'V-neutral': 0.7, 'V-LD': 0.1, 'V-cond': 1.9}
+  V-tab v62|Z50: monotone True, sup >= value True
+  V-tab v66|Z50: monotone True, sup >= value True
+  V-tab blog|B10: monotone True, sup >= value True
+tables + V-tab 3.7s: True
+done {"cell": "Gazave_hard_s0.002", "wall": 14.9, "secs": {"pass1": 3.88, "pcb": 0.02, "pass2": 3.89, "sim": 3.11, "win": 0.44, "values": 0.21, "total": 11.59}, "rss_mb": 159.3, "snp_gens": 33836081, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 3.3, "ratio_pass": 1.18}
+stage {"cell": "Gazave_hard_s0.002", "stage_c": 6.3, "route_meta": true}
+done {"cell": "Gravel_hard_s0.002", "wall": 15.0, "secs": {"pass1": 3.55, "pcb": 0.02, "pass2": 3.89, "sim": 3.52, "win": 0.45, "values": 0.21, "total": 11.7}, "rss_mb": 159.0, "snp_gens": 35682007, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 3.31, "ratio_pass": 1.07}
+stage {"cell": "Gravel_hard_s0.002", "stage_c": 6.4, "route_meta": true}
+done {"cell": "Nelson_standing_s0.002", "wall": 16.9, "secs": {"pass1": 5.62, "pcb": 0.09, "pass2": 5.72, "sim": 0.24, "win": 0.11, "values": 0.11, "total": 11.96}, "rss_mb": 252.8, "snp_gens": 1352612, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 4.91, "ratio_pass": 1.14}
+stage {"cell": "Nelson_standing_s0.002", "stage_c": 11.8, "route_meta": true}
+done {"cell": "Nelson_hard_s0.002", "wall": 23.1, "secs": {"pass1": 6.05, "pcb": 0.03, "pass2": 6.92, "sim": 3.46, "win": 0.48, "values": 0.22, "total": 17.21}, "rss_mb": 163.7, "snp_gens": 34435281, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 5.85, "ratio_pass": 1.03}
+stage {"cell": "Nelson_hard_s0.002", "stage_c": 9.3, "route_meta": true}
+done {"cell": "Gravel_gy20_hard_s0.002", "wall": 14.0, "secs": {"pass1": 3.08, "pcb": 0.02, "pass2": 3.43, "sim": 3.66, "win": 0.67, "values": 0.26, "total": 11.16}, "rss_mb": 159.0, "snp_gens": 38489946, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 2.82, "ratio_pass": 1.09}
+stage {"cell": "Gravel_gy20_hard_s0.002", "stage_c": 5.4, "route_meta": true}
+done {"cell": "const1e4_hard_s0.002", "wall": 15.6, "secs": {"pass1": 3.62, "pcb": 0.02, "pass2": 4.0, "sim": 3.85, "win": 0.48, "values": 0.21, "total": 12.23}, "rss_mb": 159.5, "snp_gens": 36290560, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 3.35, "ratio_pass": 1.08}
+stage {"cell": "const1e4_hard_s0.002", "stage_c": 6.5, "route_meta": true}
+done {"cell": "const1e4_hard_s0.05", "wall": 16.1, "secs": {"pass1": 0.16, "pcb": 0.11, "pass2": 0.2, "sim": 4.76, "win": 5.5, "values": 3.06, "total": 15.94}, "rss_mb": 237.3, "snp_gens": 79177814, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 0.13, "ratio_pass": 1.23}
+stage {"cell": "const1e4_hard_s0.05", "stage_c": 0.0, "route_meta": null}
+done {"cell": "Gazave_standing_s0.002", "wall": 2.3, "secs": {"pass1": 0.65, "pcb": 0.01, "pass2": 0.6, "sim": 0.29, "win": 0.14, "values": 0.07, "total": 1.8}, "rss_mb": 156.0, "snp_gens": 2424135, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 0.51, "ratio_pass": 1.27}
+stage {"cell": "Gazave_standing_s0.002", "stage_c": 3.1, "route_meta": true}
+done {"cell": "const1e4_hard_s0.1", "wall": 23.2, "secs": {"pass1": 0.13, "pcb": 0.55, "pass2": 0.16, "sim": 5.66, "win": 8.94, "values": 5.32, "total": 23.12}, "rss_mb": 297.5, "snp_gens": 114117453, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 0.11, "ratio_pass": 1.18}
+stage {"cell": "const1e4_hard_s0.1", "stage_c": 0.0, "route_meta": null}
+done {"cell": "Gravel_standing_s0.002", "wall": 2.6, "secs": {"pass1": 0.56, "pcb": 0.01, "pass2": 0.69, "sim": 0.43, "win": 0.22, "values": 0.1, "total": 2.06}, "rss_mb": 157.5, "snp_gens": 4372295, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 0.53, "ratio_pass": 1.06}
+stage {"cell": "Gravel_standing_s0.002", "stage_c": 3.2, "route_meta": true}
+done {"cell": "const1e4_standing_s0.002", "wall": 2.5, "secs": {"pass1": 0.65, "pcb": 0.01, "pass2": 0.65, "sim": 0.37, "win": 0.19, "values": 0.09, "total": 2.0}, "rss_mb": 156.6, "snp_gens": 3311934, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 0.53, "ratio_pass": 1.23}
+stage {"cell": "const1e4_standing_s0.002", "stage_c": 3.0, "route_meta": true}
+done {"cell": "const1e4_gy20_standing_s0.002", "wall": 2.8, "secs": {"pass1": 0.68, "pcb": 0.01, "pass2": 0.64, "sim": 0.48, "win": 0.28, "values": 0.11, "total": 2.23}, "rss_mb": 156.5, "snp_gens": 4618539, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 0.53, "ratio_pass": 1.28}
+stage {"cell": "const1e4_gy20_standing_s0.002", "stage_c": 2.7, "route_meta": true}
+done {"cell": "const1e4_gy20_hard_s0.002", "wall": 14.1, "secs": {"pass1": 3.13, "pcb": 0.02, "pass2": 3.58, "sim": 3.63, "win": 0.57, "values": 0.2, "total": 11.19}, "rss_mb": 158.8, "snp_gens": 35845091, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 2.95, "ratio_pass": 1.06}
+stage {"cell": "const1e4_gy20_hard_s0.002", "stage_c": 5.7, "route_meta": true}
+done {"cell": "Gravel_gy20_standing_s0.002", "wall": 8.2, "secs": {"pass1": 2.36, "pcb": 0.04, "pass2": 2.57, "sim": 0.6, "win": 0.33, "values": 0.14, "total": 6.08}, "rss_mb": 168.2, "snp_gens": 6786419, "checks": {"replay_meta": true, "path": true, "links": true}, "c1a_pass": 2.1, "ratio_pass": 1.12}
+stage {"cell": "Gravel_gy20_standing_s0.002", "stage_c": 6.2, "route_meta": true}
+smoke cells ok in 72.1s (W 4); children peak RSS 0 MB
+analyse code path on smoke cells (values discarded): ok
+anchors read from /tmp/l5d_hs/l5d_anchors.json (an earlier hostsmoke of this script)
+  anchor Nelson_hard_s0.002: full-size pass 1 1240.8s (C1a secs_l5 interpolated 1118.9), peak RSS 559 MB, kept 137996, entries 4e+08, passes 2
+  anchor Nelson_standing_s0.002: full-size pass 1 230.4s (C1a secs_l5 interpolated 490.0), peak RSS 957 MB, kept 190752, entries 2.88e+06, passes 3
+  anchor const1e4_hard_s0.002: full-size pass 1 196.2s (C1a secs_l5 interpolated 166.8), peak RSS 223 MB, kept 21120, entries 6.11e+07, passes 1
+anchors 0.0s
+cost W 4: makespan 1.27 h (x1.5: 1.90 h), CPU 3.7 h, projected peak RSS 6132 MB (limit 0.9 x 7.9 GB = 7110 MB), h 1.11, validations 38 s
+cost W 5: makespan 1.21 h (x1.5: 1.82 h), CPU 3.7 h, projected peak RSS 6542 MB (limit 0.9 x 7.9 GB = 7110 MB), h 1.11, validations 38 s
+cost W 6: makespan 1.21 h (x1.5: 1.82 h), CPU 3.7 h, projected peak RSS 6951 MB (limit 0.9 x 7.9 GB = 7110 MB), h 1.11, validations 38 s
+  per cell (s): {'const1e4_hard_s0.002': 914, 'const1e4_standing_s0.002': 170, 'Gravel_hard_s0.002': 893, 'Gravel_standing_s0.002': 266, 'Gazave_hard_s0.002': 899, 'Gazave_standing_s0.002': 128, 'Nelson_hard_s0.002': 4197, 'Nelson_standing_s0.002': 1211, 'const1e4_gy20_hard_s0.002': 806, 'const1e4_gy20_standing_s0.002': 148, 'Gravel_gy20_hard_s0.002': 782, 'Gravel_gy20_standing_s0.002': 207, 'const1e4_hard_s0.05': 1058, 'const1e4_hard_s0.1': 1592}
+  per cell RSS (MB, interpolated fix run): {'const1e4_hard_s0.002': 410, 'const1e4_standing_s0.002': 270, 'Gravel_hard_s0.002': 397, 'Gravel_standing_s0.002': 436, 'Gazave_hard_s0.002': 397, 'Gazave_standing_s0.002': 237, 'Nelson_hard_s0.002': 596, 'Nelson_standing_s0.002': 1936, 'const1e4_gy20_hard_s0.002': 380, 'const1e4_gy20_standing_s0.002': 279, 'Gravel_gy20_hard_s0.002': 355, 'Gravel_gy20_standing_s0.002': 399, 'const1e4_hard_s0.05': 1879, 'const1e4_hard_s0.1': 3377}
+hostsmoke ok, total 102.7s
+host run 3 script md5 334c971b65f791c278d2476405a1d21a (differs from the committed file in docstring section 8 only)
