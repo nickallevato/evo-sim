@@ -835,6 +835,7 @@ flowchart RL
   chk_D1["chk:D1: sequence-space spike: alternatives per needed change from RN…"]:::audit
   chk_F2["chk:F2: multi-locus interference"]:::audit
   chk_F8a["chk:F8a: F8a: M-604 soft S-C (reading (a) n_mid; S-U under n_seg, rea…"]:::audit
+  chk_F8f_S["chk:F8f-S: F8f Arm S: M-604 soft window at N = 1e4, S-C in every family…"]:::audit
   chk_G1["chk:G1: Bernoulli barrier: specific vs any, many-locus response"]:::audit
   chk_GAP04["chk:GAP04: Weissman–Barton finite-map limit vs F2 and human requirement…"]:::audit
   chk_H2_hard["chk:H2-hard: hard-selection multilocus treadmill"]:::audit
@@ -847,6 +848,7 @@ flowchart RL
   chk_G1 -.->|"undermines · partly"| Gc
   chk_GAP04 -.->|"undermines · partly"| Gc
   chk_F8a -.->|"undermines · partly"| Gc
+  chk_F8f_S -.->|"undermines · partly"| Gc
   E9 -->|"rebuts · partly"| G1a
   x_day_math_teacher ==>|"undercuts · partly"| G2a
   chk_RHclose_critics ==>|"undercuts · partly"| G2e
@@ -1172,7 +1174,7 @@ flowchart RL
 
 ## Other: objections to audit checks and unregistered items (part 3)
 
-Objections to chk:D15, chk:F1, chk:F1a-ext, chk:F1b, chk:F2, chk:F3a, chk:FM, chk:FMnull, chk:G2c, chk:GAP02, chk:GAP04, chk:GAP05.
+Objections to chk:D15, chk:F1, chk:F1a-ext, chk:F1b, chk:F2, chk:F3a, chk:F8f-S, chk:FM, chk:FMnull, chk:G2c, chk:GAP02, chk:GAP04.
 
 ```mermaid
 flowchart RL
@@ -1182,6 +1184,7 @@ flowchart RL
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
   F1a["F1a: Day: LTEE G_f is a throughput measurement; yet the Q&A divid…"]:::day
+  Gc["Gc: The active zone limits the pipeline to about 230 simultaneou…"]:::day
   ROOT_FM["ROOT-FM: Day, 'The Fourth Mechanism': substitution density along the …"]:::day
   chk_D15["chk:D15: Hössjer's regulatory waiting time (2021 model) swept over sp…"]:::audit
   chk_F1["chk:F1: latency vs throughput"]:::audit
@@ -1189,12 +1192,12 @@ flowchart RL
   chk_F1b["chk:F1b: in-transit fixation count measured directly (latency vs thro…"]:::audit
   chk_F2["chk:F2: multi-locus interference"]:::audit
   chk_F3a["chk:F3a: Zeng et al. 2021 s = 0.001: quotes, fidelity scan, latency a…"]:::audit
+  chk_F8f_S["chk:F8f-S: F8f Arm S: M-604 soft window at N = 1e4, S-C in every family…"]:::audit
   chk_FM["chk:FM: Day's mesas replicated on the T2T ape alignment against a he…"]:::audit
   chk_FMnull["chk:FMnull: neutral-null calibration of Day's 'more than 80 times more v…"]:::audit
   chk_G2c["chk:G2c: forward simulation of unlinked neutral diversity under sweep…"]:::audit
   chk_GAP02["chk:GAP02: sweep-scan detection window: expected detectable completed s…"]:::audit
   chk_GAP04["chk:GAP04: Weissman–Barton finite-map limit vs F2 and human requirement…"]:::audit
-  chk_GAP05["chk:GAP05: slightly deleterious fixations on the human lineage from a s…"]:::audit
   rev_R4_D15_correctness["rev:R4-D15-correctness: correctness review of Hössjer regulatory waiting time; load-…"]:::audit
   rev_R4_D15_steelman_critic["rev:R4-D15-steelman-critic: critic-side steelman review of Hössjer regulatory waiting ti…"]:::audit
   rev_R4_D15_steelman_day["rev:R4-D15-steelman-day: Day-side steelman review of Hössjer regulatory waiting time;…"]:::audit
@@ -1209,7 +1212,6 @@ flowchart RL
   rev_R4_FMnull_steelman_critic["rev:R4-FMnull-steelman-critic: review #79, critic-side steelman (FMnull); load-bearing tier"]:::audit
   rev_R4_FMnull_steelman_day["rev:R4-FMnull-steelman-day: review #78, Day-side steelman (FMnull); load-bearing tier"]:::audit
   rev_R4_G2c_combined["rev:R4-G2c-combined: combined review (correctness, Day-side and critic-side steel…"]:::audit
-  rev_R4_GAP05_combined["rev:R4-GAP05-combined: review #65, combined (GAP05); low-stakes tier"]:::audit
   rev_R4_GAPS_correctness["rev:R4-GAPS-correctness: review #6, correctness (GAP-04/07/02)"]:::audit
   rev_R4_GAPS_steelman_critic["rev:R4-GAPS-steelman-critic: review #6, critic-side steelman (GAP-04/07/02)"]:::audit
   rev_R4_GAPS_steelman_day["rev:R4-GAPS-steelman-day: review #6, Day-side steelman (GAP-04/07/02)"]:::audit
@@ -1225,6 +1227,7 @@ flowchart RL
   rev_R4_correctness ==>|"undercuts · upheld"| chk_F2
   rev_R4_steelman_day ==>|"undercuts · upheld"| chk_F2
   rev_R4_F3a_combined ==>|"undercuts · upheld"| chk_F3a
+  Gc ==>|"undercuts · partly"| chk_F8f_S
   ROOT_FM ==>|"undercuts · partly"| chk_FM
   rev_R4_FM_correctness ==>|"undercuts · upheld"| chk_FM
   rev_R4_FM_steelman_day ==>|"undercuts · upheld"| chk_FM
@@ -1240,13 +1243,11 @@ flowchart RL
   rev_R4_GAPS_steelman_day ==>|"undercuts · upheld"| chk_GAP02
   rev_R4_GAPS_steelman_critic ==>|"undercuts · upheld"| chk_GAP04
   rev_R4_GAPS_steelman_day ==>|"undercuts · upheld"| chk_GAP04
-  rev_R4_GAP05_combined ==>|"undercuts · partly"| chk_GAP05
-  rev_R4_GAP05_combined ==>|"undercuts · upheld"| chk_GAP05
 ```
 
 ## Other: objections to audit checks and unregistered items (part 4)
 
-Objections to chk:GAP07, chk:GAP07b, chk:GAP07c, chk:H, chk:H2-hard, chk:H3, chk:H5-int, chk:H8, chk:HF, chk:L1.
+Objections to chk:GAP05, chk:GAP07, chk:GAP07b, chk:GAP07c, chk:H, chk:H2-hard, chk:H3, chk:H5-int, chk:H8, chk:HF.
 
 ```mermaid
 flowchart RL
@@ -1256,6 +1257,7 @@ flowchart RL
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
   H5["H5: Hössjer: after scaling by mutation rate and genome length th…"]:::ally
+  chk_GAP05["chk:GAP05: slightly deleterious fixations on the human lineage from a s…"]:::audit
   chk_GAP07["chk:GAP07: indel/SV event counts from germline rates (k = μ) vs Day's b…"]:::audit
   chk_GAP07b["chk:GAP07b: direct count of divergence events from the UCSC hg38–panTro6…"]:::audit
   chk_GAP07c["chk:GAP07c: share of human–chimp divergent sites still polymorphic in hu…"]:::audit
@@ -1265,7 +1267,7 @@ flowchart RL
   chk_H5_int["chk:H5-int: H5 internal under the bound reading integrated: `holds`, sco…"]:::audit
   chk_H8["chk:H8: Haldane's 1/300 in Haldane's own regime (R 1.05-3, D measure…"]:::audit
   chk_HF["chk:HF: H follow-ups: soft-rate limit with hardness h, truncation (n…"]:::audit
-  chk_L1["chk:L1: human-chimp dN/dS on Ensembl one2one vs all knownCanonical g…"]:::audit
+  rev_R4_GAP05_combined["rev:R4-GAP05-combined: review #65, combined (GAP05); low-stakes tier"]:::audit
   rev_R4_GAP07b_correctness["rev:R4-GAP07b-correctness: review #8, correctness (GAP-07b)"]:::audit
   rev_R4_GAP07b_steelman_critic["rev:R4-GAP07b-steelman-critic: review #8, critic-side steelman (GAP-07b)"]:::audit
   rev_R4_GAP07b_steelman_day["rev:R4-GAP07b-steelman-day: review #8, Day-side steelman (GAP-07b)"]:::audit
@@ -1283,11 +1285,10 @@ flowchart RL
   rev_R4_HF_ph_combined["rev:R4-HF-ph-combined: review #69, combined review of HF post hoc run ph; low-stake…"]:::audit
   rev_R4_HF_steelman_critic["rev:R4-HF-steelman-critic: review #68, critic-side steelman of HF; load-bearing tier"]:::audit
   rev_R4_HF_steelman_day["rev:R4-HF-steelman-day: review #67, Day-side steelman of HF; load-bearing tier"]:::audit
-  rev_R4_L1_correctness["rev:R4-L1-correctness: correctness review of L1; load-bearing tier"]:::audit
-  rev_R4_L1_steelman_critic["rev:R4-L1-steelman-critic: critic-side steelman review of L1; load-bearing tier"]:::audit
-  rev_R4_L1_steelman_day["rev:R4-L1-steelman-day: Day-side steelman review of L1; load-bearing tier"]:::audit
   rev_R4_correctness["rev:R4-correctness: review #4, correctness"]:::audit
   rev_R4_new["rev:R4-new: review #4, new checks"]:::audit
+  rev_R4_GAP05_combined ==>|"undercuts · partly"| chk_GAP05
+  rev_R4_GAP05_combined ==>|"undercuts · upheld"| chk_GAP05
   rev_R4_GAPS_correctness ==>|"undercuts · upheld"| chk_GAP07
   chk_GAP07b -.->|"undermines · upheld"| chk_GAP07
   rev_R4_GAP07b_correctness ==>|"undercuts · upheld"| chk_GAP07b
@@ -1310,14 +1311,11 @@ flowchart RL
   rev_R4_HF_steelman_day ==>|"undercuts · upheld"| chk_HF
   rev_R4_HF_steelman_critic ==>|"undercuts · upheld"| chk_HF
   rev_R4_HF_ph_combined ==>|"undercuts · upheld"| chk_HF
-  rev_R4_L1_correctness ==>|"undercuts · upheld"| chk_L1
-  rev_R4_L1_steelman_day ==>|"undercuts · upheld"| chk_L1
-  rev_R4_L1_steelman_critic ==>|"undercuts · upheld"| chk_L1
 ```
 
 ## Other: objections to audit checks and unregistered items (part 5)
 
-Objections to chk:L1b, chk:L1c, chk:L2, chk:L3, chk:L5, chk:L6, chk:L7, chk:Q93close, chk:R2-term3-ratio, chk:RHclose, chk:RHclose-critics.
+Objections to chk:L1, chk:L1b, chk:L1c, chk:L2, chk:L3, chk:L5, chk:L6, chk:L7, chk:Q93close, chk:R2-term3-ratio, chk:RHclose, chk:RHclose-critics.
 
 ```mermaid
 flowchart RL
@@ -1327,6 +1325,7 @@ flowchart RL
   classDef literature fill:#a3a3a322,stroke:#a3a3a3,stroke-width:2px
   classDef audit fill:#22c55e22,stroke:#22c55e,stroke-width:2px
   C["C: European aDNA shows ~zero fixations from intermediate freque…"]:::day
+  chk_L1["chk:L1: human-chimp dN/dS on Ensembl one2one vs all knownCanonical g…"]:::audit
   chk_L1b["chk:L1b: T2T rerun of L1: GENCODE v35 CAT on hs1 against mPanTro3 (Ca…"]:::audit
   chk_L1c["chk:L1c: alignment method against human-chimp dN/dS (Day's protein-gu…"]:::audit
   chk_L2["chk:L2: L2: sourced proxies for human hardness h (route (a) populati…"]:::audit
@@ -1338,6 +1337,9 @@ flowchart RL
   chk_R2_term3_ratio["chk:R2-term3-ratio: R2 note comparing Term 3 with Haldane + d (7.7×, corrected t…"]:::audit
   chk_RHclose["chk:RHclose: the owner's 'remotely close' RH rule applied to Day's Q96 (C…"]:::audit
   chk_RHclose_critics["chk:RHclose-critics: the same rule applied to critic statements: Hancock RH-15 (H…"]:::audit
+  rev_R4_L1_correctness["rev:R4-L1-correctness: correctness review of L1; load-bearing tier"]:::audit
+  rev_R4_L1_steelman_critic["rev:R4-L1-steelman-critic: critic-side steelman review of L1; load-bearing tier"]:::audit
+  rev_R4_L1_steelman_day["rev:R4-L1-steelman-day: Day-side steelman review of L1; load-bearing tier"]:::audit
   rev_R4_L1b_correctness["rev:R4-L1b-correctness: review #70, correctness (L1b); load-bearing tier"]:::audit
   rev_R4_L1b_steelman_critic["rev:R4-L1b-steelman-critic: review #72, critic-side steelman (L1b); load-bearing tier"]:::audit
   rev_R4_L1b_steelman_day["rev:R4-L1b-steelman-day: review #71, Day-side steelman (L1b); load-bearing tier"]:::audit
@@ -1357,6 +1359,9 @@ flowchart RL
   rev_R4_RHclose_combined["rev:R4-RHclose-combined: review #62, combined (RHclose); low-stakes tier"]:::audit
   rev_R4_RHclose_critics_combined["rev:R4-RHclose-critics-combined: review #63, combined (RHclose-critics); low-stakes tier"]:::audit
   rev_R4_correctness["rev:R4-correctness: review #4, correctness"]:::audit
+  rev_R4_L1_correctness ==>|"undercuts · upheld"| chk_L1
+  rev_R4_L1_steelman_day ==>|"undercuts · upheld"| chk_L1
+  rev_R4_L1_steelman_critic ==>|"undercuts · upheld"| chk_L1
   rev_R4_L1b_correctness ==>|"undercuts · upheld"| chk_L1b
   rev_R4_L1b_steelman_day ==>|"undercuts · partly"| chk_L1b
   rev_R4_L1b_steelman_critic ==>|"undercuts · partly"| chk_L1b
@@ -1444,7 +1449,7 @@ This uses grounded semantics (Dung 1995): an argument is *accepted* when every a
 | day (102) | 39 / 61 / 2 | 70 / 32 / 0 | 44 / 57 / 1 |
 | ally (13) | 2 / 11 / 0 | 10 / 3 / 0 | 5 / 8 / 0 |
 | critic (64) | 37 / 26 / 1 | 62 / 2 / 0 | 46 / 18 / 0 |
-| audit (179) | 117 / 60 / 2 | 119 / 60 / 0 | 118 / 60 / 1 |
+| audit (180) | 118 / 60 / 2 | 120 / 60 / 0 | 119 / 60 / 1 |
 
 **Support is not modelled by Dung's framework.** A claim can be *accepted* (no surviving direct objection) while claims it rests on are rejected. The last column lists those rejected supports (lenient reading), so read both together. ROOT, for instance, draws few direct objections; most objections target its supports.
 
@@ -1686,6 +1691,7 @@ Load-bearing claims are in **bold**.
 | chk:F2 | audit | rejected | rejected | rejected | – |
 | chk:F3a | audit | rejected | rejected | rejected | – |
 | chk:F8a | audit | accepted | accepted | accepted | – |
+| chk:F8f-S | audit | accepted | accepted | accepted | – |
 | chk:FM | audit | rejected | rejected | rejected | – |
 | chk:FMnull | audit | rejected | rejected | rejected | – |
 | chk:G1 | audit | accepted | accepted | accepted | – |

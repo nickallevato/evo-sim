@@ -135,7 +135,7 @@ Status key: **remediated** = the fix that changes no rule, vocabulary or verdict
 |---|---|---|---|---|---|
 | MA-31 | MAJOR | In both checks that could move a field (F8a s5, L5-C1a s5), a Day outcome carried a direct registered move. The mirror critic outcome carried "stays contested", "the lead's call" or a prior ruling, and L5-C1a's sensitivities were tilted against CRITIC. F2 (load-bearing) and Gc stayed `contested` by the lead's discretion | proposal | agent (F8f brief now), then owner | new. Proposal n |
 | MA-32 | MAJOR | Day-side outcomes unreachable or near-unreachable in four of six checks: F8a hard (identity), F8c strong selection, F8d D1 (theorem domain), F8e DAY-E1. On the critic side: F8b, caught by its pre-check | open | agent (design) | repeats ST-05, MA-24 |
-| MA-33 | MAJOR | Rule RD has two criteria ("closest to literally true", "best supported") with no precedence. Field readings were chosen by either: F8a soft and the F8c evo005 sentence by text (against Day), A4c by text (for Duffy), F8d by defensibility (for Day). This decides F2 if F8f licenses a move | proposal | agent, then owner | repeats MA-22, AS-04. Proposal m' |
+| MA-33 | MAJOR | Rule RD has two criteria ("closest to literally true", "best supported") with no precedence. Field readings were chosen by either: F8a soft and the F8c evo005 sentence by text (against Day), A4c by text (for Duffy), F8d by defensibility (for Day). This decides F2 if F8f licenses a move | resolved by D-71 (2026-12-12): record both, neither | owner | repeats MA-22, AS-04. Proposal m' |
 | MA-34 | MINOR | F8a's main run started 2 min 15 s before its registration reached a remote (worktree commits; D-51 tags are author-dated). F8b's script and output were pushed together. PREREG-STATUS has none of the six checks | open | agent (integrator); owner (O-31) | repeats MA-25 |
 | MA-35 | MINOR | The lead is author, briefer and judge. It ruled on L5-C1a before the review and filled F8e Block R itself, which was integrated unreviewed. Four of six review briefs are not in git | open | agent | repeats MA-21 |
 | MA-36 | MINOR | Write-up MAJORs favoured critics 9 to 4; design asymmetries favoured Day. Side tallies are Day 0 of 7 and critics 6 of 7, all on audit-written predictions; four write-ups print them without the gloss | open | agent | repeats MA-29, MA-06 |
@@ -144,7 +144,7 @@ Status key: **remediated** = the fix that changes no rule, vocabulary or verdict
 | MA-39 | MINOR | Math-map spot checks have no stated sample size (F3: 6 of 490). Public ELI text is not regenerated after integrations | proposal | owner | new. Proposal o |
 | MA-40 | COSMETIC | Documents disagree with practice or with each other: concurrency (1 against about 3), items in flight, the load-bearing "Do not", criticality cadence (D-38 against `close-batch`), a saturated `Gap: owner` trailer, stale board sections | needs owner | owner (O-30, O-32) | repeats MA-30, MA-20 |
 
-**Counts (10 findings).** By severity: MAJOR 3, MINOR 6, COSMETIC 1. By status: proposal 3 (MA-31, MA-33, MA-39), open 6 (MA-32, MA-34 to MA-38), needs owner 1 (MA-40). None is closed.
+**Counts (10 findings).** By severity: MAJOR 3, MINOR 6, COSMETIC 1. By status: proposal 2 (MA-31, MA-39), resolved 1 (MA-33, by D-71 2026-12-12), open 6 (MA-32, MA-34 to MA-38), needs owner 1 (MA-40). Only MA-33 is closed.
 
 **Concordance.**
 - Repeats with new evidence: 7.

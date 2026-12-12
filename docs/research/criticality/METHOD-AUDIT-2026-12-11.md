@@ -264,6 +264,7 @@ None of the six checks has a per-check section. The disclosure is honest. The se
 Direction: two against Day, one for Day, one for a critic. No value moved. The choice decides F2's move if F8f at N = 1e4 gives S-C.
 
 **Remedy.** *Proposal (m'), held,* extending (m) and B59: state a precedence between the two criteria, or always record both and let neither set the field (D-28 standing rule). Verdicts it could move: none now. Prospectively it moves F2 and Gc external annotations, and their values once a move is licensed. **Helps** mixed. **Concordance** repeats MA-22 and AS-04; B58's register would have shown it.
+**Status** resolved by owner decision D-71 (2026-12-12): record both readings, neither sets the field; F2 and Gc stay `contested`.
 
 ### MA-34. Pre-registration evidence is weaker for F8a and F8b, and PREREG-STATUS is stale
 **Severity** MINOR. **Category** pre-registration. **Evidence:** section 1; `f8a_main.host`; reflog of `origin/research`; D-51.

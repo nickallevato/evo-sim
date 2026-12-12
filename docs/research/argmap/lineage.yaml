@@ -4465,3 +4465,19 @@
   fate: alive
   fate_date:
   fate_locator: "Reviewed (#113), fix-passed (a4e80eb) and integrated 2026-12-11; E6 external pending -> supported (scoped)"
+
+- id: L-audit-f8fs-2026
+  label: "Audit F8f Arm S (M-604 at N = 1e4): soft S-C under both count readings in every family, SUM-C, CC-C, crossing 12.8-20.4x 230; F2 and Gc external stay contested, reading-dependent, neither reading sets the field (D-71)"
+  side: audit
+  kind: reply
+  date: 2026-12-12
+  claim_ids: [F2, Gc]
+  locator: "research/checks/results/R4-F8f-S.md"
+  quote: "the \"active zone\" of intermediate-frequency alleles"
+  parents:
+    - {id: L-audit-f8a-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#118), fix-passed (ff52527), ruling checked (#119) and integrated 2026-12-12; no verdict field moves"

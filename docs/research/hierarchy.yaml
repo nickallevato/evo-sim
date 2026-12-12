@@ -3176,9 +3176,9 @@ nodes:
     fidelity: n/a
     external: contested
   verdict_scope:
-    external: 'Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote''s own words, gives
-      S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested;
-      value unchanged'
+    external: 'Scope: R4 F8a (review #104) + F8f Arm S (N 1e4, s 0.003/0.01/0.03 and exponential DFE, one 36.8 M line, soft, haploid) + F8f Arm
+      L (hard selection, N 1000; N 1e4 addendum post hoc, unscored); reading (a) S-C at both N, both bands reached in-run; reading (b) S-C, Day
+      band not shown reachable in-run; neither reading sets the field (owner D-71); value held `contested`; diploidy, epistasis, other DFEs untested'
   claim_file: docs/research/claims/F2-multi-locus-interference-feasibility.md
 - id: F3
   title: t ≈ (2/s) ln(2Ne) for a beneficial allele (called "Kimura's equation")
@@ -3794,9 +3794,9 @@ nodes:
     fidelity: n/a
     external: contested
   verdict_scope:
-    external: 'Scope: R4 F8a (review #104) soft arm only, N = 1000, s = 0.01, one 36.8 M line; reading (a), n_mid, the quote''s own words, gives
-      S-C; reading (b), n_seg, gives S-U leaning critic; the hard arm is H-U (not a test of the cap); N = 1e4, other DFEs and epistasis untested;
-      value unchanged'
+    external: 'Scope: R4 F8a (review #104) + F8f Arm S (N 1e4, s 0.003/0.01/0.03 and exponential DFE, one 36.8 M line, soft, haploid) + F8f Arm
+      L (hard selection, N 1000; N 1e4 addendum post hoc, unscored); reading (a) S-C at both N, both bands reached in-run; reading (b) S-C, Day
+      band not shown reachable in-run; neither reading sets the field (owner D-71); value held `contested`; diploidy, epistasis, other DFEs untested'
   claim_file: docs/research/claims/Gc-pipeline-cap-230-sweeps.md
 - id: Gd
   title: Only 2% of beneficial mutations escape drift, so sustaining the pipeline requires about 7.8 million beneficial mutations to arise

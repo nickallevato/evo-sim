@@ -6690,3 +6690,31 @@
   counter: [d508]
   note: 'Day-side. Granted: the asymmetry is real and his text has no cost computation. Not granted: that it creates a verdict under R-bound without a rule change, which only the owner can make.'
   hierarchy_edge: false
+
+# ---------------------------------------------------------------- F8f Arm S and the F2/Gc ruling (added 2026-12-12; research/checks/results/R4-F8f-S.md, reviews #118 and #119)
+- id: d510
+  attacker: chk:F8f-S
+  target: Gc
+  target_part: P1
+  type: undermining
+  by: [audit]
+  first_date: 2026-12-12
+  locator: research/checks/results/R4-F8f-S.md Results, Who this helps (Critic side)
+  audit_status: partly
+  audit_basis: 'Gc and F2 external stay contested (D-71: neither reading sets the field); soft S-C under reading (a) n_mid and (b) n_seg in every family at N = 1e4 (s 0.003, 0.01, 0.03 and the exponential DFE), one 36.8 M line, haploid; lowest R_int - 2 SE 0.645; reading (a) would license a move toward contradicted at scope, (b) none (Day band not shown reachable in-run, MA-32)'
+  counter: [d511]
+  note: 'Critic-side. No collapse to half the independent-sites throughput near 230 at the N closest to human on this grid; the model crosses 0.5 at n_mid 2939-4692, 12.8-20.4x Day''s 230; the audit''s own F2 l.32 falsifier is met. The CRIT-S hit is the audit''s construction (B66), not Good et al. 2017''s.'
+  hierarchy_edge: false
+- id: d511
+  attacker: Gc
+  target: chk:F8f-S
+  target_part: inference
+  type: undercutting
+  by: [audit]
+  first_date: 2026-12-12
+  locator: research/checks/results/R4-F8f-S.md Who this helps (Day side); research/checks/results/REVIEW-R4-F8f-S-combined.md (D1); research/checks/results/REVIEW-F8f-F2-Gc-ruling.md (R2)
+  audit_status: partly
+  audit_basis: 'against reading from the S-C outcome to a cap-free picture: interference is real and grows with load and s (R_int 0.983 to 0.412 over n_mid 69 to 4692; 0.653 at s 0.03); N 1000 to 1e4 lowers R_int by 0.7-3.3% (Day-ward, null inside the window); the Day band exists on a short map (R_int 0.419 at n_mid 323); under (b) the Day band was not shown reachable in-run, so the test was not shown able to fail for Day; the Arm L count support under (b) favours Day (count at the cap 95-283, S61 within 3x), via the cost of selection (branch H), not the throughput mechanism'
+  counter: [d510]
+  note: 'Day-side. Granted: a throughput cap of Day''s kind exists in this model and binds at about 15x his number; the count support under (b) is Day-ward. Not granted: that it is near 230 on a human-length map at the tested N and s, or that it moves the field (R_int < 0.5 is the audit''s falsifier, not Day''s).'
+  hierarchy_edge: false

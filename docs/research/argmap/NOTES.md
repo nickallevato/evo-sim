@@ -359,6 +359,9 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 | rev:R4-L5d-combined | audit | review #117, combined (D-40) review of L5d (0 BLOCKER, 0 MAJOR, 5 MINOR, 12 NOTE) | results/REVIEW-R4-L5d-combined.md (2026-12-12) |
 | chk:F8f-L | audit | F8f Arm L: hard-selection capacity (Haldane demand model, N 1000); MAP L-N (d = 0 or -1), count at cap 17-53% of 230 under (a), 230 reached under (b) only at R = e^2; capacity not throughput; F2/Gc decision held pending Arm S | results/R4-F8f-L.md (2026-12-11) |
 | rev:R4-F8f-L-combined | audit | review #106, combined (D-40) review of F8f Arm L | results/REVIEW-R4-F8f-L-combined.md (2026-12-11) |
+| chk:F8f-S | audit | F8f Arm S: M-604 soft window at N = 1e4, S-C in every family under (a) and (b), SUM-C, CC-C, crossing 12.8-20.4x 230; F2/Gc external stay contested, reading-dependent, neither reading sets the field (D-71) | results/R4-F8f-S.md (2026-12-12) |
+| rev:R4-F8f-S-combined | audit | review #118, combined (D-40) review of F8f Arm S | results/REVIEW-R4-F8f-S-combined.md (2026-12-12) |
+| rev:F8f-F2-Gc-ruling | audit | review #119, D-54 fresh-reviewer check of the lead ruling on F2 and Gc external after F8f | results/REVIEW-F8f-F2-Gc-ruling.md (2026-12-12) |
 | rev:R4-RHclose-combined | audit | review #62, combined (RHclose); low-stakes tier | results/REVIEW-R4-RHclose-combined.md (2026-10-11) |
 | rev:R4-RHclose-critics-combined | audit | review #63, combined (RHclose-critics); low-stakes tier | results/REVIEW-R4-RHclose-critics-combined.md (2026-10-11) |
 | rev:R4-A2e-uricchio-combined | audit | review #64, combined (A2e-alpha Uricchio addendum); low-stakes tier | results/REVIEW-R4-A2e-uricchio-combined.md (2026-10-11) |
@@ -471,3 +474,6 @@ The Day column is larger because Day's numbers have many dated versions (the ver
 
 ## H5 internal under the bound reading: integration (review #114, 2026-12-11; value move `non-sequitur` -> `holds`, scoped, reading-dependent)
 `results/R4-H5-internal-bound.md`; no script, no new run. Registry: chk:H5-int, rev:R4-H5-internal-bound-check (review #114). Lineage L-audit-h5int-2026. No new claim, so no mini-form. Defeaters d508 (critic side: the warrant for eq. (3) as a bound has an L-versus-mu gap, eq. (2.4) l.108-109) and d509 (Day side: rule N tests the conclusion against the premises, not the route).
+
+## F8f Arm S and the F2/Gc ruling (reviewed #118, ruling checked #119, integrated 2026-12-12; no verdict value moves)
+`results/R4-F8f-S.md`; registered `f8f_m604_scale_load.py` (c2a8853). Registry: chk:F8f-S, rev:R4-F8f-S-combined (review #118), rev:F8f-F2-Gc-ruling (review #119). Lineage L-audit-f8fs-2026. No new claim; mini-form F8fS in `standard-forms.md`. Defeaters d510 (critic side: no collapse near 230 at N = 1e4, magnitude 12.8-20.4x) and d511 (Day side: interference binds and grows with load, s and N; the (b) test was not shown able to fail for Day; Arm L count support), both `partly`. The F2/Gc value is held by owner decision D-71 (neither reading sets the field).
