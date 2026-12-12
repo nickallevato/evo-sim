@@ -29,7 +29,7 @@ Gaps against the standard (an object can have several): reproduce 130, search 75
 Load-bearing nodes: 33; by tier T3 2, T4 31.
 Objects with `variables:` filled: 81 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 84; computed (name a script): 77; stochastic: 49. Computed R4 checks with no object-level link: 22. R4 write-ups linked nowhere (no object, no claim file): 7.
+R4 write-ups: 85; computed (name a script): 78; stochastic: 50. Computed R4 checks with no object-level link: 23. R4 write-ups linked nowhere (no object, no claim file): 7.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -286,7 +286,7 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 
 ## Computed R4 checks with no object-level link
 
-R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-D15-status, R4-E6-clone, R4-E6-external, R4-F1a-external, R4-F8f-L, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-L5c, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
+R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-D15-status, R4-E6-clone, R4-E6-external, R4-F1a-external, R4-F8f-L, R4-FMnull-S4, R4-GAP05, R4-HF-ph2-scoring, R4-L1b-L5-prerun-notes, R4-L3, R4-L5c, R4-L5d, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
 
 ## Parameters not verified against raw text
 

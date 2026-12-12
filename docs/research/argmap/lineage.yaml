@@ -4077,6 +4077,22 @@
   fate_date:
   fate_locator: "Reviewed (#115, #116), fix-passed (0aa31b7, 8bc0239) and integrated 2026-12-12; no verdict field moves (R-a, R-b contradicted (scoped); Q44's s_L5 2e-3 not in the grid; L5d pending)"
 
+- id: L-audit-l5d-2026
+  label: "Audit L5d (claim C rows R-a and R-b at Day's own s, s_L5 2e-3): base CRITIC under every reading, gy20 sensitivity MIXED under Rd-S and Rd-P-90, so 2e-3 is not settled; no event in the explicit count; no verdict field moves"
+  side: audit
+  kind: reply
+  date: 2026-12-12
+  claim_ids: [C]
+  locator: "research/checks/results/R4-L5d.md"
+  quote: "**s_L5 = 2e-3 is NOT settled.**"
+  parents:
+    - {id: L-audit-l5c-2026, relation: descends}
+  inferred: false
+  why: ""
+  fate: alive
+  fate_date:
+  fate_locator: "Reviewed (#117), fix-passed (83c96a6) and integrated 2026-12-12; no verdict field moves (R-a, R-b contradicted (scoped); 2e-3 not settled)"
+
 - id: L-audit-q93close-2026
   label: "Audit Q93close: Q93 tag depends on the reading; dialectic on the 7,000-year-window and the N_e / 2 My readings, false at every N with no window"
   side: audit
