@@ -1,0 +1,7 @@
+# Brief: F8f Arm S combined review (reviewer, D-40)
+
+Lead, 2026-12-12. One fresh reviewer; one file `research/checks/results/REVIEW-R4-F8f-S-combined.md`: correctness (review-correctness) + Day-side and critic-side steelman sections of equal depth (review-steelman method, both in this file); BLOCKER/MAJOR/MINOR/NOTE.
+Inputs: `R4-F8f-S.md` (9bca26b); registration `research/checks/f8f_m604_scale_load.py` (c2a8853; post hoc 943e7e8 Arm S wall cap; 3e0079b is Arm L only); raw `research/checks/results/raw/f8f_S_*` (md5s and collection record in `f8f_S_chain.host`, 091cfb2). Arm L context only, not to be re-reviewed: `R4-F8f-L.md` and `REVIEW-R4-F8f-L-combined.md`.
+Rule on the write-up's "looked wrong" list. Check that every registered Arm S prediction is scored as registered, that each proposed move (not yet ruled) is licensed by the registration's mirror-move table (MA-31) and by R1, and that MA-32 reachability and readings (MA-33, rule RD) are handled the same way for both sides.
+Allowed path: the review file only. No shared files. Local compute: one process <500 MB, <1 min. Commit explicit path; push origin research; never master. Report ≤300 words: commit, counts by severity per section, the items the fix pass must answer, any conflict between the two steelman sections.
+Trailer: `Gap: owner`, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, `Claude-Session: https://claude.ai/code/session_01GFAG8XVLTshHraLZbw8ZUn` (one block, last paragraph).
