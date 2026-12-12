@@ -15,6 +15,12 @@
 # row is to confirm or correct it (one operator task for all of them, see OPERATING-PROCESS.md).
 
 items:
+- id: X-SEVERE
+  blocker: none   # D-72 (2026-12-12): owner-opened; reviews pending (no subagents), so no value moves this run
+  next: "Severe-test pass on verdicts whose falsifier could not fire (ST-02..ST-06, ST-11, MA-32): A22 B3 base-rate control; A19 XT U-scaling rerun; F8f reading-(b) Day-band control at N 1e4; A21 linked-site probe (G2c/B6c/F1b); A20 ancestral-pipeline data probe (B6). Each: pre-register, run on builder, write up; review pending (D-72)."
+- id: X-TRACE
+  blocker: none   # D-72 (2026-12-12): owner-opened
+  next: "Math-map P6b (fill `variables:` with parameters.yaml keys, add missing keys unverified) and P6a (link computed R4 checks to the objects they test, located sections only); then refresh REMAINING.md counts."
 - id: B3
   blocker: after   # D-59 (2026-12-11): umbrella fields stay pending with both joinings recorded
   next: "Decided (D-59): B3 internal stays `pending` as an umbrella; both joinings recorded (R-a convergent holds via B3d; R-b conjunctive non-sequitur via B3c). R5 rolls up from the children, not the umbrella. Nothing to do before the ROOT roll-up."
