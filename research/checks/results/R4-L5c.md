@@ -340,3 +340,51 @@ def band(lx, ub):
 # PH-2: ratio = bracket['v62|Z50'] / (scale * (lim(B1|v62|Z50, hi, ci95) + focal_S)), hard, s = 1e-3
 # PH-2 vs PCB: bracket / (scale * (pcb['v62|Z50'] + focal_S)); under k pushes: B<k>|v62|Z50 in place of B1
 ```
+
+## Post hoc rerun (two-date bound) and Review resolution (fix pass, 2026-12-12)
+
+**Everything in this section is post hoc, not blind.** The code fix dc15167 (two-date bound per C-1, V-cond2) was written after the reviewed results and review 3103a15 were seen. Rerun outputs: 08a22bf (`raw/l5c_fix_analysis.txt`, `raw/l5c_fix/*.json`, `raw/l5c_fix.host`; na-workhorse). The registered sections above are unchanged; nothing here edits a verdict field. All moves are proposals; the lead rules.
+
+### Rerun results (post hoc)
+- **Cells:** 38 of 38 (no drops; the x3 cost factor of C-2 no longer applied). Validations replay_meta, path, links and V-order true in every cell. **V-pos: PASS** (L_X at s = 0.05: 635.6; at s = 0.1: 1.359e4).
+- **V-repro (fix-pass analyst, 2026-12-12, local diff of the 25 reviewed cell jsons in `raw/l5c/` against `raw/l5c_fix/`):** every non-bound quantity is identical: `hh` entries X, XP, TP, F, BP; `focal_S`, `focal_P`, `bracket`, `mech`, `overlap`, `checks`, `pcb` entries Pb9/Pz1/Pz9, and all run-shape meta. Only the bound entries (`hh` B1-B10, `pcb` v62|Z50, v66|Z50, blog|B10) and timings/RSS differ. So the rerun changes the bound only, as intended.
+- **Readings per s (s in L5 units; Day's units s_Day = s_L5 / 2, R4-L5 s9a):**
+
+| s_L5 (s_Day) | Rd-S | Rd-P-fix | Rd-P-90 | Rd-F | settled? |
+|---|---|---|---|---|---|
+| 1e-3 (5e-4) | CRITIC, U_B max 0.0275 | CRITIC, 2.21e-5 | CRITIC, 0.0134 | CRITIC | **settled CRITIC** |
+| 3e-3 (1.5e-3) | CRITIC, 0.987 (ci99/gy20: MIXED) | CRITIC, 0.207 | MIXED, 2.22 | CRITIC | **unsettled** (readings disagree) |
+| 1e-2 (5e-3) | MIXED, 1.94e4 | MIXED, 1.29e4 | MIXED, 6.22e4 | CRITIC | **settled MIXED** |
+| controls 0.05, 0.1 (0.025, 0.05) | V-pos only | | | | |
+
+  L_X min is 0 in every reading at 1e-3 and 3e-3; at 1e-2, Rd-F L_X min is 2.71e-57 (C-6). Independent sweeps at every s (k* 1-2; max weighted links per panel SNP 280-333). gy20 ran in all three main s and agrees with the headline label at 1e-3 and 1e-2.
+- **Predictions (as scored by the script):** Day side MISS; critic side MISS; A1-A9 hit; A10 MISS. The Day miss is not tallied under MA-32 where DAY was unreachable (C-3 below).
+- **Script proposals (mirror table s6):** R-a `contradicted` (scoped; value unchanged; assumes independent sweeps); R-b no move (unsettled at s_L5 = 3e-3); C, C1, C1a no move.
+- **MIXED at 1e-2 is bound looseness, not evidence of events** (K-2): explicit counts there are 0 to 1e-28, and at s = 0.05 the bound exceeds the explicit count about 1.4e4-fold (review, post hoc).
+
+### PH-2 under the corrected bound (post hoc)
+Bracket Z50 v62, hard, s_L5 = 1e-3 (s_Day = 5e-4): const1e4 1.428 vs U_B 4.2e-4 (ratio 3,372); Gravel 3.148 vs 9.2e-11 (3.4e10); Gazave 1.663 vs 8.9e-4 (1,865); Nelson 24.71 vs 4.2e-47 (5.9e47). **All four EXCLUDED** by the two-date U_B; B10 blog brackets at s <= 3e-3: 16 of 16 above U_B (min ratio 8.9e11). Explicit E_X and E_X^TP are 0 in all four. **Law-free (PCB, two-date):** Gravel (PCB 8.5e-4, ratio 3.7e3) and Nelson (1.5e-38) are excluded under any tau-law; const1e4 (PCB 14.1) and Gazave (39.7) are not. Proposed wording (D-3): "PH-2 exceeds the model's count bound under the model's LD law (independent sweeps); a law-free bound excludes Gravel and Nelson only." Day's own statements are unaffected; PH-2 is the audit's construct, so it goes under "Both / the audit's own errors".
+
+### Review resolution (every finding by id)
+- **C-1 BLOCKER: accepted, fixed.** dc15167 adds the 7,500 BP term per link and allele, N(f7) G_V7(f7 + A7) + N(f6) G_V6(f6 + A6), and the same to PCB; V-cond2 tests it. Effect seen: at 1e-3 Rd-S U_B max rose to 0.0275 (registered run: 0.00136 cross-cell), still CRITIC; at 3e-3 the readings now disagree. Rd-P was valid before and is unchanged in kind.
+- **C-2 MAJOR: accepted.** The 13 cells were dropped by the code's x3 factor in `gens` (l.1486), which the registration (s8) does not contain, not by the registered order. Recorded here; the rerun ran all 38 cells. The reviewed run's "INCOMPLETE" was procedural.
+- **C-3 MAJOR: accepted (MA-32).** Under the two-date PCB, DAY (L_X >= 3) was unreachable in Gravel hard (PCB 0.0326) and Nelson hard (4.9e-18) at 1e-3 and in Nelson hard (6.7e-7) at 3e-3. The Day-side prediction (all four hard cells at 1e-3) could not hold there; its miss is not tallied as a Day miss. "Both bands reachable in principle" is withdrawn.
+- **C-4 MINOR: accepted.** Before main, the crashed gate had printed the cost plan, so the drop of s = 0.1 (and thus V-pos failing, A6 missing by construction) was known; a labelled pre-main amendment was available and not taken. The commit subject "printed timings only" understates this; the `_json_np` timestamp (17:15) postdates its commit (17:11:20). Recorded under "Both / the audit's own errors".
+- **C-5 MINOR: accepted.** E_X^TP = 0 is a point estimate; "its jumps, not its tau-law, made PH-2" is a hypothesis A8 is consistent with, not a finding. The critic bullet "The mechanism the bracket needs does not occur" should read "no simulated event; the bracket's tau-law is not excluded by a law-free bound for const1e4 or Gazave". E_B on TP-law states was not added to this rerun (open; one line in the report).
+- **C-6 MINOR: accepted.** Rd-F L_X min at 1e-2 is 2.71e-57 (fixed above). The ">= 6,900x per cell" was a cross-cell ratio; the per-cell minimum at 1e-3 was 1.73e4 (Gazave standing) in the reviewed run; superseded by the PH-2 ratios above.
+- **C-7, C-8, C-9 NOTE: noted.** Memory and V-cond notes stand (V-cond2 now covers the two-date term); mirror table and readings: R-b is reported with every reading's label, lead rules under RD.
+- **D-1 MAJOR: accepted.** The bound error cut toward the critics (bound too small); the corrected bound raised U_B and unsettled 3e-3. Credited to Day's side.
+- **D-2 MAJOR: accepted** (with C-3): the Day-side miss is not tallied where DAY was unreachable.
+- **D-3 MINOR: accepted;** wording above.
+- **D-4 MINOR: accepted.** gy20 was dropped first by the unregistered factor (C-2). Post hoc it ran and agrees with the headline labels; L5c's gy20 is now tested in the model.
+- **D-5 NOTE: noted.** DAY rests on an MC lower limit, CRITIC on an analytic bound; the asymmetry is stated.
+- **K-1 MAJOR: accepted.** "Nothing settled" in the reviewed run was procedural (C-2). Post hoc, 1e-3 (s_Day 5e-4) is settled CRITIC with U_B max 0.0275 / 2.2e-5 / 0.0134 across Rd-S / Rd-P-fix / Rd-P-90.
+- **K-2 MINOR: accepted;** MIXED is bound looseness (wording above).
+- **K-3 MINOR: accepted;** law-free exclusions of Gravel and Nelson added (PH-2 section).
+- **K-4 MINOR: in part.** Requested route (E_B on TP-law states) not computed in this rerun; open.
+- **K-5 NOTE: noted.**
+
+### Who this helps (post hoc)
+- **Critics:** at Day's own s_Day = 5e-4 (s_L5 = 1e-3), all readings bound the count below the DAY band; PH-2 is excluded in all four demographies under the model's LD law and in Gravel and Nelson by a law-free bound.
+- **Day:** the audit's original bound was invalid in the critics' favour (C-1, D-1); the corrected bound leaves s_Day = 1.5e-3 unsettled and 5e-3 MIXED; the Day-side miss was partly unreachable (C-3), and gy20 was dropped by an audit coding error (C-2, D-4).
+- **Both / the audit's own errors:** C-1 (one-date bound), C-2 (unregistered x3 factor), C-4 (blind amendment not taken; record understated), C-6, and PH-2 (the audit's own steelman construct) excluded.
