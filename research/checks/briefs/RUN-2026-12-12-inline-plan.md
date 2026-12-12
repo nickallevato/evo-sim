@@ -34,14 +34,14 @@ All reviews are pending (D-72). No verdict value moved. Nothing has been integra
 | A19 XT U-scaling | dcbad38, 10c9008, e8b4f62 | the deficit is downstream of arrival; k/U = (1-e^-U)/U exactly (P2 hit; P1 and P3 miss, H-NULL) |
 | A19b low-U | 1441e08, 172356a | k/U 0.994, 1.002 at U 0.01, 0.005: the equilibrium k = U replicates across tools |
 | F8f-b reading-(b) control | 2552b50, f79e9ef | RC-D, P1-P4 hit: the (b) Day band is reachable at N 1e4 on maps <= 0.5 M. Move 2 is licensed, so (a) and (b) would agree on F2/Gc toward `contradicted` (scoped). **Not made; this is the top item for review.** |
-| A20 ancestral pipe (B6) | 50338d7, 704a69f | registered band OTHER (my haploid/diploid convention error); EMPTY pipe gives 0.00% ILS against Scally's published 30%. The post hoc `--diploid` rerun was **running on na-workhorse at stop**: collect `raw/a20_ancestral_pipe_diploid.*` |
+| A20 ancestral pipe (B6) | 50338d7, 704a69f | registered band OTHER (my haploid/diploid convention error); EMPTY pipe gives 0.00% ILS against Scally's published 30%. The post hoc `--diploid` rerun was **killed by the lead's own `timeout 1500` (25 min) with no output** (empty `a20_ancestral_pipe_diploid.out` on na-workhorse): rerun it next session detached and without that limit |
 | A21 linked sites (G2c/B6c) | c79cc0d | main **running on na-workhorse at stop** (15 tasks, 5 workers, ~3-4 h): collect `raw/a21_linked_sites.*`, then write `R4-A21.md` |
 | F8g human-like map | a765119 | registered; smoke run on builder (G2 hit, G3/G4 miss at 1/10 scale, not scored); **main not launched** |
 | X-TRACE P6a | 02f77a3 | 11 checks linked; unlinked computed checks 26 -> 15 |
 | X-TRACE P6b | a9f5d37 | variables filled on 29 objects (gap 56 -> 27; 110 of 164 filled) |
 
 **Next session:**
-1. Collect A21 and the A20 diploid rerun, and write them up.
+1. Collect A21; rerun A20 `--diploid` detached (no timeout); write both up.
 2. Launch the F8g main on builder.
 3. Run fresh combined reviews (D-40) of A22, A19/A19b, F8f-b, A20, A21 and F8g. F8f-b goes first, since it reopens F2/Gc.
 4. Do a record-only integration, then the board.
