@@ -90,7 +90,7 @@ A standing layer audits the method, not the sources: a third-party-style method 
 
 <p align="center"><img src="docs/img/verdicts.svg" alt="Verdict tallies across 234 claims" width="760"></p>
 
-*11 claims carry a reading-dependent verdict (15 fields) and 3 a reading-dependent rhetoric tag (18 reading-dependent verdicts in all, recounted 2026-12-11 from the claim files by grepping the field lines for `reading-dependent`, method in the status board footnote; rule RD, 2026-10-11); the tallies above show the value under the reading in which the quoted statement is most defensible (not the reading best for the speaker), and the other readings are in each claim file. Hatched segments are scoped values (holds only within the ruled `verdict_scope`), counted apart from the bare value.*
+*11 claims carry a reading-dependent verdict (15 fields) and 4 a reading-dependent rhetoric tag (19 reading-dependent verdicts in all, re-derived 2026-12-12 by `research/tools/rd_count.py` from the claim files (B76), method in the status board footnote; rule RD, 2026-10-11); the tallies above show the value under the reading in which the quoted statement is most defensible (not the reading best for the speaker), and the other readings are in each claim file. Hatched segments are scoped values (holds only within the ruled `verdict_scope`), counted apart from the bare value.*
 
 | ✅ Where **Day** holds up | ✅ Where the **critics** hold up |
 |---|---|
