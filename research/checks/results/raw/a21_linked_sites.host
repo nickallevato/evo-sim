@@ -1,0 +1,11 @@
+na-workhorse.allevato.io
+Sat Dec 12 10:39:27 PM UTC 2026
+A21 main; commit c79cc0d; A21_WORKERS=5 (A19b running with 6); research/.venv/bin/python -I research/checks/a21_linked_sites.py
+e3255faae9913a3df2cb51f276ecbf5c  research/checks/a21_linked_sites.py
+a772c6d81c40a240972cc49ef91f9f6c  research/checks/f8a_m505_m604.py
+ 15:39:27 up 2 days, 13:12,  3 users,  load average: 8.11, 4.62, 2.17
+Mem:              14           2           6           0           5          11
+--- collected 2026-12-14 by operator (EVOA-140): 0 processes, 15/15 tasks in jsonl, log ends "PREDICTIONS: A1=hit A2=miss A3=miss A4=hit"; last host write 2026-12-12 17:52 local
+ca21c039da0bcc8feeee3c503b58684c  a21_linked_sites.json
+36b1bdc86bfb5a27a371f6affd95c1b4  a21_linked_sites.jsonl
+f2af5101e2c6083578dc864ee816ce89  a21_linked_sites.out

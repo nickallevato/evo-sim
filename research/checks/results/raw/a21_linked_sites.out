@@ -1,0 +1,23 @@
+done A21|P64|line0.5|M20000|MU64 rep 1 D 1.120 cpu 2157 s
+done A21|P64|line0.5|M20000|MU64 rep 0 D 1.099 cpu 2188 s
+done A21|P64|line0.5|M20000|MU64 rep 2 D 1.095 cpu 1926 s
+done A21|H64|line36.8|M20000|MU64 rep 2 D 1.021 cpu 4856 s
+done A21|H64|line36.8|M20000|MU64 rep 1 D 1.019 cpu 4871 s
+done A21|H64|line36.8|M20000|MU64 rep 0 D 1.021 cpu 4924 s
+done A21|H32|line36.8|M20000|MU32 rep 0 D 1.011 cpu 3069 s
+done A21|P32|line0.5|M20000|MU32 rep 0 D 1.078 cpu 1369 s
+done A21|P32|line0.5|M20000|MU32 rep 1 D 1.076 cpu 1362 s
+done A21|P32|line0.5|M20000|MU32 rep 2 D 1.068 cpu 1359 s
+done A21|H32|line36.8|M20000|MU32 rep 1 D 1.009 cpu 3023 s
+done A21|C0|line36.8|M20000|MU0 rep 0 D 1.001 cpu 1466 s
+done A21|C0|line36.8|M20000|MU0 rep 1 D 1.001 cpu 1459 s
+done A21|H32|line36.8|M20000|MU32 rep 2 D 1.008 cpu 2929 s
+done A21|C0|line36.8|M20000|MU0 rep 2 D 0.998 cpu 1382 s
+
+cell  L     MU   D (pooled)  D reps                 k/gen   n_mid   Hn start->end
+C0    36.8  0    1.000      1.001, 1.001, 0.998    0.000        0   0.3279->0.3276
+H32   36.8  32   1.009      1.011, 1.009, 1.008    0.591      265   0.3017->0.2834
+H64   36.8  64   1.020      1.021, 1.019, 1.021    1.126      518   0.2887->0.2533
+P32   0.5   32   1.074      1.078, 1.076, 1.068    0.213      138   0.0713->0.0560
+P64   0.5   64   1.105      1.120, 1.099, 1.095    0.289      200   0.0524->0.0462
+PREDICTIONS: A1=hit A2=miss A3=miss A4=hit
