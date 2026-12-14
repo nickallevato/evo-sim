@@ -3,5 +3,6 @@ Sat Dec 12 10:44:57 PM UTC 2026
 A20 main; commit 50338d7; 1 process
 8572e0c9dc8909e0f84bad3126a78a15  research/checks/a20_ancestral_pipe.py
 --- post hoc --diploid Sat Dec 12 10:50:54 PM UTC 2026 commit HEAD; 7dceb81e2e89687ac3ced9ae2c91905a  research/checks/a20_ancestral_pipe.py
+--- post hoc --diploid attempt killed by timeout 1500 s at about 23:16 UTC, no output (lead)
 --- relaunch --diploid, detached, no timeout: Mon Dec 14 02:01:29 PM UTC 2026; host na-workhorse.allevato.io; commit HEAD (lead 2026-12-14); cmd: research/.venv/bin/python -I research/checks/a20_ancestral_pipe.py --diploid
 7dceb81e2e89687ac3ced9ae2c91905a  research/checks/a20_ancestral_pipe.py
