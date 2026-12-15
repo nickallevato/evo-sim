@@ -7,10 +7,10 @@ Heuristics: an input is a *study* input when its cite names a dated author, a `p
 
 | Tier | Meaning | Objects | Nodes (best of objects and claim-file checks) |
 |---|---|---|---|
-| T0 | mapped only (open/blocked) | 26 | 5 |
-| T1 | record, speaker inputs only | 34 | 24 |
-| T2 | record rooted in a study/parameter | 28 | 12 |
-| T3 | computed R4 check linked | 15 | 24 |
+| T0 | mapped only (open/blocked) | 21 | 5 |
+| T1 | record, speaker inputs only | 35 | 24 |
+| T2 | record rooted in a study/parameter | 31 | 12 |
+| T3 | computed R4 check linked | 16 | 24 |
 | T4 | stochastic simulation linked | 61 | 169 |
 | | total | 164 | 234 |
 
@@ -18,18 +18,18 @@ Rooting in published work (owner, D-44: a paper with the maths, a paper with exp
 
 | Rooting | Meaning | Objects |
 |---|---|---|
-| R0 | cites no published paper | 47 |
+| R0 | cites no published paper | 45 |
 | R1 | cites papers, none held in full text | 13 |
-| R2 | cites at least one paper held in full text | 103 |
+| R2 | cites at least one paper held in full text | 105 |
 | R3 | `literature:` complete: maths paper (and experiment paper for quantities) held, record reproduces it, search recorded | 1 |
 
-Gaps against the standard (an object can have several): reproduce 130, search 75, papers 38, variables 27, settle 26, sim 12, link 4. Objects meeting the standard: 6 of 164.
+Gaps against the standard (an object can have several): reproduce 130, search 75, papers 36, variables 27, settle 21, sim 12, link 4. Objects meeting the standard: 6 of 164.
 
 
 Load-bearing nodes: 33; by tier T3 2, T4 31.
 Objects with `variables:` filled: 110 of 164. Objects with an object-level computed-check link: 80.
 Parameters: 190 entries, 38 verified; literature (non-speaker) entries unverified: 113.
-R4 write-ups: 88; computed (name a script): 81; stochastic: 53. Computed R4 checks with no object-level link: 15. R4 write-ups linked nowhere (no object, no claim file): 5.
+R4 write-ups: 89; computed (name a script): 82; stochastic: 54. Computed R4 checks with no object-level link: 16. R4 write-ups linked nowhere (no object, no claim file): 6.
 
 ## Settled external verdicts below T3 (rooted only in text or a record)
 
@@ -63,7 +63,7 @@ R4 write-ups: 88; computed (name a script): 81; stochastic: 53. Computed R4 chec
 | Node | Int | Fid | Ext | Tier (obj / claim) | Open objects | Checks named in claim file |
 |---|---|---|---|---|---|---|
 | A | holds | n/a | contested | T4 (T4 / T4) |  | R4-F2-A, R4-GAPS-04-07-02 |
-| A2e | non-sequitur | unverifiable (scoped) | contested (scoped, leaning contradicted, very-low certainty) | T4 (T4 / T4) | M-122, M-936, M-937 | R4-A2e-fidelity, R4-L3, R4-F2-A, R4-GAPS-04-07-02, R4-A2e, R4-A2e-alpha |
+| A2e | non-sequitur | unverifiable (scoped) | contested (scoped, leaning contradicted, very-low certainty) | T4 (T4 / T4) | M-122 | R4-A2e-fidelity, R4-L3, R4-F2-A, R4-GAPS-04-07-02, R4-A2e, R4-A2e-alpha |
 | A3 | holds | partial | contested | T4 (T4 / T3) |  | R4-GAPS-04-07-02, R4-GAP07b-alignment, R4-GAP07c |
 | B | holds (scoped) | partial | contested | T4 (T4 / T3) |  | R4-B-internal, R4-X1-verdict-rule, R4-B2, R4-RHclose |
 | B1 | holds | n/a | contested | T4 (T4 / T4) |  | R4-B1c-B4a, R4-XT |
@@ -73,8 +73,8 @@ R4 write-ups: 88; computed (name a script): 81; stochastic: 53. Computed R4 chec
 | B3 | pending | partial | contradicted | T4 (T4 / T4) | M-206 | R4-B3-internal, R4-B3b-C1, R4-XT |
 | B3a | holds | misread | contradicted | T4 (T4 / T4) |  | R4-P1 |
 | B3g | holds | accurate | supported | T4 (T4 / T3) |  | R4-B3g |
-| B4a | holds | accurate | contested | T4 (T4 / T4) | M-921, M-922, M-923, M-924 | R4-B1c-B4a |
-| B5 | holds | accurate | contested | T4 (T4 / T4) | M-921 | R4-B1c-B4a, R4-B3b-C1, R4-RHclose-critics |
+| B4a | holds | accurate | contested | T4 (T4 / T4) | M-923, M-924 | R4-B1c-B4a |
+| B5 | holds | accurate | contested | T4 (T4 / T4) |  | R4-B1c-B4a, R4-B3b-C1, R4-RHclose-critics |
 | B6 | holds | n/a | supported | T4 (T4 / T4) |  | R4-B1c-B4a |
 | B7 | holds | accurate | supported | T4 (T4 / T4) |  | R4-P1 |
 | C2 | non-sequitur | unverifiable | contested | T4 (T4 / T4) |  | R4-H-C2, R4-X1-rescore, R4-X1-verdict-rule |
@@ -266,10 +266,10 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | M-918 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/4/0/0 |  |  | G2a, G2b |
 | M-919 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/5/0/0 |  |  | B5c, A3d, A3x, A5c, B5 |
 | M-920 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/4/0/0 |  |  | A4e, A4f, A4c, A4 |
-| M-921 | formula | derivation | open | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Kong2012* | B4a, B5 |
-| M-922 | model-choice | derivation | open | T0 | R2 | T2+R3 | settle, reproduce, search | 0/0/0/0 | R4-GAP07b-alignment, R4-GAP07t | CSAC2005*, Yoo2025* | A3x, A3a, B4a |
-| M-923 | parameter | lookup | open | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Bergeron2023*, Jonsson2017, Keightley2012*, Kong2012*, Moorjani2016, Scally2012* | B4a |
-| M-924 | formula | lookup | open | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Barrick2009, Tenaillon2016* | B4a |
+| M-921 | formula | derivation | resolved | T2 | R2 | T2+R3 | reproduce | 1/5/0/0 |  | Kong2012* | B4a, B5 |
+| M-922 | model-choice | derivation | resolved | T3 | R2 | T2+R3 | reproduce, search | 2/5/0/0 | R4-GAP07b-alignment, R4-GAP07t | CSAC2005*, Yoo2025* | A3x, A3a, B4a |
+| M-923 | parameter | lookup | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Bergeron2023*, Jonsson2017, Keightley2012*, Kong2012*, Moorjani2016, Scally2012* | B4a |
+| M-924 | formula | lookup | blocked | T0 | R2 | T2+R3 | settle, reproduce | 0/0/0/0 |  | Barrick2009, Tenaillon2016* | B4a |
 | M-925 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/4/0/0 |  |  | F3, B5j, F1, H2a |
 | M-926 | identity | derivation | resolved | T1 | R0 | T1 | search | 0/4/0/0 |  |  | A6, A3a, A3b, H, A |
 | M-927 | identity | derivation | resolved | T1 | R2 | T1 | search | 0/2/2/0 |  | Kimura1962* | A2e, A5f, A4, A4d, B9, A6 |
@@ -278,15 +278,15 @@ A value marked `(scoped)` holds only within its ruled `verdict_scope`, printed h
 | M-930 | identity | derivation | resolved | T1 | R1 | T1 | search | 0/4/1/0 |  | Barrick2009 | B5, B5f, B7, A2e, A2, E6 |
 | M-931 | identity | derivation | resolved | T1 | R2 | T1 | search | 0/4/2/0 |  | CSAC2005*, Yoo2025* | G2e, G2, ROOT-DE, ROOT-EP, B5 |
 | M-932 | identity | derivation | resolved | T1 | R2 | T1 | search | 0/6/2/0 |  | Barrick2009, Tenaillon2016* | A, A2, A2a, A2d, A3c, B6 |
-| M-933 | model-choice | lookup | open | T0 | R0 | T4+R3 | settle, papers, reproduce, search, variables, sim | 0/0/0/0 |  |  |  |
-| M-934 | empirical | lookup | open | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  |  |
-| M-935 | empirical | lookup | open | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  | E |
-| M-936 | inference | derivation | open | T0 | R0 | T2+R3 | link, settle, papers, reproduce, search, variables | 0/0/0/0 |  |  | A5, A2e |
-| M-937 | identity | derivation | open | T0 | R0 | T1 | link, settle, search | 0/0/0/0 |  |  | A4, A4c, B5c, A3c, A2e |
+| M-933 | model-choice | derivation | resolved | T2 | R2 | T4+R3 | reproduce, search, variables, sim | 2/1/0/0 |  | CSAC2005*, Zhao2000* |  |
+| M-934 | empirical | lookup | blocked | T0 | R0 | T2+R3 | settle, papers, reproduce, search, variables | 0/0/0/0 |  |  |  |
+| M-935 | empirical | lookup | blocked | T0 | R2 | T2+R3 | settle, reproduce, search, variables | 0/0/0/0 |  | CSAC2005* | E |
+| M-936 | inference | derivation | resolved | T1 | R0 | T2+R3 | link, papers, reproduce, search, variables | 0/0/4/0 |  |  | A5, A2e |
+| M-937 | identity | derivation | resolved | T2 | R0 | T1 | link, search | 2/0/5/0 |  |  | A4, A4c, B5c, A3c, A2e |
 
 ## Computed R4 checks with no object-level link
 
-R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-FMnull-S4, R4-GAP05, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
+R4-A2e-alpha, R4-B-internal, R4-C-external-resolution-2026-12-11, R4-F8f-b, R4-FMnull-S4, R4-GAP05, R4-L1b-L5-prerun-notes, R4-L3, R4-Q93close, R4-RHclose, R4-RHclose-critics, R4-X1-b1e-split, R4-X1-conjunction-survey, R4-X1-critic-arithmetic, R4-X1-rescore, R4-X1-verdict-rule
 
 ## Parameters not verified against raw text
 
