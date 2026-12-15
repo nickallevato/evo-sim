@@ -1,6 +1,6 @@
-# When is the research phase done? (proposed tests)
+# When is the research phase done?
 
-**Status: proposed, 2026-12-14 (D-73).** The owner asked for this page and for a low and a high version of the math standard. Nothing here changes `PLAN.md` until the owner approves the tests. Until then the exit criteria in `PLAN.md` (stage R5) stand as written.
+**Status: approved, 2026-12-15 (D-74).** The owner chose LOW as the exit gate and approved these tests as the exit tests in `PLAN.md` (stage R5). R5 reports, for each verdict, whether its objects reach HIGH; HIGH does not gate exit. History: page written as a proposal on 2026-12-14 (D-73).
 
 Run it (local, seconds, read-only):
 ```sh
@@ -12,7 +12,7 @@ It prints one row per criterion with a pass/FAIL at each standard and the count 
 - **LOW: "checked".** Every claim that carries the argument has been computed and reviewed, and every input it uses is named. It does not require that we hold and reproduce the published papers behind each piece of maths.
 - **HIGH: "rooted".** LOW, plus the D-44 traceability standard on every object: the maths paper held and reproduced, data papers for quantities, a recorded search for related work, and a simulation for every rate or probability claim. It also requires every input verified against raw text, the outside review (D-67), and every flagged weak probe re-run.
 
-Either way R5 reports, for each verdict, which standard its objects reach. LOW is the smallest result that can be defended. HIGH is the one that would survive a hostile expert on either side.
+LOW gates exit (D-74). R5 reports, for each verdict, which standard its objects reach. LOW is the smallest result that can be defended. HIGH is the one that would survive a hostile expert on either side.
 
 ## Tests
 "LB" means a load-bearing node in `hierarchy.yaml`; an LB object is a math object `used_by` an LB node.

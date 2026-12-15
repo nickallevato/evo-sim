@@ -2,7 +2,7 @@
 Usage (repo root, local, seconds):
   research/.venv/bin/python -I research/tools/done_tests.py
 Read-only over the files of record. Computes nothing scientific. Definitions: docs/research/DONE.md
-(proposed 2026-12-14 at the owner's request, D-73; the tests are not in PLAN.md until the owner approves them).
+(written 2026-12-14 at the owner's request, D-73; approved as the PLAN.md R5 exit tests on 2026-12-15, D-74: LOW gates exit, HIGH is reported).
 Exit code 0 when every criterion passes at LOW, else 1.
 """
 import collections
@@ -113,7 +113,7 @@ def main():
     row("M", "math objects at the required tier", len(low_ok) == len(orows),
         f"{len(low_ok)}/{len(orows)} meet LOW",
         len(high_ok) == len(orows),
-        f"{len(high_ok)}/{len(orows)} meet HIGH (D-44 proposed default); gaps: " + ", ".join(f"{g} {n}" for g, n in gl.most_common()))
+        f"{len(high_ok)}/{len(orows)} meet HIGH (D-44 default, reported not gating); gaps: " + ", ".join(f"{g} {n}" for g, n in gl.most_common()))
 
     print("| Id | Criterion | LOW | LOW measure | HIGH | HIGH measure (adds to LOW) |\n|---|---|---|---|---|---|")
     for c, name, lo, lt, hi, ht in out:

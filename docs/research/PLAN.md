@@ -221,12 +221,15 @@ research/checks/       # THROWAWAY verification code + REVIEW.md
   - start state, demography over time, T, divergence-counting rule, mutator alleles
 - Publish the summary Artifact/Doc.
 
-**Exit the research phase when:**
-- every load-bearing claim has a reviewed check and three verdicts;
-- every critic and ally argument is mapped;
-- the gap list is closed or explicitly recorded as inaccessible;
-- the variable list is final.
-- *(proposed, owner to confirm)* a criticality pass has been run on the R5 draft (`criticality/README.md`) and no CRITICAL finding stands open; every MAJOR finding is closed or explicitly accepted by the owner in `DECISIONS.md`.
+**Exit the research phase when** every test below passes at the LOW standard of [`DONE.md`](DONE.md) (D-74). Run `research/.venv/bin/python -I research/tools/done_tests.py`; it exits 0 only when all pass at LOW. R5 reports each verdict's HIGH ("rooted") status too, but HIGH does not gate exit.
+- C1: every load-bearing claim has a reviewed check and three verdicts;
+- C2: every critic and ally argument is mapped;
+- C3: the gap list is closed or explicitly recorded as inaccessible;
+- C4: the variable list is final;
+- C5: a criticality pass has been run on the R5 draft (`criticality/README.md`) and no CRITICAL finding stands open; every MAJOR finding is closed or explicitly accepted by the owner in `DECISIONS.md`;
+- M: every math object meets its LOW tier (feeds C1 and C4; X-TRACE's done line).
+
+The exact pass condition for each is the "LOW passes when" column of `DONE.md`.
 
 Branches can graduate independently. Then: brainstorming → spec → writing-plans for the simulator.
 

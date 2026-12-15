@@ -20,7 +20,7 @@ items:
   next: "In flight: step 1 (operator) collect A21 + relaunch A20 --diploid detached. Then: write up A21 and A20 (analyst). Run of 2026-12-12 stopped by the owner (summary in research/checks/briefs/RUN-2026-12-12-inline-plan.md). Next: collect A21 from na-workhorse; rerun A20 --diploid detached (the first attempt was killed by a 1500 s timeout, no output); write both up; launch F8g main on builder; then fresh combined reviews (F8f-b first, it reopens F2/Gc), record-only integration, board."
 - id: X-TRACE
   blocker: none   # D-72 (2026-12-12): owner-opened
-  next: "Math-map P6b (fill `variables:` with parameters.yaml keys, add missing keys unverified) and P6a (link computed R4 checks to the objects they test, located sections only); then refresh REMAINING.md counts."
+  next: "Math-map P6b (fill `variables:` with parameters.yaml keys, add missing keys unverified) and P6a (link computed R4 checks to the objects they test, located sections only); then refresh REMAINING.md counts. Done line (D-74): DONE.md test M passes at LOW (done_tests.py); HIGH is reported in R5, not required."
 - id: B3
   blocker: after   # D-59 (2026-12-11): umbrella fields stay pending with both joinings recorded
   next: "Decided (D-59): B3 internal stays `pending` as an umbrella; both joinings recorded (R-a convergent holds via B3d; R-b conjunctive non-sequitur via B3c). R5 rolls up from the children, not the umbrella. Nothing to do before the ROOT roll-up."
