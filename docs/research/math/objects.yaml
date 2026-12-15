@@ -3653,7 +3653,8 @@ objects:
     day: "2e-8 is 'half circular': partly derived from the divergence under test; the measured rate is 1.2e-8"
     critic: "Pedigree (1.2e-8) and phylogenetic (about 2e-8 to 2.5e-8) rates differ in the literature and Rimmer cites both with 'depending on how you count'; the phylogenetic rate is a different quantity (long-run substitution per generation including ancestral lineages); Nachman and Crowell's figures are Day's description, not held here"
   resolution: lookup
-  status: open
+  status: blocked
+  blocked_on: "owner: Nachman and Crowell 2000, Genetics 156:297-304, full text: the per-site rate it reports and the human-chimpanzee split time and generation time it assumes, to test Day's 'a rate derived from the divergence' (cre@L29); not in bib-literature.md. Held and already reproduced (source map cre@L29; parameters mutation.mu_per_site_per_gen.rimmer_2e_8 and pedigree_human): Rimmer's 2e-8 (paul@L43), Kong 2012's 1.20e-8 (Abstract), 1.2/2.0 = 0.60 ('40 percent lower'), 2.0/1.2 = 1.67; neither held Kong nor Keightley text gives 2e-8 (literature check L1b)"
   family: 12
   variables: [mutation.mu_per_site_per_gen.pedigree_human, mutation.mu_per_site_per_gen.keightley_2012, mutation.mu_per_site_per_gen.bergeron_2023_mammal_mean]
   variables_missing: [Rimmer 2e-8, Nachman and Crowell 2000 rate 2.5e-8 (pseudogene divergence with a 5 My split)]
@@ -3673,7 +3674,8 @@ objects:
     day: "A neutral copying-error model undercounts what the LTEE observed (9 against 45), so the 'copying errors give too much divergence' claim fails on Rimmer's own bacterial example"
     critic: "The LTEE count is fixed mutations in one line, many beneficial (M-110, M-122); the model's kappa = 1e-10 is a per-site rate for the starting strain, and a mutator phenotype or selection explains more than a neutral clock would; the 45 is Day's reading of Barrick 2009 (abstract-only in the held literature), to be looked up"
   resolution: lookup
-  status: open
+  status: blocked
+  blocked_on: "owner: Barrick et al. 2009, Nature 461:1243-1247, full text (paywalled; only the abstract is held and it gives no count): the number of mutations in the Ara-1 20,000-generation clone that Day gives as 45 (parameters m924_barrick_45_mutations, verified: false; literature check L13). Possible held substitute: Tenaillon 2016 full text (held on the workstation, not on this host), if it reports the Ara-1 20,000-generation count. The model side already reproduces: 4.6e6 x 1e-10 x 20,000 = 9.2 (cre@L52)"
   family: 9
   variables: [ltee.mu_genome_ancestral]
   variables_missing: ['45 mutations in 20,000 generations (Barrick 2009, Day''s figure)', kappa L n = 9.2 per lineage (Rimmer inputs)]
@@ -3803,8 +3805,10 @@ objects:
   positions:
     day: "If fixations are the unit of distance (M-011, M-102), the count from each human group to an ape is a measurable number that need not be equal across groups, and the post expects the data to show it"
     critic: "Fixed differences since the human-chimp split are shared by all humans, so the count to an ape differs between groups only through within-human variation (a small fraction); the post gives no data and the PCA measure it dismisses is an allele-frequency distance, a different quantity (to be looked up, not held)"
-  resolution: lookup
-  status: open
+  resolution: derivation
+  status: resolved
+  resolved_by: docs/research/math/records/M-933.json
+  note: 'resolution changed lookup -> derivation 2026-12-15 (X-TRACE step 1): the three readings need no per-group data (identity d = F + h with F shared; triangle bound); measured per-group distances to an ape remain the papers/search gaps'
   family: none
   variables_missing: [fixation count per human group to chimpanzee or orangutan (Day gives no number), split time per lineage]
 - id: M-934
@@ -3815,7 +3819,8 @@ objects:
   sources: [jb1@p7, jb1@p8]
   positions: {day: 'Day-side: regulatory changes are substitutions too and sit inside the observed count (jb1@p16); the throughput constraint is not exempted by calling them regulatory.', critic: 'Critic-side: if few regulatory changes suffice for a large phenotypic effect, the required number of fixations could be far below the observed divergence count that the constraint is applied to; that is a claim about the requirement, not the rate.'}
   resolution: lookup
-  status: open
+  status: blocked
+  blocked_on: "owner: held literature for the two external claims (jb1@p7, jb1@p8), none in bib-literature.md: (1) a review measuring new-gene origination by duplication, horizontal transfer, exon shuffling and de novo genes; (2) a measured case of a small regulatory change with a large phenotypic effect. Fetch candidates (named from memory, not verified): Long et al. 2013, Nat Rev Genet 14:645; Chan et al. 2010, Science 327:302 (Pitx1 enhancer). Nothing to compute until one is held"
   note: added 2026-12-10 from pass 3 proposal NEW-3-04 (D-44); map only, nothing computed
 - id: M-935
   kind: empirical
@@ -3824,7 +3829,8 @@ objects:
   sources: [kt@L79, re1@L25]
   positions: {day: 'Day-side: the spectrum was examined and does not change the rate-based ceiling; a shift in types is not a rate increase.', critic: 'Critic-side: s6 shows no analysis or reference for the spectrum claim, and a changed spectrum bears on whether mutator-derived rates transfer; the point is stated without a source.'}
   resolution: lookup
-  status: open
+  status: blocked
+  blocked_on: "owner: (1) the CSAC 2005 full text on this host, or a reading of its substitution-spectrum section (held on the workstation and na-workhorse, sources/raw/csac2005-nature-2026-10-12/): it is in MITTENS 3.0's reference list, so KITTENS's 'the references list has no entry that supports them' (kt@L79) turns on it; (2) a held paper documenting shifts in human mutation types (re1@L25 cites none, rule F); fetch candidate, named from memory, not verified: Harris 2015, PNAS 112:3439. Checked here: MITTENS 3.0 s6.1 (sources/raw/vid01-score-2026-10-13/main.txt, sha256 0287f54b...5b42, l.405-419) gives no data, figure or in-text citation for 'The spectrum was examined.' (l.416), so the 'no analysis, data' half of kt@L79 is accurate"
   note: added 2026-12-10 from pass 3 proposal NEW-3-08 (D-44); map only, nothing computed
 - id: M-936
   kind: inference
