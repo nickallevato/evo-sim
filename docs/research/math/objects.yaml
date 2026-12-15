@@ -3835,7 +3835,8 @@ objects:
     day: 'Not addressed for neutral fixations. Day-side on the neighbouring objects: G_f is an observed total throughput (M-713), and recombination cannot compensate once selection acts (M-103), so the clonal start does not spoil the LTEE figure as a bound'
     critic: 'OkHoneydew6808 (RF-25, a question, not a settled argument): bacterial fixation is clonal, so concurrent mutations exclude each other, while in humans recombination makes neutral fixations nearly independent; offered as what is wrong with the cars-on-a-road model; Sweary_Biochemist (RF-28): neutral mutations fix or are lost independently in sexual and asexual populations, and mixing has no bearing on their fixation probability (holds as a rate statement: P_fix = 1/N either way; as independence of fates it fails for clonal populations, rf28@p1 Reading 2)'
   resolution: derivation
-  status: open
+  status: resolved
+  resolved_by: docs/research/math/records/M-936.json
   family: 8
   literature:
     candidates: ['Birky and Walsh 1988, PNAS 85:6414, effects of linkage on rates of molecular evolution (mapper recall, not verified, not in bib-literature.md)']
@@ -3849,6 +3850,7 @@ objects:
     day: "Duffy's relayed 169,344 reproduces from 2 x 38.4 x 201,600 (the printed 15,482,800 is 80 short, no effect); the post's E. coli genome rate 7.5e-5 is 5.5x below the library's 4.1e-4, which moves its neutral LTEE G_f from 13,333 to about 2,439; its human k = 75 is twice the pedigree haploid 38.4 (M-917)"
     critic: "The d toy example, the N_e ratios, the 49-103 range, 4N_e = 800,000 y and 1/75 reproduce; 'almost 6 orders' holds on the section's own inputs (10^5.84), and the human-over-bacteria direction holds on every input set"
   resolution: derivation
-  status: open
+  status: resolved
+  resolved_by: docs/research/math/records/M-937.json
   family: none
   note: 'added 2026-12-11 (deref nesslig20-ps3, D-52); map only, arithmetic checked in the source map rows, no record yet'

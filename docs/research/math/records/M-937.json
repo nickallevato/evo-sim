@@ -1,0 +1,114 @@
+{
+  "id": "M-937",
+  "date": "2026-12-15",
+  "script": "docs/research/math/records/M-937.py",
+  "script_sha256": "2d263e2c2497980b9f71cead9709dab84676dae7cee432d99d2cca352b409835",
+  "object": "M-937",
+  "inputs": [
+    {
+      "name": "toy example: 600 y, parental ages 20 and 40, d = 0.5",
+      "value": [
+        600,
+        20,
+        40,
+        0.5
+      ],
+      "cite": "Nesslig20 PS-3 ps3@s1 (critic)"
+    },
+    {
+      "name": "V_k",
+      "value": [
+        5,
+        12
+      ],
+      "cite": "Nesslig20 PS-3 ps3@s1 (uncited, rule F)"
+    },
+    {
+      "name": "Porubsky de novo per diploid generation",
+      "value": [
+        98,
+        206
+      ],
+      "cite": "Nesslig20 PS-3 ps3@s3 (as relayed; paper not held)"
+    },
+    {
+      "name": "human k, E. coli k (post)",
+      "value": [
+        75,
+        7.5e-05
+      ],
+      "cite": "Nesslig20 PS-3 ps3@s4, ps3@s6"
+    },
+    {
+      "name": "LTEE ancestral genome rate",
+      "value": 0.00041,
+      "cite": "parameters.yaml ltee.mu_genome_ancestral (Z23003785 s4.3)"
+    },
+    {
+      "name": "haploid new mutations, human",
+      "value": 38.4,
+      "cite": "parameters.yaml mutation.new_mutations_per_haploid_genome"
+    },
+    {
+      "name": "Duffy's printed input and divergent share",
+      "value": [
+        15482800,
+        35000000.0,
+        3200000000.0
+      ],
+      "cite": "Nesslig20 PS-3 ps3@s3 relaying Duffy (RF-22)"
+    }
+  ],
+  "values": {
+    "toy": {
+      "600/20": 30.0,
+      "600/40": 15.0,
+      "600/30": 20.0,
+      "30/0.5": 60.0,
+      "600/60": 10.0
+    },
+    "Ne_over_N": {
+      "5": 0.5714,
+      "12": 0.2857
+    },
+    "porubsky_haploid": [
+      49,
+      103
+    ],
+    "four_Ne_years": 800000,
+    "G_f_neutral": {
+      "1/75": 0.0133,
+      "1/76.8": 0.013,
+      "1/38.4": 0.026,
+      "1/7.5e-5": 13333.3333,
+      "1/4.1e-4": 2439.0244
+    },
+    "ltee_rate_library_over_post": 5.467,
+    "two_Ne_ltee": 60000000,
+    "k_ratio": {
+      "post": 1000000.0,
+      "section_inputs": 695652.2,
+      "library": 93658.5
+    },
+    "k_ratio_log10": {
+      "post": 6.0,
+      "section_inputs": 5.84,
+      "library": 4.97
+    },
+    "duffy_exact_product": 15482880,
+    "duffy_printed_minus_exact": -80,
+    "duffy_result_from_exact": 169344.0,
+    "duffy_result_from_printed": 169343.125
+  },
+  "positions": {
+    "day": {
+      "reading": "Duffy's relayed 169,344 reproduces; the post's E. coli and human k inputs are off the library's",
+      "holds": "169,344 = 2 x 38.4 x 201,600 x 35e6/3.2e9 exactly (the printed 15,482,800 is 80 short, no effect); the post's 7.5e-5 is 5.5x below the library's 4.1e-4 (neutral G_f 2,439, not 13,333); its human k = 75 is about twice the pedigree haploid 38.4 (M-917)"
+    },
+    "critic": {
+      "reading": "the d toy example, N_e ratios, 49-103 range, 4N_e = 800,000 y, 1/75 and 'almost 6 orders' hold",
+      "holds": "all reproduce; 'almost 6 orders' holds on the section's own inputs (10^5.84); the direction (human k far above bacterial k) holds on every input set (10^4.97 at the library's)"
+    }
+  },
+  "notes": "Arithmetic only. Whether d is a generation-length rescaling (M-107, M-013), whether the 98-206 range (including structural variants) supports an SNV rate (M-108), and whether scaling a prediction by the observed divergent share double counts (M-109) are other objects. The 2N_e ramp is the clonal-start question (M-103, M-917)."
+}
