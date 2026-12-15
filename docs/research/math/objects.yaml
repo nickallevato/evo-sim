@@ -3611,7 +3611,8 @@ objects:
     day: "Even on Rimmer's own equation and favourable settings the model supplies 8.3% (5.0% at Kong's rate) of the total divergence in 201,600 generations and 14.3M-24.1M too few single-base differences; the Table 3 generation counts are as published in the post"
     critic: "The tables are pairwise supply from two isolated lineages with no fixation (M-912); Tables 1, 2, 4 reproduce, Table 3 does not (52 My, not 72 My, at Rimmer's inputs), and Table 2's 296.3M target includes 87% of bp the model excludes by design (M-922) and ancestral polymorphism (M-219)"
   resolution: derivation
-  status: open
+  status: resolved
+  resolved_by: docs/research/math/records/M-921.json
   family: 6
   variables: [mutation.mu_per_site_per_gen.pedigree_human, generation_time_years.day_2019, generation_time_years.day_2026, selection.turnover_d_day_2025_10]
   variables_missing: ['L = 3,054,815,472 (HAL alignment length)', kappa = 2e-8 (Rimmer), 'n = 201,600 generations (as in selection.turnover_d_day_2025_10)']
@@ -3630,7 +3631,8 @@ objects:
     day: "A point-mutation model that excludes insertions, deletions and unaligned sequence leaves 87% of the observed difference unexplained, so the target is the 296.3M, not the SNV share"
     critic: "bp of unaligned or gapped sequence are events, not per-site substitutions (M-011: one event can change millions of bp), and ancestral polymorphism sits in the 38.76M (M-219); the post's table is not held elsewhere (HAL accounting not released), so the shares are lookups against Day's own data"
   resolution: derivation
-  status: open
+  status: resolved
+  resolved_by: docs/research/math/records/M-922.json
   family: none
   required_tier: T2+R3
   required_reason: composition of the divergence by a published post's alignment and the choice of counting unit (SNVs against total bp, M-011), not a dynamic; a simulation would only reproduce the chosen unit

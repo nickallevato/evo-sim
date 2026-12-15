@@ -1,0 +1,99 @@
+{
+  "id": "M-921",
+  "date": "2026-12-15",
+  "script": "docs/research/math/records/M-921.py",
+  "script_sha256": "28bcf97ccaa6bf03edc77fb97c78ad9403e9ae24569fe1a8de9d6a2f64fdfecc",
+  "object": "M-921",
+  "inputs": [
+    {
+      "name": "L (HAL alignment length)",
+      "value": 3054815472,
+      "cite": "Day 11-26 post cre@L54 (speaker)"
+    },
+    {
+      "name": "n generations",
+      "value": 201600,
+      "cite": "Day 11-26 post cre@L50, cre@L54 (252,000 x 0.80; speaker)"
+    },
+    {
+      "name": "kappa Rimmer",
+      "value": 2e-08,
+      "cite": "Rimmer paul@L43 'one mutation per 50 million bases'; Day cre@L54"
+    },
+    {
+      "name": "kappa Kong",
+      "value": 1.2e-08,
+      "cite": "parameters.yaml mutation.mu_per_site_per_gen.pedigree_human (Kong 2012 Abstract)"
+    },
+    {
+      "name": "total divergence bp",
+      "value": 296342054,
+      "cite": "Day 11-26 post table cre@L45-L46 (speaker; HAL accounting, M-922)"
+    },
+    {
+      "name": "single-base differences bp",
+      "value": 38758644,
+      "cite": "Day 11-26 post table cre@L35-L36 (speaker)"
+    }
+  ],
+  "values": {
+    "rimmer": {
+      "kappa": 2e-08,
+      "L_kappa": 61.0963,
+      "per_lineage_total": 12317016,
+      "D_exact": 24502073,
+      "D_linear": 24634032,
+      "share_pct": 8.268,
+      "shortfall_total": 271839981,
+      "shortfall_snv_exact": 14256571,
+      "n_to_total_exact": 2597036,
+      "n_to_total_linear": 2425204,
+      "years_exact_20y": 51940719,
+      "years_exact_25y_d080": 81157374,
+      "printed_generations": 3580000.0,
+      "printed_over_exact": 1.3785,
+      "printed_over_linear": 1.4762,
+      "implied_2_kappa_n": 0.1432
+    },
+    "kong": {
+      "kappa": 1.2e-08,
+      "L_kappa": 36.6578,
+      "per_lineage_total": 7390210,
+      "D_exact": 14732846,
+      "D_linear": 14780419,
+      "share_pct": 4.972,
+      "shortfall_total": 281609208,
+      "shortfall_snv_exact": 24025798,
+      "n_to_total_exact": 4328393,
+      "n_to_total_linear": 4042007,
+      "years_exact_20y": 86567866,
+      "years_exact_25y_d080": 135262290,
+      "printed_generations": 5960000.0,
+      "printed_over_exact": 1.377,
+      "printed_over_linear": 1.4745,
+      "implied_2_kappa_n": 0.14304
+    },
+    "table1_2_4_reproduce": true,
+    "table3_reproduces": false,
+    "printed_counts_ratio_kong_over_rimmer": 1.6648,
+    "tried_forms_for_2_kappa_n_0p143": {
+      "exact JC69, L = 3,054,815,472": 0.10388,
+      "linear D / L": 0.09701,
+      "exact JC69, aligned L = 2.796e9 (unstated)": 0.11427,
+      "one lineage, linear D / (L/2)": 0.19402,
+      "Poisson 1 - e^-x = D / L": 0.10204
+    },
+    "excluded_share_pct": 86.92
+  },
+  "positions": {
+    "day": {
+      "reading": "on Rimmer's own equation and favourable settings the model supplies 8.3% (5.0% at Kong's rate) of the total divergence in 201,600 generations and 14.3-24.1 M too few single-base differences",
+      "holds": "Tables 1, 2 and 4 reproduce from the exact D(n), which the post used (the linear form prints 24.6 M / 14.8 M); 87% excluded is 86.9%; the two Table 3 counts are mutually consistent (ratio 1.665 vs 1.667)"
+    },
+    "critic": {
+      "reading": "the tables are two-lineage supply with no fixation (M-912); Table 3 is wrong; the 296.3 M target holds 87% of bp the model excludes by design (M-922) and ancestral polymorphism (M-219)",
+      "holds": "Table 3 does not reproduce: exact 2.597 M / 4.328 M generations (52 / 87 My at 20 y, 81 / 135 My at 25 y / 0.8), the printed 3.58 M / 5.96 M are 1.38x; linear 2.425 M / 4.042 M; the unit question of the target is M-922, not this record"
+    }
+  },
+  "notes": "Arithmetic only; the relevance of a no-fixation supply model to MITTENS (M-912) and the choice of target (SNVs or total bp, M-922 / M-011) are other objects. Correcting Table 3 moves the post's own generation counts and years by -27.5% (exact over printed 0.725); how that scores under R1 is for the claim file (B4a), not this record. It does not touch Tables 1, 2 or 4, which carry the post's 8.3% / 5.0% and 14.3 M / 24.1 M claims. The dating sentences at cre@L94 rest on Table 3: at the exact counts the post's 72 My is 52 My and its 186 My is 135 My (the geological period each falls in is a lookup not made here). No closed form tried gives the implied 2 kappa n = 0.143."
+}

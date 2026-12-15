@@ -1,0 +1,83 @@
+{
+  "id": "M-922",
+  "date": "2026-12-15",
+  "script": "docs/research/math/records/M-922.py",
+  "script_sha256": "f81573685b2c06348530e5fcdbd8437ec840a3547e1df1dad5233fd7a7f29695",
+  "object": "M-922",
+  "inputs": [
+    {
+      "name": "single-base bp",
+      "value": 38758644,
+      "cite": "Day 11-26 post table cre@L35-L36 (speaker)"
+    },
+    {
+      "name": "gap bp in aligned sequence",
+      "value": 66347932,
+      "cite": "Day 11-26 post table cre@L38-L39 (speaker)"
+    },
+    {
+      "name": "human bp with no chimp alignment",
+      "value": 191235478,
+      "cite": "Day 11-26 post table cre@L41-L42 (speaker)"
+    },
+    {
+      "name": "total divergence bp",
+      "value": 296342054,
+      "cite": "Day 11-26 post table cre@L45-L46 (speaker)"
+    },
+    {
+      "name": "L (HAL alignment length)",
+      "value": 3054815472,
+      "cite": "Day 11-26 post cre@L54 (speaker)"
+    },
+    {
+      "name": "SNV count hg38/panTro6",
+      "value": 37770000.0,
+      "cite": "R4-GAP07b-alignment §0 table"
+    },
+    {
+      "name": "SNV columns and no-chimp-row bp, T2T",
+      "value": [
+        42870000.0,
+        80300000.0
+      ],
+      "cite": "R4-GAP07t Results table"
+    }
+  ],
+  "values": {
+    "sum_reproduces": true,
+    "shares_pct": {
+      "snv": 13.079,
+      "gap": 22.389,
+      "unal": 64.532
+    },
+    "excluded_pct": 86.921,
+    "total_over_snv": 7.6458,
+    "snv_over_stated_L_pct": 1.2688,
+    "aligned_bases_implied_by_1p386": 2796438961,
+    "label_over_stated_L_minus_1_pct": 9.24,
+    "snv_over_gap07b": 1.0262,
+    "snv_over_gap07t": 0.9041,
+    "unaligned_over_t2t_no_chimp_row": 2.3815,
+    "gap_bp_per_indel_event_range": [
+      12.3,
+      15.4
+    ]
+  },
+  "positions": {
+    "day": {
+      "reading": "a point-mutation model that leaves out indels and unaligned sequence leaves 87% of the observed bp difference unexplained, so the 296.3 M total is the target, not the SNV share",
+      "holds": "on the post's own table the sum and shares reproduce and 87% is 86.9%; the 38.76 M SNVs sit between the audit's independent counts (1.026x hg38/panTro6, 0.904x T2T), so the SNV row is in line with other alignments"
+    },
+    "critic": {
+      "reading": "bp of gapped or unaligned sequence are not per-site substitutions (M-011: one event can span many bp); the SNV count, which includes ancestral polymorphism (M-219), is the comparable target",
+      "holds": "the 66.3 M gap bp come from 4.3-5.4 M indel events in the audit's counts (12-15 bp per event); the 191.2 M unaligned bp is 2.38x the T2T no-chimp-row bp (80.3 M), and GAP07b calls unaligned 'a statement about the two assemblies', not a measured difference"
+    }
+  },
+  "readings": {
+    "target_snv": "score a per-site substitution model against SNVs: 38.76 M (13.1% of the bp total)",
+    "target_total_bp": "score it against all bp of difference: 296.3 M; the model then 'excludes 87%' by design",
+    "choice": "which target is right is the M-011 unit question; this record does not choose"
+  },
+  "notes": "Two small label slips in the post, neither moving a number it uses: '(1.386%)' is 1.269% of the stated L (9.2% high), and fits only an unstated 2.796e9 aligned bases; 'one-tenth' (cre@L4) is 1/7.6 (13.1%), which the post itself states at cre@L31. The HAL counts are Day's accounting and are not recomputed (no HAL release held); the comparison counts are from other assemblies and differ in definition, so they bound the SNV row loosely and say nothing exact about the gap and unaligned rows."
+}
