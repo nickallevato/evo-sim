@@ -4,6 +4,7 @@
 
 **Lead rulings on the review's four skill findings (final; apply them as written):**
 - **(a) Missing lookup: open an object.** Accept the review's five conditions: dedup check stated in `note`; `statement` worded as the test with its null; `resolution: lookup`, `status: blocked`, `blocked_on` naming the input; not in `compute-manifest.md`; same route on every side. **No `new_claim:` on post-freeze objects.** Drop it from M-938 (C5).
+  - **Amended 2026-12-16 (EVOA-148):** `math_map.py --lint` requires `used_by` or `new_claim` on every object, so the line above cannot pass the gate. Replace it: a post-freeze object keeps `new_claim:`, and its value starts with "post-freeze (D-60), appendix only:" (the review's C5 alternative). It proposes no hierarchy node. Apply this to M-938 and the new object. No tool change.
 - **(b) "If there truly is none":** accept. Add the review's test to step 1: `none` only if the conclusion holds or fails whatever value any quantity takes. A comparative or adequacy term ("more", "closer", "enough", "failed to", "can't") implies an inequality.
 - **(c) A judgement citing an object the source-map row does not list:** allowed. The `note` must say "source-map row lists no object". The `arg_map.py show` change is not in scope (idea, not queued).
 - **(d) Stale "M-933 still open":** leave the 12-13 digest as it is. Append one dated line to the 12-16 digest: "Correction 2026-12-16: M-933 was settled 2026-12-15 (840e972)."
@@ -13,7 +14,7 @@
 2. **C2 / D1 / K2:** AR-747d91 note lists the four sub-readings (a1, a2, b-strict, b-loose), each with its value. Name (a1) as the most defensible reading and mark it "supports, trivially (one species-wide count)". Put "premise fails" only on (a2).
 3. **C3:** reword the "about 7%" clause as the review's fix gives it (d_XY not held; π-scale, one held locus).
 4. **C4 / D4:** M-938's test, AR-fab6cf's `implied` and the digest cell. Closer to *Gorilla* than to *Pan* and to every hominin lineage, beyond the ILS rate. Name tract length as the second question. Mark "absent outside Africa" as the relay's premise, not part of the test.
-5. **C5:** drop `new_claim:` from M-938 (ruling a).
+5. **C5:** prefix M-938's `new_claim:` with "post-freeze (D-60), appendix only:" (ruling a, as amended).
 6. **D2:** quote gor@L1 ("Well, that's a bit awkward, if it turns out to be true.") in the AR-fab6cf note and in M-938's Day position.
 7. **K1:** AR-0092fd note: the sentence's consequent ("same under the skin … nonsense") is outside the mapped quote and is not tested. M-933 does not hold d_XY.
 8. **(c):** add "source-map row lists no object" to the notes of every judgement whose `record` the row does not list.
