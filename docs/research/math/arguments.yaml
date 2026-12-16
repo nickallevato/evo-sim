@@ -13087,6 +13087,12 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: 'none: an announcement of a new edition and praise of its author; no conclusion is drawn that needs a quantity or inequality'
+    arithmetic: n/a
+    math_support: no-maths
+    date: '2026-12-16'
+    digest: docs/digest/2026-12-16.md
 - id: AR-db478e
   source: dembski-denton-2026-12-13
   locator: dd@L5
@@ -13102,6 +13108,16 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: the phenotypic change needed to cross between Denton's Types must exceed what the EES / Third Way mechanisms (evo-devo, duplication, horizontal transfer and the like) can deliver; no measure
+      of either side is stated, and the essay is not held
+    arithmetic: n/a
+    math_support: not-yet-computed
+    record: M-934
+    date: '2026-12-16'
+    digest: docs/digest/2026-12-16.md
+    note: 'M-934 (open, blocked on held literature) asks the same inequality from the critic side (do these mechanisms lower what a phenotype requires); the fit is partial: M-934 counts fixations, Denton
+      argues from typological gaps. The source-map row lists no object; it is not edited'
 - id: AR-8bb726
   source: evo005
   locator: evo005@L2
@@ -14577,6 +14593,14 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: the 'ghost' segment in sub-Saharan genomes must be closer to gorilla than to any hominin lineage by more than incomplete lineage sorting gives at a random locus, and absent outside Africa
+    arithmetic: n/a
+    math_support: not-yet-computed
+    record: M-938
+    date: '2026-12-16'
+    digest: docs/digest/2026-12-16.md
+    note: relay (rule U), no number stated; the study is not named or held, so M-938 (opened by this pilot, lookup) is blocked on identifying it
 - id: AR-fd77a0
   source: gorillas-2026-12-15
   locator: gor@L4
@@ -24550,6 +24574,15 @@ arguments:
   nodes: []
   arithmetic: n/a (no number stated)
   flag: ''
+  judgement:
+    implied: genetic distance between human groups (mean per-site difference between genomes of two groups, d_XY) must be a well-defined quantity computable from genomes
+    arithmetic: n/a
+    math_support: supports
+    record: M-933
+    date: '2026-12-16'
+    digest: docs/digest/2026-12-16.md
+    note: the record defines per-genome and group-mean distances and shows they are computable now; whether they are already measured ('only a matter of time') is a lookup the record does not make (M-933
+      papers/search gaps); 'sub-species' is a label the maths does not test
 - id: AR-747d91
   source: naughty-2026-12-06
   locator: nau@L3
@@ -24567,6 +24600,17 @@ arguments:
   nodes: []
   arithmetic: n/a (no number stated)
   flag: ''
+  judgement:
+    implied: under the fixation reading, the count separating sub-Saharans from a chimpanzee or orangutan must be at least that of central Asians or Scandinavians, so no group can be closer
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-933
+    date: '2026-12-16'
+    digest: docs/digest/2026-12-16.md
+    note: '(a) fixed differences since the split: one species-wide count, no group is closer, supports the quoted sentence (most defensible, the post names ''the known number of different fixations''),
+      though the step''s premise that the count differs by group fails; (b) per-genome distance over all sites: groups differ only at human-polymorphic sites, bounded by the between-group distance (about
+      7% of the chimp distance on the held pi) and 0 in expectation under equal rates, so the maths neither excludes nor shows ''closer'', and gives no large difference either way; (c) PCA distance: no
+      ape term, does not bear'
 - id: AR-6f3e6a
   source: naughty-2026-12-06
   locator: nau@L3
@@ -24582,6 +24626,17 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: measured genetic distances (between human groups, or from each group to an ape) must differ from the currently accepted values by more than their uncertainty; the 'mainstream beliefs' are not
+      named
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-933
+    date: '2026-12-16'
+    digest: docs/digest/2026-12-16.md
+    note: '(i) the subject is each group''s distance to an ape (the L3 context): M-933 makes the group differences zero (fixed differences) or bounded by d_XY and 0 in expectation (all sites), so the maths
+      does not support an overturning on that measure; (ii) the subject is distances among human groups (the L2 context): the measured values are not held and the maths gives no direction, so not yet computed
+      (a lookup). Most defensible: (ii)'
 - id: AR-639b52
   source: nesslig20-ps1
   locator: ps1@s1.1

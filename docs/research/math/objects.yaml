@@ -3860,3 +3860,17 @@ objects:
   resolved_by: docs/research/math/records/M-937.json
   family: none
   note: 'added 2026-12-11 (deref nesslig20-ps3, D-52); map only, arithmetic checked in the source map rows, no record yet'
+- id: M-938
+  kind: empirical
+  statement: "Source lineage of a 'ghost' (unidentified archaic) ancestry segment reported in sub-Saharan African genomes (Day 12-15, relay, rule U, no number stated): for the relayed claim to hold, the segment must be closer to gorilla than to any hominin lineage by more than incomplete lineage sorting gives at a random locus, and absent outside Africa. The underlying study is not named or held; nothing to compute until it is"
+  used_by: []
+  new_claim: "A 'ghost' ancestry segment carried only by sub-Saharan Africans traces to gorilla rather than to an archaic hominin; Vox Day (day side, relaying an unnamed report)"
+  sources: [gor@L2-L3]
+  positions:
+    day: "Day-side: the relay reports a measured finding; if the segment is closest to gorilla and absent outside Africa, it is a datum about African ancestry, which the post reads as a further 'hit' on natural selection (gor@L4, rhetoric, not scored)"
+    critic: "Critic-side: not addressed (no critic item in the window). The critical question for either side: which study, and does the segment's similarity to gorilla exceed what incomplete lineage sorting gives at a random locus (any number for that null is a lookup, not held here)"
+  resolution: lookup
+  status: blocked
+  blocked_on: "owner: the study behind the relay is not named (gor@L2-L3 points to a Sigma Game item, not held); nothing to look up until it is identified and held"
+  family: none
+  note: 'added 2026-12-16 by the judge-arguments pilot (D-75, EVOA-146) for AR-fab6cf; the weekly digest of 2026-12-16 noted this claim without opening an object; map only, nothing computed'
