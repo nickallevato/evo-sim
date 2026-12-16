@@ -3862,15 +3862,29 @@ objects:
   note: 'added 2026-12-11 (deref nesslig20-ps3, D-52); map only, arithmetic checked in the source map rows, no record yet'
 - id: M-938
   kind: empirical
-  statement: "Source lineage of a 'ghost' (unidentified archaic) ancestry segment reported in sub-Saharan African genomes (Day 12-15, relay, rule U, no number stated): for the relayed claim to hold, the segment must be closer to gorilla than to any hominin lineage by more than incomplete lineage sorting gives at a random locus, and absent outside Africa. The underlying study is not named or held; nothing to compute until it is"
+  statement: "Source lineage of a 'ghost' (unidentified archaic) ancestry segment reported in sub-Saharan African genomes (Day 12-15, relay, rule U, no number stated): for the relayed conclusion 'it's Gorilla' to hold, the segment must be closer to Gorilla than to Pan (chimpanzee, bonobo) and to every hominin lineage, by more than incomplete lineage sorting (ILS) gives at a random locus (null: its affinity to Gorilla is within what ILS gives). Second question: are its tracts longer than ILS gives for a segment of that age (tract length is the usual way to tell introgression from ILS). 'Absent outside Africa' is the relay's premise (gor@L2), not part of the test. The underlying study is not named or held; nothing to compute until it is"
   used_by: []
-  new_claim: "A 'ghost' ancestry segment carried only by sub-Saharan Africans traces to gorilla rather than to an archaic hominin; Vox Day (day side, relaying an unnamed report)"
+  new_claim: "post-freeze (D-60), appendix only: a 'ghost' ancestry segment carried only by sub-Saharan Africans traces to Gorilla rather than to Pan or an archaic hominin; Vox Day (day side, relaying an unnamed report)"
   sources: [gor@L2-L3]
   positions:
-    day: "Day-side: the relay reports a measured finding; if the segment is closest to gorilla and absent outside Africa, it is a datum about African ancestry, which the post reads as a further 'hit' on natural selection (gor@L4, rhetoric, not scored)"
-    critic: "Critic-side: not addressed (no critic item in the window). The critical question for either side: which study, and does the segment's similarity to gorilla exceed what incomplete lineage sorting gives at a random locus (any number for that null is a lookup, not held here)"
+    day: "Day-side: Day relays the report conditionally, 'Well, that’s a bit awkward, if it turns out to be true.' (gor@L1, the line before the relay); if the segment passes the test, it is a datum about African ancestry, which the post reads as a further 'hit' on natural selection (gor@L4, rhetoric, not scored)"
+    critic: "Critic-side: not addressed (no critic item in the window). The critical question for either side: which study, does the segment's affinity to Gorilla over Pan and every hominin lineage exceed what ILS gives at a random locus, and are its tracts longer than ILS gives (any number for either null is a lookup, not held here)"
   resolution: lookup
   status: blocked
   blocked_on: "owner: the study behind the relay is not named (gor@L2-L3 points to a Sigma Game item, not held); nothing to look up until it is identified and held"
   family: none
-  note: 'added 2026-12-16 by the judge-arguments pilot (D-75, EVOA-146) for AR-fab6cf; the weekly digest of 2026-12-16 noted this claim without opening an object; map only, nothing computed'
+  note: 'added 2026-12-16 by the judge-arguments pilot (D-75, EVOA-146) for AR-fab6cf; the weekly digest of 2026-12-16 noted this claim without opening an object; map only, nothing computed. Dedup: no introgression, ghost-ancestry or gorilla-source object in this file; ILS appears only inside the ROOT mechanism catalogue. Fix pass 1 (EVOA-148): Pan and tract length added to the test, the premise split out, gor@L1 quoted, new_claim prefixed "post-freeze (D-60), appendix only:" (lead ruling (a) as amended, 1d4369c); it proposes no hierarchy node'
+- id: M-939
+  kind: empirical
+  statement: "Discontinuity of Denton's Types against post-Darwinian mechanisms (Dembski 12-13, endorsing Denton's essay 'An Unresolved Crisis', not held; no number stated): for 'have failed to resolve the crisis' to hold, either (1) intermediates between the named Types must be absent beyond what fossil-record incompleteness gives (null: the observed gaps are within what preservation and sampling rates give), or (2) the EES / Third Way mechanisms (evo-devo, duplication, horizontal transfer and the like) must deliver less phenotypic novelty than a named Type-to-Type transition requires (null: measured cases of mechanism-driven novelty reach the size of such a transition). Which Types, which transition and which branch the essay argues are not known until it is held; nothing to compute until it is"
+  used_by: []
+  new_claim: "post-freeze (D-60), appendix only: neither the extended evolutionary synthesis nor the Third Way has resolved the discontinuity of Denton's Types (gaps in the fossil record, novelty beyond what the mechanisms deliver); William Dembski (day side, ally, endorsing Denton's essay 'An Unresolved Crisis', not held)"
+  sources: [dd@L5]
+  positions:
+    day: "Day-side (Dembski, ally): the essay 'shows how' the EES and the Third Way 'have failed to resolve the crisis that Denton identified and analyzed in the 1980s' (dd@L5); the argument relayed is qualitative (fossil record and homology), and as a claim of demonstration it stands or falls on what the essay measures"
+    critic: "Critic-side: not addressed (no critic item in the window). The critical question for either side: which Types and which transition, and does the gap exceed what fossil-record incompleteness gives, or the required novelty exceed what measured mechanism cases deliver (any number for either null is a lookup, not held here)"
+  resolution: lookup
+  status: blocked
+  blocked_on: "owner: the essay 'An Unresolved Crisis' (in the new edition of Denton's Evolution: A Theory in Crisis, announced at dd@L5) is not held; nothing to look up until it is held and names the Types, the transition and the measure"
+  family: none
+  note: 'added 2026-12-16 by judge-arguments fix pass 1 (D-75, EVOA-148) for AR-db478e, lead ruling (a); replaces the misfit M-934 (review C1). Dedup: M-934 asks how many fixations a phenotype requires (jb1 relay of Bowers), a different quantity; if it were resolved either way, dd@L5 would still be open. M-405 (path viability of intermediates in sequence space) is about protein paths, not morphological Types. No object covers typological discontinuity or fossil-record gaps. new_claim prefixed "post-freeze (D-60), appendix only:" (lead ruling (a) as amended, 1d4369c); it proposes no hierarchy node; map only, nothing computed'

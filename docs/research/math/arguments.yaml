@@ -13109,15 +13109,16 @@ arguments:
   arithmetic: n/a
   flag: ''
   judgement:
-    implied: the phenotypic change needed to cross between Denton's Types must exceed what the EES / Third Way mechanisms (evo-devo, duplication, horizontal transfer and the like) can deliver; no measure
-      of either side is stated, and the essay is not held
+    implied: intermediates between Denton's named Types must be absent beyond what fossil-record incompleteness gives, or the EES / Third Way mechanisms (evo-devo, duplication, horizontal transfer and the
+      like) must deliver less phenotypic novelty than a named Type-to-Type transition requires (M-939, each branch with its null); no measure of either side is stated, and the essay is not held
     arithmetic: n/a
     math_support: not-yet-computed
-    record: M-934
+    record: M-939
     date: '2026-12-16'
     digest: docs/digest/2026-12-16.md
-    note: 'M-934 (open, blocked on held literature) asks the same inequality from the critic side (do these mechanisms lower what a phenotype requires); the fit is partial: M-934 counts fixations, Denton
-      argues from typological gaps. The source-map row lists no object; it is not edited'
+    note: 'source-map row lists no object (it is not edited). ''shows how ... have failed'' is a claim of demonstration; whether it holds turns on what the essay measures, so M-939 (opened by fix pass 1,
+      lookup) states the test at the same depth as M-938 and is blocked on the essay being held. The pilot''s M-934 is dropped: it counts the fixations a phenotype requires, a different quantity (review
+      C1)'
 - id: AR-8bb726
   source: evo005
   locator: evo005@L2
@@ -14594,13 +14595,15 @@ arguments:
   arithmetic: n/a
   flag: ''
   judgement:
-    implied: the 'ghost' segment in sub-Saharan genomes must be closer to gorilla than to any hominin lineage by more than incomplete lineage sorting gives at a random locus, and absent outside Africa
+    implied: 'the ''ghost'' segment in sub-Saharan genomes must be closer to Gorilla than to Pan and to every hominin lineage, by more than incomplete lineage sorting (ILS) gives at a random locus; second
+      question: are its tracts longer than ILS gives. ''Absent outside Africa'' is the relay''s premise, not part of the test'
     arithmetic: n/a
     math_support: not-yet-computed
     record: M-938
     date: '2026-12-16'
     digest: docs/digest/2026-12-16.md
-    note: relay (rule U), no number stated; the study is not named or held, so M-938 (opened by this pilot, lookup) is blocked on identifying it
+    note: 'source-map row lists no object. Relay (rule U), no number stated; the line before attaches a condition: ''Well, that’s a bit awkward, if it turns out to be true.'' (gor@L1). The study is not
+      named or held, so M-938 (opened by this pilot, lookup) is blocked on identifying it'
 - id: AR-fd77a0
   source: gorillas-2026-12-15
   locator: gor@L4
@@ -24581,8 +24584,9 @@ arguments:
     record: M-933
     date: '2026-12-16'
     digest: docs/digest/2026-12-16.md
-    note: the record defines per-genome and group-mean distances and shows they are computable now; whether they are already measured ('only a matter of time') is a lookup the record does not make (M-933
-      papers/search gaps); 'sub-species' is a label the maths does not test
+    note: 'the record defines per-genome and group-mean distances and shows they are computable now; whether they are already measured (''only a matter of time'') is a lookup the record does not make (M-933
+      papers/search gaps); ''sub-species'' is a label the maths does not test; the sentence''s consequent (''same under the skin ... nonsense'', nau@L2) is outside the mapped quote and is not tested: M-933
+      does not hold d_XY'
 - id: AR-747d91
   source: naughty-2026-12-06
   locator: nau@L3
@@ -24607,10 +24611,11 @@ arguments:
     record: M-933
     date: '2026-12-16'
     digest: docs/digest/2026-12-16.md
-    note: '(a) fixed differences since the split: one species-wide count, no group is closer, supports the quoted sentence (most defensible, the post names ''the known number of different fixations''),
-      though the step''s premise that the count differs by group fails; (b) per-genome distance over all sites: groups differ only at human-polymorphic sites, bounded by the between-group distance (about
-      7% of the chimp distance on the held pi) and 0 in expectation under equal rates, so the maths neither excludes nor shows ''closer'', and gives no large difference either way; (c) PCA distance: no
-      ape term, does not bear'
+    note: '(a1) ''the known number of different fixations'' as the known number of fixed differences since the split: one species-wide count, so no group is closer; reason and conclusion both hold: supports,
+      trivially (one species-wide count). Most defensible. (a2) groups have different fixation counts to an ape (the source map''s P2, M-933''s statement): premise fails (the fixed-difference term is shared
+      by all humans). (b-strict) per-genome distance over all sites, ''not even remotely possible ... closer'' read literally: groups differ only at human-polymorphic sites, bounded by the between-group
+      distance d_XY (not held; π-scale, about 7% of the chimpanzee distance at one held locus) and 0 in expectation under equal rates; the record permits a small difference of either sign, so does not support.
+      (b-loose) the same, read as ''not meaningfully closer'' (rule C): the bound and the zero expected difference support it. (c) PCA distance by cluster: no ape term, does not bear'
 - id: AR-6f3e6a
   source: naughty-2026-12-06
   locator: nau@L3
