@@ -1,0 +1,14 @@
+# Argument-level math judgements (owner, D-75). Written by the judge-arguments skill (.claude/skills/judge-arguments/SKILL.md);
+# read by research/tools/arg_map.py index, which validates each entry, copies it into its row of arguments.yaml as `judgement:`
+# and counts "judged: N of M" in ARGUMENTS.md. Hand-edited; source maps are never changed for a judgement.
+# Key: the current AR id (an old id is followed through arg-aliases.yaml). One entry per argument. Rhetoric rows are not judged.
+# Same fields, wording and depth for every side (hard rule 1). Entry:
+#   AR-xxxxxx:
+#     implied: "<the quantity or inequality that must hold for the conclusion to follow>"   # or "none: <one-line reason>"
+#     arithmetic: holds | error | n/a                        # verdict rule R1, C, RD (AGENTS.md)
+#     math_support: supports | does-not-support | depends-on-reading | not-yet-computed | no-maths
+#     record: M-NNN                                          # record or open object behind math_support; omit only for no-maths
+#     date: 'YYYY-MM-DD'
+#     digest: docs/digest/YYYY-MM-DD.md                      # optional: the digest whose "Judged this week" table lists it
+#     note: "<readings for depends-on-reading, one line>"    # optional
+judgements: {}

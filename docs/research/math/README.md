@@ -22,7 +22,7 @@ source (post, paper, video, book)  ->  statements (verbatim, located)
 | `research/tools/arg_map.py` | Argument ids (`AR-xxxxxx`), `show` (trace), `test` (re-run records), `index` (`arguments.yaml`, `ARGUMENTS.md`), `cards` (`WORKLIST.md`, `worklist/`). |
 | `tree.html`, `research/tools/math_tree_html.py` | Generated (D-46): interactive map of the math tree, open in a browser. Hierarchy nodes with math objects under them; pan, zoom, collapse, search, filters (tier, rooting, gap, branch, load-bearing), click panels with arguments; deep links `#M-203`, `#A4`. |
 | `notebook.html`, `ledger.html`, `research/tools/math_map_v2.py` | Generated (D-48): map v2 in two styles over the full tree. Field notebook: one branch at a time in columns, collapsed by default, outline layout on phones, "Follow an argument" for any of the arguments. Debate ledger: Day and allies left, critics right, claims with verdicts in the centre, math objects as tiles per branch, generated guided tour. Both: ELI5/12/15/21 switch (text from `eli-objects.yaml`, `eli-nodes.yaml`, else the record marked pending), People view with neutral generated badges, deep links `#M-203`, `#A4`, `#AR-...`, `#P-<key>`, cross-links to each other and `tree.html`; `--check` verifies counts and ids. |
-| `arguments.yaml`, `ARGUMENTS.md` | Generated: every mapped argument with its id, speaker, side, objects and node; the reverse index object -> arguments. |
+| `arguments.yaml`, `ARGUMENTS.md` | Generated: every mapped argument with its id, speaker, side, objects and node (and `judgement:` from the hand-kept sidecar `judgements.yaml`, D-75); the reverse index object -> arguments. |
 | `WORKLIST.md`, `worklist/M-NNN.md` | Generated: one work card per object short of the standard. The math team's queue. |
 | `MATH-TEAM.md` | How the math team takes and closes a card. |
 | `literature-candidates.md` | Search results per math family (D-44 brief), to be turned into `literature:` fields card by card. |
@@ -109,6 +109,14 @@ Every mapped argument (one row of a source map: a located verbatim statement, it
 - `show <AR-id | M-id | node | person>` traces an argument through its steps and objects to records, checks, papers, node verdicts and argmap defeaters.
 - `test <ref> [--run]` re-runs the records behind a reference in check mode (asserts plus a staleness check of the `.json`). It takes about 10-30 s per object locally. R4 simulations are listed, not run.
 - `cards` writes one work card per object short of the standard.
+
+**Argument-level judgements (D-75).** Skill `judge-arguments`, weekly after the digest. Kept in the sidecar `judgements.yaml`, keyed by AR id (old ids follow the aliases), so source-map rows keep their eight columns and their ids. Fields:
+```yaml
+  AR-xxxxxx: {implied: "<quantity or inequality the conclusion needs>" | "none: <reason>", arithmetic: holds | error | n/a,
+              math_support: supports | does-not-support | depends-on-reading | not-yet-computed | no-maths,
+              record: M-NNN, date: 'YYYY-MM-DD', digest: docs/digest/....md, note: "<readings>"}   # record omitted only for no-maths
+```
+`index` validates each entry (rhetoric rows are not judged), copies it into its row of `arguments.yaml` as `judgement:` (the row's own `arithmetic:` stays the source map's cell), and prints "judged: N of M" in `ARGUMENTS.md`; a bad entry makes `index` exit 1. No claim verdict field moves from a judgement.
 
 Cite an argument as `AR-xxxxxx` in claim files, reviews and posts. A row edit changes its id, and `index` reports ids that disappeared.
 
