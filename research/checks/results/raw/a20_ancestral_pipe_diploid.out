@@ -1,0 +1,10 @@
+msprime 1.4.4; L 10000000; r 1e-08; g 25.0 y
+FULL-5.7e4   N_HC   5.7e+04  dT   160000 gens  ILS sim  16.74% (reps 16.84, 16.70, 16.68)  analytic  16.38%  trees [61210, 61672, 60639]
+FULL-1.0e5   N_HC     1e+05  dT   160000 gens  ILS sim  29.70% (reps 29.54, 30.30, 29.26)  analytic  29.96%  trees [68109, 68485, 67098]
+FULL-1.32e5  N_HC  1.32e+05  dT   160000 gens  ILS sim  36.26% (reps 35.89, 36.76, 36.13)  analytic  36.37%  trees [70232, 71096, 70330]
+FULL-2.0e5   N_HC     2e+05  dT   160000 gens  ILS sim  45.06% (reps 44.52, 45.75, 44.91)  analytic  44.69%  trees [72805, 74944, 74125]
+EMPTY        N_HC       100  dT   160000 gens  ILS sim   0.00% (reps 0.00, 0.00, 0.00)  analytic   0.00%  trees [42046, 42398, 42354]
+SHORT        N_HC     1e+05  dT    40000 gens  ILS sim  54.60% (reps 54.60, 55.06, 54.14)  analytic  54.58%  trees [61920, 60924, 60835]
+FULL range 16.74-45.06%; published 30%; EMPTY 0.000%
+PREDICTIONS: P1=hit P2=hit P3=hit P4=hit
+BAND: FULL-band
