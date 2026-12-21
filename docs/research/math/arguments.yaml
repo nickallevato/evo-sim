@@ -216,6 +216,13 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: 'none: whether Day argued that new information cannot arise is an attribution (fidelity) question, settled by reading his text; no quantity bears on it'
+    arithmetic: n/a
+    math_support: no-maths
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: fidelity unverifiable (book not held; Day denies it, AR-b5564b)
 - id: AR-649702
   source: bowers-jb1
   locator: jb1@p7
@@ -231,6 +238,16 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: 'at least one measured case of new genetic material or function arising by duplication, horizontal transfer, exon shuffling or de novo origin (an existence claim: count > 0), with origination
+      rates for scale'
+    arithmetic: n/a
+    math_support: not-yet-computed
+    record: M-934
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: M-934 (lookup) is blocked on held literature (a review measuring new-gene origination); nothing is supplied from memory. Whether Day made the claim it answers is a fidelity question (AR-096e75,
+      AR-b5564b), not this one's maths
 - id: AR-f3308b
   source: bowers-jb1
   locator: jb1@p8
@@ -262,6 +279,16 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: at least one measured case where a regulatory change of a few base pairs (one or a few fixations) produces a large phenotypic effect, so the fixations a phenotype requires can be far fewer
+      than the observed divergence count
+    arithmetic: n/a
+    math_support: not-yet-computed
+    record: M-934
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'M-934 (lookup) is blocked on a held measured case. Day-side (jb1@p16): regulatory changes are substitutions too and sit inside the observed count; the claim bears on the requirement, not on the
+      rate'
 - id: AR-58ae10
   source: bowers-jb1
   locator: jb1@p9
@@ -573,6 +600,13 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: 'none: whether the book contains such an argument is a fact about its text, settled by reading it; no quantity bears on it'
+    arithmetic: n/a
+    math_support: no-maths
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: fidelity unverifiable either way (book not held); the library holds no Day statement that new information cannot arise
 - id: AR-de7fb4
   source: bowers-jb1
   locator: jb1@p15
@@ -1013,6 +1047,17 @@ arguments:
   arithmetic: 'Existing M-122 (pykF) and M-123 (slowing rate) are Day''s later arguments about the same LTEE ceiling, not scored here. Formula: rate_human <= 1/G_f per generation. Mutation supply per genome
     per generation LTEE 4.1e-4 against human 38.4 (3.2e9 x 1.2e-8), ratio 93,659 (claim file A2e); settled: internal non-sequitur (claim file A2e)'
   flag: ''
+  judgement:
+    implied: rate_human <= 1/G_f per generation with no scaling, which requires the LTEE to be at least as favourable as a human population on every factor (mutation supply, population size, recombination,
+      structure)
+    arithmetic: n/a
+    math_support: does-not-support
+    record: M-006
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'M-006 records mutation supply per genome per generation of 38.4 (human) against 4.1e-4 (LTEE), ratio 93,659, and no scaling is applied, so ''every tool ... under ideal conditions'' fails on supply;
+      M-103 gives the recombination and soft-sweep terms the bound omits. Agrees with A2e (internal non-sequitur; external contested, leaning contradicted). Day-side: the external value is contested, not
+      contradicted, under the strong-only and fitness-weighted readings'
 - id: AR-cd4303
   source: branch-A
   locator: A2e q2 (MITTENS 3.0 Z23003785 p.4)
@@ -9639,6 +9684,15 @@ arguments:
   - ROOT-PG
   arithmetic: 'n/a (inductive burden-of-proof argument, no number; claim file ROOT-PG; settled: internal holds (weak), external contested (R4 mapping review RD))'
   flag: ''
+  judgement:
+    implied: a new model must reproduce, within error, the quantitative predictions of population genetics that were later confirmed; the burden rests on that record existing and on its scale
+    arithmetic: n/a
+    math_support: not-yet-computed
+    record: M-117
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'the norm itself has no number; its premise (a track record of confirmed predictions) is M-117, blocked on the titles of the papers shown in the video (t=00:22:54-00:26:41). ROOT-PG (not load-bearing):
+      the record is microevolutionary in scale, and Day''s model makes a testable prediction of its own; the same burden applies to critic-side models (GAP-07b)'
 - id: AR-c4953d
   source: branch-ROOT
   locator: ROOT-PG q2 (GG video t=00:23:55, GG-33)
@@ -9655,6 +9709,15 @@ arguments:
   - ROOT-PG
   arithmetic: n/a (the examples were not retrieved; the record is microevolutionary scale, claim file ROOT-PG)
   flag: ''
+  judgement:
+    implied: Haldane's hemophilia mutation-rate estimate and the peppered-moth selection strength must agree with the later measurements within their uncertainty
+    arithmetic: n/a
+    math_support: not-yet-computed
+    record: M-117
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'source-map row: the examples were not retrieved. The quote (t=00:23:55) sits inside M-117''s blocked window (00:22:54-00:26:41); neither the two original figures nor the later measurements are
+      held, and none is supplied from memory (hard rule 2). ''Not arbitrary'' needs only agreement in these cases, not agreement at macroevolutionary scale'
 - id: AR-b2a67e
   source: branch-ROOT
   locator: ROOT-PG q3 (GG video t=00:26:41, GG-34)
@@ -9675,6 +9738,16 @@ arguments:
   arithmetic: 'n/a (R4 RHclose-critics: H1-printed overlap 0 of 4 variables, literally true, dialectic; H1-applied 2 of 4, rhetoric; H2-excl 3 of 10 classes, dialectic; H2-incl 4 of 10, rhetoric; ROOT-PG
     verdicts unchanged under every reading); the M-221 mapping applies to the rhetoric readings only'
   flag: ''
+  judgement:
+    implied: 'the quantities the listed studies estimate (selection, mutation, population size, starting frequency; or the study classes) must lie outside what Day''s maths computes: overlap 0'
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-713
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'judged on the dialectic readings only (H1-applied and H2-incl are rhetoric, R4-RHclose-critics). H1-printed: F_max = t_div x d / (g_len x G_f) has no selection, mutation, population-size or starting-frequency
+      term (M-713), overlap 0 of 4: supports. H2-excl: Day has applied his maths to 3 of the 10 listed study classes (peppered moth, stickleback Eda, warfarin rats), so ''any'' is not met literally (passes
+      only at the registered ''remotely close'' edge, <= 3): does not support literally. Most defensible: H1-printed. ROOT-PG verdicts are unchanged under every reading'
 - id: AR-2318bd
   source: branch-ROOT
   locator: ROOT-T q1 (Tree of Woe 2026-01-08 Why is the Probability Zero?, para 1, TI-01)
@@ -10085,6 +10158,12 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: 'none: a statement of the writer''s own expertise and scope; no conclusion turns on a quantity'
+    arithmetic: n/a
+    math_support: no-maths
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
 - id: AR-852406
   source: camestros-cf
   locator: cf1@p24
@@ -10976,6 +11055,13 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: 'none: whether Day printed the working for a step is a fact about his text, not a quantity'
+    arithmetic: n/a
+    math_support: no-maths
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: the sense (and the next paragraph) needs 'has not shown'; a slip at ledger level, not a maths question
 - id: AR-f29146
   source: camestros-cf
   locator: cf3c#105836
@@ -13180,6 +13266,15 @@ arguments:
   nodes: []
   arithmetic: 'Reproduces: 0.125 x 0.0012 = 1.5e-4 exactly. Candidate: a neutral/adaptive mixture mean is then used in the sweep formula.'
   flag: ''
+  judgement:
+    implied: mean s of fixed substitutions = (1 - alpha) x 0 + alpha x s+ = 0.875 x 0 + 0.125 x 0.0012 = 1.5e-4
+    arithmetic: holds
+    math_support: supports
+    record: M-104
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: exact. alpha 0.125 sits inside the held human range (Boyko 0.10-0.20); Uricchio's 0.135 gives 1.62e-4 (1.08x). Both inputs are relayed, not held verbatim (M-104). Whether a neutral/adaptive mixture
+      mean belongs in the sweep formula is M-105's question, not this argument's
 - id: AR-af17b2
   source: evo005
   locator: evo005@L52
@@ -13195,6 +13290,14 @@ arguments:
   nodes: []
   arithmetic: 'Reproduces: 12/10,000 = 0.0012. Source not checked here.'
   flag: ''
+  judgement:
+    implied: s+ = (N_e s) / N_e = 12 / 10,000 = 0.0012
+    arithmetic: holds
+    math_support: supports
+    record: M-104
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'the division is exact; conditional on two inputs: Tataru et al.''s human N_e s = 12 is relayed (paper retrieved, not read, M-104) and s+ scales as 1/N_e (N_e = 1e5 gives 1.2e-4, 10x lower)'
 - id: AR-0e4fdd
   source: evo005
   locator: evo005@after 'And all of this is before taking overlapping generations into account.'
@@ -13317,6 +13420,16 @@ arguments:
   - (parameters)
   arithmetic: 'Reproduces: 398,673,272 / 6.3e6 = 63.281.'
   flag: ''
+  judgement:
+    implied: 398,673,272 bp / 6.3e6 y = 63.281 bp/y, and for 'the rate of post-CHLCA human evolution' the numerator must be change on the human lineage
+    arithmetic: holds
+    math_support: depends-on-reading
+    record: M-102
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'M-102 reproduces 63.281 exactly. (a) a human-chimpanzee divergence rate, numerator both lineages ''from the human perspective'' (Day''s own description of the 398.7 Mbp total): supports. (b)
+      the human lineage''s own rate: the same record halves it to 31.64 bp/y (factor 2), so the printed figure does not support (b). Most defensible: (a). Both readings count base pairs, not events (about
+      9.5 bp per event on GAP-07b''s count, M-102)'
 - id: AR-01c162
   source: evo006
   locator: evo006@L35
@@ -13334,6 +13447,15 @@ arguments:
   - (parameters)
   arithmetic: 'Reproduces within rounding: 62.7 x 31.25 = 1,959.4; stated 1,958.81 implies 62.682 bp/y. Mean of the six rates not recomputed (individual rates not stated).'
   flag: ''
+  judgement:
+    implied: mean of the six ape-pair rates (62.7 bp/y) x 25 y / 0.80 = 1,958.81 bp per effective generation
+    arithmetic: holds
+    math_support: supports
+    record: M-102
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 62.7 x 31.25 = 1,959.375; the printed 1,958.81 comes from the unrounded mean 62.682 (gap 0.565 bp, 0.03%, rounding, R1). The factor 25/0.80 is inferred by the source map (the only round factor
+      that fits); the six pair rates (37.8-99.4 bp/y) are not listed in the source, so the mean is not re-derived (M-102 variables_missing)
 - id: AR-4ea896
   source: evo006
   locator: evo006@L40
@@ -13350,6 +13472,16 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: no input to the evo006 calculation (398,673,272 bp, t_div 6.3 My, g 25 y, d 0.80) comes from the LTEE
+    arithmetic: n/a
+    math_support: supports
+    record: M-102
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'M-102 lists every input: divergence from genome mappings, t_div and g from Day''s MITTENS parameters, d = 0.80 a human overlapping-generations correction (parameters turnover_d_day_2025_10, evo009@L54);
+      none is an LTEE figure. The step map''s implicit premise (that the divergence rate transfers to a required fixation rate without any bacterial rate) is not in the quote; it is AR-af34d9''s and node
+      A''s question'
 - id: AR-af34d9
   source: evo006
   locator: evo006@L36
@@ -13365,6 +13497,16 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: if evolution produced all the observed divergence in 6.3 My, its average speed = observed divergence / time (63.3 bp/y both lineages, 1,958.81 bp per effective generation)
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-102
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: '(a) an average speed in base pairs over the window, conditional as stated (''assuming ... responsible for all of the observed divergences''): an identity (total / time), supports; needs no constant-rate
+      premise. (b) a required fixation rate per lineage in events: M-102 halves the rate (31.64 bp/y per lineage) and counts about 9.5 bp per event (6.68 events per year, both lineages), so the printed
+      number overstates (b) about 19-fold; does not support. Most defensible: (a), the conditional sentence as written'
 - id: AR-33e87a
   source: evo006
   locator: evo006@L44
@@ -13619,6 +13761,13 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: 'none: which edition of a book a video used is a bibliographic fact, settled by comparing the two texts; no quantity bears on it'
+    arithmetic: n/a
+    math_support: no-maths
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: Duffy relayed by Day. M-118 (lookup, required tier none) is blocked on both editions; Matthews's counter (the first video answered Duffy's slides) is the same kind of fact
 - id: AR-f199f1
   source: evo008
   locator: evo008@L148
@@ -13649,6 +13798,16 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: if Day's model held and standard population genetics did not, published fits of standard models to real populations would fail; so the papers must test the same quantity Day's model disputes
+      and fit it
+    arithmetic: n/a
+    math_support: not-yet-computed
+    record: M-117
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: Matthews relayed by Day (relay true; side follows the source-map row). The modus tollens is valid; it bites only if the papers test fixation throughput at the scale MITTENS disputes, and no paper
+      is named in the passage (evo008@L147); M-117 is blocked on the titles. Same open input as AR-766e31 and AR-c4953d
 - id: AR-f0831f
   source: evo009
   locator: evo009@L9
@@ -13958,6 +14117,18 @@ arguments:
   - F
   arithmetic: n/a (qualitative; no transit-time formula given)
   flag: ''
+  judgement:
+    implied: in a structured species, species-wide fixation by selection and by neutral substitution is slower with limited gene flow than without structure (latency), or the substitution rate itself falls
+      below the panmictic rate
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-126
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'M-126 with R4-F8d (10-deme island model). (L-a) latency, limited gene flow adds a stage: species-wide fixation time rises about 1/(1 - F_ST) (1.76-1.87x at 4Nm 1, 4.5-5.5x at 4Nm 0.2): supports
+      inside the model''s scope; material under R1 only when 4Nm < ~0.6 with an empty start. (L-b) gene flow itself a hindrance: more gene flow shortens fixation (4Nm 1 vs 20) and with none species-wide
+      fixation cannot happen: does not support. (R-rate) ''pace'' as the substitution rate: invariant in rate (r_P 0.98-1.05, 15 of 15; Maruyama, which Day''s own Hard Limits paper states): does not support.
+      Most defensible: (L-a). Node F (load-bearing; internal holds, external contested) is not contradicted: its statement is about fixation time, which (L-a) supports within scope'
 - id: AR-6125ff
   source: gene-flow
   locator: gene-flow@L5
@@ -19406,6 +19577,17 @@ arguments:
   - A2e
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: on a fixed fitness landscape with diminishing returns, the effect size of successive fixed beneficial mutations falls over time, so the adaptive rate decelerates for a reason specific to that
+      landscape
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-123
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: '(a) strict order (''the largest effect mutations are going to fix first'', each one larger than the next): no record holds per-mutation effects in fixation order; not computed. (b) a tendency,
+      the mean effect of fixations falls: M-123 finds the deceleration of adaptation and a declining beneficial fraction in the literature (Barrick 2009, Tenaillon 2016); supports. Most defensible: (b).
+      Both sides agree the rate decelerates (MITTENS 3.0 main.txt:685); they differ on whether it transfers to humans (A2e)'
 - id: AR-7a1154
   source: gutsick-gibbon-gg4-w3
   locator: gg4@02:35:40
@@ -19673,6 +19855,14 @@ arguments:
   - A2e
   arithmetic: min 0, max 68, mean 45.4 (M-928)
   flag: ''
+  judgement:
+    implied: Day's non-mutator table has five populations whose 60K counts run from 0 (Ara+5) to 68 (Ara+4)
+    arithmetic: holds
+    math_support: supports
+    record: M-928
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'M-928 and M-123''s input table agree: 60K counts 64, 68, 0, 60, 35, min 0, max 68, mean 45.4. Relay of an AI review by the panel'
 - id: AR-04904a
   source: gutsick-gibbon-gg4-w3
   locator: gg4@02:50:27
@@ -26906,6 +27096,16 @@ arguments:
   - A2e
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: the selection coefficient of the k-th fixation falls with k (diminishing-returns epistasis)
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-123
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'Athos output relayed by Day (rule U: not scored as Day''s own). (a) strictly, each fixation smaller than the one before: no record holds per-fixation s in order, and hitchhiker fixations (s about
+      0) would break a strict sequence; not computed. (b) on average: M-123 finds decelerating adaptation and a declining beneficial fraction reported (Barrick 2009, Tenaillon 2016); supports. Most defensible:
+      (b)'
 - id: AR-8828c2
   source: pykf
   locator: pykf@L16
@@ -26922,6 +27122,17 @@ arguments:
   - A2e
   arithmetic: n/a (no rate or table given)
   flag: ''
+  judgement:
+    implied: LTEE fixation counts per population-interval fall from early to late intervals, and no LTEE paper reports that fall
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-123
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: '(a) ''fixation rate'' as the rate of adaptation: it slows, but Barrick 2009 and Tenaillon 2016 report it (M-123), so ''missing from the literature'' fails: does not support. (b-Day) count of
+      fixed mutations on Day''s >=95% snapshot table: falls 10.4 -> 4.0 per population-interval (10K-30K vs 30K-60K), 10.25 -> 8.17 without Ara+5''s final 0, and the literature reports no fall in total
+      fixations: supports, sensitive to one population. (b-Good) the same count on Good 2017''s HMM calls: the same five populations rise 6.4 -> 13.1 and the six non-mutators pooled rise 9.17 -> 13.71 (mutators
+      pooled fall 190.9 -> 151.0): does not support. Most defensible: (b-Day), the data Day read'
 - id: AR-deb3a8
   source: pykf
   locator: pykf@L16
@@ -26952,6 +27163,15 @@ arguments:
   nodes: []
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: the share of LTEE pykF mutations that are loss-of-function (nonsense, frameshift, insertion, deletion) must exceed one half ('typical')
+    arithmetic: n/a
+    math_support: not-yet-computed
+    record: M-124
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: Athos output relayed by Day (rule U), no citation. M-124 (lookup) is blocked on a held LTEE paper giving the pykF mutation classes; not supplied from memory. Whether a loss-of-function fixation
+      counts as adaptive (it does under the standard model) is a definition question, not this count
 - id: AR-f7c353
   source: rebuttal-2026-12-03
   locator: reb@L1
@@ -30524,6 +30744,17 @@ arguments:
   - G1
   arithmetic: n/a (restates; no new number)
   flag: ''
+  judgement:
+    implied: for each of the six ape pairs, required rate (pair divergence / pair time; 37.8-99.4 bp/y, M-102) > the rate the models supply, by a large factor
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-001
+    date: '2026-12-21'
+    digest: docs/digest/2026-12-20.md
+    note: 'source-map row lists M-102 only; the supply side is M-001 (F_max). (a) supply = Day''s F_max with the LTEE G_f (M-001): the human-chimpanzee shortfall is large in every version, and the pair
+      rates lie within 0.6-1.6x of the human-chimpanzee 63.3 bp/y, so the same model gives a shortfall in every pair if g and d are shared (not stated); supports. (b) supply = standard theory (neutral k
+      = mu plus sweeps in a recombining genome): that is node A''s external question (contested; A2e leaning contradicted), and no per-pair comparison is held; does not support as shown. Most defensible:
+      (a), Day''s own model; whether ''the mainstream models'' names it is the reading question. The six pair divergences are an M-102 missing variable, not a new object'
 - id: AR-fd693c
   source: smokescreen
   locator: smokescreen@L15
