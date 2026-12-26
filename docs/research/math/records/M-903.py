@@ -76,7 +76,7 @@ DAY_TRUE = held(FM5, "In support (Day): the sentence is literally true on the pu
 held(SCR, "FM5 units: MITTENS 3.0 achievable fixations 191 (252,000 / 1,322; parameters.yaml) and Haldane's")
 held(SCR, "252,000 / 300 = 840 per lineage.")
 held(PY, "day_2026: {value: 252000, source: Z23003785")               # generations_available.day_2026
-held(PY, "gens_per_substitution: {value: 300, source: Haldane1957, verified: \"via Nunney2003\"}")
+held(PY, "gens_per_substitution: {value: 300"); held(PY, "source: Haldane1957"); held(PY, "verified: \"via Nunney2003\"")
 held(M801, "300 generations per beneficial substitution")             # M-801 (the 300, as Nunney 2003 reports it)
 FMAX = json.loads((ROOT / M713).read_text(encoding="utf-8"))["values"]["F_max_d1"]   # 190.62 (M-713)
 MITTENS = math.ceil(FMAX)

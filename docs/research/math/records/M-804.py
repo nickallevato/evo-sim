@@ -67,7 +67,7 @@ R2 = held(H7, "e^-2.2 = 0.1108 (paper 0.11; holds); e^-0.35 = 0.7047 (paper 0.7;
               "female, 20 x (1 - 0.1108) = 17.8 selective deaths (paper \"18\"; holds).")
 SCOPE = held(H7, "The paper does not address beneficial substitutions or Haldane's 1957 limit.")
 H4Q3 = held(H4, "The sqrt(N) trick helps with mutational load, not with the speed of adaptation.")      # H4 q3 (Day)
-held(PY, "keightley_2012: {value: 1.1e-8, note: \"abstract only; ~70 new mutations per genome\"")
+held(PY, "keightley_2012: {value: 1.1e-8"); held(PY, "source: Keightley2012")
 U_ALL, U_AA, OFFSPRING, MU, NEW = 2.2, 0.35, 20, 1.1e-8, 70
 assert "2.2" in H7Q1 and "1.1 × 10(-8)" in H7Q3 and "~70" in H7Q3
 

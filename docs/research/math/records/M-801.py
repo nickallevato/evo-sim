@@ -107,7 +107,7 @@ NUNNEY = ("Based on mutation-selection balance and 10% selective mortality, he s
 held(H2, NUNNEY); held(QL, NUNNEY); held(H, NUNNEY)                 # H2 q2 (Nunney 2003 Abstract); H primary-lit table
 NOT_HELD = held(QL, "**Haldane 1957**: not retrieved. The \"about one allelic substitution per 300 generations\" figure "
                     "is confirmed only as reported in Nunney 2003 (quoted above).")
-PARAM = held(PY, "gens_per_substitution: {value: 300, source: Haldane1957, verified: \"via Nunney2003\"}")
+PARAM = held(PY, "gens_per_substitution: {value: 300"); held(PY, "source: Haldane1957"); held(PY, "verified: \"via Nunney2003\"")
 Q47 = ("Haldane calculated that mammals could fix no more than approximately one beneficial substitution per 300 "
        "generations, based on the reproductive cost each substitution imposes on a population.")
 held(H, Q47); held(QD, Q47)                                          # H q1 = Q47 (Z18168236 Abstract)
