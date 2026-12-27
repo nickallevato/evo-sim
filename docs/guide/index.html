@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Is there enough time? Three ways to count: evo-sim guide</title>
+<title>Is there enough time? evo-sim guide</title>
 <meta name="description" content="Move the numbers and see what three calculations about human and chimp DNA differences say.">
 <style>
 :root {
@@ -13,182 +13,273 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #1a1a19; --panel: #242423; --ink: #f0efec; --ink2: #c3c2b7; --rule: #3a3a37;
+    --bg: #1a1a19; --panel: #262625; --ink: #f0efec; --ink2: #c3c2b7; --rule: #3a3a37;
     --s1: #3987e5; --s2: #d95926; --focus: #86b6ef; --tag: #f6d27a; --tagbg: #3b3220;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #1a1a19; --panel: #242423; --ink: #f0efec; --ink2: #c3c2b7; --rule: #3a3a37;
+  --bg: #1a1a19; --panel: #262625; --ink: #f0efec; --ink2: #c3c2b7; --rule: #3a3a37;
   --s1: #3987e5; --s2: #d95926; --focus: #86b6ef; --tag: #f6d27a; --tagbg: #3b3220;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
-main { max-width: 60rem; margin: 0 auto; padding: 1rem 1rem 4rem; }
-h1 { font-size: 1.7rem; line-height: 1.25; margin: 1.2rem 0 .5rem; }
-h2 { font-size: 1.3rem; margin: 2.2rem 0 .3rem; }
-h3 { font-size: 1.05rem; margin: 1.2rem 0 .2rem; }
-p { margin: .5rem 0; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); }
+body { font: 17px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 50rem; margin: 0 auto; padding: .5rem 1rem 1rem; }
+p { margin: .4rem 0; }
 a { color: var(--focus); }
-small, .muted { color: var(--ink2); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; font-size: .9rem; color: var(--ink2); }
-.note { border-left: 4px solid var(--rule); padding: .3rem .8rem; color: var(--ink2); }
-.question { font-size: 1.15rem; }
-button, select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--ink2); border-radius: 6px; padding: .45rem .8rem; cursor: pointer; }
-button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-.presets { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .8rem 0; }
-#controls { background: var(--panel); border-radius: 10px; padding: .8rem 1rem 1rem; margin: 1rem 0; border: 0; }
-#controls legend { font-weight: 600; padding: 0; float: left; width: 100%; margin-bottom: .3rem; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: .4rem 1.5rem; clear: both; }
-.ctl { padding: .5rem 0; border-bottom: 1px solid var(--rule); }
-.ctl label { display: flex; justify-content: space-between; gap: .5rem; font-weight: 600; font-size: .95rem; }
-.ctl output { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
-.ctl input[type=range] { width: 100%; margin: .4rem 0 .1rem; accent-color: var(--s1); min-height: 28px; }
-.ctl select { width: 100%; margin-top: .3rem; }
-.who { font-size: .82rem; color: var(--ink2); }
-.who details summary { cursor: pointer; }
-.tag { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--tag); background: var(--tagbg); border-radius: 4px; padding: 0 .35rem; margin-left: .3rem; vertical-align: middle; }
-section.calc { border-top: 2px solid var(--rule); margin-top: 2rem; }
-.part { font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink2); margin-top: 2.5rem; }
-.legend { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .88rem; color: var(--ink2); margin: .5rem 0 .2rem; }
-.sw { display: inline-block; width: .9rem; height: .9rem; border-radius: 3px; vertical-align: -.12rem; margin-right: .35rem; }
-.sw.s1 { background: var(--s1); } .sw.s2 { background: var(--s2); }
-.sw.hatch { background: repeating-linear-gradient(45deg, var(--s1) 0 2px, transparent 2px 5px); border: 1px solid var(--s1); }
-.fig { width: 100%; }
-.fig svg { display: block; width: 100%; height: auto; overflow: visible; }
-.fig text { fill: var(--ink); font-size: 13px; font-family: inherit; }
-.fig .axis text { fill: var(--ink2); font-size: 12px; }
-.fig .axis line { stroke: var(--rule); stroke-width: 1; }
-.fig .b1 { fill: var(--s1); } .fig .b2 { fill: var(--s2); }
-.fig .hatchline { stroke: var(--s1); stroke-width: 2; }
-.fig .hatchbox { fill: none; stroke: var(--s1); stroke-width: 1.5; }
-.result { font-size: 1.02rem; background: var(--panel); border-radius: 8px; padding: .6rem .9rem; margin: .6rem 0; }
-.result strong { font-variant-numeric: tabular-nums; }
-table { border-collapse: collapse; font-size: .9rem; margin: .4rem 0; width: 100%; }
-th, td { text-align: left; padding: .25rem .5rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
-td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0 1.5rem; }
-.skip { position: absolute; left: -999px; } .skip:focus { left: 1rem; top: 1rem; background: var(--bg); padding: .5rem; }
-@media (min-width: 62rem) { #controls { position: sticky; top: 0; z-index: 2; } #controls .who details { display: inline; } }
-@media (max-width: 40rem) { body { font-size: 16px; } h1 { font-size: 1.4rem; } }
-@media (forced-colors: active) { .fig .b1, .fig .b2 { fill: CanvasText; } .fig .b2 { fill: Highlight; } }
+h2:focus { outline: none; } h2:focus-visible { outline: 3px solid var(--focus); }
+button, select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--ink2); border-radius: 8px; padding: .3rem .9rem; min-height: 44px; cursor: pointer; }
+button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+button:disabled { opacity: .35; cursor: default; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.top { display: flex; align-items: center; gap: .8rem; border-bottom: 1px solid var(--rule); padding-bottom: .35rem; }
+.top h1 { font-size: 1.05rem; margin: 0; flex: 1; }
+.count { color: var(--ink2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+#theme { font-size: .85rem; padding: .2rem .7rem; }
+
+.screen h2 { font-size: .95rem; text-transform: uppercase; letter-spacing: .06em; margin: .8rem 0 .2rem; }
+.intro { color: var(--ink2); }
+
+.pic { margin: .6rem 0 .5rem; }
+.cap { font-size: .85rem; color: var(--ink2); margin-bottom: .15rem; }
+.row { display: grid; grid-template-columns: 9.5rem 1fr; align-items: center; gap: .7rem; margin: .3rem 0; }
+.row .lab { font-weight: 600; font-size: .95rem; line-height: 1.2; }
+.track { display: flex; align-items: center; gap: .5rem; min-width: 0; }
+.bar { display: flex; height: 1.9rem; min-width: 3px; border-radius: 0 4px 4px 0; overflow: hidden; flex: none; }
+.seg { height: 100%; flex: none; }
+.b1 { background: var(--s1); } .b2 { background: var(--s2); }
+.hatch { background: repeating-linear-gradient(45deg, var(--s1) 0 2px, transparent 2px 6px); box-shadow: inset 0 0 0 2px var(--s1); }
+.num { font-weight: 700; font-size: 1.1rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.legend { font-size: .82rem; color: var(--ink2); display: flex; flex-wrap: wrap; gap: .1rem 1rem; }
+.sw { display: inline-block; width: .85rem; height: .85rem; border-radius: 2px; vertical-align: -.1rem; margin-right: .3rem; }
+
+.sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: .2rem 1.6rem; }
+.ctl-top { display: flex; align-items: baseline; gap: .4rem; flex-wrap: wrap; }
+.ctl-top label { font-weight: 600; }
+.ctl-top output { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ctl input[type=range] { width: 100%; height: 36px; margin: 0; accent-color: var(--s1); cursor: pointer; }
+.ctl select { width: 100%; margin: .2rem 0; }
+.ctl-note { font-size: .82rem; color: var(--ink2); line-height: 1.3; }
+.chips { display: flex; flex-wrap: wrap; gap: .35rem; margin: .1rem 0 .15rem; }
+.chips button { font-size: .82rem; min-height: 36px; padding: .1rem .6rem; border-radius: 18px; }
+.tag { display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tag); background: var(--tagbg); border-radius: 4px; padding: 0 .35rem; }
+
+.answer { font-size: 1.1rem; font-weight: 600; margin: .5rem 0 .2rem; }
+.answer .soft { font-weight: 400; font-size: .95rem; color: var(--ink2); }
+.limit { font-size: .85rem; color: var(--ink2); border-left: 3px solid var(--rule); padding-left: .6rem; margin: .3rem 0; }
+
+.bar2 { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .5rem; margin: .5rem 0 .2rem; }
+.bar2 .gap { flex: 1; }
+.presets { display: flex; flex-wrap: wrap; gap: .5rem; }
+.disc button { border: 0; background: none; color: var(--focus); padding: .2rem .4rem; font-size: .95rem; }
+.disc button::before { content: "\25B8\00A0"; display: inline-block; }
+.disc button[aria-expanded="true"]::before { content: "\25BE\00A0"; }
+.panel { background: var(--panel); border-radius: 10px; padding: .4rem .9rem .6rem; margin: .3rem 0; font-size: .95rem; }
+.panel ul { padding-left: 1.1rem; margin: .3rem 0; } .panel li { margin: .3rem 0; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .7rem; margin: .6rem 0; }
+.card { background: var(--panel); border-radius: 10px; padding: .5rem .8rem .6rem; }
+.card h3 { font-size: 1rem; margin: 0; }
+.card .q { font-size: .82rem; color: var(--ink2); margin: 0 0 .3rem; }
+.card .r { font-weight: 600; }
+.card .hd { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
+.card button { font-size: .85rem; min-height: 36px; padding: .1rem .6rem; flex: none; }
+.screen h3.sub { font-size: 1rem; margin: .8rem 0 .2rem; }
+.cannot { margin: .2rem 0; padding-left: 1.2rem; }
+.foot { font-size: .8rem; color: var(--ink2); margin-top: .6rem; }
+
+.pager { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--rule); padding-top: .5rem; margin-top: .5rem; }
+.pager button { min-width: 7.5rem; font-weight: 600; }
+#next { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+.nojs { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+
+@media (max-width: 40rem) {
+  body { font-size: 15.5px; line-height: 1.38; }
+  main { padding: .4rem .8rem .6rem; }
+  .row { grid-template-columns: 6.2rem 1fr; gap: .5rem; }
+  .row .lab { font-size: .88rem; }
+  .bar { height: 1.6rem; }
+  .num { font-size: 1rem; }
+  .answer { font-size: 1.02rem; }
+  .screen h2 { margin-top: .55rem; }
+  .pic { margin: .4rem 0 .3rem; }
+  .disc button { font-size: .9rem; padding: .1rem .25rem; min-height: 36px; }
+  .bar2 .gap { display: none; }
+  .pager { margin-top: .3rem; }
+  .top h1 { font-size: 1rem; }
+  .intro { font-size: .95rem; }
+  .ctl input[type=range] { height: 32px; }
+  .chips button { min-height: 34px; font-size: .8rem; padding: .05rem .55rem; }
+  .row { grid-template-columns: 7.2rem 1fr; }
+  .answer { font-size: 1rem; }
+  .card { padding: .4rem .7rem .5rem; }
+  .cards { gap: .5rem; margin: .4rem 0; }
+}
+@media (forced-colors: active) { .b1, .b2, .seg { background: CanvasText; forced-color-adjust: none; } .b2 { background: Highlight; } }
 </style>
 </head>
 <body>
-<a class="skip" href="#calc1">Skip to the first calculation</a>
-<main>
-<div class="top">
-  <span>evo-sim guide · page 1 · draft, not yet reviewed</span>
-  <button type="button" id="theme" aria-label="Switch light or dark colours">Light / dark</button>
-</div>
+<noscript><div class="nojs"><h1>Is there enough time?</h1><p>This guide needs JavaScript to move the numbers. The formulas are in <a href="math.js">math.js</a>.</p></div></noscript>
 
-<h1>Is there enough time?</h1>
-<p class="question">Humans and chimpanzees differ by millions of DNA letters. Could that many changes have happened since the two lines split?</p>
-<p>People answer with three calculations. One asks how many changes fit if they happen one after another. One asks how many differences build up by chance on both lines. One asks how many changes natural selection can pay for. Move the numbers below and each picture redraws.</p>
-<p class="note">These calculations count how many changes fit into the time. They do not show whether humans would evolve, or how. And two questions stay apart on this page: <em>can this many changes build up?</em> and <em>can this many be selected?</em></p>
+<main id="app" hidden>
+<header class="top">
+  <h1>Is there enough time?</h1>
+  <span class="count" id="count" aria-live="off">1 of 4</span>
+  <button type="button" id="theme" aria-pressed="false">Dark</button>
+</header>
 
-<div class="presets" role="group" aria-label="Load a set of inputs">
-  <button type="button" id="loadDay" aria-pressed="true">Load Day's inputs</button>
-  <button type="button" id="loadCritics" aria-pressed="false">Load the critics' inputs</button>
-  <span id="presetState" class="muted" aria-live="polite">Showing Vox Day's inputs.</span>
-</div>
-
-<fieldset id="controls">
-  <legend>The numbers you can change</legend>
-  <div class="grid" id="grid"></div>
-</fieldset>
-
-<p class="part">Question A · Can this many changes build up?</p>
-
-<section class="calc" id="calc1" aria-labelledby="h1c">
-  <h2 id="h1c">1. One after another</h2>
-  <p>If each change on the human line has to finish before the next one starts, and each takes <var>G_f</var> generations, then the number that fits is the number of generations divided by <var>G_f</var>. This is Vox Day's MITTENS calculation.</p>
-  <div class="legend" aria-hidden="true"><span><span class="sw s1"></span>fits in the time</span><span><span class="sw s2"></span>needed on the human line</span></div>
-  <div class="fig" id="fig1"></div>
-  <p class="result" id="res1" aria-live="polite"></p>
-  <details><summary>Numbers as a table</summary><table id="tab1"></table></details>
-  <div class="two">
-    <div><h3>What it assumes</h3>
-      <p>Changes happen one at a time on the human line alone. Each takes as long as a change took in Richard Lenski's flasks of <i>E. coli</i> bacteria: Day's figure is 60,000 generations ÷ 45.4 changes = 1,322 generations per change.</p></div>
-    <div><h3>Its weak spot</h3>
-      <p>Whether the bacterial pace carries over to humans is the dispute. Critics say human changes can spread at the same time, recombine and start from variation already present, and that most need no selection at all. Day's reply is that 1,322 is a measured total pace from a real experiment, not a model of how each change spreads. See <a href="../research/math/tree.html#M-103">M-103</a> and <a href="../research/math/tree.html#M-713">M-713</a>.</p></div>
+<!-- Screen 1: M-001. Worded so it does not give Day a premise he rejects (B2-05). -->
+<section class="screen" data-n="1" aria-labelledby="h-1" hidden>
+  <h2 id="h-1" tabindex="-1">At the pace measured in bacteria</h2>
+  <p class="intro">Day's pace of change comes from a bacterial experiment and includes all effects. Critics read it as one change at a time, which need not hold in humans.</p>
+  <div class="pic" id="pic-1"></div>
+  <div class="sliders" data-keys="years Gf"></div>
+  <p class="answer" id="ans-1"></p>
+  <p class="limit">Shows how many changes can build up in the time, not whether humans would evolve.</p>
+  <div class="bar2">
+    <span class="presets" role="group" aria-label="Load a set of numbers"></span><span class="gap"></span>
+    <span class="disc"><button type="button" data-panel="more-1">More numbers</button><button type="button" data-panel="why-1">Why people disagree</button><button type="button" data-panel="src-1">Where this comes from</button></span>
   </div>
-  <p>On the math map: <a href="../research/math/tree.html#M-001">M-001, the one-after-another formula</a>.</p>
+  <div class="panel" id="more-1" hidden><div class="sliders" data-keys="genYears required"></div></div>
+  <div class="panel" id="why-1" hidden><ul>
+    <li><b>Day:</b> 1,322 generations per change is a measured total pace from a real experiment of 60,000 generations. It already includes changes spreading at the same time, so the question is whether it carries over to humans, not the sum (<a href="../research/math/tree.html#M-713">M-713</a>).</li>
+    <li><b>Critics:</b> in humans many changes spread at the same time, get reshuffled between chromosomes every generation, and start from variation already present; most need no selection at all. They give no pace of their own and reject carrying a bacterial pace over to humans (<a href="../research/math/tree.html#M-103">M-103</a>, <a href="../research/math/tree.html#M-713">M-713</a>).</li>
+    <li><b>What counts as a change:</b> Day's 205 million is half of 410 million differences, counting every letter inside longer inserted or deleted stretches. Critics object that this mixes single letters with whole stretches (Neukamm via Nesslig20, PS-05). Day's own count of single letters is 17.5 million (Q16). And not every difference between one human and one chimp genome is fixed in either species.</li>
+  </ul></div>
+  <div class="panel" id="src-1" hidden>
+    <p><b>The sum.</b> Generations since the split: T = years ÷ years per generation. Changes that fit = T ÷ G_f, where G_f is the generations per change. This is Day's MITTENS formula in its 3.0 form (<a href="../research/math/tree.html#M-001">M-001</a>). Both numbers are for the human line alone.</p>
+    <p>For single letters Day prints 91,600 times: he rounds 190.6 to 191 (Q17). This page does not round, so it shows about 91,800.</p>
+    <ul data-src="years genYears Gf required"></ul>
+  </div>
 </section>
 
-<section class="calc" id="calc2" aria-labelledby="h2c">
-  <h2 id="h2c">2. Neutral build-up on both lines</h2>
-  <p>Most DNA changes do nothing for survival. Such "neutral" changes build up at about the rate they arise: on each line, <var>μ</var> per letter per generation. Two lines since the split give 2 × <var>μ</var> × <var>L</var> × <var>T</var>. The common ancestor's population already carried variation, which adds 4 × <var>N_anc</var> × <var>μ</var> × <var>L</var>. This total is set against the differences counted between a human and a chimp genome. Both are two-line numbers.</p>
-  <div class="legend" aria-hidden="true"><span><span class="sw s1"></span>built up since the split</span><span><span class="sw hatch"></span>already varying in the ancestor (contested)</span><span><span class="sw s2"></span>observed</span></div>
-  <div class="fig" id="fig2"></div>
-  <p class="result" id="res2" aria-live="polite"></p>
-  <details><summary>Numbers as a table</summary><table id="tab2"></table></details>
-  <div class="two">
-    <div><h3>What it assumes</h3>
-      <p>Neutral changes, a steady mutation rate and generation length over millions of years, and the standard formula for the variation shared from the ancestor (θ = 4 <var>N</var> <var>μ</var> per letter, which Day and Athos also state). The observed 35 million is the Chimpanzee Sequencing Consortium's 2005 count, which Day also uses.</p></div>
-    <div><h3>Its weak spot</h3>
-      <p>The ancestral population size has no agreed value <span class="tag">contested</span>. Day uses 10,000; published estimates run from about 35,000 to 198,000. Because it is loose, a close match with the observed count is <strong>not proof</strong>: picking <var>N_anc</var> can close almost any gap. The observed count also covers only the aligned part of the genome and includes differences still varying within each species. Day argues that in finite time fewer changes finish than this formula says (the "empty pipe", claim B6a); critics reply that a difference between two genomes is counted whether or not it has finished spreading.</p></div>
+<!-- Screen 2: M-219, compared per letter (B2-01). -->
+<section class="screen" data-n="2" aria-labelledby="h-2" hidden>
+  <h2 id="h-2" tabindex="-1">Built up by chance</h2>
+  <p class="intro">Most DNA changes do nothing and build up by chance: on both lines since the split, plus variation the common ancestor already had.</p>
+  <div class="pic" id="pic-2"></div>
+  <div class="sliders" data-keys="years Nanc"></div>
+  <p class="answer" id="ans-2"></p>
+  <p class="limit">Shows how many changes can build up in the time, not whether humans would evolve.</p>
+  <div class="bar2">
+    <span class="presets" role="group" aria-label="Load a set of numbers"></span><span class="gap"></span>
+    <span class="disc"><button type="button" data-panel="more-2">More numbers</button><button type="button" data-panel="why-2">Why people disagree</button><button type="button" data-panel="src-2">Where this comes from</button></span>
   </div>
-  <p>On the math map: <a href="../research/math/tree.html#M-219">M-219, two-line divergence with ancestral variation</a>.</p>
+  <div class="panel" id="more-2" hidden><div class="sliders" data-keys="genYears mu"></div></div>
+  <div class="panel" id="why-2" hidden><ul>
+    <li><b>Day:</b> in finite time fewer changes finish spreading than this sum says (the "empty pipe", claim B6a). He takes the ancestral population as 10,000, the modern human figure, which makes the ancestor's share small.</li>
+    <li><b>Critics:</b> a difference between two genomes counts whether or not it has finished spreading, and so does variation the ancestor already had (Mansfield, claim B6; Camestros, claim B6b). They give no ancestral size of their own.</li>
+    <li><b>The audit:</b> at Day's numbers the sum gives about half of what is seen, a point for Day: a match needs a large ancestral population, more time or a faster rate (finding B4a). Yoo's two figures give 12.4 and 15.6 per 1,000, but they are not converted to this mutation rate. A match is not proof: choosing the ancestral size can close almost any gap.</li>
+  </ul></div>
+  <div class="panel" id="src-2" hidden>
+    <p><b>The sum, per letter.</b> Expected differences per letter between one human and one chimp genome = 2 × μ × T, built up on both lines since the split, plus 4 × N_anc × μ, variation already in the ancestor (often written θ). Here μ is the mutation rate per letter per generation, T the generations since the split and N_anc the ancestral population (<a href="../research/math/tree.html#M-219">M-219</a>). What is seen is also per letter, so genome length drops out. Both are counts over two lines.</p>
+    <p id="cnt-2"></p>
+    <p>Day and Athos state the same ancestral term: 4 × 10,000 × 1.2e-8 × 3 billion letters = 1.44 million (claim B6a).</p>
+    <ul data-src="years genYears mu Nanc observed"></ul>
+  </div>
 </section>
 
-<p class="part">Question B · Can this many be selected?</p>
-
-<section class="calc" id="calc3" aria-labelledby="h3c">
-  <h2 id="h3c">3. Selection budget</h2>
-  <p>J. B. S. Haldane reckoned in 1957 that each change spread by selection costs a population deaths, and that a population can only afford so many. His figure: about one selected change per 300 generations. Divide the generations by that number and compare with the share of changes that need selection. Both are human-line numbers.</p>
-  <div class="legend" aria-hidden="true"><span><span class="sw s1"></span>selected changes the budget pays for</span><span><span class="sw s2"></span>changes that need selection</span></div>
-  <div class="fig" id="fig3"></div>
-  <p class="result" id="res3" aria-live="polite"></p>
-  <details><summary>Numbers as a table</summary><table id="tab3"></table></details>
-  <div class="two">
-    <div><h3>What it assumes</h3>
-      <p>Each selected change costs about 30 deaths per member of the population, and at most a tenth of all deaths can go to selection: 30 ÷ 0.10 = 300 generations. Both sides accept this arithmetic (as Nunney 2003 reports Haldane). Day reads the budget as a total for the population, so changes spreading at once do not multiply it.</p></div>
-    <div><h3>Its weak spot</h3>
-      <p>Nobody has a measured whole-genome share of changes that needed selection: that slider is the open question. Critics say the budget applies only to selected changes, and only where selection kills ("hard" selection); Nunney's simulations give costs from about 6 to 500 generations. Day says the 10% ceiling is a real limit on the whole population. See <a href="../research/math/tree.html#M-803">M-803</a> and <a href="../research/math/tree.html#M-802">M-802</a>.</p></div>
+<!-- Screen 3: M-801. "Can be selected", kept apart from "can build up". -->
+<section class="screen" data-n="3" aria-labelledby="h-3" hidden>
+  <h2 id="h-3" tabindex="-1">The selection budget</h2>
+  <p class="intro">Haldane (1957): a population can pay for one change spread by selection about every 300 generations. How many needed selection is unmeasured.</p>
+  <div class="pic" id="pic-3"></div>
+  <div class="sliders" data-keys="years share"></div>
+  <p class="answer" id="ans-3"></p>
+  <p class="limit">Shows how many changes can be selected in the time, not whether humans would evolve.</p>
+  <div class="bar2">
+    <span class="presets" role="group" aria-label="Load a set of numbers"></span><span class="gap"></span>
+    <span class="disc"><button type="button" data-panel="more-3">More numbers</button><button type="button" data-panel="why-3">Why people disagree</button><button type="button" data-panel="src-3">Where this comes from</button></span>
   </div>
-  <p>On the math map: <a href="../research/math/tree.html#M-801">M-801, Haldane's cost budget</a>.</p>
+  <div class="panel" id="more-3" hidden><div class="sliders" data-keys="genYears C required"></div></div>
+  <div class="panel" id="why-3" hidden><ul>
+    <li><b>Day:</b> the 10% ceiling is a real limit on the whole population, and changes spreading at the same time do not multiply it, so he divides all the needed changes by it (<a href="../research/math/tree.html#M-802">M-802</a>).</li>
+    <li><b>Critics:</b> the budget applies only to changes spread by selection, not to the many that drift by chance (Nesslig20, PS-04), and only where selection kills ("hard" selection, <a href="../research/math/tree.html#M-803">M-803</a>).</li>
+    <li><b>Simulations:</b> Nunney 2003 finds about 6 to 210 generations per selected change when new mutations are plentiful (fewer than 300: the critics' side), and about 470 to 500 when they are scarce (more than 300: Day's side) (M-801 record).</li>
+    <li>Nobody has measured the share of changes that needed selection. That slider is the open question.</li>
+  </ul></div>
+  <div class="panel" id="src-3" hidden>
+    <p><b>The sum.</b> Selected changes the budget pays for = T ÷ C, where C is Haldane's number: each selected change costs about 30 deaths per member of the population, and at most a tenth of deaths can go to selection, so 30 ÷ 0.10 = 300 generations (<a href="../research/math/tree.html#M-801">M-801</a>). Changes that need selection = share × changes needed. The budget covers them when the share is at most (T ÷ C) ÷ changes needed. Both are for the human line alone.</p>
+    <p><b>Day's own published figure</b> is 487 selected changes (146,250 generations ÷ 300, after his own adjustment) against 20 million, about 41,000 times (Q48, M-802). The 840 at Day's numbers here is this page's 252,000 ÷ 300, not a figure Day printed.</p>
+    <ul data-src="years genYears share C required"></ul>
+  </div>
 </section>
 
-<section class="calc" aria-labelledby="hcannot">
-  <h2 id="hcannot">What this page cannot show</h2>
-  <ul>
-    <li>Whether humans would evolve. The sliders count changes that fit in the time; they do not model bodies, genes or history.</li>
-    <li>Which calculation is the right one. The three ask different questions, and the audit has not settled which inputs carry over (for example the bacterial pace in calculation 1).</li>
-    <li>The true ancestral population size, or the true share of changes that needed selection. Both are shown as open.</li>
-    <li>Changes spreading at the same time, recombination, or the odds and time for one change to spread. Those come on later pages.</li>
-    <li>Differences other than single letters in calculation 2 (insertions, deletions, rearrangements).</li>
+<!-- Screen 4: the three side by side, no winner. -->
+<section class="screen" data-n="4" aria-labelledby="h-4" hidden>
+  <h2 id="h-4" tabindex="-1">All three together</h2>
+  <div class="cards">
+    <div class="card"><div class="hd"><h3>At the pace measured in bacteria</h3><button type="button" data-go="1" aria-label="Change the numbers for at the pace measured in bacteria">Change</button></div><p class="q">Can this many build up?</p><p class="r" id="sum-1"></p></div>
+    <div class="card"><div class="hd"><h3>Built up by chance</h3><button type="button" data-go="2" aria-label="Change the numbers for built up by chance">Change</button></div><p class="q">Can this many build up?</p><p class="r" id="sum-2"></p></div>
+    <div class="card"><div class="hd"><h3>The selection budget</h3><button type="button" data-go="3" aria-label="Change the numbers for the selection budget">Change</button></div><p class="q">Can this many be selected?</p><p class="r" id="sum-3"></p></div>
+  </div>
+  <h3 class="sub">What this page cannot show</h3>
+  <ul class="cannot">
+    <li>Whether humans would evolve.</li>
+    <li>Which calculation is right: they ask different questions.</li>
+    <li>The true ancestral population or share needing selection.</li>
   </ul>
-  <p class="muted">Sources: quote ids (Q…, PS-…) are in the audit's quote files; parameter names are in <code>docs/research/parameters.yaml</code>; objects (M-…) are on the <a href="../research/math/tree.html">math map</a>. The formulas and their tests are in <a href="math.js">math.js</a> and <code>math.test.mjs</code>. This page sends nothing anywhere.</p>
+  <p class="foot">Later pages: changes spreading at once, and the odds and time for one to spread. Draft for the owner, revised after review (2026-12-27). Formulas and tests: <a href="math.js">math.js</a>. Sends nothing anywhere.</p>
 </section>
+
+<nav class="pager" aria-label="Screens">
+  <button type="button" id="back">&larr; Back</button>
+  <button type="button" id="next">Next &rarr;</button>
+</nav>
 </main>
+<p id="live" class="sr" aria-live="polite"></p>
 
 <script src="math.js"></script>
 <script>
 (function () {
   'use strict';
-  var G = window.GuideMath, I = G.INPUTS, fmt = G.fmt;
-  var SVGNS = 'http://www.w3.org/2000/svg';
+  var G = window.GuideMath, I = G.INPUTS, fmt = G.fmt, pct = G.pct;
+  var LAST = 4;
 
-  // Slider definitions: range in display units, conversion to model units.
-  var SLIDERS = [
-    { key: 'years', min: 250000, max: 12000000, step: 50000, show: function (v) { return fmt(v, 2) + ' years'; } },
-    { key: 'genYears', min: 15, max: 35, step: 0.5, show: function (v) { return v + ' years'; } },
-    { key: 'mu', min: 0.5, max: 3, step: 0.05, scale: 1e-8, show: function (v) { return (v / 1e-8).toFixed(2) + ' × 10⁻⁸'; } },
-    { key: 'Nanc', min: 1000, max: 300000, step: 1000, show: function (v) { return Math.round(v).toLocaleString('en-US'); } },
-    { key: 'share', min: 0.1, max: 100, step: 0.1, scale: 0.01, show: function (v) { return (v * 100).toFixed(1) + '%'; } },
-    { key: 'Gf', min: 100, max: 5000, step: 1, show: function (v) { return Math.round(v).toLocaleString('en-US'); } },
-    { key: 'C', min: 50, max: 1000, step: 1, show: function (v) { return Math.round(v).toLocaleString('en-US'); } }
-  ];
-  var SELECTS = [
-    { key: 'L', text: function (c) { return (c.value / 1e9).toFixed(1) + ' billion letters'; } },
-    { key: 'required', text: function (c) { return c.value > 1e8 ? '205 million: all differences' : '17.5 million: single letters only'; } }
-  ];
+  function trim(x, d) { return String(Number(x.toFixed(d))); }
+  function per1000(x) { return (x * 1000).toFixed(1); }
+  function times(r) {
+    if (r >= 1e6) return fmt(r, 1);
+    if (r >= 1000) return Number(r.toPrecision(3)).toLocaleString('en-US');
+    if (r >= 10) return String(Math.round(r));
+    return r.toFixed(1);
+  }
+  function whole(v) { return Math.round(v).toLocaleString('en-US'); }
+  // Short ratio for the summary cards: r = second / first; never a winner word.
+  function rel(r, over) {
+    if (Math.abs(r - 1) < 0.05) return ', about the same.';
+    return r > 1 ? ' (' + times(r) + ' times as many).' : ' (' + over + ' ' + times(1 / r) + ' times over).';
+  }
+
+  // Controls: plain names, one short note each; tags stay beside the slider.
+  var CTL = {
+    years: { min: 250000, max: 12000000, step: 50000, show: function (v) { return trim(v / 1e6, 2) + ' million years'; },
+      note: 'Day and Nesslig20: 6.3 million (estimates 5.5 to 8)' },
+    genYears: { min: 15, max: 35, step: 0.5, show: function (v) { return trim(v, 1) + ' years'; }, note: 'Day and Nesslig20: 25' },
+    Gf: { min: 100, max: 5000, step: 1, show: whole, tag: 'contested',
+      note: 'Day: 1,322 · critics give no number: they reject this pace for humans' },
+    Nanc: { min: 1000, max: 300000, step: 1000, show: whole, tag: 'contested',
+      chips: [{ v: 1e4, t: 'Day 10,000' }, { v: 1.32e5, t: 'Yoo 132,000' }, { v: 1.98e5, t: 'Yoo 198,000' }],
+      note: "Yoo's: our reading, not converted to this mutation rate" },
+    mu: { min: 0.5, max: 3, step: 0.05, scale: 1e-8, show: function (v) { return trim(v / 1e-8, 2) + ' per 100 million letters'; },
+      note: 'Day and Kong 2012: 1.2 · Nesslig20 used 75 per generation; we read that as 1.2' },
+    share: { log: true, min: -6, max: 0, step: 0.01, show: pct, tag: 'contested',
+      chips: [{ v: 1, t: 'Day 100%' }, { v: 0.02, t: '2%, our assumption' }, { v: 'be', t: 'Break-even' }] },
+    C: { min: 5, max: 1000, step: 1, show: function (v) { return whole(v) + ' generations'; },
+      note: "Day and Haldane: 300 · Nunney's simulations: about 6 to 500" },
+    required: { select: true, options: [[2.05e8, 'All differences: 205 million'], [1.75e7, 'Single letters only: 17.5 million']],
+      note: "Day: all · critics' objection: single letters, Day's own 17.5 million" }
+  };
+  var LABEL = { years: 'Time since the split', genYears: 'Years per generation', Gf: 'Generations per change', Nanc: 'Ancestral population',
+    mu: 'Mutation rate', share: 'Share needing selection', C: "Haldane's number", required: 'What counts as a change' };
 
   var state = G.preset('day');
-  var current = 'day';
+  var inputs = {}, outputs = {}, beChips = [];
 
   function el(tag, attrs, parent, text) {
     var e = document.createElement(tag);
@@ -197,214 +288,214 @@ td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowra
     if (parent) parent.appendChild(e);
     return e;
   }
-  function kindTag(k) { return k === 'contested' ? ' [contested]' : k === 'assumption' ? ' [assumption]' : ''; }
-  function whoLine(def, showFn, parent) {
-    var w = el('div', { 'class': 'who' }, parent);
-    var d = def.day, c = def.critics;
-    var cTxt = c.kind === 'same' ? 'same' : showFn(c.value);
-    var line = el('span', {}, w);
-    line.appendChild(document.createTextNode('Day: ' + showFn(d.value) + ' · Critics: ' + cTxt + ' '));
-    if (def.contested) el('span', { 'class': 'tag' }, line, 'contested');
-    if (c.kind === 'assumption') el('span', { 'class': 'tag' }, line, "critics' value is an assumption");
-    var det = el('details', {}, w);
-    el('summary', {}, det, 'sources');
-    el('p', {}, det, "Day's value: " + d.src + '.');
-    el('p', {}, det, "Critics' value: " + c.src + '.');
-    if (def.note) el('p', {}, det, def.note);
-  }
+  function toSlider(k, v) { var c = CTL[k]; return c.log ? Math.log10(Math.max(v, 1e-6)) : v / (c.scale || 1); }
+  function fromSlider(k, x) { var c = CTL[k]; return c.log ? Math.min(1, Math.pow(10, x)) : x * (c.scale || 1); }
 
-  var grid = document.getElementById('grid');
-  var inputs = {}, outputs = {};
-  SLIDERS.forEach(function (s) {
-    var def = I[s.key], box = el('div', { 'class': 'ctl' }, grid);
-    var id = 'in-' + s.key;
-    var lab = el('label', { 'for': id }, box);
-    el('span', {}, lab, def.label);
-    outputs[s.key] = el('output', { 'for': id }, lab);
-    var r = el('input', { type: 'range', id: id, min: s.min, max: s.max, step: s.step }, box);
-    r.addEventListener('input', function () { state[s.key] = +r.value * (s.scale || 1); custom(); render(); });
-    inputs[s.key] = r;
-    whoLine(def, s.show, box);
-  });
-  SELECTS.forEach(function (s) {
-    var def = I[s.key], box = el('div', { 'class': 'ctl' }, grid);
-    var id = 'in-' + s.key;
-    var lab = el('label', { 'for': id }, box);
-    el('span', {}, lab, def.label);
-    var sel = el('select', { id: id }, box);
-    def.choices.forEach(function (c) { el('option', { value: c.value }, sel, s.text(c)); });
-    sel.addEventListener('change', function () { state[s.key] = +sel.value; custom(); render(); });
-    inputs[s.key] = sel;
-    var w = el('div', { 'class': 'who' }, box);
-    var short = function (v) { return s.key === 'L' ? (v / 1e9).toFixed(1) + ' billion' : fmt(v); };
-    w.textContent = 'Day: ' + short(def.day.value) + ' · Critics: ' + (def.critics.kind === 'same' ? 'same' : short(def.critics.value));
-    var det = el('details', {}, w); el('summary', {}, det, 'sources');
-    def.choices.forEach(function (c) { el('p', {}, det, short(c.value) + ': ' + c.src + '.'); });
-    if (def.critics.kind !== 'same') el('p', {}, det, "Critics' value: " + def.critics.src + '.');
-  });
-
-  function syncControls() {
-    SLIDERS.forEach(function (s) { inputs[s.key].value = state[s.key] / (s.scale || 1); });
-    SELECTS.forEach(function (s) { inputs[s.key].value = String(state[s.key]); });
-  }
-  function custom() {
-    current = 'custom';
-    document.getElementById('loadDay').setAttribute('aria-pressed', 'false');
-    document.getElementById('loadCritics').setAttribute('aria-pressed', 'false');
-    document.getElementById('presetState').textContent = 'Showing your own values.';
-  }
-  function load(side) {
-    state = G.preset(side); current = side; syncControls(); render();
-    document.getElementById('loadDay').setAttribute('aria-pressed', String(side === 'day'));
-    document.getElementById('loadCritics').setAttribute('aria-pressed', String(side === 'critics'));
-    document.getElementById('presetState').textContent = side === 'day'
-      ? "Showing Vox Day's inputs."
-      : "Showing the critics' inputs. Where critics give no value of their own, Day's stays, and the sources say so.";
-  }
-  document.getElementById('loadDay').addEventListener('click', function () { load('day'); });
-  document.getElementById('loadCritics').addEventListener('click', function () { load('critics'); });
-
-  // ---- pictures ----
-  function svgEl(tag, attrs, parent, text) {
-    var e = document.createElementNS(SVGNS, tag);
-    for (var k in attrs) e.setAttribute(k, attrs[k]);
-    if (text != null) e.textContent = text;
-    if (parent) parent.appendChild(e);
-    return e;
-  }
-  function roundedBar(g, x, y, w, h, cls, tip) {
-    // flat at the baseline, 4px rounded at the data end
-    w = Math.max(w, 1); var r = Math.min(4, w, h / 2);
-    var d = 'M' + x + ',' + y + 'H' + (x + w - r) + 'Q' + (x + w) + ',' + y + ' ' + (x + w) + ',' + (y + r) +
-            'V' + (y + h - r) + 'Q' + (x + w) + ',' + (y + h) + ' ' + (x + w - r) + ',' + (y + h) + 'H' + x + 'Z';
-    var p = svgEl('path', { d: d, 'class': cls }, g);
-    svgEl('title', {}, p, tip);
-    return p;
-  }
-  function frame(id, height, label) {
-    var host = document.getElementById(id);
-    var W = Math.max(280, host.clientWidth || 600);
-    host.innerHTML = '';
-    var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + height, width: W, height: height, role: 'img', 'aria-label': label }, host);
-    return { svg: svg, W: W };
-  }
-  var PAD_L = 8, PAD_R = 8, BAR_H = 22;
-
-  // Log-scale bars (calculations 1 and 3): values span many powers of ten.
-  function logBars(id, rows, label) {
-    var f = frame(id, 34 + rows.length * 52, label), W = f.W, svg = f.svg;
-    var x0 = PAD_L, x1 = W - PAD_R, maxExp = 9;
-    var X = function (v) { return x0 + (Math.log10(Math.max(v, 1)) / maxExp) * (x1 - x0); };
-    var ax = svgEl('g', { 'class': 'axis' }, svg), axisY = 18 + rows.length * 52;
-    [0, 3, 6, 9].forEach(function (e) {
-      var x = X(Math.pow(10, e));
-      svgEl('line', { x1: x, x2: x, y1: 4, y2: axisY }, ax);
-      svgEl('text', { x: x, y: axisY + 14, 'text-anchor': e === 0 ? 'start' : e === 9 ? 'end' : 'middle' }, ax,
-        ['1', 'a thousand', 'a million', 'a billion'][e / 3]);
+  // Build every slider block (the same key can appear on several screens; values carry over).
+  var uid = 0;
+  Array.prototype.forEach.call(document.querySelectorAll('.sliders'), function (host) {
+    host.getAttribute('data-keys').split(' ').forEach(function (k) {
+      var c = CTL[k], box = el('div', { 'class': 'ctl' }, host), id = 'in-' + k + '-' + (++uid);
+      var top = el('div', { 'class': 'ctl-top' }, box);
+      el('label', { 'for': id }, top, LABEL[k]);
+      if (c.tag) el('span', { 'class': 'tag' }, top, c.tag);
+      var inp;
+      if (c.select) {
+        inp = el('select', { id: id }, box);
+        c.options.forEach(function (o) { el('option', { value: o[0] }, inp, o[1]); });
+        inp.addEventListener('change', function () { set(k, +inp.value, inp); });
+      } else {
+        (outputs[k] = outputs[k] || []).push(el('output', { 'for': id }, top));
+        inp = el('input', { type: 'range', id: id, min: c.min, max: c.max, step: c.step }, box);
+        inp.addEventListener('input', function () { set(k, fromSlider(k, +inp.value), inp); });
+      }
+      (inputs[k] = inputs[k] || []).push(inp);
+      if (c.chips) {
+        var row = el('div', { 'class': 'chips', role: 'group', 'aria-label': 'Set ' + LABEL[k].toLowerCase() + ' to' }, box);
+        c.chips.forEach(function (ch) {
+          var b = el('button', { type: 'button' }, row, ch.t || '');
+          if (ch.v === 'be') { beChips.push(b); b.addEventListener('click', function () { set(k, G.haldane(state).breakEven); }); }
+          else b.addEventListener('click', function () { set(k, ch.v); });
+        });
+      }
+      if (c.note) el('div', { 'class': 'ctl-note', id: id + '-note' }, box, c.note);
+      if (c.note) inp.setAttribute('aria-describedby', id + '-note');
     });
-    rows.forEach(function (r, i) {
-      var y = 10 + i * 52;
-      svgEl('text', { x: x0, y: y + 10 }, svg, r.label + ': ' + r.text);
-      roundedBar(svg, x0, y + 16, X(r.value) - x0, BAR_H, r.cls, r.label + ': ' + r.text);
+  });
+
+  // Source lists inside "Where this comes from".
+  function sideValue(k, v) { var c = CTL[k]; return c.select ? fmt(v) : c.show(v); }
+  var KIND = { same: 'same as Day', ours: '', assumption: '', sourced: '' }; // 'ours' and 'assumption' sources already start with 'Our reading' or 'Our assumption'
+  Array.prototype.forEach.call(document.querySelectorAll('[data-src]'), function (ul) {
+    ul.getAttribute('data-src').split(' ').forEach(function (k) {
+      var li = el('li', {}, ul);
+      if (k === 'observed') {
+        el('b', {}, li, 'What is seen. ');
+        li.appendChild(document.createTextNode('12.3 per 1,000 letters (1.23%). ' + G.OBSERVED.src + '. ' + G.OBSERVED.note));
+        return;
+      }
+      var d = I[k];
+      el('b', {}, li, LABEL[k] + '. ');
+      var t = "Day's numbers: " + sideValue(k, d.day.value) + ', ' + d.day.src + ". Critics' objections button: " +
+        (d.critics.kind === 'same' ? 'same as Day' : sideValue(k, d.critics.value) + (KIND[d.critics.kind] ? ' (' + KIND[d.critics.kind] + ')' : '')) +
+        ', ' + d.critics.src + '.';
+      if (d.choices) t += ' Choices: ' + d.choices.map(function (c) { return c.src; }).join('; ') + '.';
+      if (d.alternatives) t += ' Other values: ' + d.alternatives.map(function (a) { return a.src; }).join('; ') + '.';
+      if (d.note) t += ' ' + d.note;
+      li.appendChild(document.createTextNode(t));
+    });
+  });
+
+  // Presets on screens 1 to 3.
+  Array.prototype.forEach.call(document.querySelectorAll('.presets'), function (g) {
+    [['day', "Day's numbers"], ['critics', "Critics' objections"]].forEach(function (p) {
+      var b = el('button', { type: 'button', 'class': 'preset', 'data-side': p[0], 'aria-pressed': 'false' }, g, p[1]);
+      b.addEventListener('click', function () { state = G.preset(p[0]); sync(); render(); announce(); });
+    });
+  });
+
+  function matches(side) {
+    var p = G.preset(side);
+    return Object.keys(p).every(function (k) { return Math.abs(p[k] - state[k]) <= 1e-9 * Math.abs(p[k]); });
+  }
+  function set(k, v, from) {
+    state[k] = v; sync(from); render(); announce();
+  }
+  function sync(except) {
+    Object.keys(inputs).forEach(function (k) {
+      inputs[k].forEach(function (inp) {
+        if (inp === except) return;
+        inp.value = CTL[k].select ? String(state[k]) : String(toSlider(k, state[k]));
+      });
+    });
+    var side = matches('day') ? 'day' : matches('critics') ? 'critics' : null;
+    Array.prototype.forEach.call(document.querySelectorAll('.preset'), function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-side') === side));
     });
   }
 
-  // Linear stacked bars (calculation 2): parts of one total, against one observed count.
-  function stackBars(id, n, label) {
-    var f = frame(id, 34 + 2 * 52, label), W = f.W, svg = f.svg;
-    var x0 = PAD_L, x1 = W - PAD_R;
-    var top = Math.max(n.total.value, n.observed.value) * 1.05;
-    var X = function (v) { return x0 + (v / top) * (x1 - x0); };
-    var defs = svgEl('defs', {}, svg);
-    var pat = svgEl('pattern', { id: 'hatch', width: 6, height: 6, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
-    svgEl('line', { x1: 0, y1: 0, x2: 0, y2: 6, 'class': 'hatchline' }, pat);
-    var ax = svgEl('g', { 'class': 'axis' }, svg), axisY = 18 + 2 * 52;
-    var stepM = top > 60e6 ? 20e6 : top > 25e6 ? 10e6 : 5e6;
-    for (var v = 0; v <= top; v += stepM) {
-      svgEl('line', { x1: X(v), x2: X(v), y1: 4, y2: axisY }, ax);
-      svgEl('text', { x: X(v), y: axisY + 14, 'text-anchor': v === 0 ? 'start' : 'middle' }, ax, v === 0 ? '0' : (v / 1e6) + 'M');
-    }
-    var y = 10;
-    svgEl('text', { x: x0, y: y + 10 }, svg, 'Expected: ' + fmt(n.total.value));
-    var wa = X(n.sinceSplit.value) - x0;
-    roundedBar(svg, x0, y + 16, wa, BAR_H, 'b1', 'Built up since the split: ' + fmt(n.sinceSplit.value));
-    var gap = 2, xb = x0 + wa + gap, wb = Math.max(0, X(n.total.value) - xb);
-    if (wb > 0.5) {
-      var g = svgEl('g', {}, svg);
-      var hp = svgEl('rect', { x: xb, y: y + 16, width: wb, height: BAR_H, fill: 'url(#hatch)' }, g);
-      svgEl('rect', { x: xb + .75, y: y + 16.75, width: Math.max(0, wb - 1.5), height: BAR_H - 1.5, rx: 3, 'class': 'hatchbox' }, g);
-      svgEl('title', {}, hp, 'Already varying in the ancestor (contested): ' + fmt(n.ancestral.value));
-    }
-    y += 52;
-    svgEl('text', { x: x0, y: y + 10 }, svg, 'Observed: ' + fmt(n.observed.value));
-    roundedBar(svg, x0, y + 16, X(n.observed.value) - x0, BAR_H, 'b2', 'Observed: ' + fmt(n.observed.value));
+  // Pictures: plain linear bars; a bar too small to see stays a sliver with its number beside it.
+  function picture(id, caption, rows, legend) {
+    var host = document.getElementById(id), max = 0;
+    rows.forEach(function (r) { r.total = r.parts.reduce(function (a, p) { return a + p.v; }, 0); max = Math.max(max, r.total); });
+    var h = '<div class="cap">' + caption + '</div>';
+    rows.forEach(function (r) {
+      h += '<div class="row"><span class="lab">' + r.label + '</span><span class="track">' +
+        '<span class="bar" aria-hidden="true" style="width:calc((100% - 7.5rem) * ' + (r.total / max).toFixed(6) + ')">';
+      r.parts.forEach(function (p) { h += '<span class="seg ' + p.cls + '" style="width:' + (100 * p.v / r.total).toFixed(4) + '%"></span>'; });
+      h += '</span><span class="num">' + r.text + '</span></span></div>';
+    });
+    if (legend) h += '<div class="legend" aria-hidden="true">' + legend + '</div>';
+    host.innerHTML = h;
   }
 
-  function ratioWords(needed, fits, neededName, fitsName) {
-    var r = needed / fits;
-    if (r >= 1) return 'The ' + neededName + ' is <strong>' + fmtRatio(r) + ' times</strong> the ' + fitsName + '.';
-    return 'The ' + fitsName + ' is <strong>' + fmtRatio(1 / r) + ' times</strong> the ' + neededName + '.';
-  }
-  function f1(v) { return Math.abs(v - Math.round(v)) < 0.05 ? fmt(Math.round(v)) : fmt(v, 1); }
-  function fmtRatio(r) { return r >= 1000 ? Math.round(r).toLocaleString('en-US') : r.toFixed(r >= 10 ? 0 : 2); }
-  function table(id, rows) {
-    var t = document.getElementById(id); t.innerHTML = '';
-    var hr = el('tr', {}, el('thead', {}, t));
-    ['Quantity', 'Value', 'Counts'].forEach(function (h) { el('th', { scope: 'col' }, hr, h); });
-    var tb = el('tbody', {}, t);
-    rows.forEach(function (r) { var tr = el('tr', {}, tb); el('td', {}, tr, r[0]); el('td', { 'class': 'n' }, tr, r[1]); el('td', {}, tr, r[2]); });
-  }
-
+  var answers = {};
   function render() {
-    SLIDERS.forEach(function (s) { outputs[s.key].textContent = s.show(state[s.key]); });
-    var p = state;
-    var s1 = G.sequential(p), n = G.neutral({ years: p.years, genYears: p.genYears, mu: p.mu, L: p.L, Nanc: p.Nanc, observed: G.OBSERVED.value }), h = G.haldane(p);
-    var Tt = fmt(s1.T) + ' generations';
+    Object.keys(outputs).forEach(function (k) { outputs[k].forEach(function (o) { o.textContent = CTL[k].show(state[k]); }); });
+    var p = state, s = G.sequential(p), n = G.neutral(p), h = G.haldane(p);
 
-    logBars('fig1', [
-      { label: 'Fits in the time', value: s1.fits.value, text: f1(s1.fits.value), cls: 'b1' },
-      { label: 'Needed on the human line', value: s1.needed.value, text: fmt(s1.needed.value), cls: 'b2' }
-    ], 'Calculation 1 on a scale of powers of ten: ' + f1(s1.fits.value) + ' changes fit, ' + fmt(s1.needed.value) + ' needed.');
-    document.getElementById('res1').innerHTML = 'Time since the split: ' + Tt + '. One change every ' + Math.round(p.Gf).toLocaleString('en-US') +
-      ' generations gives <strong>' + f1(s1.fits.value) + '</strong> changes on the human line. ' +
-      ratioWords(s1.needed.value, s1.fits.value, 'number needed (' + fmt(s1.needed.value) + ')', 'number that fits') +
-      ' <span class="muted">Both are human-line numbers.</span>';
-    table('tab1', [['Generations since the split (T)', fmt(s1.T), 'one line'], ['Changes that fit (T ÷ G_f)', f1(s1.fits.value), 'human line'],
-      ['Changes needed', fmt(s1.needed.value), 'human line'], ['Needed ÷ fits', fmtRatio(s1.ratio), '']]);
+    // 1
+    var fits1 = Math.round(s.fits.value) >= 10 ? whole(s.fits.value) : s.fits.value.toFixed(1);
+    picture('pic-1', 'Changes on the human line', [
+      { label: 'Fit in the time', parts: [{ v: s.fits.value, cls: 'b1' }], text: fits1 },
+      { label: 'Needed', parts: [{ v: s.needed.value, cls: 'b2' }], text: fmt(s.needed.value) }
+    ]);
+    var a1 = 'At this pace, about ' + fits1 + ' changes fit. ';
+    if (Math.abs(s.ratio - 1) < 0.05) a1 += 'That is about the ' + fmt(s.needed.value) + ' needed.';
+    else if (s.ratio > 1) a1 += 'The ' + fmt(s.needed.value) + ' needed are ' + times(s.ratio) + ' times that.';
+    else a1 += 'That is ' + times(1 / s.ratio) + ' times the ' + fmt(s.needed.value) + ' needed.';
+    answers[1] = a1;
+    document.getElementById('sum-1').textContent = fits1 + ' fit; ' + fmt(s.needed.value) + ' needed' +
+      rel(s.ratio, 'they fit');
 
-    stackBars('fig2', n, 'Calculation 2: expected ' + fmt(n.total.value) + ' differences (' + fmt(n.sinceSplit.value) + ' since the split plus ' +
-      fmt(n.ancestral.value) + ' ancestral, contested), observed ' + fmt(n.observed.value) + '.');
-    var close = Math.abs(n.ratio - 1) < 0.1;
-    document.getElementById('res2').innerHTML = 'Since the split, both lines together build up <strong>' + fmt(n.sinceSplit.value) + '</strong> differences. ' +
-      'Variation already in the ancestor adds <strong>' + fmt(n.ancestral.value) + '</strong> <span class="tag">contested</span>. ' +
-      'Expected in total: <strong>' + fmt(n.total.value) + '</strong>, against <strong>' + fmt(n.observed.value) + '</strong> observed. ' +
-      ratioWords(n.observed.value, n.total.value, 'observed count', 'expected count') +
-      (close ? ' <em>The two are close, but that is not proof: the ancestral size is not agreed, and choosing it can make the two match.</em>' : '') +
-      ' <span class="muted">All are two-line numbers.</span>';
-    table('tab2', [['Built up since the split (2 μ L T)', fmt(n.sinceSplit.value), 'both lines'], ['Ancestral variation (4 N_anc μ L), contested', fmt(n.ancestral.value), 'both lines'],
-      ['Expected total', fmt(n.total.value), 'both lines'], ['Observed (CSAC 2005)', fmt(n.observed.value), 'both lines'], ['Observed ÷ expected', fmtRatio(n.ratio), '']]);
+    // 2
+    picture('pic-2', 'Human-chimp differences per 1,000 DNA letters', [
+      { label: 'Expected', parts: [{ v: n.sinceSplit.value, cls: 'b1' }, { v: n.ancestral.value, cls: 'hatch' }], text: per1000(n.total.value) },
+      { label: 'Seen', parts: [{ v: n.observed.value, cls: 'b2' }], text: per1000(n.observed.value) }
+    ], '<span><span class="sw b1"></span>since the split ' + per1000(n.sinceSplit.value) + '</span><span><span class="sw hatch"></span>in the ancestor ' +
+       per1000(n.ancestral.value) + ', contested</span>');
+    var e2 = per1000(n.total.value), o2 = per1000(n.observed.value);
+    var a2 = 'Expected: ' + e2 + ' differences per 1,000 letters. Seen: ' + o2;
+    var close2 = Math.abs(n.ratio - 1) < 0.05;
+    a2 += close2 ? ', about the same. ' : n.ratio > 1 ? ', ' + times(n.ratio) + ' times as many. ' : '; expected is ' + times(1 / n.ratio) + ' times that. ';
+    answers[2] = a2 + 'This moves with the ancestral population, which is not agreed.';
+    document.getElementById('ans-2').innerHTML = a2 + '<span class="soft">This moves with the ancestral population, which is not agreed.</span>';
+    document.getElementById('sum-2').textContent = e2 + ' expected per 1,000 letters; ' + o2 + ' seen' +
+      (close2 ? ', about the same.' : n.ratio > 1 ? ' (' + times(n.ratio) + ' times as many).' : ' (expected is ' + times(1 / n.ratio) + ' times that).');
+    var Lc = G.comparedLetters();
+    document.getElementById('cnt-2').textContent = 'In counts, on the ' + trim(Lc / 1e9, 2) + ' billion letters compared: ' + fmt(n.total.value * Lc) +
+      ' expected (' + fmt(n.sinceSplit.value * Lc) + ' since the split, ' + fmt(n.ancestral.value * Lc) + ' from the ancestor) against ' + fmt(G.OBSERVED.count) + ' seen.';
 
-    logBars('fig3', [
-      { label: 'Budget pays for', value: h.fits.value, text: f1(h.fits.value), cls: 'b1' },
-      { label: 'Need selection', value: h.needed.value, text: fmt(h.needed.value), cls: 'b2' }
-    ], 'Calculation 3 on a scale of powers of ten: budget ' + f1(h.fits.value) + ' selected changes, ' + fmt(h.needed.value) + ' need selection.');
-    document.getElementById('res3').innerHTML = 'One selected change every ' + Math.round(p.C) + ' generations gives <strong>' + f1(h.fits.value) +
-      '</strong>. Changes that need selection: ' + (p.share * 100).toFixed(1) + '% of ' + fmt(p.required) + ' = <strong>' + fmt(h.needed.value) + '</strong>. ' +
-      ratioWords(h.needed.value, h.fits.value, 'number needing selection', 'budget') + ' <span class="muted">Both are human-line numbers.</span>';
-    table('tab3', [['Selected changes the budget pays for (T ÷ C)', f1(h.fits.value), 'human line'], ['Share needing selection', (p.share * 100).toFixed(1) + '%', ''],
-      ['Changes needing selection', fmt(h.needed.value), 'human line'], ['Needed ÷ budget', fmtRatio(h.ratio), '']]);
+    // 3
+    picture('pic-3', 'Selected changes on the human line', [
+      { label: 'Budget pays for', parts: [{ v: h.fits.value, cls: 'b1' }], text: whole(h.fits.value) },
+      { label: 'Need selection', parts: [{ v: h.needed.value, cls: 'b2' }], text: fmt(h.needed.value) }
+    ]);
+    var need3 = fmt(h.needed.value);
+    var a3 = 'The budget pays for ' + whole(h.fits.value) + ' selected changes. ';
+    if (Math.abs(h.ratio - 1) < 0.05) a3 += 'That just covers the ' + need3 + ' needing selection. ';
+    else if (h.ratio > 1) a3 += 'The ' + need3 + ' needing selection are ' + times(h.ratio) + ' times that. ';
+    else a3 += 'That covers the ' + need3 + ' needing selection, ' + times(1 / h.ratio) + ' times over. ';
+    var be = 'It covers them while at most ' + pct(h.breakEven) + ' need selection.';
+    answers[3] = a3 + be;
+    document.getElementById('ans-3').innerHTML = a3 + '<span class="soft">' + be + '</span>';
+    document.getElementById('sum-3').textContent = whole(h.fits.value) + ' paid for; ' + need3 + ' need selection' +
+      rel(h.ratio, 'covered');
+    beChips.forEach(function (b) { b.setAttribute('aria-label', 'Break-even, ' + pct(h.breakEven)); });
+
+    document.getElementById('ans-1').textContent = answers[1];
   }
 
-  // Theme toggle: auto -> opposite of system -> back to auto.
-  var root = document.documentElement;
-  document.getElementById('theme').addEventListener('click', function () {
-    var sysDark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
-    var t = root.getAttribute('data-theme');
-    if (!t) root.setAttribute('data-theme', sysDark ? 'light' : 'dark'); else root.removeAttribute('data-theme');
-  });
-  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(render, 120); });
+  // One debounced live summary (B2-16).
+  var lt;
+  function announce() {
+    clearTimeout(lt);
+    lt = setTimeout(function () { if (answers[cur]) document.getElementById('live').textContent = answers[cur]; }, 700);
+  }
 
-  syncControls(); render();
+  // Disclosures.
+  Array.prototype.forEach.call(document.querySelectorAll('[data-panel]'), function (b) {
+    var panel = document.getElementById(b.getAttribute('data-panel'));
+    b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', panel.id);
+    b.addEventListener('click', function () {
+      var open = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', String(open)); panel.hidden = !open;
+    });
+  });
+
+  // Screens: each has its own link (#1 to #4); the browser Back button works.
+  var screens = document.querySelectorAll('.screen'), cur = 1;
+  var back = document.getElementById('back'), next = document.getElementById('next');
+  function fromHash() { var x = parseInt(location.hash.slice(1), 10); return x >= 1 && x <= LAST ? x : 1; }
+  function show(nn, focus) {
+    cur = nn;
+    Array.prototype.forEach.call(screens, function (s) { s.hidden = +s.getAttribute('data-n') !== nn; });
+    document.getElementById('count').textContent = nn + ' of ' + LAST;
+    back.disabled = nn === 1;
+    next.innerHTML = nn === LAST ? 'Start again' : 'Next &rarr;';
+    var hd = document.getElementById('h-' + nn);
+    document.title = hd.textContent + ' (' + nn + ' of ' + LAST + '): Is there enough time? evo-sim guide';
+    window.scrollTo(0, 0);
+    if (focus) hd.focus();
+  }
+  function go(nn) { if (fromHash() === nn && location.hash) show(nn, true); else location.hash = '#' + nn; }
+  back.addEventListener('click', function () { go(Math.max(1, cur - 1)); });
+  next.addEventListener('click', function () { go(cur === LAST ? 1 : cur + 1); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-go]'), function (b) {
+    b.addEventListener('click', function () { go(+b.getAttribute('data-go')); });
+  });
+  window.addEventListener('hashchange', function () { show(fromHash(), true); });
+
+  // Light and dark: the button shows whether dark is on.
+  var root = document.documentElement, themeBtn = document.getElementById('theme');
+  var mq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+  function isDark() { var t = root.getAttribute('data-theme'); return t ? t === 'dark' : !!(mq && mq.matches); }
+  function themeState() { themeBtn.setAttribute('aria-pressed', String(isDark())); }
+  themeBtn.addEventListener('click', function () { root.setAttribute('data-theme', isDark() ? 'light' : 'dark'); themeState(); });
+  if (mq && mq.addEventListener) mq.addEventListener('change', themeState);
+
+  document.getElementById('app').hidden = false;
+  themeState(); sync(); render(); show(fromHash(), false);
 })();
 </script>
 </body>

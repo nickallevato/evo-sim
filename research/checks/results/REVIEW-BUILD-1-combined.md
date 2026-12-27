@@ -144,3 +144,36 @@ Rendering (headless Chrome 148, file URL):
 - μ_Yoo, which is still the open item in `parameters.yaml`.
 - Screen-reader output itself; only the ARIA structure was inspected.
 - Real phones; only a 375 px emulated viewport was tested.
+
+## Review resolution
+
+Fix pass and redesign: Paperclip EVOA-161, brief `research/checks/briefs/BUILD-3-analyst-1.md` (1897e7f), 2026-12-27. The page is now one question per screen (owner-approved layout); files `docs/guide/index.html`, `math.js`, `math.test.mjs`. `node --test docs/guide/math.test.mjs`: 15 tests, 15 pass. "Gone" means the redesign removed the cause.
+
+| Id | Sev | Resolution |
+|---|---|---|
+| B2-01 | MAJOR | Fixed. `neutral()` now compares per letter, 2μT + 4N_anc·μ against 1.23% (`snv_divergence_fraction.csac_2005_total`), shown as differences per 1,000 letters (12.3 seen). Genome length is no longer an input. Tests: Day's inputs 0.653%, seen is 1.88× expected; N_anc 132,000 gives 1.238%, 198,000 gives 1.555%. Counts appear in "Where this comes from" on the 2.85 billion letters compared. |
+| B2-02 | MAJOR | Fixed. Both Yoo figures are one-tap chips beside the slider ("Yoo 132,000", "Yoo 198,000"), with the visible note "Yoo's: our reading, not converted to this mutation rate" under the "contested" tag; the sources give Hobolth's 65,000 and say the conversion's direction is unknown and that Yoo's N, Kong's μ and 6.3 My are mixed. The preset keeps the lower figure and says so. |
+| B2-03 | MAJOR | Fixed. Button renamed "Critics' objections" (each changed value applies a critics' objection; values that are ours say so). μ and N_anc carry kind `ours` with their basis; the μ source now cites Nesslig20's 75 per generation (PS-01) and his 37.8 million (PS-02). |
+| B2-04 | MAJOR | Fixed. The share slider is log-scaled from 0.0001% to 100%; a "Break-even" chip sets the share at which the budget just covers the need, and the answer prints it ("covers them while at most 0.0048% need selection" at Day's time, C 300, 17.5 million). Test added. |
+| B2-05 | MAJOR | Fixed. Screen 1 is titled "At the pace measured in bacteria"; its first sentence gives Day's reading (a measured pace that includes all effects), then "Critics read it as one change at a time". |
+| B2-06 | MINOR | Fixed. Screen 3 sources give Day's published 487 against 20 million (Q48, M-802) and say the 840 is this page's 252,000 ÷ 300; the test is renamed. |
+| B2-07 | MINOR | Fixed. Nunney split by side in "Why people disagree" and the C note: about 6 to 210 with plentiful mutations (critics' side), about 470 to 500 when scarce (Day's side). |
+| B2-08 | MINOR | Fixed. C slider minimum is 5. |
+| B2-09 | MINOR | Fixed. Screen 2's answer always ends "This moves with the ancestral population, which is not agreed", at any value. |
+| B2-10 | MINOR | Fixed. The within-species point is gone from calculation 2; it now sits in "What counts as a change" (screens 1 and 3), with the 1.06% fixed figure (PS-03). |
+| B2-11 | MINOR | Fixed. The 2% source says it is a share of the genome, not of the differences, so only a stand-in (Q122). |
+| B2-12 | MINOR | Fixed. G_f ("Generations per change") carries a visible "contested" tag. |
+| B2-13 | MINOR | Fixed. The always-visible note under the G_f slider reads "critics give no number: they reject this pace for humans", so it shows whichever numbers are loaded. |
+| B2-14 | MINOR | Gone. All bars are linear; a bar too small to see is a sliver with its number beside it. |
+| B2-15 | MINOR | Gone. No sticky panel; each screen fits one view at 1366×768 and 390×844 with everything closed (checked in headless Chrome, light and dark). |
+| B2-16 | MINOR | Fixed. One polite live region, updated 0.7 s after the last change; answers are not live. |
+| B2-17 | NIT | Fixed. Screen 1 sources: Day rounds 190.6 to 191 and prints 91,600; the page shows about 91,800. |
+| B2-18 | NIT | Fixed. Notes add 9 My (2019), 250,000 to 1.3 million (2026-05-07), 32.5 years, G_f 1,600 and 4,615, with their parameter keys and "unverified" where the key says so. |
+| B2-19 | NIT | Fixed. Theme button "Dark" carries aria-pressed. |
+| B2-20 | NIT | Fixed. `<noscript>` message. |
+| B2-21 | NIT | Fixed. Footer: "Draft for the owner, revised after review (2026-12-27)". |
+| B2-22 | NIT | Fixed. "Aligned part", "recombine", "pedigree rate" and θ are explained in plain words where they appear, all inside the closed parts. |
+| B2-23 | NIT | Gone. The select options are short ("Single letters only: 17.5 million") and sit in "More numbers". |
+| B2-24 | NIT | Partly fixed. Presets, Back/Next and theme buttons are 44 px high; chips and disclosure links are 34 to 36 px and sliders 32 to 36 px, a trade-off to keep each screen in one view at 390×844. |
+
+Not changed: the `yoo_2025_mu_rescaling` worked example in `parameters.yaml` (out of scope; not copied to the page).
