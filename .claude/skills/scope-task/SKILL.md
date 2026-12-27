@@ -1,8 +1,10 @@
 ---
 name: scope-task
-description: Lead only. Turn one workable exit-gap item into one bounded task (deliverable, allowed paths, budget, stop condition) and a committed brief, or stop and post an owner card when nothing is workable. Use before creating ANY task.
+description: Lead only. Turn the current build-list item (or an audit row it needs) into one bounded task (deliverable, allowed paths, budget, stop condition) and a committed brief, or stop and post an owner card when the list waits on the owner. Use before creating ANY task.
 ---
-# Scope one task from the exit gap
+# Scope one task
+
+**Build work (D-77):** take the first item in `docs/research/BUILD-LIST.md` that is not done, then follow steps 3-5 with the build item in place of the gap item, `BUILD-LIST.md` in place of the `gap-blockers.yaml` row, and the trailer `Gap: owner` (cite D-77). "Skill" may be "none". Steps 1-2 are for audit work that a build item needs.
 
 1. `research/.venv/bin/python -I research/tools/exit_gap.py --workable`. Exit 3: nothing workable. Write ONE owner card listing every `owner`/`outside` row and what it needs, then stop. Do not create tasks.
 2. Take the first workable row. Its `next` is the task. If `next` is bigger than one deliverable, split it in `gap-blockers.yaml` and take the first part only.

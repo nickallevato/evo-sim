@@ -2,23 +2,18 @@
 
 Written 2026-10-31 for the owner to hand to the Paperclip team (lead plus `analyst`, `reviewer`, `operator`). The evidence for each rule is in [`PROCESS-REVIEW-2026-10-31.md`](PROCESS-REVIEW-2026-10-31.md). Where this file and `TEAM-BRIEF.md` disagree, this file wins.
 
-## The one goal
+## The one goal (changed by D-77, 2026-12-27)
 
-Close the exit gap in `PLAN.md`. The gap is computed, not judged:
+Build the interactive guide where visitors change the numbers and see what the maths says. The work is the ordered list in [`BUILD-LIST.md`](BUILD-LIST.md).
 
-```sh
-research/.venv/bin/python -I research/tools/exit_gap.py            # all open items
-research/.venv/bin/python -I research/tools/exit_gap.py --workable # what may start now
-```
-
-**If work does not close an item on that list, do not do it.** That covers interesting follow-ups, nicer tooling, extra frameworks and checks on nodes that aren't load-bearing. Put the idea in one line under "Ideas (not queued)" in `QUEUE.md` and move on.
+**If work does not finish the current build item, do not do it.** Audit work (the exit gap, `research/tools/exit_gap.py`) starts only when a build item names a number it needs checked. Unsettled maths does not block a page: show it as "contested", with both sides' values. Ideas go in one line under "Ideas (not queued)" in `QUEUE.md`.
 
 ## The loop (lead)
 
-1. Run `exit_gap.py --workable`. If it prints nothing workable (exit code 3): post **one** owner card that lists the blockers, then **stop**. Do not invent work while waiting.
-2. Pick the first workable item. Turn its `next` into **one** task with the `scope-task` skill: a deliverable, allowed paths, a budget and a stop condition. Commit the brief and set the row's blocker to `in-flight`.
+1. Open `BUILD-LIST.md`. If the current item waits on the owner or the list is finished: post **one** owner card, then **stop**. Do not invent work while waiting.
+2. Pick the first item that is not done. Turn its next step into **one** task with the `scope-task` skill: a deliverable, allowed paths, a budget and a stop condition. Commit the brief and mark the item in progress. (For audit work a build item needs, use its `gap-blockers.yaml` row as before.)
 3. Run the task. When the report comes back, run `git show --stat` on each commit. If a commit touched paths outside the brief, revert that commit and say so in the next owner report.
-4. When the item's field moves, or the task ends, rewrite the row's `next` in `gap-blockers.yaml` (or delete the row if `--lint` says the node is closed). Go to 1.
+4. Update the item in `BUILD-LIST.md`. For audit rows, when the field moves or the task ends, rewrite the row's `next` in `gap-blockers.yaml` (or delete the row if `--lint` says the node is closed). Go to 1.
 
 Every commit carries a `Gap: <ID>` trailer (the hook `.githooks/commit-msg` enforces it). ID is an open item, `upkeep` (a failing gate forced it) or `owner` (the owner asked; the body cites the D- id). Never `--no-verify`.
 
@@ -67,7 +62,7 @@ The lead writes briefs, rulings and owner cards. It doesn't author write-ups or 
 
 ## Talking to the owner
 
-Send one card per stop, and put every question on it. Ask only for what a row marked `owner` needs: text he must supply, a decision only he can make, or approval to publish. A weekly report gives the `exit_gap.py` table, then `exit_gap.py --audit <last report commit>` (the share of commits on-gap), then what changed. If the on-gap share drops below 70%, say why.
+Send one card per stop, and put every question on it. Ask only for what a row marked `owner` needs: text he must supply, a decision only he can make, or approval to publish. A weekly report says what a visitor can now do that they could not last week, the current build item, and what is waiting on the owner.
 
 ## First tasks under this process (2026-10-31)
 

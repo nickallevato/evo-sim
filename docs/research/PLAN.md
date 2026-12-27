@@ -1,5 +1,7 @@
 # Research Phase: Vox Day's Mathematical Case Against Evolution (*Probability Zero* / MITTENS) and Its Critics
 
+> **2026-12-27, D-77:** this is the audit plan. Its exit criteria no longer hold back the interactive guide, which is built now from [`BUILD-LIST.md`](BUILD-LIST.md). They still define when the audit itself is finished.
+
 ## Context
 **Goal.** Build an open-source evolution simulator with user-controllable variables. It should be able to **support, refute, or explore** the mathematical claims Vox Day makes against evolution, and the counter-claims of his critics. Before any product code, we stay in a **research phase**: we build a complete, sourced, two-sided map of every claim, and each equation gets a numerical check.
 

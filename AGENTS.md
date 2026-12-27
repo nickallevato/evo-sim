@@ -3,7 +3,7 @@
 Read this first. Details live in the files it points to; when they disagree, trust them and fix this one.
 
 ## What this is
-A neutral, two-sided audit of Vox Day's mathematical case against evolution (*Probability Zero*, MITTENS, Zenodo papers, blog) and of his critics' rebuttals, before building an open-source evolution simulator. **Phase: research only**; no simulator code until the exit criteria in [`docs/research/PLAN.md`](docs/research/PLAN.md) are met. Findings: [`docs/HANDOFF.md`](docs/HANDOFF.md). Rules and layout: [`docs/research/README.md`](docs/research/README.md). Latest changes: the newest `docs/YYYY-MM-DD-N-*.md` post.
+An interactive, museum-style guide where visitors change the numbers and see what the published maths says about evolution's timescales, built on a neutral, two-sided audit of Vox Day's mathematical case against evolution (*Probability Zero*, MITTENS, Zenodo papers, blog) and of his critics' rebuttals. **Phase: build (owner, 2026-12-27, D-77).** What to build next: [`docs/research/BUILD-LIST.md`](docs/research/BUILD-LIST.md). The audit is the guide's source material and continues only where a page needs a number checked; unsettled maths is shown as "contested". Audit findings: [`docs/HANDOFF.md`](docs/HANDOFF.md). Audit plan: [`docs/research/PLAN.md`](docs/research/PLAN.md). Rules and layout: [`docs/research/README.md`](docs/research/README.md). Latest changes: the newest `docs/YYYY-MM-DD-N-*.md` post.
 
 ## Hard rules
 1. **Both sides get equal scrutiny.** Record valid points from either side as prominently as errors. Every check gets a Day-side and a critic-side steelman (see review tiers below).
@@ -14,7 +14,7 @@ A neutral, two-sided audit of Vox Day's mathematical case against evolution (*Pr
 6. **No outward actions without the user's approval:** no Wayback snapshots, contacting authors, posting or commenting. No paywall bypass or shadow libraries.
 7. **The GitHub repo is public.** Work on branch `research`; merge with `git push origin research:master` (pre-approved). `origin` pushes to gitea and GitHub. Commit with explicit paths, never `git add -A`.
 8. Material dated after the model's knowledge cutoff must come from fetched text, never memory.
-9. **Work only on the exit gap** (`research/tools/exit_gap.py --workable`). Every commit carries a `Gap: <ITEM>` trailer (hook in `.githooks/`, enabled by `git config core.hooksPath .githooks`). Nothing workable means one owner card and stop. Limits and don'ts: [`docs/research/OPERATING-PROCESS.md`](docs/research/OPERATING-PROCESS.md).
+9. **Work from the build list** ([`docs/research/BUILD-LIST.md`](docs/research/BUILD-LIST.md), D-77), one item at a time. Audit work (`research/tools/exit_gap.py`) starts only when a build item names the number it needs. Every commit carries a `Gap:` trailer: `Gap: owner` citing D-77 in the body for build work, the exit-gap id for audit work (hook in `.githooks/`, enabled by `git config core.hooksPath .githooks`). Limits and don'ts: [`docs/research/OPERATING-PROCESS.md`](docs/research/OPERATING-PROCESS.md).
 
 ## Token budget (user directive, 2026-10-09)
 - **Never read the big files whole.** `grep` by id or heading, then read only the lines you need: `sources/quotes-*.md` (grep `Q123`, `RF-18`), `research/checks/REVIEW.md` (review log only), `results/R4-X1-*.md`, `docs/HANDOFF.md`. The work queue is the small [`research/checks/QUEUE.md`](research/checks/QUEUE.md).

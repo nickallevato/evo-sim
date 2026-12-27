@@ -6,7 +6,7 @@ Written 2026-10-13 at the end of a long session, for the agent that will lead th
 
 ## 1. Where things stand (2026-10-13, end of day)
 
-- Phase: research only (R4, math checks). No simulator code.
+- Phase: build (D-77, 2026-12-27). The work list is [`BUILD-LIST.md`](BUILD-LIST.md); the audit supports it.
 - `research` and `master` are at the same commit on both remotes. Working tree clean.
 - Latest milestone post: [`docs/2026-10-13-1-...-hf-final.md`](../2026-10-13-1-t2t-dnds-alignment-method-overdispersion-null-adna-power-and-hf-final.md) (milestone 14). It lists every verdict field that moved and the audit's own errors.
 - Integrated today: HF (with post hoc run `ph`), L1b, L1c, FMnull, L5, then Q93close and B2f in the afternoon. Reviews run to #82. The last two are **not yet in a milestone post or on the status board**.
