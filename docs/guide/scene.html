@@ -17,21 +17,34 @@ button:focus-visible,input:focus-visible+i{outline:3px solid #fff;outline-offset
 #dial output{color:#ffd27a}#dial input{width:100%;height:34px;accent-color:#ffd27a;margin:.3rem 0 0}
 #chips{display:flex;gap:.5rem;flex-wrap:wrap}#chips button{font-size:.95rem;padding:.55rem .9rem}
 #note{font:400 .92rem/1.4 system-ui,sans-serif;margin:.6rem 0 0;color:#d9d3e6}
-@media(max-width:700px){#note{font-size:.8rem}#dial{bottom:1.5vh;padding:.7rem .9rem}#chips button{font-size:.8rem;padding:.6rem .7rem}#era{top:1.5vh}#say{top:6.5vh}}
+#runs{margin-top:1rem;pointer-events:auto;font:500 .98rem system-ui,sans-serif}#runs b{display:block;margin-bottom:.35rem;font-size:.85rem;color:#d9d3e6}
+#runs button{display:block;font-size:.92rem;font-weight:500;padding:.38rem .8rem;margin:.28rem 0;background:#0a1024b8;color:#fdf6e9;border-left:5px solid;border-radius:7px;text-align:left}
+#lab{position:fixed;left:0;right:0;bottom:0;display:none;background:#0a1024;padding:.8rem 5vw .9rem;font-family:system-ui,sans-serif}
+#lab .top{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}#lab .top button{font-size:1.05rem;padding:.65rem 1.2rem}
+#lab .tab{background:none;color:#fdf6e9;box-shadow:inset 0 0 0 1.5px #fdf6e966}#lab .tab[aria-pressed=true]{color:#1b1430;box-shadow:none}
+#tabD[aria-pressed=true]{background:#ffd27a!important}#tabC[aria-pressed=true]{background:#6fd0ff!important}
+#run{margin-left:auto;background:#fdf6e9;min-width:8.5rem}
+#knobs{display:grid;grid-template-columns:repeat(4,1fr);gap:.2rem 1.8rem;margin-top:.7rem}
+#knobs label{display:flex;justify-content:space-between;gap:.5rem;font-weight:600;font-size:1rem}#knobs output{white-space:nowrap}
+#knobs input{width:100%;height:30px;margin:0}#knobs small{display:block;color:#d9d3e6;font-size:.84rem;line-height:1.3}
+#knobs .seg{display:flex;gap:.4rem;margin:.25rem 0}#knobs .seg button{font-size:.88rem;padding:.35rem .7rem}
+@media(max-width:700px){#knobs{grid-template-columns:1fr 1fr;gap:.2rem 1rem}#knobs label{font-size:.85rem;flex-direction:column;gap:0}#knobs small{font-size:.75rem}#lab .top button{font-size:.92rem;padding:.6rem .85rem}#run{min-width:0}#runs{display:none}#note{font-size:.8rem}#dial{bottom:1.5vh;padding:.7rem .9rem}#chips button{font-size:.8rem;padding:.6rem .7rem}#era{top:1.5vh}#say{top:6.5vh}}
 </style></head><body><canvas id="c"></canvas>
-<div id="say"><p id="who"></p><h1 id="big"></h1><p id="txt"></p><div id="acts"></div></div><div id="era"></div>
+<div id="say"><p id="who"></p><h1 id="big"></h1><p id="txt"></p><div id="acts"></div><div id="runs"></div></div><div id="era"></div>
 <input id="t" type="range" min="0" max="1000" value="0" aria-label="Time, from the split to today">
 <div id="dial"><label for="d" id="dl"></label><input id="d" type="range"><div id="chips"></div><p id="note"></p></div>
+<div id="lab"><div class="top"><button class="tab" id="tabD" aria-pressed="true">Run Day’s way</button><button class="tab" id="tabC" aria-pressed="false">Run the critics’ way</button><button id="run">Run again</button><button class="q" id="reset">Reset numbers</button><button class="q" id="story">Story</button></div><div id="knobs"></div></div>
 <script>
-const $=i=>document.getElementById(i),c=$('c'),g=c.getContext('2d');let W,H,D;
+const $=i=>document.getElementById(i),c=$('c');let g=c.getContext('2d'),W,H,D;
 const lerp=(a,b,t)=>a+(b-a)*t,cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),sm=(a,b,v)=>{v=cl((v-a)/(b-a));return v*v*(3-2*v)};
 const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
 // ---- the numbers (same as docs/guide/math.js) ----
-const YEARS=6.3e6,GEN=25,T=YEARS/GEN,NEED=205e6,SEEN=35e6,L=SEEN/.0123,MU=1.2e-8;
-const perLine=MU*L*T,inherit=n=>4*n*MU*L,BEAD=50000;
+const NEED=205e6,SEEN=35e6,L=SEEN/.0123;let YEARS,GEN,MU,T,perLine,goal=SEEN,BEAD=50000;
+const inherit=n=>4*n*MU*L;function setTime(y,g,m){YEARS=y;GEN=g;MU=m;T=y/g;perLine=MU*L*T}setTime(6.3e6,25,1.2e-8);
 let mode='day',t=0,tv=0,z=0,zT=0,pace=1322,N=0,play=false,camBack=0,clock=0,last=0;
 const GOLD='#ffd27a',BLUE='#6fd0ff',PINK='#ff9ec4',GREEN='#a6e36e';
-function size(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;beads=[]}
+function size(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;beads=[];fit()}
+function fit(){const h=innerHeight,ph=mode=='lab'?$('lab').offsetHeight:0,dh=innerWidth<700&&(mode=='crowd'||mode=='pull')?$('dial').offsetHeight:0;H=ph?Math.min(h,(h-ph-8)/.785):dh?h-dh:h}
 const mix=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)),x=p(a),y=p(b);return'rgb('+x.map((v,i)=>Math.round(lerp(v,y[i],t)))+')'};
 const glow={};function spr(col){if(glow[col])return glow[col];const s=document.createElement('canvas');s.width=s.height=64;const q=s.getContext('2d'),r=q.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'#fff');r.addColorStop(.14,col);r.addColorStop(.4,col+'44');r.addColorStop(1,col+'00');q.fillStyle=r;q.fillRect(0,0,64,64);return glow[col]=s}
 // ---- animals: jointed silhouettes, up=0 knuckle-walking ape, up=1 upright human ----
@@ -74,33 +87,37 @@ function strand(frac,cols){const x0=W*.05,x1=W*.95,y=H*.97-31,n=191,A=15;g.lineC
  for(const s of[1,-1]){g.strokeStyle='#fdf6e9aa';g.lineWidth=2;g.beginPath();for(let x=x0;x<=x1;x+=4)g.lineTo(x,y+s*Math.sin(x/21+clock*.25)*A);g.stroke()}
  const X=lerp(x0+8,x1-8,frac);g.drawImage(spr(cols[0]),X-46,y-46,92,92);g.fillStyle='#fff';g.beginPath();g.arc(X,y,15,0,7);g.fill();g.fillStyle='#1b1430';for(const s of[-1,1]){g.beginPath();g.moveTo(X+s*9,y);g.lineTo(X+s*3,y-5);g.lineTo(X+s*3,y+5);g.fill()}}
 // ---- walk ----
+const chance=()=>mode=='chance'||(mode=='lab'&&side=='crit'),isDay=()=>mode=='day'||(mode=='lab'&&side=='day');
 function walk(){const d=mode=='crowd'?0:tv,pos=mode=='crowd'?lerp(1,0,camBack):tv,x=wx(pos),cam=x-W*.62,dd=mode=='crowd'?1-camBack:tv,ph=x/(H*.055);
  land(cam,dd);const q=split(x),ink=mix('#04070f','#160f1c',dd);
  const xs=wx(tv);g.globalCompositeOperation='lighter';
- if(mode=='chance')dust(cam,xs,yU,PINK,7);g.globalCompositeOperation='source-over';
+ if(chance())dust(cam,xs,yU,PINK,7);g.globalCompositeOperation='source-over';
  if(mode!='crowd'&&q>.02)herd(x-cam,X=>yU(X+cam),H*.105,.0,ph*1.5,mix('#050b14','#14202a',dd));
  near(cam,dd);
  g.globalCompositeOperation='lighter';
- if(mode=='day'){for(let i=1;i<=190;i++){const X=wx(i/190.62);if(X>xs)break;const s=X-cam;if(s<-60||s>W+60)continue;const n=cl((xs-X)/30),k=30+26*(1-cl((xs-X)/160));g.globalAlpha=n;g.drawImage(spr(GOLD),s-k/2,yL(X)-k/2-2,k,k)}g.globalAlpha=1}
- else if(mode=='chance')dust(cam,xs,yL,BLUE,0);g.globalCompositeOperation='source-over';
+ const n0=T/pace;if(isDay()&&n0>900)dust(cam,xs,yL,GOLD,0);else if(isDay()){for(let i=1;i<=n0;i++){const X=wx(i/n0);if(X>xs)break;const s=X-cam;if(s<-60||s>W+60)continue;const n=cl((xs-X)/30),k=30+26*(1-cl((xs-X)/160));g.globalAlpha=n;g.drawImage(spr(GOLD),s-k/2,yL(X)-k/2-2,k,k)}g.globalAlpha=1}
+ else if(chance())dust(cam,xs,yL,BLUE,0);g.globalCompositeOperation='source-over';
  if(mode!='crowd')herd(x-cam,X=>yL(X+cam),H*.16,sm(.05,.45,tv),ph,ink);
  else crowd(cam,ink);
- if(mode!='day')jar();
+ if(mode!='day')jar();if(mode=='lab')return;
  if(mode!='crowd')strand(tv,mode=='day'?[GOLD]:[BLUE,PINK])}
 function dust(cam,xs,f,col,sd){const s=spr(col);for(let i=Math.floor(Math.max(cam,wx(0))/3);i*3<Math.min(xs,cam+W);i++){const X=i*3,r=rnd(i+sd),k=4+13*rnd(i*3+sd);g.globalAlpha=.35+.5*rnd(i*7+sd);g.drawImage(s,X-cam-k/2,f(X)-k/2-r*r*H*.05+Math.sin(clock*1.3+i)*2,k,k)}g.globalAlpha=1}
-let shownN=0;function crowd(cam,ink){shownN=lerp(shownN,N/1000,.12);const n=Math.round(shownN),a=[];for(let i=0;i<n;i++)a.push(i);
+let shownN=0,cc,ck='';function crowd(cam,ink){shownN=lerp(shownN,N/1000,.12);const n=Math.round(shownN),k=[n,W,H,D].join();g.globalAlpha=camBack;
+ if(k!=ck){ck=k;cc=cc||document.createElement('canvas');cc.width=W*D;cc.height=H*D;const m=g;g=cc.getContext('2d');g.setTransform(D,0,0,D,0,0);crowdFigs(0,n);g=m}g.drawImage(cc,0,0,W,H);g.globalAlpha=1}
+function crowdFigs(cam,n){const a=[];for(let i=0;i<n;i++)a.push(i);
  const pos=i=>[W*(W<700?.04+.92*rnd(i*5+2):.49+.5*rnd(i*5+2)),rnd(i*11+4)];a.sort((p,q)=>pos(p)[1]-pos(q)[1]);
- g.globalAlpha=camBack;for(const i of a){const[X,r]=pos(i),y=yL(X+cam)+r*H*.2,h=H*lerp(.055,.10,r);g.save();if(rnd(i+1)<.5){g.translate(2*X,0);g.scale(-1,1)}animal(X,y,h,.12+.3*(rnd(i+6)<.2),rnd(i)*6,mix('#4a5f9c','#93a7dc',r));g.restore()}g.globalAlpha=1}
+ for(const i of a){const[X,r]=pos(i),y=yL(X+cam)+r*H*.2,h=H*lerp(.055,.10,r);g.save();if(rnd(i+1)<.5){g.translate(2*X,0);g.scale(-1,1)}animal(X,y,h,.12+.3*(rnd(i+6)<.2),rnd(i)*6,mix('#4a5f9c','#93a7dc',r));g.restore()}}
 // ---- jar: one bead = 50,000 differences ----
-let beads=[];function jar(){const small=W<700,jw=Math.min(W*(small?.5:.23),H*.42),jh=H*(small?.36:.60),jx=W*(small?.45:.70),jy=H*(small?.36:.13),cols=24,r=jw/(cols+.5)/2,row=r*1.74;
- const nb=Math.round(perLine*tv/BEAD),anc=mode=='crowd'?Math.round(inherit(N)/BEAD):0,want=nb*2+anc;
+let beads=[];const bs={};function bead(col){if(bs[col])return bs[col];const s=document.createElement('canvas');s.width=s.height=40;const q=s.getContext('2d');q.fillStyle=col;q.beginPath();q.arc(20,20,18,0,7);q.fill();q.fillStyle='#ffffff66';q.beginPath();q.arc(15,14,5,0,7);q.fill();return bs[col]=s}
+function jar(){const small=W<700,jw=Math.min(W*(small?.5:.23),H*.42),jh=H*(small?.36:.60),jx=W*(small?.45:.70),jy=H*(small?.36:.13),cols=24,r=jw/(cols+.5)/2,row=r*1.74;
+ const lab=mode=='lab',dj=isDay(),nb=dj?0:Math.round(perLine*tv/BEAD),anc=mode=='crowd'||(lab&&!dj)?Math.round(inherit(N)/BEAD):0,gold=dj?Math.floor(T/pace*tv/BEAD):0,want=Math.min(nb*2+anc+gold,Math.floor(jh/row)*cols);
  while(beads.length<want){const i=beads.length;beads.push({y:-H*.12-rnd(i)*H*.25,v:0})}if(beads.length>want)beads.length=want;
  g.fillStyle='#0a1024b8';g.strokeStyle='#ffffffb0';g.lineWidth=3;const R=22,J=new Path2D();J.moveTo(jx-9,jy);J.lineTo(jx-5,jy+10);J.lineTo(jx-5,jy+jh-R);J.quadraticCurveTo(jx-5,jy+jh+5,jx+R,jy+jh+5);J.lineTo(jx+jw-R,jy+jh+5);J.quadraticCurveTo(jx+jw+5,jy+jh+5,jx+jw+5,jy+jh-R);J.lineTo(jx+jw+5,jy+10);J.lineTo(jx+jw+9,jy);g.fill(J);
- const lvl=Math.floor(SEEN/BEAD/cols),yl=jy+jh-r-lvl*row-r*.2;
+ const lvl=Math.floor(700/cols),yl=jy+jh-r-lvl*row-r*.2;
  for(let i=0;i<beads.length;i++){const b=beads[i],ro=Math.floor(i/cols),co=i%cols,ty=jh-r-ro*row,X=jx+r+co*2*r+(ro%2?r:0);b.v+=1.5;b.y+=b.v;if(b.y>ty){b.y=ty;b.v*=-.18;if(Math.abs(b.v)<2)b.v=0}
-  if(jy+b.y<0)continue;g.fillStyle=i<nb*2?(rnd(i+5)<.5?BLUE:PINK):GREEN;g.beginPath();g.arc(X,jy+b.y,r*.9,0,7);g.fill();g.fillStyle='#ffffff66';g.beginPath();g.arc(X-r*.25,jy+b.y-r*.3,r*.25,0,7);g.fill()}
+  if(jy+b.y<0)continue;const bc=dj?GOLD:(lab?i>=anc:i<nb*2)?(rnd(i+5)<.5?BLUE:PINK):GREEN;g.drawImage(bead(bc),X-r,jy+b.y-r,r*2,r*2)}
  g.strokeStyle='#ffffffc0';g.lineWidth=3;g.stroke(J);g.setLineDash([9,6]);g.strokeStyle='#fff';g.lineWidth=2.5;g.beginPath();g.moveTo(jx-22,yl);g.lineTo(jx+jw+22,yl);g.stroke();g.setLineDash([]);
- g.fillStyle='#fff';g.font='600 '+(small?13:17)+'px system-ui';g.textAlign='right';g.shadowColor='#060a18';g.shadowBlur=8;g.fillText('What we find today:',jx-28,yl-4);g.fillText('35 million',jx-28,yl+17);g.shadowBlur=0}
+ g.fillStyle='#fff';g.font='600 '+(small?13:17)+'px system-ui';g.textAlign='right';g.shadowColor='#060a18';g.shadowBlur=8;g.fillText(dj?'Needed on our side:':'What we find today:',jx-28,yl-4);g.fillText(M(goal),jx-28,yl+17);if(lab)g.fillText('1 bead = '+(BEAD>=1e5?Math.round(BEAD/1e3)*1e3:BEAD).toLocaleString('en-US'),jx-28,yl+(small?36:44));g.shadowBlur=0}
 // ---- pull back: every dot is one change, drawn to true scale ----
 let pat;function dot(col){const s=document.createElement('canvas');s.width=s.height=48;const q=s.getContext('2d');q.fillStyle=col;q.beginPath();q.arc(24,24,17,0,7);q.fill();return g.createPattern(s,'repeat')}
 function pull(){pat=pat||{o:dot('#c2502f'),y:dot(GOLD)};g.fillStyle='#0b0a14';g.fillRect(0,0,W,H);
@@ -119,10 +136,11 @@ let vis=0;
 // ---- words ----
 let key='';function say(k,who,col,big,txt,acts=[]){if(k!==key){key=k;$('who').textContent=who;$('who').style.color=col;$('txt').innerHTML=txt;$('acts').innerHTML='';acts.forEach(([l,f,q])=>{const b=document.createElement('button');b.textContent=l;if(q)b.className='q';b.onclick=f;$('acts').append(b)})}if($('big').textContent!==big)$('big').textContent=big}
 const M=v=>v>=1e6?(v/1e6).toFixed(1).replace('.0','')+' million':Math.round(v).toLocaleString('en-US');
-function words(){const ago=YEARS*(1-tv);$('era').textContent=mode=='pull'||mode=='crowd'?'':ago<2e4?'Today':ago>=1e6?(ago/1e6).toFixed(1)+' million years ago':(Math.round(ago/1e4)*1e4).toLocaleString('en-US')+' years ago';
+function eraText(ago){return ago<2e4?'Today':ago>=1e6?(ago/1e6).toFixed(1)+' million years ago':(Math.round(ago/1e4)*1e4).toLocaleString('en-US')+' years ago'}
+function words(){const ago=YEARS*(1-tv);$('lab').style.display=mode=='lab'?'block':'none';$('runs').style.display=mode=='lab'?'':'none';if(mode=='lab')return labWords(ago);$('era').textContent=mode=='pull'||mode=='crowd'?'':ago<2e4?'Today':ago>=1e6?(ago/1e6).toFixed(1)+' million years ago':(Math.round(ago/1e4)*1e4).toLocaleString('en-US')+' years ago';
  $('t').style.display=mode=='day'||mode=='chance'?'':'none';$('dial').style.display=(mode=='pull'&&z>.995)||mode=='crowd'?'block':'none';
  if(mode=='day'){const n=Math.floor(tv*190.62+.4);
-  if(tv<.004)say('d0','',GOLD,'Is there enough time?','6.3 million years ago, one population of apes split in two. One side led to us. The other led to chimpanzees. Walk with them to today.',[['Start walking',()=>{play=true}]]);
+  if(tv<.004)say('d0','',GOLD,'Is there enough time?','6.3 million years ago, one population of apes split in two. One side led to us. The other led to chimpanzees. Walk with them to today.',[['Start walking',()=>{play=true}],['Skip to free play',()=>openLab(),1]]);
   else if(tv<.996)say('d1','Vox Day’s pace',GOLD,n+(n==1?' change':' changes'),'Each light is one DNA change that spread to every human ancestor alive. Day says one arrives about every 33,000 years, a pace taken from bacteria in a lab.');
   else say('d2','Vox Day’s pace',GOLD,'191 changes','At this pace, that is all that fits. Day says our side needed 205 million.',[['Show me 205 million',()=>{mode='pull';z=0;zT=1;setDial()}]])}
  else if(mode=='pull'){if(z<.03)say('p0','Vox Day’s pace',GOLD,'Your 191','Every dot is one change. The gold ones fit in the time.');else if(z<.995)say('p1','Pulling back',GOLD,M(Math.min(vis,NEED)),'changes in view');
@@ -131,17 +149,47 @@ function words(){const ago=YEARS*(1-tv);$('era').textContent=mode=='pull'||mode=
   if(tv<.004)say('c0','His critics say',BLUE,'Changes don’t wait in line','Every baby is born with new DNA changes. Most do nothing. Some spread to everyone by luck alone, all at the same time, on both sides. Walk again.',[['Walk again',()=>{play=true}]]);
   else if(tv<.996)say('c1','His critics say',BLUE,M(v),'single-letter differences so far. Blue is our side, pink is the chimpanzees’. Each bead is 50,000.');
   else say('c2','His critics say',BLUE,'Half full','Chance alone gives 17.2 million of the 35 million single-letter differences we find. But the two sides did not start out identical.',[['Go back to the ancestors',()=>{mode='crowd';camBack=0;N=1e4;shownN=0;setDial()}]])}
- else{const tot=2*perLine+inherit(N),f=tot/SEEN;say('k'+(f<.93?0:f<1.07?1:2),'Nobody agrees on this number',GREEN,f<.93?'Not full':f<1.07?'It fits':'Too many',(f<.93?'With this many ancestors, the jar falls short.':f<1.07?'It matches, but that is not proof. Pick a different number of ancestors and it stops matching.':'With this many ancestors, chance gives more differences than we find.')+' They already differed from each other, and we inherited that: the green beads.',[['Start over',()=>{mode='day';t=tv=0;$('t').value=0;pace=1322;beads=[]},1]])}}
+ else{const tot=2*perLine+inherit(N),f=tot/SEEN;say('k'+(f<.93?0:f<1.07?1:2),'Nobody agrees on this number',GREEN,f<.93?'Not full':f<1.07?'It fits':'Too many',(f<.93?'With this many ancestors, the jar falls short.':f<1.07?'It matches, but that is not proof. Pick a different number of ancestors and it stops matching.':'With this many ancestors, chance gives more differences than we find.')+' They already differed from each other, and we inherited that: the green beads.',[['Now run it yourself',()=>openLab()],['Watch again',startStory,1]])}}
 function setDial(){const d=$('d'),ch=$('chips');ch.innerHTML='';const chip=(l,v)=>{const b=document.createElement('button');b.className='q';b.textContent=l;b.onclick=()=>{d.value=v;d.oninput()};ch.append(b)};
  if(mode=='pull'){d.min=0;d.max=1000;const k=Math.log(1322)/1000;d.value=0;d.oninput=()=>{pace=Math.max(1,Math.round(1322*Math.exp(-d.value*k)));$('dl').innerHTML='One change every <output>'+pace.toLocaleString('en-US')+'</output> generation'+(pace>1?'s':'')+': <output>'+Math.round(T/pace).toLocaleString('en-US')+'</output> fit'};chip('Day: 1,322',0);chip('100',Math.log(13.22)/k);chip('Every generation',1000);$('note').textContent='The 205 million counts every differing letter, including long added or missing stretches. Counting single letters only, our side needs 17.5 million, still far more than 191.'}
  else{d.min=1000;d.max=200000;d.step=1000;d.value=N;d.oninput=()=>{N=+d.value;$('dl').innerHTML='Ancestors: <output>'+N.toLocaleString('en-US')+'</output> (one figure is 1,000)'};chip('Day: 10,000',1e4);chip('2025 study: 132,000',132e3);chip('Same study: 198,000',198e3);$('note').textContent='The study’s two figures are for two different ancestors, and use its own mutation rate. Day also argues that many chance changes would not have finished spreading in the time.'}
  d.oninput()}
+// ---- free play: run and re-run either side ----
+let side='day',runs=[],fresh=false;
+const DEF={day:{years:6.3e6,gen:25,pace:1322,count:205e6},crit:{years:6.3e6,gen:25,baby:76.8,N:132000}};let S={day:{...DEF.day},crit:{...DEF.crit}};
+const lin=(k,l,a,b,st,show,hint)=>({k,l,a,b,st,show,hint,to:v=>v,from:v=>v});
+const K={day:[{k:'pace',l:'One change every',a:0,b:1000,st:1,show:v=>v.toLocaleString('en-US')+(v==1?' generation':' generations'),hint:'Day: 1,322, from bacteria. Critics reject using it for humans.',to:x=>Math.max(1,Math.round(5000*Math.exp(-x*Math.log(5000)/1000))),from:v=>1000*Math.log(5000/v)/Math.log(5000)},
+  {k:'count',l:'Changes needed',seg:[['All: 205 million',205e6],['Single letters: 17.5 million',17.5e6]],hint:'Both are Day’s figures.'}],
+ crit:[lin('N','Ancestors',1000,200000,1000,v=>v.toLocaleString('en-US'),'Not agreed. Day: 10,000. A 2025 study: 132,000 or 198,000.'),lin('baby','New changes per baby',30,200,.1,v=>'about '+Math.round(v),'About 77 here. One critic uses 75.')]};
+const TIME=[lin('years','Time since split',1e6,12e6,1e5,v=>(v/1e6).toFixed(1)+' million years','Both sides: 6.3. Estimates run 5.5 to 8.'),lin('gen','Years per generation',15,35,.5,v=>String(v),'Both sides: 25.')];
+function apply(){const p=S[side];setTime(p.years,p.gen,side=='crit'?p.baby/6.4e9:1.2e-8);if(side=='day'){pace=p.pace;goal=p.count}else{N=p.N;goal=SEEN}BEAD=goal/700}
+function knobs(){const box=$('knobs');box.innerHTML='';for(const k of[...K[side],...TIME]){const d=document.createElement('div'),p=S[side];
+  if(k.seg){d.innerHTML='<label><span>'+k.l+'</span></label><div class="seg"></div><small>'+k.hint+'</small>';k.seg.forEach(([l,v])=>{const b=document.createElement('button');b.textContent=l;b.className=p[k.k]==v?'':'q';b.setAttribute('aria-pressed',p[k.k]==v);b.onclick=()=>{p[k.k]=v;changed();knobs()};d.children[1].append(b)})}
+  else{d.innerHTML='<label for="k'+k.k+'"><span>'+k.l+'</span><output></output></label><input type="range" id="k'+k.k+'" min="'+k.a+'" max="'+k.b+'" step="'+k.st+'"><small>'+k.hint+'</small>';const i=d.querySelector('input'),o=d.querySelector('output'),c1=side=='day'?GOLD:BLUE;i.value=k.from(p[k.k]);o.style.color=c1;i.style.accentColor=c1;o.textContent=k.show(p[k.k]);i.oninput=()=>{p[k.k]=k.to(+i.value);o.textContent=k.show(p[k.k]);changed()}}
+  box.append(d)}
+ $('tabD').setAttribute('aria-pressed',side=='day');$('tabC').setAttribute('aria-pressed',side=='crit')}
+let chg=-9;function changed(){chg=clock;apply();play=false;t=tv=1;fresh=true}
+function result(){return side=='day'?T/pace:2*perLine+inherit(N)}
+function verdict(v){const f=v/goal;return f<.93?(1/f>=10?M(+(1/f).toPrecision(2))+' times too few':'Falls short: '+Math.round(f*100)+'% of it'):f<1.07?'About the same. That is not proof':'More than '+(side=='day'?'needed':'we find')+': '+f.toFixed(1)+' times'}
+function go(sd){side=sd||side;apply();knobs();beads=[];t=tv=0;play=true;fresh=true}
+function record(){const v=result(),p=S[side];fresh=false;const same=JSON.stringify([side,p]);runs=runs.filter(q=>q.id!=same);runs.unshift({id:same,side,p:{...p},txt:(side=='day'?'Day’s way: one per '+p.pace.toLocaleString('en-US')+' generations':'Critics’ way: '+p.N.toLocaleString('en-US')+' ancestors')+' → '+M(v)+' of '+M(goal)});runs=runs.slice(0,5);
+ const box=$('runs');box.innerHTML='<b>Your runs (click to run again)</b>';runs.forEach(q=>{const b=document.createElement('button');b.textContent=q.txt;b.style.borderColor=q.side=='day'?GOLD:BLUE;b.onclick=()=>{S[q.side]={...q.p};go(q.side)};box.append(b)})}
+function labWords(ago){$('t').style.display=$('dial').style.display='none';$('era').textContent=eraText(ago);const v=result(),now=side=='day'?v*tv:2*perLine*tv+inherit(N),col=side=='day'?GOLD:BLUE,done=tv>=1;
+ $('run').textContent=play?'Running…':'Run again';
+ const tx=done?verdict(v)+'.'+(side=='day'&&v<BEAD?' Not enough for one bead.':''):side=='day'?'changes so far, on our side':'differences so far. Green came from the ancestors.';
+ say('L'+side+done+tx,side=='day'?'Day’s way':'The critics’ way',col,done?M(v)+' of '+M(goal):M(now),tx);
+ if(done&&fresh&&!play&&!holding&&clock-chg>.7)record()}
+let holding=false;$('knobs').addEventListener('pointerdown',()=>holding=true);addEventListener('pointerup',()=>holding=false);addEventListener('pointercancel',()=>holding=false);
+function openLab(){mode='lab';key='';go('day')}
+function startStory(){mode='day';key='';play=false;t=tv=0;$('t').value=0;pace=1322;goal=SEEN;BEAD=50000;setTime(6.3e6,25,1.2e-8);beads=[]}
+$('tabD').onclick=()=>go('day');$('tabC').onclick=()=>go('crit');$('run').onclick=()=>go();$('reset').onclick=()=>{S[side]={...DEF[side]};go()};$('story').onclick=startStory;
 $('t').oninput=e=>{play=false;t=e.target.value/1000};
-let drag=null;c.onpointerdown=e=>{if(mode=='day'||mode=='chance'){drag=[e.clientX,t];play=false;c.setPointerCapture(e.pointerId)}};c.onpointermove=e=>{if(drag){t=cl(drag[1]+(e.clientX-drag[0])/W);$('t').value=t*1000}};c.onpointerup=()=>drag=null;
-function step(dt){clock+=dt;if(play){t=Math.min(1,t+dt/14);$('t').value=t*1000;if(t>=1)play=false}tv+=(t-tv)*Math.min(1,dt*7);if(Math.abs(t-tv)<.0005)tv=t;if(mode=='pull')z=Math.min(1,z+dt/9);if(mode=='crowd')camBack=lerp(camBack,1,Math.min(1,dt*1.6))}
-function draw(){g.setTransform(D,0,0,D,0,0);mode=='pull'?pull():walk();words()}
+let drag=null;c.onpointerdown=e=>{if(mode!='pull'&&mode!='crowd'){drag=[e.clientX,t];play=false;c.setPointerCapture(e.pointerId)}};c.onpointermove=e=>{if(drag){t=cl(drag[1]+(e.clientX-drag[0])/W);$('t').value=t*1000}};c.onpointerup=()=>drag=null;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function step(dt){clock+=dt;if(play){t=Math.min(1,t+dt/(calm?.5:mode=='lab'?5:14));$('t').value=t*1000;if(t>=1)play=false}tv+=(t-tv)*Math.min(1,dt*7);if(Math.abs(t-tv)<.0005)tv=t;if(mode=='pull')z=Math.min(1,z+dt/9);if(mode=='crowd')camBack=lerp(camBack,1,Math.min(1,dt*1.6))}
+function draw(){fit();g.setTransform(D,0,0,D,0,0);if(H<innerHeight){g.fillStyle='#0a1024';g.fillRect(0,0,W,innerHeight)}mode=='pull'?pull():walk();words()}
 function frame(n){const dt=Math.min(.05,(n-last)/1000||0);last=n;step(dt);draw();requestAnimationFrame(frame)}
 addEventListener('resize',size);size();
-const q=location.hash.slice(1).split(',');if(q[0]){mode=q[0];if(mode=='pull'){t=tv=1;z=+q[1];setDial();if(q[2]){pace=+q[2]}}else if(mode=='crowd'){t=tv=1;N=+q[1];setDial();N=+q[1];camBack=1;shownN=N/1000}else t=tv=+q[1];$('t').value=t*1000;const zz=z;for(let i=0;i<150;i++){draw()}z=zz;if(mode=='pull'&&z<1){draw();throw 0}}
+const q=location.hash.slice(1).split(',');if(q[0]){mode=q[0];if(mode=='pull'){t=tv=1;z=+q[1];setDial();if(q[2]){pace=+q[2]}}else if(mode=='crowd'){t=tv=1;N=+q[1];setDial();N=+q[1];camBack=1;shownN=N/1000}else if(mode=='lab'){S.day.pace=+q[3]||1322;go(q[1]);play=false;t=tv=+q[2]}else t=tv=+q[1];$('t').value=t*1000;const zz=z;for(let i=0;i<150;i++){draw()}z=zz;if(mode=='pull'&&z<1){draw();throw 0}}
 requestAnimationFrame(frame);
 </script></body></html>
