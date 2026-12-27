@@ -29,18 +29,18 @@ button:focus-visible,input:focus-visible+i{outline:3px solid #fff;outline-offset
 body.lab #args{display:block}body.lab #key span{display:inline;margin-right:.9rem}body.lab #txt{max-width:30rem}
 #lab .tab{background:none;color:#fdf6e9;box-shadow:inset 0 0 0 1.5px #fdf6e966}#lab .tab[aria-pressed=true]{color:#1b1430;box-shadow:none}
 #tabD[aria-pressed=true]{background:#ffd27a!important}#tabC[aria-pressed=true]{background:#6fd0ff!important}
-#run{background:#fdf6e9;min-width:8.5rem}#lab .end button{font-size:.92rem;padding:.55rem .95rem}
+#run{background:#fdf6e9;min-width:7.5rem}#work{background:#a6e36e}#args .ok{color:#a6e36e;font-weight:700}#args .no{color:#ff8f7a;font-weight:700}#args h2{font-size:1.05rem;margin:0 0 .45rem}#args a{color:#fdf6e9;cursor:pointer;text-decoration:underline;pointer-events:auto;font-size:.88rem}#lab .end button{font-size:.92rem;padding:.55rem .95rem}
 #knobs{display:grid;grid-template-columns:repeat(4,1fr);gap:.2rem 1.8rem;margin-top:.7rem}
 #knobs label{display:flex;justify-content:space-between;gap:.5rem;font-weight:600;font-size:1rem}#knobs output{white-space:nowrap}
 #knobs input{width:100%;height:30px;margin:0}#knobs small{display:block;color:#d9d3e6;font-size:.84rem;line-height:1.3}
 #knobs .seg{display:flex;gap:.4rem;margin:.25rem 0}#knobs .seg button{font-size:.84rem;padding:.35rem .6rem}
-@media(max-width:700px){#knobs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.2rem 1rem}#knobs label{font-size:.85rem;flex-direction:column;gap:0}#knobs small{font-size:.75rem}#lab .top{gap:.45rem}#lab .top button,#lab .end button{font-size:.86rem;padding:.6rem .8rem}#run{min-width:0;flex:1}.st{display:none}.end{margin:0;width:100%}#why{display:block}#knobs small{display:none}#knobs .seg{flex-wrap:wrap}#knobs .seg button{font-size:.75rem;padding:.35rem .5rem}#key{display:none}body.lab #big{font-size:1.7rem;margin-bottom:.3rem}body.lab #txt{font-size:1rem}body.lab #args{display:none}body.lab.why #args{display:block;position:relative;z-index:3;background:#0a1024f7}#note{font-size:.8rem}#dial{bottom:1.5vh;padding:.7rem .9rem}#chips button{font-size:.8rem;padding:.6rem .7rem}#era{top:1.5vh}#say{top:6.5vh}}
+@media(max-width:700px){#knobs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.2rem 1rem}#knobs label{font-size:.85rem;flex-direction:column;gap:0}#knobs small{font-size:.75rem}#lab .top{gap:.45rem}#lab .top button,#lab .end button{font-size:.86rem;padding:.6rem .8rem}#run{min-width:0;flex:1;white-space:nowrap}#lab .top>button{padding:.6rem .65rem}.st{display:none}.end{margin:0;width:100%}#why{display:block}#knobs small{display:none}#knobs .seg{flex-wrap:wrap}#knobs .seg button{font-size:.75rem;padding:.35rem .5rem}#key{display:none}body.lab #big{font-size:1.7rem;margin-bottom:.3rem}body.lab #txt{font-size:1rem}body.lab #args{display:none}body.lab.why #args{display:block;position:relative;z-index:3;background:#0a1024f7}#note{font-size:.8rem}#dial{bottom:1.5vh;padding:.7rem .9rem}#chips button{font-size:.8rem;padding:.6rem .7rem}#era{top:1.5vh}#say{top:6.5vh}}
 
 </style></head><body><canvas id="c"></canvas>
 <div id="say"><p id="who"></p><h1 id="big"></h1><p id="txt"></p><p id="key"></p><div id="args"></div><div id="acts"></div></div><div id="era"></div>
 <input id="t" type="range" min="0" max="1000" value="0" aria-label="Time, from the split to today">
 <div id="dial"><label for="d" id="dl"></label><input id="d" type="range"><div id="chips"></div><p id="note"></p></div>
-<div id="lab"><div class="top"><span class="st">1. Pick a side</span><button class="tab" id="tabD" aria-pressed="true">Vox Day</button><button class="tab" id="tabC" aria-pressed="false">His critics</button><span class="st gap">2. Change the numbers</span><span class="st gap">3.</span><button id="run">▶ Run</button><span class="end"><button class="q" id="why" aria-expanded="false">Both arguments</button><button class="q" id="reset">Reset</button><button class="q" id="story">Back to story</button></span></div><div id="knobs"></div><div id="runs"></div></div>
+<div id="lab"><div class="top"><span class="st">1. Pick a side</span><button class="tab" id="tabD" aria-pressed="true">Vox Day</button><button class="tab" id="tabC" aria-pressed="false">His critics</button><span class="st gap">2. Change the numbers</span><span class="st gap">3.</span><button id="run">▶ Run</button><button id="work">Make it work</button><span class="end"><button class="q" id="why" aria-expanded="false">What breaks?</button><button class="q" id="reset">Reset</button><button class="q" id="story">Back to story</button></span></div><div id="knobs"></div><div id="runs"></div></div>
 <script>
 const $=i=>document.getElementById(i),c=$('c');let g=c.getContext('2d'),W,H,D;
 const lerp=(a,b,t)=>a+(b-a)*t,cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),sm=(a,b,v)=>{v=cl((v-a)/(b-a));return v*v*(3-2*v)};
@@ -118,7 +118,7 @@ function crowdFigs(cam,n){const a=[];for(let i=0;i<n;i++)a.push(i);
 let beads=[];const bs={};function bead(col){if(bs[col])return bs[col];const s=document.createElement('canvas');s.width=s.height=40;const q=s.getContext('2d');q.fillStyle=col;q.beginPath();q.arc(20,20,18,0,7);q.fill();q.fillStyle='#ffffff66';q.beginPath();q.arc(15,14,5,0,7);q.fill();return bs[col]=s}
 const lab0=()=>mode=='lab';
 function jar(){const small=W<700,jh=H*(small?.32:.60),jw=Math.min(W*(small?.5:.23),jh/1.42),jx=small?W*.95-jw:W*.70,jy=H*(small?(lab0()?.44:.40):.13),cols=24,r=jw/(cols+.5)/2,row=r*1.74;
- const lab=mode=='lab',dj=isDay(),nb=dj?0:Math.round(perLine*tv/BEAD),anc=mode=='crowd'||(lab&&!dj)?Math.round(inherit(N)/BEAD):0,gold=dj?Math.floor(T/pace*tv/BEAD):0,want=Math.min(nb*2+anc+gold,Math.floor(jh/row)*cols);
+ const lab=mode=='lab',dj=isDay(),nb=dj?0:Math.round(perLine*tv/BEAD),anc=mode=='crowd'||(lab&&!dj)?Math.round(inherit(N)/BEAD):0,gold=dj?Math.floor(T/pace*tv/BEAD+.001):0,want=Math.min(nb*2+anc+gold,Math.floor(jh/row)*cols);
  while(beads.length<want){const i=beads.length;beads.push({y:-H*.12-rnd(i)*H*.25,v:0})}if(beads.length>want)beads.length=want;
  g.fillStyle='#0a1024b8';g.strokeStyle='#ffffffb0';g.lineWidth=3;const R=22,J=new Path2D();J.moveTo(jx-9,jy);J.lineTo(jx-5,jy+10);J.lineTo(jx-5,jy+jh-R);J.quadraticCurveTo(jx-5,jy+jh+5,jx+R,jy+jh+5);J.lineTo(jx+jw-R,jy+jh+5);J.quadraticCurveTo(jx+jw+5,jy+jh+5,jx+jw+5,jy+jh-R);J.lineTo(jx+jw+5,jy+10);J.lineTo(jx+jw+9,jy);g.fill(J);
  const lvl=Math.floor(700/cols),yl=jy+jh-r-lvl*row-r*.2;
@@ -144,8 +144,9 @@ let vis=0;
 // ---- words ----
 let key='';function say(k,who,col,big,txt,acts=[]){if(k!==key){key=k;$('who').textContent=who;$('who').style.color=col;$('txt').innerHTML=txt;$('acts').innerHTML='';acts.forEach(([l,f,q])=>{const b=document.createElement('button');b.textContent=l;if(q)b.className='q';b.onclick=f;$('acts').append(b)})}if($('big').textContent!==big)$('big').textContent=big}
 const M=v=>v>=1e6?(v/1e6).toFixed(1).replace('.0','')+' million':Math.round(v).toLocaleString('en-US');
-function eraText(ago){return ago<2e4?'Today':ago>=1e6?(ago/1e6).toFixed(1)+' million years ago':(Math.round(ago/1e4)*1e4).toLocaleString('en-US')+' years ago'}
-function words(){const ago=YEARS*(1-tv);document.body.classList.toggle('lab',mode=='lab');$('lab').style.display=mode=='lab'?'block':'none';if(mode=='lab')return labWords(ago);$('era').textContent=mode=='pull'||mode=='crowd'?'':ago<2e4?'Today':ago>=1e6?(ago/1e6).toFixed(1)+' million years ago':(Math.round(ago/1e4)*1e4).toLocaleString('en-US')+' years ago';
+const yrs=v=>v>=1e12?(v/1e12).toFixed(1)+' trillion years':v>=1e9?Math.round(v/1e9)+' billion years':(v/1e6).toFixed(1)+' million years';
+function eraText(ago){return ago<2e4?'Today':ago>=1e6?yrs(ago)+' ago':(Math.round(ago/1e4)*1e4).toLocaleString('en-US')+' years ago'}
+function words(){const ago=YEARS*(1-tv);document.body.classList.toggle('lab',mode=='lab');$('lab').style.display=mode=='lab'?'block':'none';if(mode=='lab')return labWords(ago);$('era').textContent=mode=='pull'||mode=='crowd'?'':ago<2e4?'Today':ago>=1e6?yrs(ago)+' ago':(Math.round(ago/1e4)*1e4).toLocaleString('en-US')+' years ago';
  $('t').style.display=mode=='day'||mode=='chance'?'':'none';$('dial').style.display=(mode=='pull'&&z>.995)||mode=='crowd'?'block':'none';
  if(mode=='day'){const n=Math.floor(tv*190.62+.4);
   if(tv<.004)say('d0','',GOLD,'Is there enough time?','6.3 million years ago, one population of apes split in two. One side led to us. The other led to chimpanzees, who have been changing for just as long. Press start, or drag the DNA strand.',[['Start walking',()=>{play=true}],['Skip to free play',()=>openLab(),1]]);
@@ -165,11 +166,12 @@ function setDial(){const d=$('d'),ch=$('chips');ch.innerHTML='';const chip=(l,v)
 // ---- free play: run and re-run either side ----
 let side='day',runs=[],fresh=false;
 const DEF={day:{years:6.3e6,gen:25,pace:1322,count:205e6},crit:{years:6.3e6,gen:25,baby:76.8,N:65000}};let S={day:{...DEF.day},crit:{...DEF.crit}};
+const paceT=v=>v>1?'1 per '+Math.round(v).toLocaleString('en-US')+' generations':Math.round(1/v).toLocaleString('en-US')+' per generation';
 const lin=(k,l,a,b,st,show,hint)=>({k,l,a,b,st,show,hint,to:v=>v,from:v=>v});
-const K={day:[{k:'pace',l:'One change every',a:0,b:1000,st:1,show:v=>v.toLocaleString('en-US')+(v==1?' generation':' generations'),hint:'Day: 1,322, measured in bacteria.',to:x=>Math.max(1,Math.round(5000*Math.exp(-x*Math.log(5000)/1000))),from:v=>1000*Math.log(5000/v)/Math.log(5000)},
+const K={day:[{k:'pace',l:'Pace',a:0,b:1000,st:1,show:v=>paceT(v),hint:'Day: 1 per 1,322 generations, measured in bacteria.',to:x=>{const v=5000*Math.exp(-x*Math.log(5e6)/1000);return v>=1.5?Math.round(v):v>.7?1:v},from:v=>1000*Math.log(5000/v)/Math.log(5e6)},
   {k:'count',l:'Changes needed',seg:[['All 205 million',205e6],['Single letters 17.5 million',17.5e6]],hint:'Our side only. Both are Day’s figures.'}],
  crit:[lin('N','Ancestors',1000,200000,1000,v=>v.toLocaleString('en-US'),'Sets the green beads. Not agreed. Day uses 10,000.'),lin('baby','New changes per baby',30,200,.1,v=>'about '+Math.round(v),'Sets blue and pink. One critic uses 75.')]};
-const TIME=[lin('years','Time since split',1e6,12e6,1e5,v=>(v/1e6).toFixed(1)+' million years','Both sides: 6.3. Estimates run 5.5 to 8.'),lin('gen','Years per generation',15,35,.5,v=>String(v),'Both sides: 25.')];
+const TIME=[lin('years','Time since split',1e6,12e6,1e5,yrs,'Both sides: 6.3. Estimates run 5.5 to 8.'),lin('gen','Years per generation',15,35,.5,v=>String(v),'Both sides: 25.')];
 function apply(){const p=S[side];setTime(p.years,p.gen,side=='crit'?p.baby/6.4e9:1.2e-8);if(side=='day'){pace=p.pace;goal=p.count}else{N=p.N;goal=SEEN}BEAD=goal/700}
 function knobs(){const box=$('knobs');box.innerHTML='';for(const k of[...K[side],...TIME]){const d=document.createElement('div'),p=S[side];
   if(k.seg){d.innerHTML='<label><span>'+k.l+'</span></label><div class="seg"></div><small>'+k.hint+'</small>';k.seg.forEach(([l,v])=>{const b=document.createElement('button');b.textContent=l;b.className=p[k.k]==v?'':'q';b.setAttribute('aria-pressed',p[k.k]==v);b.onclick=()=>{p[k.k]=v;changed();knobs()};d.children[1].append(b)})}
@@ -177,25 +179,47 @@ function knobs(){const box=$('knobs');box.innerHTML='';for(const k of[...K[side]
   if(k.k=='N'){const w=document.createElement('div');w.className='seg';[['10,000',1e4],['65,000',65e3],['132,000',132e3],['198,000',198e3]].forEach(([l,v])=>{const b=document.createElement('button');b.textContent=l;b.title=v==1e4?'Day’s figure':v==65e3?'A 2007 study (Hobolth)':'A 2025 study (Yoo), using its own mutation rate';b.className='q';b.onclick=()=>{p.N=v;changed();knobs()};w.append(b)});d.insertBefore(w,d.lastChild)}
   box.append(d)}
  $('tabD').setAttribute('aria-pressed',side=='day');$('tabC').setAttribute('aria-pressed',side=='crit')}
-let chg=-9;function changed(){chg=clock;apply();play=false;t=tv=1;fresh=true}
+let chg=-9;function changed(){chg=clock;way='';showArg=false;apply();play=false;t=tv=1;fresh=true}
 function result(){return side=='day'?T/pace:2*perLine+inherit(N)}
 function verdict(v){const f=v/goal,d=side=='day',pc=Math.round(f*100)+'%';
- return d?'fit in the time. Day says '+M(goal)+' were needed'+(f>=1?', so there is enough.':f<.1?': '+M(+(1/f).toPrecision(2))+' times too few.':', so '+pc+' fit.'):'expected. We find '+M(goal)+(f<.93?', so this gives '+pc+'.':f<1.07?'. That matches, but only for this many ancestors, so it is not proof.':', so this is too many: '+pc+'.')}
+ return d?'fit in the time. Day says '+M(goal)+' were needed'+(f>=.93?', so that is enough.':f<.1?': '+M(+(1/f).toPrecision(2))+' times too few.':', so '+pc+' fit.'):'expected. We find '+M(goal)+(f<.93?', so this gives '+pc+'.':f<1.07?'. That matches, but only with these numbers, so it is not proof.':', so this is too many: '+pc+'.')}
 const DAY='<b style="color:'+GOLD+'">',CR='<b style="color:'+BLUE+'">',LIM='<small>This counts changes. It can’t show whether humans would evolve.</small>',
 ARG={day:'<p>'+DAY+'Day says:</b> 1,322 was measured in a real experiment, and already includes changes that overlap.</p><p>'+CR+'Critics reply:</b> bacteria are the wrong guide. In humans, huge numbers spread at once, mostly by luck.</p>'+LIM,
 crit:'<p>'+CR+'Critics say:</b> most changes spread by luck, many at once, on both sides. Some are older than the split.</p><p>'+DAY+'Day replies:</b> in limited time, many would not finish spreading. And 10,000 ancestors leaves the jar half full.</p>'+LIM};
-function go(sd){side=sd||side;apply();knobs();beads=[];t=tv=0;play=true;fresh=true}
-function record(){const v=result(),p=S[side];fresh=false;const same=JSON.stringify([side,p]);runs=runs.filter(q=>q.id!=same);runs.unshift({id:same,side,p:{...p},txt:(side=='day'?'Day, one per '+p.pace.toLocaleString('en-US'):'Critics, '+p.N.toLocaleString('en-US')+' ancestors')+' → '+M(v)+' of '+M(goal)});runs=runs.slice(0,4);
+// ---- make it work: solve one input so the jar fills, and declare whose numbers that breaks, before and after the run ----
+let way='',wayI={day:-1,crit:-1},showArg=false;
+function ways(){const d=DEF.day,k=DEF.crit,T0=d.years/d.gen;
+ if(side=='day'){const c=205e6,o=17.5e6;return[['a much faster pace',{...d,count:c,pace:T0/c}],['count single letters only, and a faster pace',{...d,count:o,pace:T0/o}],['Day’s pace, but more time',{...d,count:c,years:c*d.pace*d.gen}]]}
+ const m=k.baby/6.4e9,line=m*L*T0,inh=4*k.N*m*L;return[['more ancestors',{...k,N:Math.round((SEEN-2*line)/(4*m*L)/1e3)*1e3}],['more time',{...k,years:k.years*(SEEN-inh)/(2*line)}],['faster mutation',{...k,baby:k.baby*SEEN/(2*line+inh)}],['each number at its published limit',{...k,years:8e6,N:95e3}]]}
+function makeWork(){const w=ways(),i=wayI[side]=(wayI[side]+1)%w.length;S[side]={...w[i][1]};go();way='Way '+(i+1)+' of '+w.length+': '+w[i][0]}
+const same=(a,b)=>Math.abs(a/b-1)<.04,times=x=>x>=1e6?M(+x.toPrecision(2)):x>=10?Math.round(+x.toPrecision(2)).toLocaleString('en-US'):x.toFixed(1).replace('.0','');
+function check(){const p=S[side],D0=[],C0=[],P0=[],n=v=>Math.round(v).toLocaleString('en-US');
+ if(side=='day'){if(p.pace<909||p.pace>1587)D0.push('measured 1 per 1,322 generations'+(p.pace<1322?'. This is '+times(1322/p.pace)+' times faster':', not this slow'));
+  C0.push('reject a bacteria pace at any setting')}
+ else{if(!same(p.N,1e4))D0.push('uses 10,000 ancestors, not '+n(p.N));D0.push('says many changes would not finish in time');
+  if(p.baby<67||p.baby>84)C0.push('use about 75 new changes per baby, not '+n(p.baby))}
+ if(!same(p.years,6.3e6)){D0.push('uses 6.3 million years');C0.push('use 6.3 million years')}
+ if(!same(p.gen,25)){D0.push('uses 25 years per generation');C0.push('use 25 years per generation')}
+ if(p.years<5.5e6||p.years>8e6)P0.push('put the split 5.5 to 8 million years ago'+(p.years>13.8e9?'. This is '+times(p.years/13.8e9)+' times the age of the universe':''));
+ if(side=='crit'){if(p.N<35e3||p.N>198e3)P0.push('put ancestors at 35,000 to 198,000');if(p.baby<64||p.baby>90)P0.push('put new changes per baby at about 64 to 90')}
+ else if(p.pace<1)P0.push('imply about '+Math.round(1.2e-8*L)+' chance changes per generation on our side, counting single letters');
+ const v=result()/goal,row=(who,a,ok)=>'<p><span class="'+(a.length?'no':'ok')+'">'+(a.length?'✘ ':'✔ ')+'</span>'+who+' '+(a.length?a.join('; ')+'.':ok)+'</p>';
+ return '<h2>'+(way?way+'. ':'')+(v>=.93&&v<1.07?'It fills the jar. Whose numbers does it break?':'Whose numbers does this break?')+'</h2>'+row(DAY+'Day</b>',D0,'agrees with these numbers.')+row(CR+'Critics</b>',C0,'have none of their numbers broken.')+row('<b>Published studies</b>',P0,side=='day'?'allow this much time.':'allow each number, but they come from different studies.')}
+function go(sd){document.body.classList.remove('why');way='';showArg=false;side=sd||side;apply();knobs();beads=[];t=tv=0;play=true;fresh=true}
+function record(){const v=result(),p=S[side];fresh=false;const same=JSON.stringify([side,p]);runs=runs.filter(q=>q.id!=same);runs.unshift({id:same,side,p:{...p},txt:(side=='day'?'Day, '+paceT(p.pace)+(p.years>12e6?', '+yrs(p.years):''):'Critics, '+p.N.toLocaleString('en-US')+' ancestors')+' → '+M(v)+' of '+M(goal)});runs=runs.slice(0,4);
  const box=$('runs');box.innerHTML='<span>Your runs, click to replay:</span>';runs.forEach(q=>{const b=document.createElement('button');b.textContent=q.txt;b.style.borderColor=q.side=='day'?GOLD:BLUE;b.onclick=()=>{S[q.side]={...q.p};go(q.side)};box.append(b)})}
 let argK='';function labWords(ago){$('t').style.display=$('dial').style.display='none';$('era').textContent=eraText(ago);const v=result(),now=side=='day'?v*tv:2*perLine*tv+inherit(N),col=side=='day'?GOLD:BLUE,done=tv>=1;
- $('run').textContent=play?'Running…':'▶ Run';if(argK!=side)$('args').innerHTML=ARG[argK=side];
+ $('run').textContent=play?'Running…':'▶ Run';
+ const mine=way||JSON.stringify(S[side])!=JSON.stringify(DEF[side]),cm=!showArg&&(done||mine),ak=[cm,side,done,way,JSON.stringify(S[side])].join();
+ if(ak!==argK){argK=ak;$('args').innerHTML=(cm?check():ARG[side])+'<a role="button" tabindex="0" id="sw">'+(cm?'See both arguments':'See whose numbers this breaks')+'</a>';$('sw').style.display=done||mine?'':'none';$('sw').onclick=()=>{showArg=!showArg};$('sw').onkeydown=e=>{if(e.key=='Enter')showArg=!showArg};if(cm&&way&&done&&innerWidth<=700){document.body.classList.add('why');$('why').setAttribute('aria-expanded',true)}}
+ $('work').textContent=way?'Another way':'Make it work';
  const tx=done?verdict(v)+(side=='day'&&v<BEAD?' Not even one bead.':''):side=='day'?'so far, on our side.':'so far, both sides together.';
  say('L'+side+done+tx,side=='day'?'Vox Day’s rule':'His critics’ rule',col,M(done?v:now)+(side=='day'?' changes':' differences'),tx);
  if(done&&fresh&&!play&&!holding&&clock-chg>.7)record()}
 let holding=false;$('knobs').addEventListener('pointerdown',()=>holding=true);addEventListener('pointerup',()=>holding=false);addEventListener('pointercancel',()=>holding=false);
 function openLab(){mode='lab';key='';go('day')}
 function startStory(){mode='day';key='';play=false;t=tv=0;$('t').value=0;pace=1322;goal=SEEN;BEAD=50000;setTime(6.3e6,25,1.2e-8);beads=[]}
-$('tabD').onclick=()=>go('day');$('tabC').onclick=()=>go('crit');$('run').onclick=()=>go();$('reset').onclick=()=>{S[side]={...DEF[side]};go()};$('story').onclick=startStory;$('why').onclick=()=>$('why').setAttribute('aria-expanded',document.body.classList.toggle('why'));
+$('tabD').onclick=()=>go('day');$('tabC').onclick=()=>go('crit');$('run').onclick=()=>{const w=way;go();way=w};$('work').onclick=makeWork;$('reset').onclick=()=>{S[side]={...DEF[side]};go()};$('story').onclick=startStory;$('why').onclick=()=>$('why').setAttribute('aria-expanded',document.body.classList.toggle('why'));
 $('t').oninput=e=>{play=false;t=e.target.value/1000};
 let drag=null;c.onpointerdown=e=>{if(mode!='pull'&&mode!='crowd'){drag=[e.clientX,t];play=false;c.setPointerCapture(e.pointerId)}};c.onpointermove=e=>{if(drag){t=cl(drag[1]+(e.clientX-drag[0])/W);$('t').value=t*1000}};c.onpointerup=()=>drag=null;
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -204,6 +228,6 @@ let kk='';function keyText(){const on=mode=='crowd'||chance(),pc=v=>Math.round(v
 function draw(){fit();g.setTransform(D,0,0,D,0,0);if(H<innerHeight){g.fillStyle='#0a1024';g.fillRect(0,0,W,innerHeight)}mode=='pull'?pull():walk();words();keyText()}
 function frame(n){const dt=Math.min(.05,(n-last)/1000||0);last=n;step(dt);draw();requestAnimationFrame(frame)}
 addEventListener('resize',size);size();
-const q=location.hash.slice(1).split(',');if(q[0]){mode=q[0];if(mode=='pull'){t=tv=1;z=+q[1];setDial();if(q[2]){pace=+q[2]}}else if(mode=='crowd'){t=tv=1;N=+q[1];setDial();N=+q[1];camBack=1;shownN=N/1000}else if(mode=='lab'){S.day.pace=+q[3]||1322;go(q[1]);play=false;t=tv=+q[2]}else t=tv=+q[1];$('t').value=t*1000;const zz=z;for(let i=0;i<150;i++){draw()}z=zz;if(mode=='pull'&&z<1){draw();throw 0}}
+const q=location.hash.slice(1).split(',');if(q[0]){mode=q[0];if(mode=='pull'){t=tv=1;z=+q[1];setDial();if(q[2]){pace=+q[2]}}else if(mode=='crowd'){t=tv=1;N=+q[1];setDial();N=+q[1];camBack=1;shownN=N/1000}else if(mode=='lab'){go(q[1]);for(let i=0;i<(+q[3]||0);i++)makeWork();play=false;t=tv=+q[2]}else t=tv=+q[1];$('t').value=t*1000;const zz=z;for(let i=0;i<150;i++){draw()}z=zz;if(mode=='pull'&&z<1){draw();throw 0}}
 requestAnimationFrame(frame);
 </script></body></html>
