@@ -5,8 +5,8 @@ Owner decision D-77 (2026-12-27). Goal: a visitor changes the numbers and sees w
 | # | Item | Done when | Status |
 |---|---|---|---|
 | 1 | **Three-calculation page** (`docs/guide/`): one after another (Day), neutral build-up (critics), selection budget (Haldane), on shared sliders | the page works, its tests pass | done (EVOA-159, commits ddcb16b, db5d2fa; Lead approved 2026-12-27) |
-| 2 | Review of item 1: maths, sources, fairness to both sides, plain wording | one combined review, fixes made | review done (049b8b2: 0 blockers, 5 major, 11 minor); fixes in `research/checks/briefs/BUILD-3-analyst-1.md` |
-| 3 | Owner tries it | the owner says what to change; public release is the owner's yes | first try 2026-12-27: "hard to read/use"; redesign approved (one question per screen), same brief as item 2's fixes; owner tries again after it |
+| 2 | Review of item 1: maths, sources, fairness to both sides, plain wording | one combined review, fixes made | done (review 049b8b2; fixes EVOA-161, commits 8c6b1a8, de645d2; Lead approved 2026-12-27) |
+| 3 | Owner tries it | the owner says what to change; public release is the owner's yes | first try 2026-12-27: "hard to read/use"; redesign done (EVOA-161, Lead approved 2026-12-27); waits on the owner's second try (owner card on EVOA-161) |
 | 4 | More sliders: odds of spreading, time to spread, sweeps at once, exact list against any that work | each has a source, a test and a map link | not started |
 | 5 | Each person's arguments: pick a person, see their numbers on the sliders and whether the maths supports the claim | Day and at least three critics, same fields for each | not started |
 | 6 | Rooms: bring in the drift jar, mutation river and other toys; new home page; audit material in a back room | the home page leads with the guide | not started |
