@@ -4,7 +4,7 @@
 
 **Deliverable:** run the skill `judge-arguments` exactly as written on:
 1. every argument in the newest `docs/digest/YYYY-MM-DD.md` that has no "Judged this week" table yet. If that digest added no source map, write "none" in the table.
-2. the backlog slice of 25 (rollout step 5), in the skill's order: arguments on objects with a `new_claim:` proposal, then dialectic arguments with no object, then arguments with no node. Skip ids already in `judgements.yaml`. When the backlog is empty, say so in the report.
+2. the backlog slice of 25 (rollout step 5). First (owner, 2026-12-27): arguments on the objects listed in "Maths the guide needs" in `docs/research/BUILD-LIST.md`. Then the skill's order: arguments on objects with a `new_claim:` proposal, then dialectic arguments with no object, then arguments with no node. Skip ids already in `judgements.yaml`. When the backlog is empty, say so in the report.
 
 Output: the entries in `docs/research/math/judgements.yaml`; the "Judged this week" table appended to the newest digest (backlog rows under a "Backlog" sub-heading, same columns); the regenerated `arguments.yaml` / `ARGUMENTS.md` showing the new "judged: N of M"; any no-CPU records and objects the skill calls for.
 

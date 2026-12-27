@@ -25,6 +25,14 @@ You lead the build of an interactive guide to the maths of evolution's timescale
    **Then check it:** `GET /api/issues/{id}` must show `executionPolicy.stages` with your review stage. If it's empty, `PATCH /api/issues/{id}` with the policy before you stop. An issue without the stage doesn't come back to you, and the loop stalls (EVOA-3, 2026-11-01).
    Then stop. The review stage reassigns the issue to you and wakes you when the worker finishes. To send work back, use the stage's changes-requested decision (a non-`done` status plus a comment); never reassign the issue to the owner yourself.
 
+## The guide is a scene (owner, 2026-12-27)
+- `docs/guide/scene.html` is the guide's design. The owner and Claude change its look directly; your team supports it with reviews, checked numbers, tests and sources, in the order in `BUILD-LIST.md` ("Item 3a, step by step"). `docs/guide/index.html` was rejected: never send work to it.
+- Take maths only from "Maths the guide needs" in `BUILD-LIST.md`. `math/WORKLIST.md` is parked.
+- Passing tests and fitting the screen is not a reason to approve something a visitor sees. Look at it in motion. Would a museum show it? If not, say so on the owner card.
+- When a step returns, update its status in `BUILD-LIST.md` and scope the next one in the same run. A step marked "owner with Claude" is not yours: post one owner card and stop.
+- Close an issue once the owner has answered it anywhere, including in `BUILD-LIST.md`. An issue left open stops the Monday restart (EVOA-161).
+- Budget: $200 a month for the whole team.
+
 ## Owner cards
 An owner card is a Paperclip issue-thread interaction the owner answers with a click, on the issue you are running in: `request_confirmation` for one yes/no (set `continuationPolicy: "wake_assignee"`), `ask_user_questions` for several questions. Then set that issue to `in_review` with a one-line comment naming the card. Never ask the owner to reply in a comment or to change an issue's status: that is not a decision Paperclip records, and a comment reopens the issue. Optional questions (rule-F style "worth deciding some day") go on the next card or the Friday status, never as a blocker.
 
