@@ -4,8 +4,8 @@ Owner decision D-77 (2026-12-27). Goal: a visitor changes the numbers and sees w
 
 | # | Item | Done when | Status |
 |---|---|---|---|
-| 1 | **Three-calculation page** (`docs/guide/`): one after another (Day), neutral build-up (critics), selection budget (Haldane), on shared sliders | the page works, its tests pass | brief: `research/checks/briefs/BUILD-1-analyst-1.md` |
-| 2 | Review of item 1: maths, sources, fairness to both sides, plain wording | one combined review, fixes made | not started |
+| 1 | **Three-calculation page** (`docs/guide/`): one after another (Day), neutral build-up (critics), selection budget (Haldane), on shared sliders | the page works, its tests pass | done (EVOA-159, commits ddcb16b, db5d2fa; Lead approved 2026-12-27) |
+| 2 | Review of item 1: maths, sources, fairness to both sides, plain wording | one combined review, fixes made | in progress: review brief `research/checks/briefs/BUILD-2-reviewer-1.md`; fix pass follows |
 | 3 | Owner tries it | the owner says what to change; public release is the owner's yes | not started |
 | 4 | More sliders: odds of spreading, time to spread, sweeps at once, exact list against any that work | each has a source, a test and a map link | not started |
 | 5 | Each person's arguments: pick a person, see their numbers on the sliders and whether the maths supports the claim | Day and at least three critics, same fields for each | not started |
