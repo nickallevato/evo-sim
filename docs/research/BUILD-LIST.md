@@ -7,7 +7,7 @@ Owner decision D-77 (2026-12-27). Goal: a visitor changes the numbers and sees w
 | 1 | **Three-calculation page** (`docs/guide/`): one after another (Day), neutral build-up (critics), selection budget (Haldane), on shared sliders | the page works, its tests pass | done (EVOA-159, commits ddcb16b, db5d2fa; Lead approved 2026-12-27) |
 | 2 | Review of item 1: maths, sources, fairness to both sides, plain wording | one combined review, fixes made | done (review 049b8b2; fixes EVOA-161, commits 8c6b1a8, de645d2; Lead approved 2026-12-27) |
 | 3 | Owner tries it | the owner says what to change; public release is the owner's yes | 2026-12-27: the four-screen slider page (BUILD-3) was rejected as "so unreasonably bad". The walk-through scene `docs/guide/scene.html` was approved as the direction: "much better. i love this". **The scene is now the guide's design.** Finish it (3a) before item 4 |
-| 3a | **Finish the scene** (`docs/guide/scene.html`), one step at a time in the order under "Item 3a, step by step" | every step done; owner says yes | in progress; steps 1-2 done (EVOA-165 review a9d238b; EVOA-170 fix pass 62c9a94, 9d0d855; Lead approved 2026-12-28); step 3 in progress |
+| 3a | **Finish the scene** (`docs/guide/scene.html`), one step at a time in the order under "Item 3a, step by step" | every step done; owner says yes | in progress; steps 1-2 done (EVOA-165 review a9d238b; EVOA-170 fix pass 62c9a94, 9d0d855; Lead approved 2026-12-28); step 3 done (EVOA-172, d0a3674; Lead approved 2026-12-28); step 4 in progress |
 | 4 | More sliders: odds of spreading, time to spread, sweeps at once, exact list against any that work | each has a source, a test and a map link | not started |
 | 5 | Each person's arguments: pick a person, see their numbers on the sliders and whether the maths supports the claim | Day and at least three critics, same fields for each | not started |
 | 6 | Rooms: bring in the drift jar, mutation river and other toys; new home page; audit material in a back room | the home page leads with the guide | not started |
@@ -19,8 +19,8 @@ The owner and Claude build the scene's look directly. The team supports it: revi
 |---|---|---|---|
 | 1 | Review of the scene: are both sides' cases fair, is the finished-only comparison right, does each maths link fit. Brief: [`BUILD-4-reviewer-1.md`](../../research/checks/briefs/BUILD-4-reviewer-1.md) | Reviewer | done (EVOA-165, a9d238b: 0 BLOCKER, 4 MAJOR, 15 MINOR, 4 NIT) |
 | 2 | Fix what step 1 finds. Wording and maths: Analyst. Anything that changes the look or adds a control: list it for the owner instead | Analyst | done (EVOA-170, 62c9a94, 9d0d855; Lead approved 2026-12-28). Eight look/control items for the owner: [`FIX-BUILD-4.md`](../../research/checks/results/FIX-BUILD-4.md) §4 |
-| 3 | One set of numbers: `scene.html` takes its formulas from `math.js`, and `math.test.mjs` covers every result the scene can show, finished-only included. The page looks and behaves the same | Analyst | in progress (2026-12-28). Brief: [`BUILD-5-analyst-1.md`](../../research/checks/briefs/BUILD-5-analyst-1.md) |
-| 4 | Fact sheet for the selection-budget scene (M-801, M-802, M-803): each number, its source, each side's case in two sentences, what a visitor could change. One page, no design | Analyst | after 3 |
+| 3 | One set of numbers: `scene.html` takes its formulas from `math.js`, and `math.test.mjs` covers every result the scene can show, finished-only included. The page looks and behaves the same | Analyst | done (EVOA-172, d0a3674: tests 33/33, DOM identical in 68 states; Lead approved 2026-12-28). Side effect: `index.html` critics' preset now 65,000 (rejected page, not maintained) |
+| 4 | Fact sheet for the selection-budget scene (M-801, M-802, M-803): each number, its source, each side's case in two sentences, what a visitor could change. One page, no design | Analyst | in progress (2026-12-28). Brief: [`BUILD-6-analyst-1.md`](../../research/checks/briefs/BUILD-6-analyst-1.md) |
 | 5 | The selection-budget scene itself; keyboard use | owner with Claude | after 4 |
 
 ## Maths the guide needs (curated 2026-12-27)
@@ -30,7 +30,7 @@ Only these. The other cards in `math/WORKLIST.md` are parked: nearly all ask onl
 |---|---|---|---|
 | Finished-only count (M-201, M-202, M-203, M-010) | A short record deriving how many *finished* differences to expect, compared with "at most 1.06%" (CSAC 2005). It must say what using 10,000 for the chimps' side does | step 1 checks it, step 2 records it | done (FIX-BUILD-4 §2) |
 | Size of the ancestor population (M-219, M-211) | Yoo 2025 conversion: done, x1.042. Still to do: check McVicker 2009's 99,000 (74,000 to 140,000; `gaps.md` GAP-06) in the paper's text, and say whether the scene should offer it | step 2 | done (FIX-BUILD-4 §3: checked; a chip is on the owner list) |
-| Selection budget (M-801, M-802, M-803) | Nothing to compute. Haldane 1957 itself is not held; say "300, as reported by Nunney 2003" | step 4 | to do |
+| Selection budget (M-801, M-802, M-803) | Nothing to compute. Haldane 1957 itself is not held; say "300, as reported by Nunney 2003" | step 4 | in progress (BUILD-6) |
 | Odds of spreading, time to spread (M-113, M-203) | Nothing: settled | item 4 | ready |
 | Sweeps at once (M-604) | Open. The runs so far use small populations. Show it as "contested"; a new simulation needs its own registered check, and only once item 4 starts | item 4 | open |
 | People's arguments on the maths above | Judge these first in the weekly run | item 5 | weekly |
