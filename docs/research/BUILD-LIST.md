@@ -7,7 +7,7 @@ Owner decision D-77 (2026-12-27). Goal: a visitor changes the numbers and sees w
 | 1 | **Three-calculation page** (`docs/guide/`): one after another (Day), neutral build-up (critics), selection budget (Haldane), on shared sliders | the page works, its tests pass | done (EVOA-159, commits ddcb16b, db5d2fa; Lead approved 2026-12-27) |
 | 2 | Review of item 1: maths, sources, fairness to both sides, plain wording | one combined review, fixes made | done (review 049b8b2; fixes EVOA-161, commits 8c6b1a8, de645d2; Lead approved 2026-12-27) |
 | 3 | Owner tries it | the owner says what to change; public release is the owner's yes | 2026-12-27: the four-screen slider page (BUILD-3) was rejected as "so unreasonably bad". The walk-through scene `docs/guide/scene.html` was approved as the direction: "much better. i love this". **The scene is now the guide's design.** Finish it (3a) before item 4 |
-| 3a | **Finish the scene** (`docs/guide/scene.html`), one step at a time in the order under "Item 3a, step by step" | every step done; owner says yes | in progress; next: step 1 |
+| 3a | **Finish the scene** (`docs/guide/scene.html`), one step at a time in the order under "Item 3a, step by step" | every step done; owner says yes | in progress; step 1 in progress (EVOA-164 restart, 2026-12-28) |
 | 4 | More sliders: odds of spreading, time to spread, sweeps at once, exact list against any that work | each has a source, a test and a map link | not started |
 | 5 | Each person's arguments: pick a person, see their numbers on the sliders and whether the maths supports the claim | Day and at least three critics, same fields for each | not started |
 | 6 | Rooms: bring in the drift jar, mutation river and other toys; new home page; audit material in a back room | the home page leads with the guide | not started |
@@ -17,7 +17,7 @@ The owner and Claude build the scene's look directly. The team supports it: revi
 
 | Step | Work | Who | Status |
 |---|---|---|---|
-| 1 | Review of the scene: are both sides' cases fair, is the finished-only comparison right, does each maths link fit. Brief: [`BUILD-4-reviewer-1.md`](../../research/checks/briefs/BUILD-4-reviewer-1.md) | Reviewer | ready |
+| 1 | Review of the scene: are both sides' cases fair, is the finished-only comparison right, does each maths link fit. Brief: [`BUILD-4-reviewer-1.md`](../../research/checks/briefs/BUILD-4-reviewer-1.md) | Reviewer | in progress (2026-12-28) |
 | 2 | Fix what step 1 finds. Wording and maths: Analyst. Anything that changes the look or adds a control: list it for the owner instead | Analyst | after 1 |
 | 3 | One set of numbers: `scene.html` takes its formulas from `math.js`, and `math.test.mjs` covers every result the scene can show, finished-only included. The page looks and behaves the same | Analyst | after 2 |
 | 4 | Fact sheet for the selection-budget scene (M-801, M-802, M-803): each number, its source, each side's case in two sentences, what a visitor could change. One page, no design | Analyst | after 3 |
