@@ -8021,6 +8021,15 @@ arguments:
   arithmetic: 0.538 x 4 = 2.152, SD about 2.15 Ne reproduces; simulation SD of t_fix/N = 2.105 (N = 50), 2.108 (N = 200); 0.538 = sqrt(pi^2/3 - 3) (Q294 note); not in Kimura and Ohta 1969, which gives the
     first moment (claim file F5)
   flag: ''
+  judgement:
+    implied: the SD of the neutral fixation time conditional on fixation must be about 0.538 x 4Ne (about 2.15 Ne) under the diffusion treatment, so the distribution is broad around its mean 4Ne
+    arithmetic: holds
+    math_support: supports
+    record: M-606
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'M-606: 0.538 = sqrt(pi^2/3 - 3) = 0.53839, SD = 2.1536 Ne (coefficient of variation 0.538); simulation 2.105 Ne (N = 50) and 2.108 Ne (N = 200), 2.1-2.3% under the diffusion value. The attribution
+      is a fidelity question (F5: not in Kimura and Ohta 1969, which gives the first moment only), not judged here'
 - id: AR-2c5bee
   source: branch-F
   locator: F6 q1 (F6 (Q72))
@@ -9405,6 +9414,17 @@ arguments:
   - H9
   arithmetic: 'n/a (the word "recombin" occurs 0 times in the full text of Kimura and Ohta 1969, claim file H9; settled: fidelity misread (claim file H9); linked loci are the M-604 question)'
   flag: ''
+  judgement:
+    implied: the mean neutral fixation time 4 Ne must be the same at every recombination rate r, and Kimura and Ohta 1969 must show it
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'same sentence as AR-ebb50d (paper text; AR-ebb50d is its blog-reply repeat), judged the same way. (a) as a citation (''established''): K&O 1969 is a one-locus model with no r (''recombin'' 0
+      times, H9): does not support the attribution. (b) as maths for one neutral locus with no selection at linked sites: its genealogy, hence its fixation time, does not depend on r: supports, trivially.
+      (c) as the answer to the recombination objection (several selected loci at once): linked selection changes fixation (Hill-Robertson), M-604, open: does not support as shown. Most defensible: (b).
+      H9 is not load-bearing'
 - id: AR-cced66
   source: branch-H
   locator: H10 q1 (McCarthy comment 335325560, Q89)
@@ -10413,6 +10433,18 @@ arguments:
   - B6
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: breeding raises the rate of selection on existing variation but not the per-generation supply of new mutations (2N mu), so the supply term is a limit breeding cannot lift; for the dog example
+      to bear on MITTENS, breed formation in about 200 years must have fixed new mutations at more than MITTENS's rate (M-940)
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-940
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'source-map row lists M-202, not M-940 (opened by this run; the row is not edited). Context (cf1@p24): breeders worked ''only with the existing range of genetic diversity and natural mutation''.
+      (a) literal: selection was sped up, mutation supply was not, which marks a limit: standard (supply 2N mu per generation does not depend on the breeder): supports, with no quantity at stake. (b) as
+      the post''s sanity check on MITTENS (cf1 framing, cf2@p44): needs the count of new-mutation fixations behind breed differences, which M-940 states and is blocked on; frequency shifts of standing variants
+      are not the quantity MITTENS counts: not shown. Most defensible: (a)'
 - id: AR-699ac6
   source: camestros-cf
   locator: cf1@p26
@@ -10761,6 +10793,17 @@ arguments:
   - B6
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: if MITTENS's limit applied to breeding, the genetic change behind breeds formed in about 200 years would exceed the allowed count (about 1 fixation per 1,600 generations) by many orders of
+      magnitude; this needs breed differences to be new-mutation fixations of the kind MITTENS counts (M-940)
+    arithmetic: n/a
+    math_support: not-yet-computed
+    record: M-940
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'source-map row lists M-202, not M-940 (opened by this run). No number stated (rule F). The reductio holds only if breed formation fixed new mutations at a rate MITTENS forbids; the post''s own
+      premise (cf1@p24) is that breeders worked with existing variation, which MITTENS does not count, so the conclusion does not follow from the post alone. M-940 is the lookup that would settle it (blocked:
+      no breed-variant count held)'
 - id: AR-39d593
   source: camestros-cf
   locator: cf2@p45
@@ -10798,6 +10841,15 @@ arguments:
   - A3c
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: a non-zero share of human-chimpanzee differences must be ancestral polymorphism sorted after the split (D = 2 mu T + theta_anc), which a count of post-split mutations only leaves out
+    arithmetic: n/a
+    math_support: supports
+    record: M-219
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'M-219: D = 2 mu T + theta_anc (coalescent); size in the library: 14-22% of the CSAC single-copy divergence is polymorphic (M-010), 15.6% of human-derived divergent SNVs (A3c, R4-GAP07c), 35e6
+      x 0.862 (M-008). On the first edition, a cut of that size leaves the 71,111-fold gap near 60,000-fold: the point holds in direction and does not close the gap (it claims only the treatment)'
 - id: AR-039b4a
   source: camestros-cf
   locator: cf2@p46
@@ -10832,6 +10884,15 @@ arguments:
   - B3
   arithmetic: '7e9 against 8.2e9: -14.6% (M-932).'
   flag: ''
+  judgement:
+    implied: fixation in Day's model must mean frequency 1 in the whole census population (7 billion as stated; 8.2 billion in Day's own RRME), so fixation time grows with N (4Ne neutral)
+    arithmetic: holds
+    math_support: supports
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: '7e9 against Day''s 8.2e9 (M-210) is -14.6%, a slip that moves no number in the post (R1: slip ledger, not error). Fixation is frequency 1 in the population by definition; 4Ne grows linearly with
+      Ne (M-203), the beneficial sweep time only as ln(2Ne) (M-601). B3 (load-bearing, k against mu) is not engaged: the sentence is about what counts as fixed, not about the rate'
 - id: AR-eb6c7f
   source: camestros-cf
   locator: cf2@p47
@@ -10885,6 +10946,16 @@ arguments:
   - A2e
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: 'time to fixation must grow with population size: neutral 4Ne, beneficial (2/s) ln(2Ne)'
+    arithmetic: n/a
+    math_support: supports
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'holds for the per-allele time: neutral 4Ne, x3,000 from Ne 1e4 to 3e7 (M-203); beneficial (2/s) ln(2Ne), only x1.81 (ln 6e7 / ln 2e4 = 17.91 / 9.90; M-601). It is a latency: the beneficial substitution
+      rate (about 2N mu s) does not fall with N (M-115), so the sentence bears on how long one sweep takes, not on how many fixations the LTEE completes. The LTEE has daily 1:100 transfers, so ''absent
+      a bottleneck'' is a hypothetical. A2e (load-bearing) is not engaged'
 - id: AR-43b90f
   source: camestros-cf
   locator: cf2c#105733
@@ -11311,6 +11382,16 @@ arguments:
   - B6
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: fixation time must fall with population size (4Ne), and speciation must take place in small populations, so fixations at speciation take fewer generations
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'source-map row lists M-112 and M-203. (a) as a statement about fixation time: 4Ne falls linearly with Ne (M-203), the beneficial time as ln(2Ne) (M-601): supports. (b) as an answer to the count
+      gap (the B6 context): a smaller N shortens the latency but leaves the neutral rate k = mu unchanged (M-209); Day''s reply that a bottleneck at the optimum only halves the time is not derived in held
+      text (M-112); ''speciation happens in small populations'' is an empirical premise not in the map: not shown. Most defensible: (a)'
 - id: AR-5a528b
   source: camestros-cf
   locator: cf3c#105838
@@ -13044,6 +13125,16 @@ arguments:
   - B5
   arithmetic: 3.82-12.6 (M-928); 9.68M (M-212)
   flag: ''
+  judgement:
+    implied: the neutral count over T must use the number of new mutations per generation in the whole population (2N mu L) times the fixation probability 1/(2N), = mu L per generation, which far exceeds
+      a count of one fixation per fixation time (T / t_fix = 4-13)
+    arithmetic: n/a
+    math_support: supports
+    record: M-212
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'M-212: k = mu gives 38.4 per generation, 9.68M over 252,000 generations, against 3.0''s 4-13 (252,000/66,000 to /20,000, M-928, serial reading M-706). From an empty start the time term removes
+      4Ne/T = 15.9% at Ne 1e4 (M-201): still about 6 orders of magnitude above 4-13. B (load-bearing, external contested) and B5 (external contested) are not contradicted'
 - id: AR-ac1fcf
   source: creation-myths-cm1
   locator: cm1@00:08:27 (gg4@03:04:19)
@@ -17155,6 +17246,14 @@ arguments:
   - F3
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: the mean time to fixation of a neutral allele, conditional on fixation, must be about 4Ne generations
+    arithmetic: n/a
+    math_support: supports
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: Kimura and Ohta 1969 Eq. 15 (M-203). It is the mean of a broad distribution (SD 0.538 x 4Ne, M-606)
 - id: AR-653676
   source: gutsick-gibbon-gg1-w3
   locator: gg1@02:15:45
@@ -17174,6 +17273,14 @@ arguments:
   - B7b
   arithmetic: 4 x 10,000 = 40,000; x 20 = 800,000 y (M-925)
   flag: ''
+  judgement:
+    implied: 4 x 10,000 = 40,000 generations; x 20 years = 800,000 years
+    arithmetic: holds
+    math_support: supports
+    record: M-925
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: exact (M-925). 20 years is the 2019 generation length (M-002); at the book's 25 years it is 1,000,000 years (AR-a4d620). A per-allele transit time, not a time between fixations (M-706)
 - id: AR-31dfec
   source: gutsick-gibbon-gg1-w3
   locator: gg1@02:15:55
@@ -17216,6 +17323,16 @@ arguments:
   - F1
   arithmetic: 40,000 / 1,980.7 = 20.19; / 1,313.7 = 30.4; / 19,807 = 2.02 (M-925)
   flag: ''
+  judgement:
+    implied: per allele, the neutral fixation time 4Ne must exceed the beneficial one, (2/s) ln(2Ne) or its stochastic conditional mean, by a large factor
+    arithmetic: n/a
+    math_support: supports
+    record: M-925
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'at Ne 1e4: 40,000 / 1,981 = 20.2 at s = 0.01, / 19,807 = 2.02 at s = 0.001 (M-925); against the stochastic conditional mean (M-601) 30.4x, 4.69x (8,532) and 2.80x at s = 0.0005 (14,292), where
+      the deterministic formula would give 1.01x. So ''slower for any individual mutation'' holds at each s computed, and ''dramatically'' only for 4Ne s well above 1. A per-allele latency, not a rate (M-115);
+      F1 (load-bearing, latency is not throughput) is not contradicted'
 - id: AR-fcf48c
   source: gutsick-gibbon-gg1-w3
   locator: gg1@02:16:05
@@ -17239,6 +17356,18 @@ arguments:
   - F1
   arithmetic: 40,000 / 252,000 = 15.9% of the window (M-201)
   flag: ''
+  judgement:
+    implied: neutral theory must give a smaller fixation count over the window than selection does; that follows only if the count is set by per-allele latency (serial fixations, T / 4Ne against T / ((2/s)
+      ln 2Ne)), not by the rate k = mu
+    arithmetic: n/a
+    math_support: does-not-support
+    record: M-706
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'source-map row lists M-115, M-201, M-209 and M-706. (serial) count (the slide''s context: 40,000 against 1,981): 252,000/40,000 = 6.3 against 252,000/1,981 = 127, so the arithmetic of ''worse''
+      holds inside the serial premise, but the neutral model is not serial: many alleles are in transit at once (M-706): does not support. (aggregate) count: neutral k = mu gives 38.4 per generation, 9.68M
+      over 252,000 (M-212); from an empty start 4Ne costs 15.9% of it once (M-201, M-925 window_loss_pct), not a factor of 20: does not support. Neither reading supports: the serial one holds only inside
+      a premise the neutral model does not meet (the G2 question). F1 (load-bearing) agrees'
 - id: AR-e8d4b9
   source: gutsick-gibbon-gg1-w3
   locator: gg1@02:16:17
@@ -17273,6 +17402,14 @@ arguments:
   - F3
   arithmetic: 40,000 / 1,980.7 = 20.19 (M-925)
   flag: ''
+  judgement:
+    implied: 40,000 / 1,980.7 > 20
+    arithmetic: holds
+    math_support: supports
+    record: M-925
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: '40,000 / 1,980.7 = 20.19 (M-925); ''more than 20'' holds at s = 0.01 and Ne 1e4. Conditional on s: 2.02x at s = 0.001. ''a neutral mutation rate fixes'' is the transcript''s wording, not scored'
 - id: AR-f4266c
   source: gutsick-gibbon-gg1-w3
   locator: gg1@02:16:31
@@ -17330,6 +17467,17 @@ arguments:
   - B5j
   arithmetic: (4/0.01) ln(20,000) = 3,961; 40,000 / 3,961 = 10.1; (2/0.01) ln(10,000) = 1,842 (M-925)
   flag: ''
+  judgement:
+    implied: the slide's sweep time (2/s) ln(2Ne) must be the haploid formula, and the diploid formula must give a different time
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-925
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'M-925 factor_two. (a) s as the per-allele (genic) advantage, heterozygote 1+s: (2/s) ln(2Ne) counts 2N copies and is the diploid time (recursion 2,001); the haploid one is (2/s) ln N = 1,842:
+      does not support. (b) s as the homozygote advantage with additive effects (1, 1+s/2, 1+s): the diploid time is (4/s) ln(2Ne) = 3,961 (recursion 3,982), so the ratio is 10.1, not 20.2 (-50%): supports.
+      The neutral 4Ne is already the diploid time (haploid 2N = 20,000). The slide states no fitness convention. Either way drift stays slower per allele; most defensible: (a), the usual convention for
+      (2/s) ln(2N)'
 - id: AR-e93c98
   source: gutsick-gibbon-gg1-w3
   locator: gg1@02:17:06
@@ -17350,6 +17498,15 @@ arguments:
   - F1
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: the right comparison is the count expected with no selection, k = mu per site, mu L T over the window (less the startup term from an empty start), and the observed count must be near it
+    arithmetic: n/a
+    math_support: supports
+    record: M-919
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'M-919: Kimura''s u(1/2N) -> 1/(2N) as s -> 0, 2N mu x 1/(2N) = mu. On Day''s inputs the null count is 9.68M over 252,000 generations (M-212), 1.81x short of 17.5M per lineage (M-916); from an
+      empty start at Ne 1e4, 15.9% less (M-201). ''that''s what we expect'' holds within about 2x, against the serial 4-13. B5 and F1 (load-bearing) agree'
 - id: AR-051f5a
   source: gutsick-gibbon-gg1-w3
   locator: gg1@02:18:20
@@ -20180,6 +20337,16 @@ arguments:
   - A3
   arithmetic: 6.0e7; 3.69e7 (M-928)
   flag: ''
+  judgement:
+    implied: differences = genome length x (1 - identity) = 3e9 x 0.02 = 6.0e7
+    arithmetic: holds
+    math_support: depends-on-reading
+    record: M-928
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'relay of the book (rule U: not scored internal). (a) as arithmetic on the stated 98%: 6.0e7 exact: supports. (b) as the measured single-nucleotide count: CSAC''s 1.23% gives 3e9 x 0.0123 = 3.69e7
+      (M-010, M-928); 60M is 1.63x that, from rounding 98.77% down to 98%: does not support. (c) as total differences including indels and structural variants (identity about 96%): a different unit (M-011).
+      Most defensible: (a). A3 (load-bearing) is not engaged: its count is the 2025 20M'
 - id: AR-95e540
   source: gutsick-gibbon-gg4-w3
   locator: gg4@02:54:49
@@ -20198,6 +20365,15 @@ arguments:
   - A3
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: the 98-99% identity must be measured over genes (coding sequence, about 2% of the genome) only
+    arithmetic: n/a
+    math_support: does-not-support
+    record: M-010
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'CSAC 2005''s 1.23% single-nucleotide divergence (98.77% identity) is measured over the aligned single-copy genome, not genes only (M-010, R4-GAP07c). The objection that holds is narrower: the
+      figure leaves out indels and structural variants (M-011)'
 - id: AR-ed75db
   source: gutsick-gibbon-gg4-w3
   locator: gg4@02:55:23
@@ -20429,6 +20605,16 @@ arguments:
   - B5
   arithmetic: 3.82-12.6 (M-928); 9.68M (M-212)
   flag: ''
+  judgement:
+    implied: the neutral count over T must use the number of new mutations per generation in the whole population (2N mu L) times the fixation probability 1/(2N), = mu L per generation, which far exceeds
+      a count of one fixation per fixation time (T / t_fix = 4-13)
+    arithmetic: n/a
+    math_support: supports
+    record: M-212
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'the GG-4 original of AR-814029 (same sentence), judged the same way. M-212: 38.4 per generation, 9.68M over 252,000 against 3.0''s 4-13 (M-928, M-706); the empty-start term removes 15.9% at Ne
+      1e4 (M-201). B and B5 (load-bearing, external contested) are not contradicted'
 - id: AR-2dc5c5
   source: gutsick-gibbon-gg4-w3
   locator: gg4@03:04:19
@@ -20973,6 +21159,15 @@ arguments:
   - A5c
   arithmetic: 252,000/66,000 = 3.8, /20,000 = 12.6 (G2; M-916).
   flag: ''
+  judgement:
+    implied: 'the neutral count over 252,000 generations must equal T / t_fix with t_fix 20,000-66,000 generations per fixation: 3.8-12.6'
+    arithmetic: holds
+    math_support: does-not-support
+    record: M-706
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'relay of MITTENS 3.0 s8.2 (rule U); the maths judged is Day''s. 252,000/66,000 = 3.8 and /20,000 = 12.6 (''4-13'', M-916, G2). Two steps fail: the count is serial (one fixation at a time), while
+      neutral fixations overlap and k = mu gives 9.68M (M-212, M-706); and 20,000-66,000 is 2Ne at Ne 1e4-3.3e4, half the conditional mean 4Ne (M-203). No reading found under which 4-13 is the neutral count'
 - id: AR-face41
   source: kittens-re2
   locator: kt@L39
@@ -21135,6 +21330,17 @@ arguments:
   - B2
   arithmetic: '4 x 1e4 = 40,000; 4 x 3.3e4 = 132,000 ("130,000"): holds (M-916).'
   flag: ''
+  judgement:
+    implied: the approach of the substitution rate to k = mu must take about 4Ne generations (40,000-132,000 at Ne 1e4-3.3e4), short against T = 252,000, so k = mu applies over the window
+    arithmetic: holds
+    math_support: depends-on-reading
+    record: M-201
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: '4 x 3.3e4 = 132,000 (''130,000'', M-916). (a) the rate reaches mu within the window: F_X(u) -> 1 after about 4Ne (M-201): supports. (b) the count over the window is about mu L T: from an empty
+      start it is mu L (T - 4Ne), 84% of naive at Ne 1e4 (8.14M) but 48% at 3.3e4 (4.61M), a 52% cut, material under R1, so ''comfortably'' fails at the top of the range: does not support there. (c) with
+      the ancestral pipe full at the split (M-202, B6 external supported): no startup cost, supports. Most defensible: (a). B1 and B2 (load-bearing, internal holds, external contested) are not contradicted:
+      B1''s algebra is the (b) term'
 - id: AR-79b258
   source: kittens-re2
   locator: kt@L43
@@ -21189,6 +21395,15 @@ arguments:
   - A2e
   arithmetic: '4 x 3e7 = 1.2e8 (M-916): holds.'
   flag: ''
+  judgement:
+    implied: at LTEE Ne about 3e7, 4Ne = 1.2e8 generations, so 60,000 generations is 5e-4 of the mean neutral fixation time and essentially no neutral allele fixes by drift alone
+    arithmetic: holds
+    math_support: supports
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: '4 x 3e7 = 1.2e8 (''about 10^8'', M-916); 60,000 / 1.2e8 = 5e-4. Neutral mutations do rise in the LTEE by hitchhiking on sweeps, which the sentence leaves aside (''by drift''). Day says the same
+      (A5c: drift ''off'' in the LTEE). A2e (load-bearing) is not engaged'
 - id: AR-3f3012
   source: kittens-re2
   locator: kt@L45
@@ -22700,6 +22915,17 @@ arguments:
   - G3
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: on Day's inputs as quoted (100 mutations per newborn, N = 10,000, 9 My at 20 years), expected neutral fixations = 450e9 x 1/20,000 = 22.5M, at or above the 20M required, so the probability
+      of reaching 20M is near 1, not near 0
+    arithmetic: n/a
+    math_support: supports
+    record: M-704
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'M-704: mean 22.5e6, SD 4,743, 20M is 527 SD below the mean, so P(at least 20M) is about 1 under k = mu; M-914: supply x p_fix = 2.5 per year, 12.5% above the need of 2.22. The time term (AR-64c44a)
+      does not overturn it on these inputs: 4Ne/T = 40,000/450,000 = 8.9%, leaving 20.5M from an empty start (McCarthy''s own time-adjusted 20M, M-212). On Day''s later ancestral pipe (4Ne about 228,000
+      against 252,000 generations, M-203) the empty-start count falls to about 10% of naive; that is a different input set, the B1/B2 question'
 - id: AR-b73520
   source: mccarthy-mc1
   locator: mc1@L56
@@ -23009,6 +23235,15 @@ arguments:
   - B1a
   arithmetic: n/a
   flag: ''
+  judgement:
+    implied: a finite-window count must carry a time term, E[F(T)] = mu L (T - 4Ne) from an empty start, and a count of mu L T leaves it out
+    arithmetic: n/a
+    math_support: supports
+    record: M-201
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'valid point: mc1@L53 has no time term (M-201). Materiality depends on the inputs: on McCarthy''s (Ne 1e4, 450,000 generations) the term is 8.9% (20.5M against 22.5M, under R1''s 25%); on Day''s
+      ancestral 4Ne about 228,000 against 252,000 generations it is 90% from an empty start (M-203), and 0 from a full start (M-202). B1 (load-bearing) agrees'
 - id: AR-a4d620
   source: mccarthy-mc1
   locator: mc1c#337074301
@@ -23027,6 +23262,16 @@ arguments:
   - G2
   arithmetic: 4 x 1e4 x 25 = 1e6 y holds (M-914).
   flag: ''
+  judgement:
+    implied: 4 x 10,000 = 40,000 generations x 25 years = 1,000,000 years; 'per neutral fixation' must mean the time one allele takes to fix, and, for the count, the time between fixations
+    arithmetic: holds
+    math_support: depends-on-reading
+    record: M-706
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-28.md
+    note: 'exact (M-914, M-203). (a) the transit time of one allele, conditional on fixation: supports (M-203; the mean of a broad distribution, M-606). (b) one neutral fixation per 1,000,000 years (a throughput
+      interval, serial): many alleles are in transit at once, and k = mu gives about 30-38 fixations per generation (M-212, M-706): does not support. Most defensible: (a). B1 (load-bearing) is not contradicted;
+      G2 (not load-bearing) addresses (b)'
 - id: AR-a6eacf
   source: mccarthy-mc1
   locator: mc1c#337074301
