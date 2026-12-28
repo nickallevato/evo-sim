@@ -250,6 +250,33 @@
     }
   };
 
+  /*
+   * The scene's ancestor chips (FIX-BUILD-4 §3 and §4; owner, D-78), in the order
+   * the story dial shows them. Yoo 2025's values are converted to this page's
+   * 1.2e-8 per letter (x YOO_RESCALE, parameters.yaml
+   * population.Ne_ancestral_hc.yoo_2025_mu_rescaling; review B4-09). McVicker 2009
+   * is not rescaled: its rate is not comparable (Table 1 legend; FIX-BUILD-4 §3).
+   * Kept apart from INPUTS.Nanc.alternatives, which index.html prints.
+   */
+  var YOO_RESCALE = 1.042;
+  var ANCESTOR_CHIPS = [
+    { value: 1e4, story: 'Day', title: 'Day’s figure',
+      src: 'Day and Athos use 10,000, the modern human figure (Zenodo 22903977 p.3, claim B6a)' },
+    { value: 6.5e4, story: '2007 study', title: 'A 2007 study (Hobolth), with its own split time',
+      src: 'Hobolth 2007: 65,000 (35,000 to 95,000), human-chimp ancestor, with its own split time (4.1 million years), reproduced in the M-219 record' },
+    { value: 9.9e4, range: [7.4e4, 1.4e5], story: '2009 study, with selection',
+      title: 'A 2009 study (McVicker) that also models selection: 99,000 (74,000 to 140,000), with its own split time (240,000 generations)',
+      src: 'McVicker, Gordon, Davis and Green 2009, PLoS Genet 5(5):e1000471, Table 1, row N_hc, autosomes: 9.9x10^4 (90% C.I. 7.4x10^4 to 1.4x10^5), neutral ancestral size; split fixed at 240,000 generations (FIX-BUILD-4 §3; gaps.md GAP-06)' },
+    { value: 2.06e5, printed: 1.98e5, story: '2025 study',
+      title: 'A 2025 study (Yoo): our ancestor with chimps; 198,000 as printed, 206,000 at this page’s mutation rate',
+      src: 'Yoo 2025: 198,000, the human-chimp-bonobo ancestor (population.Ne_ancestral_hc.yoo_2025_HCB), x1.042 to this page\'s rate' },
+    { value: 1.375e5, printed: 1.32e5, older: true, story: 'Older, with gorillas',
+      title: 'The same 2025 study: the older ancestor, shared with gorillas too; 132,000 as printed, 137,500 at this page’s mutation rate',
+      src: 'Yoo 2025: 132,000, the human-chimp-gorilla ancestor (population.Ne_ancestral_hc.yoo_2025_HCG), x1.042 to this page\'s rate' }
+  ];
+  /** The ancestor slider's top (review B4-09): above the converted 206,000. */
+  var ANCESTOR_MAX = 2.2e5;
+
   /** Observed single-letter differences between one human and one chimp genome (two-lineage). */
   var OBSERVED = {
     fraction: 0.0123,
@@ -313,6 +340,9 @@
     dayComparison: dayComparison,
     solveJar: solveJar,
     solveSequential: solveSequential,
+    YOO_RESCALE: YOO_RESCALE,
+    ANCESTOR_CHIPS: ANCESTOR_CHIPS,
+    ANCESTOR_MAX: ANCESTOR_MAX,
     preset: preset,
     fmt: fmt,
     pct: pct

@@ -280,3 +280,43 @@ test('the key under the headline: parts are shares of the line and add up to it 
   assert.deepEqual([r(a.ancestral.value), r(a.newEach.value)], [25, 25]); // 25 + 25 + 25 = 75%
   assert.equal(r(a.ancestral.value) + 2 * r(a.newEach.value), r(a.total.value));
 });
+
+// ---- Build item 3a step 4b (BUILD-7; owner, D-78): the eight approved scene items. ----
+test('ancestor chips come from math.js: Day, Hobolth, McVicker, Yoo converted x1.042; slider top 220,000 (B4-09; FIX-BUILD-4 §3)', () => {
+  const c = M.ANCESTOR_CHIPS;
+  assert.deepEqual(c.map((a) => a.value), [1e4, 6.5e4, 9.9e4, 2.06e5, 1.375e5]);
+  for (const a of c) assert.ok(a.story && a.title && a.src.length > 20, `chip ${a.value} names its source`);
+  assert.equal(c.find((a) => a.older).value, 137500);
+  for (const a of c.filter((x) => x.printed)) assert.ok(Math.abs(a.printed * M.YOO_RESCALE / a.value - 1) < 0.003, `${a.printed} -> ${a.value}`);
+  const mc = c[2];
+  assert.equal(mc.story + ': ' + mc.value.toLocaleString('en-US'), '2009 study, with selection: 99,000');
+  assert.deepEqual(mc.range, [74000, 140000]);
+  assert.ok(mc.src.includes('e1000471') && mc.src.includes('Table 1'));
+  assert.equal(M.ANCESTOR_MAX, 220000);
+  assert.ok(c.every((a) => a.value <= M.ANCESTOR_MAX && a.value >= 1000));
+  assert.deepEqual(M.INPUTS.Nanc.alternatives.map((a) => a.value), [6.5e4, 1.32e5, 1.98e5]); // index.html unchanged
+});
+
+test('fills at the new chips and the slider top, both modes: 99,000 / 137,500 / 206,000 / 220,000 (FIX-BUILD-4 §2, §3)', () => {
+  const at = (n, finished) => (M.jar(S({ Nanc: n, finished })).fill * 100).toFixed(1);
+  assert.deepEqual([99e3, 137.5e3, 206e3, 220e3].map((n) => at(n, false)), ['87.8', '102.8', '129.6', '135.0']);
+  assert.deepEqual([99e3, 137.5e3, 206e3, 220e3].map((n) => at(n, true)), ['85.8', '103.3', '134.3', '140.6']);
+  // the lab's verdict shows whole per cents: 88% / 86%, 130% / 134%, 135% / 141%
+  assert.deepEqual([99e3, 206e3, 220e3].flatMap((n) => BOTH.map((f) => pc0(M.jar(S({ Nanc: n, finished: f })).fill))), ['88%', '86%', '130%', '134%', '135%', '141%']);
+  // story Part 4 bands (every difference): 99,000 "Not full", 137,500 "It fits, with the wrong ancestor", 206,000 "Too many"
+  const band = (n) => { const f = M.jar(S({ Nanc: n })).fill; return f < 0.93 ? 'not full' : f < 1.07 ? 'fits' : 'too many'; };
+  assert.deepEqual([99e3, 137.5e3, 132e3, 206e3, 220e3].map(band), ['not full', 'fits', 'fits', 'too many', 'too many']);
+  // the gap is the same in both modes at each (identity, FIX-BUILD-4 §2)
+  for (const n of [99e3, 137.5e3, 206e3, 220e3]) near(M.jar(S({ Nanc: n, finished: true })).gap, M.jar(S({ Nanc: n })).gap, 1e-12);
+});
+
+test('the "Day: 1,322" pace chip sets exactly 1,322: 191 fit of 205 million (B4-21)', () => {
+  const v = M.INPUTS.Gf.day.value;
+  assert.equal('Day: ' + v.toLocaleString('en-US'), 'Day: 1,322');
+  const r = M.sequential({ years: 6.3e6, genYears: 25, Gf: v, required: 205e6 });
+  assert.equal(sceneM(r.fits.value), '191');
+  // the lab's pace slider (scene.html K.day) cannot land on 1,322 by hand: its neighbours are 1,307 and 1,327
+  const to = (x) => Math.round(5000 * Math.exp(-x * Math.log(5e6) / 1000));
+  const x0 = Math.floor(1000 * Math.log(5000 / v) / Math.log(5e6));
+  assert.deepEqual([to(x0 + 1), to(x0)], [1307, 1327]);
+});
