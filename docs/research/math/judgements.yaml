@@ -257,3 +257,207 @@ judgements:
     date: '2026-12-21'
     digest: docs/digest/2026-12-20.md
     note: "the sense (and the next paragraph) needs 'has not shown'; a slip at ledger level, not a maths question"
+  # --- backlog slice 2 (2026-12-28, EVOA-166; rollout step 5): first by the owner's order (2026-12-27), arguments on the
+  #     "Maths the guide needs" objects in BUILD-LIST.md. Row 1 (finished-only count: M-201, M-202, M-203, M-010) alone has
+  #     81 unjudged dialectic rows, so this slice is its first 25 in arguments.yaml order; the next slice continues there.
+  #     All pre-freeze (dated before 2026-12-11, D-60). No rhetoric row fell in the 25.
+  AR-ebb50d:
+    implied: "the mean neutral fixation time 4 Ne must be the same at every recombination rate r, and Kimura and Ohta 1969 must show it"
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "(a) as a citation ('established'): K&O 1969 is a one-locus diffusion model with no r ('recombin' 0 times, H9), so the paper cannot show independence from r; M-203 asserts its 4Ne, no r term: does not support the attribution. (b) as maths for one neutral locus with no selection at linked sites: its marginal genealogy, hence its fixation time, does not depend on r: supports, trivially. (c) as the answer to the recombination objection it is used for (H9, several selected loci at once): linked selection changes fixation (Hill-Robertson), which is M-604, open: does not support as shown. Most defensible: (b). H9 is not load-bearing"
+  AR-8819bd:
+    implied: "single-copy human-chimpanzee differences = fixed differences + differences at sites still polymorphic in either species, with the polymorphic part > 0"
+    arithmetic: n/a
+    math_support: supports
+    record: M-010
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "M-010 is resolved by R4-GAP07c (direct measurement): 15.6% of human-derived divergent SNVs are not fixed in humans, so the polymorphic part is well above 0 on the human side alone"
+  AR-3f9742:
+    implied: "polymorphic share of the single-copy divergence rate in [0.14, 0.22] (fixed share 0.78-0.86)"
+    arithmetic: n/a
+    math_support: supports
+    record: M-010
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "R4-GAP07c measured the human side only: 15.6% of human-derived divergent SNVs not fixed, consistent with the human half of 14-22%; the chimpanzee side is assumed, not measured, so this is consistency, not a full test. R4-B1c-B4a's simulated poly-but-diff share (config B, 22-25%) brackets the range from above"
+  AR-765f4f:
+    implied: "fixed share <= 0.0106 / 0.0123 = 0.862, so the polymorphic share >= 13.8%, matching the paper's 14-22%"
+    arithmetic: holds
+    math_support: supports
+    record: M-010
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "1 - 0.0106/0.0123 = 0.138, the paper's lower bound 14% to rounding. This is the guide's 'at most 1.06%'; on 35e6 SNV differences it gives at most 30.2e6 fixed (A3c). R4-GAP07c's human-side 84.4% fixed fits inside the bound"
+  AR-aaa77b:
+    implied: "from an empty start, E[F(T)] = mu L int_0^T F_X(u) du = mu L (T - E[X] + int_T^inf (1 - F_X)), so for T >> E[X] = 4 Ne the count is about mu L (T - 4 Ne) < mu L T"
+    arithmetic: holds
+    math_support: supports
+    record: M-201
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "M-201: the formula is exact for an empty start and the leading-order correction reproduces (6.36M against 7.56M at Ne = 1e4). The quote states the formula, not the start state; whether the human-chimpanzee split starts empty is M-202 (AR-588194), where the count changes"
+  AR-588194:
+    implied: "at the split, the ancestral standing variation (theta_anc = 4 Ne_anc mu per site) contributes nothing to the fixed differences each lineage later carries"
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-202
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "(a) a model's generation zero, counting only post-split mutations: empty by construction, and R4-B1c-B4a's new-mutation column confirms (T - 4Ne)/T = 0.84 at Ne = 1e4: supports, trivially. (b) the real ancestral population at the split (the source map's implied premise): any Ne_anc > 0 gives standing variation, 1.44M sites at Day's own Ne = 1e4 and 20-30M at Yoo's ancestral Ne (M-219), and ancestral alleles make up most per-lineage fixations (3.14 of 3.99 x UT, R4-B1c-B4a): does not support. Most defensible: (a); the count it feeds needs (b)"
+  AR-a455dd:
+    implied: "int_0^T (1 - F_X) -> E[X] = 4 Ne for T >> 4 Ne, so int_0^T F_X = T - 4 Ne to leading order"
+    arithmetic: holds
+    math_support: supports
+    record: M-201
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "M-201: the tail is about 1.5 exp(-T/(2Ne)); at T = 252,000 and Ne = 1e4 (T/4Ne = 6.3) the exact count is 6,360,010 against 6,360,000. The approximation fails near T = 4Ne (exact 1.52M where T - 4Ne gives 0), which is other rows of the paper's table, not this line"
+  AR-4c9cc3:
+    implied: "6.3e6 / 25 = 252,000 generations and mu L T = 30 x 252,000 = 7,560,000"
+    arithmetic: holds
+    math_support: supports
+    record: M-201
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "both products exact (M-201 naive_muLT; mu L = 30 is M-110). This is the count both sides agree a full start gives at constant Ne (M-201 critic reading); Day labels it the naive one"
+  AR-f9cff2:
+    implied: "the per-generation substitution rate equals mu only once Ne has been constant for about 4 Ne generations; after a size change N1 -> N2 the count over T is mu L T (1 - 4 (N2 - N1)/T) to leading order"
+    arithmetic: n/a
+    math_support: supports
+    record: M-208
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "M-208 reproduces the transient (0.733 expansion, 1.267 contraction) and M-203 the 4Ne lag. True for the instantaneous rate; over a long window the average still tends to mu. Which way the human history moves the count is R4-B1c-B4a (an excess, 1.9-4.0x UT from Yoo's ancestral Ne)"
+  AR-53a9a9:
+    implied: "ancestral standing variation at the split ~ 0 (negligible against the post-split count), and a measurement shows it"
+    arithmetic: n/a
+    math_support: does-not-support
+    record: M-202
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "R4-B1c-B4a: every sourced history gives a full or overfull pipe (lineage K 1.9-4.0x UT), with ancestral alleles most of K; even Day's Ne = 1e4 gives 1.44M ancestral segregating sites (M-219), 9.5% of the 15.12M two-lineage naive count, not 'functionally nonexistent'. No measurement of an empty start is cited. Agrees with B1c external contradicted"
+  AR-c3d6c7:
+    implied: "at the split the pipeline was at equilibrium for the ancestral Ne (full), and its length 4 Ne_anc was much less than the length he sets against it"
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-202
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "'full': R4-B1c-B4a (equilibrium start gives K/UT = 1.000 at constant Ne): supports, and it is the critics' premise (B6), against his own empty start (B1c). 'much shorter': (a) than the census-scaled modern pipe of the next sentences (228,000 against 1.8-2.9e10, M-203): supports. (b) than the pipe of the human lineage's own Ne (about 1e4, 4Ne = 40,000): the ancestral pipe is longer, does not support. Most defensible: (a), the paragraph's own comparison"
+  AR-1990b2:
+    implied: "with a full pipe of length 4 Ne_anc = 228,000 at the split, a new mutation arising at the split fixes, if it fixes, after about 228,000 generations, which is near T = 252,000 (T / 4Ne = 1.10)"
+    arithmetic: holds
+    math_support: depends-on-reading
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "(a) literal, post-split new mutations are reaching fixation around now: T/4Ne = 1.1025 at Ne = 57,143 (M-203): supports, with two caveats: 4Ne is a mean (M-201: at T = 4Ne the new-mutation count is already 20% of mu L T), and after the split the lineage's own Ne sets the pipe length, not Ne_anc. (b) read as 'few fixations so far': a full pipe delivers at k = mu from generation zero, since ancestral alleles in flight keep fixing (R4-B1c-B4a, K/UT = 1.000): does not support. Most defensible: (a)"
+  AR-bfad1d:
+    implied: "Ne = (4N - 2)/(Vk + 2) at N = 1e5, Vk = 5 is 57,143, so 4 Ne = 228,571, about 228,000"
+    arithmetic: holds
+    math_support: supports
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "reproduces with Vk = 5, an input the quote does not state (M-203, B1d). Conditional on inputs: K&O's Ne/N = 0.8 gives 320,000 (1.40x); Yoo's ancestral Ne 1.32-1.98e5 gives 528,000-792,000. The census 100,000 is Day's"
+  AR-46f625:
+    implied: "4 Ne at census 8e9 = 29e9 generations, which needs Ne / N = 0.906"
+    arithmetic: holds
+    math_support: depends-on-reading
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "inputs unstated (B1d fidelity unverifiable). Arithmetic: at the 228,000 line's own ratio 0.571 the pipe is 1.83e10 and 29e9 is 1.59x it, an error under that reading (R1, >25%); at K&O's Ne/N = 0.8 it is 2.56e10 (29e9 is 1.13x) and at Ne = N (Vk = 2) 3.2e10 (0.91x), slips under R1; by rule C holds. Support: (a) 4Ne for a population held at 8e9 with Ne/N 0.8-1: supports. (b) the pipe for real present-day humans: Ne is not census (M-205, M-209), and an equilibrium pipe of that length needs the size held for about that long (M-208): does not support. Most defensible: (a)"
+  AR-1db988:
+    implied: "the count mu L T needs T >> 4 Ne; for T = 252,000, T / 4Ne = 6.3 at Ne = 1e4, 1.10 at 57,143, 0.32 at 1.98e5"
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "(a) sufficient condition (if T >> 4Ne, k ~ mu whatever the start; relative gap 4Ne/T, M-201): supports. (b) necessary condition: true only from an empty start; from an equilibrium start the count is mu L T at any T (M-201 critic count, R4-B1c-B4a K/UT = 1.000): does not support. M-203: the condition is met only near Ne = 1e4. Most defensible: (a), with the thread's empty-start accounting in view"
+  AR-f96cde:
+    implied: "standing variation at the split > 0 (theta_anc = 4 Ne_anc mu > 0), and its alleles go on fixing in each lineage, so the pipe is full and the count is not reduced by the empty-start term"
+    arithmetic: n/a
+    math_support: supports
+    record: M-202
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "R4-B1c-B4a: ancestral alleles fixing in the lineage are most of per-lineage K (3.14 of 3.99 x UT at Yoo's HCB Ne) and an equilibrium start gives K/UT = 1.000 at constant Ne. The size of the effect depends on Ne_anc, which the quote does not state"
+  AR-49e0aa:
+    implied: "if the ancestral population held its size for >~ 4 Ne_anc generations before the split, its variation was at equilibrium, so pairwise divergence D = 2 mu T + theta_anc"
+    arithmetic: n/a
+    math_support: supports
+    record: M-202
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "R4-B1c-B4a (node B6 supported): K/UT = 1.000 at constant Ne, D = 2 mu T + theta_anc within about 0.3%. The value of D depends on Ne_anc (M-219: 0.65% at 1e4, 1.24-1.56% at Yoo's, against 1.23% observed); 'X generations' is not given"
+  AR-3222e5:
+    implied: "ancestral term theta x L = 4 x 1e4 x 1.2e-8 x 3e9 = 1.44M, and 1.44M < 0.5 x (removal), so removal - 1.44M > 0"
+    arithmetic: holds
+    math_support: depends-on-reading
+    record: M-219
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "1.44M exact. (a) both terms pairwise (2.4M = 2 lineages x 1.2M; 1.44M is pairwise): 'less than half' is 0.6, a slip, but the net stays negative (-0.96M on 15.12M), so the conclusion holds (R1, rule C); supports. (b) the per-lineage removal of the paper's own table (1.2M) against the pairwise 1.44M: 1.2x, the sign flips (+0.24M); arithmetic error, does not support; node B6a takes this basis. (c) on the observable, pairwise divergence: D = 2 mu T + theta_anc and the empty-start term does not reduce D (R4-B1c-B4a): does not support. Most defensible: (a). B6a is not load-bearing"
+  AR-7b0b5a:
+    implied: "t1(p) = -(1/p) 4 Ne (1 - p) ln(1 - p) at p = 1/(2N) is about 4 Ne"
+    arithmetic: holds
+    math_support: supports
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "M-203 asserts Eq. 14 and its limit: t1(1/2N)/4Ne = 0.999975 at N = 1e4, 1.0 at 8e9"
+  AR-b35bda:
+    implied: "P_fix = 1/(2N) for a neutral mutant, and its conditional time to fix (about 4 Ne) is far above the time to loss (about 2 (Ne/N) ln 2N)"
+    arithmetic: n/a
+    math_support: supports
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "M-203: loss in 15.85 generations at N = 1e4 against 4Ne = 32,000 at Ne/N = 0.8 (about 2,000x); M-209: fwdpy11 P_fix x 2N within 2.6% of 1"
+  AR-c17f7e:
+    implied: "mean time to loss = 2 (Ne/N) ln(2N) = 1.6 ln(2N) at Ne/N = 0.8"
+    arithmetic: holds
+    math_support: supports
+    record: M-203
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "M-203 asserts 1.6 ln(2N) and the paper's 'about 16' at N = 1e4 (15.85). Ne/N = 0.8 is Crow 1954 as cited, not re-derived"
+  AR-269621:
+    implied: "in the family-replacement chain, mean conditional fixation time / 4Ne departs from 1 by more than the Wright-Fisher chain's own finite-size offset once one family replaces more than about 10%, and stays within it below"
+    arithmetic: holds
+    math_support: supports
+    record: M-507
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "M-507 reproduces all 27 cells to 0.00042 and the peaks (15.0%, 20.7%, 28.8% over WF). At f = 10% the time/4Ne is 0.968-1.033, within 3.3% of 4Ne, the size of the WF chain's own offset (0.93-0.97). At +5% over WF, 'about 10%' holds at 2N = 20 and 30 (+3.9%, +4.9%) and is 8% at 2N = 50 (+6.6% at 10%). Tested only at 2N = 20-50"
+  AR-2c5386:
+    implied: "the count of fixations over a window should be computed from fixation-time equations (4Ne neutral, (2/s) ln(2Ne) beneficial) rather than from the rate k = mu"
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-115
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "source-map row lists M-203 and M-601, not M-115. (a) the time equations as a startup term beside k = mu (Day's own F q2, AR-c3d179): supports from an empty start (M-201, M-115). (b) the time equations instead of the rate ('should have used'): a count over a window needs a rate; latency only subtracts startup, and from a full start nothing (M-115, M-202): does not support. The beneficial formula is the deterministic sweep time, 2.3x the conditional stochastic mean at s = 0.001 (M-601), and is not found in K&O 1969 (claim file F). Most defensible: (a)"
+  AR-c3d179:
+    implied: "count over T from an empty start = rate x (T - startup) ~ mu L (T - 4 Ne): rate and latency are different quantities and both enter the count"
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-201
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "(a) 4Ne as the mean latency subtracted at leading order: supports (M-201; M-115: the rate/latency distinction is correct). (b) literal 'before any output appears': fixations arrive gradually from the start (F_X); at T = 4Ne the exact count is 20% of mu L T, not 0 (M-201): does not support. From a full start there is no startup cost at all (M-202). Most defensible: (a)"
+  AR-f00be0:
+    implied: "(2/s) ln(2Ne) is the fixation time of a beneficial allele, as 4Ne is for a neutral one"
+    arithmetic: n/a
+    math_support: depends-on-reading
+    record: M-601
+    date: '2026-12-28'
+    digest: docs/digest/2026-12-27.md
+    note: "(a) the deterministic sweep time from 1/(2Ne) to 1 - 1/(2Ne): M-601 reproduces it exactly (19,806.6 against 19,807 at s = 0.001, Ne = 1e4): supports. (b) the mean time to fix conditional on fixation, the sense of 4Ne in the same sentence: the stochastic mean is 8,532, 1,314 and 14,292 at s = 0.001, 0.01, 0.0005, so the formula is 2.3x, 1.5x and 2.8x too long: does not support. 'Kimura's': not found in K&O 1969 (claim file F3). Most defensible: (a), a common textbook approximation"
