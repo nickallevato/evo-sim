@@ -81,6 +81,97 @@
     return { T: T, fits: fits, needed: needed, ratio: compare(needed, fits), breakEven: Math.min(1, compare(fits, all)) };
   }
 
+  /*
+   * The walk-through scene (scene.html) counts differences, not fractions, on
+   * the letters compared (comparedLetters(), about 2.85 billion). One set of
+   * formulas for both of its modes (FIX-BUILD-4 §2; review B4-01):
+   *   every difference: expected = 2 mu L T + 4 N_anc mu L, line = 35 million;
+   *   finished only:    expected = 2 mu L (T - LAG) + 4 N_anc mu L, line = 1.06% of L,
+   * where LAG = P / (2 mu L) and P = (1.23% - 1.06%) of L, about 4.84 million, is
+   * today's variation still inside the one-copy count (CSAC 2005; M-010, M-201).
+   * The same P comes off both sides, so the gap (line - expected) is the same in
+   * both modes whenever T > LAG, and fill_finished = (A - P) / (S - P).
+   */
+
+  /** Letters in both copies of one genome, used to turn new changes per baby into a rate per letter. */
+  var LETTERS_PER_BABY = 6.4e9;
+  function muFromBaby(baby) { return baby / LETTERS_PER_BABY; }
+  function babyFromMu(mu) { return mu * LETTERS_PER_BABY; }
+
+  /** Finished (fixed) differences: at most 1.06% of the compared letters (CSAC 2005; M-010). */
+  var FIXED_MAX = 0.0106;
+  function finishedCount() { return FIXED_MAX * comparedLetters(); }
+  /** P: differences in today's count that have not finished spreading, 4.84 million. */
+  function unfinishedCount() { return OBSERVED.count - finishedCount(); }
+  /** LAG: generations the unfinished ones stand for, P / (2 mu L); 70,833 at 1.2e-8. */
+  function lag(mu) {
+    if (!(mu > 0)) throw new RangeError('mu must be > 0');
+    return unfinishedCount() / (2 * mu * comparedLetters());
+  }
+  /** Day and Athos's own lag: 4 x 10,000 generations for a change to finish (claim B6a; M-203). */
+  var DAY_LAG = 4 * 1e4;
+
+  /**
+   * The scene's jar. p: years, genYears, mu, Nanc, finished (bool), at (share of
+   * the time walked, 0..1, default 1). newEach and pending are per-lineage counts;
+   * ancestral, total and line are two-lineage counts.
+   */
+  function jar(p) {
+    var T = generations(p.years, p.genYears);
+    if (!(p.mu > 0) || !(p.Nanc >= 0)) throw new RangeError('mu must be > 0 and N_anc >= 0');
+    var u = p.at == null ? 1 : p.at;
+    var muL = p.mu * comparedLetters(), t = T * u, lagG = p.finished ? lag(p.mu) : 0;
+    var newEach = scoped(muL * Math.max(0, t - lagG), PER, 'new differences finished on one side');
+    var pending = scoped(muL * Math.min(t, lagG), PER, 'new differences not yet finished on one side');
+    var ancestral = scoped(4 * p.Nanc * muL, TWO, 'already varying in the ancestor (contested)');
+    var total = scoped(2 * newEach.value + ancestral.value, TWO, 'expected differences, both sides');
+    var line = scoped(p.finished ? finishedCount() : OBSERVED.count, TWO,
+      p.finished ? 'finished differences found today, at most' : 'differences found today');
+    return {
+      T: T, lag: lagG, perGeneration: muL,
+      newEach: newEach, pending: pending, ancestral: ancestral, total: total, line: line,
+      fill: compare(total, line), gap: line.value - total.value
+    };
+  }
+
+  /**
+   * Day's own comparison (review B4-04): his 4 x 10,000-generation lag taken off
+   * the prediction only, against all 35 million. 66.7% at 65,000 ancestors.
+   */
+  function dayComparison(p) {
+    var T = generations(p.years, p.genYears), muL = p.mu * comparedLetters();
+    var total = scoped(2 * muL * Math.max(0, T - DAY_LAG) + 4 * p.Nanc * muL, TWO, 'expected, less Day\'s lag');
+    var line = scoped(OBSERVED.count, TWO, 'differences found today');
+    return { total: total, line: line, fill: compare(total, line) };
+  }
+
+  /**
+   * "Make it work", critics' side: the one input that fills the jar exactly,
+   * the others held. what: 'Nanc' | 'years' | 'mu'. Exact in both modes (B4-01):
+   * the answer is the same with and without "finished only" while T > LAG.
+   */
+  function solveJar(p, what) {
+    var L = comparedLetters(), T = generations(p.years, p.genYears);
+    if (what === 'Nanc') {
+      var j = jar(Object.assign({}, p, { Nanc: 0 }));
+      return (j.line.value - j.total.value) / (4 * p.mu * L);
+    }
+    if (what === 'years') {
+      var inh = jar(p).ancestral.value, line = jar(p).line.value;
+      return ((line - inh) / (2 * p.mu * L) + (p.finished ? lag(p.mu) : 0)) * p.genYears;
+    }
+    if (what === 'mu') return OBSERVED.count / (L * (2 * T + 4 * p.Nanc));
+    throw new Error('solveJar: unknown input ' + what);
+  }
+
+  /** "Make it work", Day's side: the pace (Gf) or the years that fit p.required. */
+  function solveSequential(p, what) {
+    var T = generations(p.years, p.genYears);
+    if (what === 'Gf') return T / p.required;
+    if (what === 'years') return p.required * p.Gf * p.genYears;
+    throw new Error('solveSequential: unknown input ' + what);
+  }
+
   /** a.value / b.value, only when both have the same scope. */
   function compare(a, b) {
     if (!a || !b || !a.scope || !b.scope) throw new TypeError('compare() needs two scoped numbers');
@@ -119,13 +210,13 @@
       label: 'Ancestral population',
       contested: true,
       day: { value: 1e4, kind: 'contested', src: 'Day and Athos use 10,000, the modern human figure (Zenodo 22903977 p.3, claim B6a)' },
-      critics: { value: 1.32e5, kind: 'ours', src: "Our reading, not a critic's figure: the lower of Yoo 2025's two values, 132,000 for the human-chimp-gorilla ancestor (parameters.yaml population.Ne_ancestral_hc.yoo_2025_HCG). Critics say variation already in the ancestor counts (Mansfield, claim B6; Camestros, claim B6b) but give no ancestral size, and none has worked this term out from Yoo's numbers in print (claim B6a)" },
+      critics: { value: 6.5e4, kind: 'ours', src: "Our reading, not a critic's figure: Hobolth 2007's 65,000 (35,000 to 95,000) for the human-chimp ancestor, reproduced in the M-219 record (review B4-19). Critics say variation already in the ancestor counts (Mansfield, claim B6; Camestros, claim B6b) but give no ancestral size, and none has worked this term out from a study's numbers in print (claim B6a)" },
       alternatives: [
-        { value: 6.5e4, src: 'Hobolth 2007: 65,000 (35,000 to 95,000), reproduced in the M-219 record' },
-        { value: 1.32e5, src: 'Yoo 2025: 132,000, human-chimp-gorilla ancestor (population.Ne_ancestral_hc.yoo_2025_HCG)' },
-        { value: 1.98e5, src: 'Yoo 2025: 198,000, human-chimp-bonobo ancestor (population.Ne_ancestral_hc.yoo_2025_HCB)' }
+        { value: 6.5e4, src: 'Hobolth 2007: 65,000 (35,000 to 95,000), human-chimp ancestor, with its own split time (4.1 million years), reproduced in the M-219 record' },
+        { value: 1.32e5, src: 'Yoo 2025: 132,000, the human-chimp-gorilla ancestor, older and shared with gorillas (population.Ne_ancestral_hc.yoo_2025_HCG); 137,500 at this page\'s mutation rate' },
+        { value: 1.98e5, src: 'Yoo 2025: 198,000, the human-chimp-bonobo ancestor, our ancestor with chimps (population.Ne_ancestral_hc.yoo_2025_HCB); 206,000 at this page\'s mutation rate' }
       ],
-      note: "No agreed value. Yoo's figures were worked out with Yoo's own mutation rate, which the audit has not recorded, so they are not converted to the rate used here, and the direction of that error is unknown. Using them also mixes Yoo's population with Kong's rate and Day's 6.3 million years."
+      note: "No agreed value. Yoo's figures were worked out with Yoo's rate of 1.25e-8 per letter; at this page's 1.2e-8 they become 137,500 and 206,000 (x1.042, parameters.yaml population.Ne_ancestral_hc.yoo_2025_mu_rescaling; review B4-09). Hobolth's 65,000 comes with its own 4.1 million-year split, and its rate has not been checked. Using any of them mixes a study's population with Kong's rate and Day's 6.3 million years."
     },
     share: {
       label: 'Share that needed selection',
@@ -210,6 +301,18 @@
     INPUTS: INPUTS,
     OBSERVED: OBSERVED,
     comparedLetters: comparedLetters,
+    LETTERS_PER_BABY: LETTERS_PER_BABY,
+    muFromBaby: muFromBaby,
+    babyFromMu: babyFromMu,
+    FIXED_MAX: FIXED_MAX,
+    finishedCount: finishedCount,
+    unfinishedCount: unfinishedCount,
+    lag: lag,
+    DAY_LAG: DAY_LAG,
+    jar: jar,
+    dayComparison: dayComparison,
+    solveJar: solveJar,
+    solveSequential: solveSequential,
     preset: preset,
     fmt: fmt,
     pct: pct

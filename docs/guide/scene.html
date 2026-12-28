@@ -42,19 +42,20 @@ a.ml{color:#b9e0ff;font-size:.82rem;white-space:nowrap;pointer-events:auto}#lab 
 <input id="t" type="range" min="0" max="1000" value="0" aria-label="Time, from the split to today">
 <div id="dial"><label for="d" id="dl"></label><input id="d" type="range"><div id="chips"></div><p id="note"></p></div>
 <div id="lab"><div class="top"><span class="st">1. Pick a side</span><button class="tab" id="tabD" aria-pressed="true">Vox Day</button><button class="tab" id="tabC" aria-pressed="false">His critics</button><span class="st gap">2. Change the numbers</span><span class="st gap">3.</span><button id="run">▶ Run</button><button id="work">Make it work</button><span class="end"><button class="q" id="why" aria-expanded="false">What breaks?</button><button class="q" id="reset">Reset</button><button class="q" id="story">Back to story</button></span></div><div id="knobs"></div><div id="runs"></div></div>
+<script src="math.js"></script>
 <script>
 const $=i=>document.getElementById(i),c=$('c');let g=c.getContext('2d'),W,H,D;
 const lerp=(a,b,t)=>a+(b-a)*t,cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),sm=(a,b,v)=>{v=cl((v-a)/(b-a));return v*v*(3-2*v)};
 const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
-// ---- the numbers (same as docs/guide/math.js) ----
-const NEED=205e6,SEEN=35e6,L=SEEN/.0123;let YEARS,GEN,MU,T,perLine,goal=SEEN,BEAD=50000;
-const inherit=n=>4*n*MU*L;// Finishing (Day and Athos, "empty pipe", claim B6a; M-201, M-203): with 10,000 ancestors a neutral change takes about
+// ---- the numbers: every formula is in docs/guide/math.js (GuideMath), tested in math.test.mjs ----
+const GM=GuideMath,NEED=GM.INPUTS.required.day.value,SEEN=GM.OBSERVED.count,L=GM.comparedLetters(),MU0=GM.INPUTS.mu.day.value;let YEARS,GEN,MU,T,perLine,goal=SEEN,BEAD=50000;
+const cur=o=>({years:YEARS,genYears:GEN,mu:MU,Nanc:N,finished:fin,...o}),inherit=n=>GM.jar(cur({Nanc:n})).ancestral.value;// Finishing (Day and Athos, "empty pipe", claim B6a; M-201, M-203): with 10,000 ancestors a neutral change takes about
 // 4 x 10,000 generations to reach everyone; about 1 in 2 x 10,000 new ones ever does. Finished differences seen today: at most 1.06% of letters (CSAC 2005; M-010).
 // "Finished only" takes today's unfinished changes out of both the prediction and the line, using one number for both:
 // the 4.84 million that CSAC's 1.23% minus 1.06% puts in today's count (review B4-01). LAG = the generations a side whose changes have not finished.
-const SEENFIN=.0106*L,POLY=SEEN-SEENFIN,DAYLAG=4*1e4;let fin=false;const LAG=()=>POLY/(2*MU*L);// 70,833 at 1.2e-8 (Ne human + chimp about 35,400)
-const doneL=u=>MU*L*(fin?Math.max(0,T*u-LAG()):T*u),pendL=u=>fin?MU*L*Math.min(T*u,LAG()):0;
-function setTime(y,g,m){YEARS=y;GEN=g;MU=m;T=y/g;perLine=MU*L*T}setTime(6.3e6,25,1.2e-8);
+const SEENFIN=GM.finishedCount(),POLY=GM.unfinishedCount();let fin=false;const LAG=()=>GM.lag(MU);// 70,833 at 1.2e-8 (Ne human + chimp about 35,400)
+const doneL=u=>GM.jar(cur({at:u})).newEach.value,pendL=u=>GM.jar(cur({at:u})).pending.value;
+function setTime(y,g,m){YEARS=y;GEN=g;MU=m;T=GM.generations(y,g);perLine=GM.jar({years:y,genYears:g,mu:m,Nanc:0}).newEach.value}setTime(6.3e6,25,MU0);
 let mode='day',t=0,tv=0,z=0,zT=0,pace=1322,N=0,play=false,camBack=0,clock=0,last=0;
 const GOLD='#ffd27a',BLUE='#6fd0ff',PINK='#ff9ec4',GREEN='#a6e36e';
 function size(){D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;beads=[];fit()}
@@ -156,7 +157,7 @@ const yrs=v=>v>=1e12?(v/1e12).toFixed(1)+' trillion years':v>=1e9?Math.round(v/1
 function eraText(ago){return ago<2e4?'Today':ago>=1e6?yrs(ago)+' ago':(Math.round(ago/1e4)*1e4).toLocaleString('en-US')+' years ago'}
 function words(){const ago=YEARS*(1-tv);document.body.classList.toggle('lab',mode=='lab');$('lab').style.display=mode=='lab'?'block':'none';if(mode=='lab')return labWords(ago);$('era').textContent=mode=='pull'||mode=='crowd'?'':ago<2e4?'Today':ago>=1e6?yrs(ago)+' ago':(Math.round(ago/1e4)*1e4).toLocaleString('en-US')+' years ago';
  $('t').style.display=mode=='day'||mode=='chance'?'':'none';$('dial').style.display=(mode=='pull'&&z>.995)||mode=='crowd'?'block':'none';
- if(mode=='day'){const n=Math.floor(tv*190.62+.4);
+ if(mode=='day'){const n=Math.floor(tv*T/pace+.4);
   if(tv<.004)say('d0','',GOLD,'Is there enough time?','6.3 million years ago, one population of apes split in two. One side led to us. The other led to chimpanzees, who have been changing for just as long. Press start, or drag the DNA strand.',[['Start walking',()=>{play=true}],['Skip to free play',()=>openLab(),1]]);
   else if(tv<.996)say('d1','Part 1 of 4 · Vox Day says',GOLD,n+(n==1?' change':' changes'),'Each light is one DNA change that spread to every human ancestor alive. Day says one arrives about every 33,000 years, a pace taken from bacteria in a lab.');
   else say('d2','Part 1 of 4 · Vox Day says',GOLD,'191 changes','At this pace, that is all that fits. Day says our side needed 205 million.',[['Show me 205 million',()=>{mode='pull';z=0;zT=1;setDial()}]])}
@@ -180,7 +181,7 @@ const K={day:[{k:'pace',l:'Pace',a:0,b:1000,st:1,show:v=>paceT(v),hint:'Day: 1 p
   {k:'count',l:'Changes needed',seg:[['All 205 million',205e6],['Single letters 17.5 million',17.5e6]],hint:'Our side only. Both are Day’s figures.'}],
  crit:[lin('N','Ancestors',1000,200000,1000,v=>v.toLocaleString('en-US'),'Green beads. Not agreed. Day: 10,000. 2025 study: 198,000, 206,000 at our rate (132,000: with gorillas).'),lin('baby','New changes per baby',30,200,.1,v=>'about '+Math.round(v),'Sets blue and pink. One critic uses 75.')]};
 const TIME=[lin('years','Time since split',1e6,12e6,1e5,yrs,'Both sides: 6.3. Estimates run 5.5 to 8.'),lin('gen','Years per generation',15,35,.5,v=>String(v),'Both sides: 25.')];
-function apply(){const p=S[side];setTime(p.years,p.gen,side=='crit'?p.baby/6.4e9:1.2e-8);if(side=='day'){pace=p.pace;goal=p.count}else{N=p.N;goal=p.fin?SEENFIN:SEEN}fin=side=='crit'&&p.fin;BEAD=side=='day'?goal/700:50000}
+function apply(){const p=S[side];setTime(p.years,p.gen,side=='crit'?GM.muFromBaby(p.baby):MU0);if(side=='day'){pace=p.pace;goal=p.count}else{N=p.N;goal=p.fin?SEENFIN:SEEN}fin=side=='crit'&&p.fin;BEAD=side=='day'?goal/700:50000}
 function knobs(){const box=$('knobs');box.innerHTML='';for(const k of[...K[side],...TIME]){const d=document.createElement('div'),p=S[side];
   if(k.seg){d.innerHTML='<label><span>'+k.l+'</span></label><div class="seg"></div><small>'+k.hint+' '+ml(REF[k.k],'maths')+'</small>';k.seg.forEach(([l,v])=>{const b=document.createElement('button');b.textContent=l;b.className=p[k.k]==v?'':'q';b.setAttribute('aria-pressed',p[k.k]==v);b.onclick=()=>{p[k.k]=v;changed();knobs()};d.children[1].append(b)})}
   else{d.innerHTML='<label for="k'+k.k+'"><span>'+k.l+'</span><output></output></label><input type="range" id="k'+k.k+'" min="'+k.a+'" max="'+k.b+'" step="'+k.st+'"><small>'+k.hint+' '+ml(REF[k.k],'maths')+'</small>';const i=d.querySelector('input'),o=d.querySelector('output'),c1=side=='day'?GOLD:BLUE;i.value=k.from(p[k.k]);o.style.color=c1;i.style.accentColor=c1;o.textContent=k.show(p[k.k]);i.oninput=()=>{p[k.k]=k.to(+i.value);o.textContent=k.show(p[k.k]);changed()}}
@@ -193,17 +194,17 @@ function result(){return side=='day'?T/pace:2*doneL(1)+inherit(N)}
 function verdict(v){const f=v/goal,d=side=='day',pc=Math.round(f*100)+'%';
  return d?'fit in the time. Day says '+M(goal)+' were needed'+(f>=.93?', so that is enough.':f<.1?': '+M(+(1/f).toPrecision(2))+' times too few.':', so '+pc+' fit.'):(fin?'expected to have finished. We find at most '+M(goal)+' finished ones':'expected. We find '+M(goal))+(f<.93?', so this gives '+pc+'.':f<1.07?'. That matches, but only with these numbers, so it is not proof.':', so this is too many: '+pc+'.')}
 const DAY='<b style="color:'+GOLD+'">',CR='<b style="color:'+BLUE+'">',LIM='<small>This counts changes. It can’t show whether humans would evolve.</small>',
-ARG={day:()=>'<p>'+DAY+'Day says:</b> 1,322 was measured in a real experiment: bacteria with huge populations, short lives and strong selection. That is a best case, so humans should be slower, not faster. '+ml('M-103')+' '+ml('M-713')+'</p><p>'+CR+'Critics reply:</b> most changes are neutral and spread at the rate they arise, about '+Math.round(1.2e-8*L)+' a generation here, not one per 1,322. Humans get about 94,000 times more new mutations per generation than the bacteria, and sex lets many changes spread at once. The audit rates this contested. '+ml('M-212')+'</p>'+LIM,
+ARG={day:()=>'<p>'+DAY+'Day says:</b> 1,322 was measured in a real experiment: bacteria with huge populations, short lives and strong selection. That is a best case, so humans should be slower, not faster. '+ml('M-103')+' '+ml('M-713')+'</p><p>'+CR+'Critics reply:</b> most changes are neutral and spread at the rate they arise, about '+Math.round(MU0*L)+' a generation here, not one per 1,322. Humans get about 94,000 times more new mutations per generation than the bacteria, and sex lets many changes spread at once. The audit rates this contested. '+ml('M-212')+'</p>'+LIM,
 // Live at the current knobs (review B4-04): Day's own comparison takes his 4 x 10,000-generation lag off the prediction only;
 // the critics' like-for-like one takes today's unfinished 4.84 million off both, so the gap in differences is unchanged.
-crit:()=>{const all=2*MU*L*T+inherit(N),day=(2*MU*L*Math.max(0,T-DAYLAG)+inherit(N))/SEEN,fn=(2*MU*L*Math.max(0,T-LAG())+inherit(N))/SEENFIN,gap=SEEN-all,pc=v=>Math.round(v*100)+'%';
+crit:()=>{const e=GM.jar(cur({finished:false})),day=GM.dayComparison(cur()).fill,fn=GM.jar(cur({finished:true})).fill,gap=e.gap,pc=v=>Math.round(v*100)+'%';
  return '<p>'+CR+'Critics say:</b> most changes spread by luck, many at once, on both sides. Some are older than the split.</p><p>'+DAY+'Day replies:</b> many would not finish spreading in time. Take them out and the jar fills '+pc(day)+' ('+N.toLocaleString('en-US')+' ancestors).</p><p>'+CR+'Critics reply:</b> today’s 35 million has unfinished ones too. Take them out of both (“Finished only”): the '+(gap>=0?'gap':'excess')+' stays '+M(Math.abs(gap))+', the jar fills '+pc(fn)+'. '+ml('M-201')+'</p>'+LIM}};
 // ---- make it work: solve one input so the jar fills, and declare whose numbers that breaks, before and after the run ----
 let way='',wayI={day:-1,crit:-1},view='';
-function ways(){let k=DEF.crit;const d=DEF.day,T0=d.years/d.gen;
- if(side=='day'){const c=205e6,o=17.5e6;return[['a much faster pace',{...d,count:c,pace:T0/c}],['count single letters only, and a faster pace',{...d,count:o,pace:T0/o}],['Day’s pace, but more time',{...d,count:c,years:c*d.pace*d.gen}]]}
+function ways(){let k=DEF.crit;const d=DEF.day;
+ if(side=='day'){const[c,o]=GM.INPUTS.required.choices.map(q=>q.value),q=(n,w)=>GM.solveSequential({years:d.years,genYears:d.gen,Gf:d.pace,required:n},w);return[['a much faster pace',{...d,count:c,pace:q(c,'Gf')}],['count single letters only, and a faster pace',{...d,count:o,pace:q(o,'Gf')}],['Day’s pace, but more time',{...d,count:c,years:q(c,'years')}]]}
  // The lag uses the default rate. Finished only takes the same 4.84 million off both sides, so each way gives the same answer in both modes.
- const f=S.crit.fin,G=f?SEENFIN:SEEN,m=k.baby/6.4e9,lag=f?POLY/(2*m*L):0,line=m*L*(T0-lag),inh=4*k.N*m*L;k={...k,fin:f};return[['more ancestors (the number that fills the jar, not a measured one)',{...k,N:Math.round((G-2*line)/(4*m*L)/1e3)*1e3}],['more time',{...k,years:((G-inh)/(2*m*L)+lag)*k.gen}],['faster mutation',{...k,baby:k.baby*SEEN/(2*m*L*T0+inh)}],['each number at its published limit: Hobolth’s upper 95,000 ancestors and Langergraber’s 8 million years',{...k,years:8e6,N:95e3}]]}
+ const f=S.crit.fin,J={years:k.years,genYears:k.gen,mu:GM.muFromBaby(k.baby),Nanc:k.N,finished:f};k={...k,fin:f};return[['more ancestors (the number that fills the jar, not a measured one)',{...k,N:Math.round(GM.solveJar(J,'Nanc')/1e3)*1e3}],['more time',{...k,years:GM.solveJar(J,'years')}],['faster mutation',{...k,baby:GM.babyFromMu(GM.solveJar(J,'mu'))}],['each number at its published limit: Hobolth’s upper 95,000 ancestors and Langergraber’s 8 million years',{...k,years:8e6,N:95e3}]]}
 function makeWork(){const w=ways(),i=wayI[side]=(wayI[side]+1)%w.length;S[side]={...w[i][1]};go();way='Way '+(i+1)+' of '+w.length+': '+w[i][0]}
 const same=(a,b)=>Math.abs(a/b-1)<.04,times=x=>x>=1e6?M(+x.toPrecision(2)):x>=10?Math.round(+x.toPrecision(2)).toLocaleString('en-US'):x.toFixed(1).replace('.0','');
 // Every number links to its object on the audit's maths tree (docs/research/math/tree.html).
@@ -225,7 +226,7 @@ function check(){const p=S[side],D0=[],C0=[],P0=[],n=v=>Math.round(v).toLocaleSt
  if(!same(p.gen,25)){D0.push('uses 25 years per generation');C0.push('use 25 years per generation')}
  if(p.years<5.5e6||p.years>8e6)P0.push('put the split 5.5 to 8 million years ago'+(p.years>13.8e9?'. This is '+times(p.years/13.8e9)+' times the age of the universe':''));
  if(side=='crit'){if(p.N<35e3||p.N>206e3)P0.push('put ancestors at 35,000 to 206,000 (198,000 as printed)');if(p.baby<64||p.baby>90)P0.push('put new changes per baby at about 64 to 90')}
- else if(1/p.pace>1.04*1.2e-8*L)P0.push('imply about '+Math.round(1.2e-8*L)+' chance single-letter changes per generation on our side; this needs '+n(1/p.pace));
+ else if(1/p.pace>1.04*MU0*L)P0.push('imply about '+Math.round(MU0*L)+' chance single-letter changes per generation on our side; this needs '+n(1/p.pace));
  const v=result()/goal,row=(who,a,ok)=>'<p><span class="'+(a.length?'no':'ok')+'">'+(a.length?'✘ ':'✔ ')+'</span>'+who+' '+(a.length?a.join('; ')+'.':ok)+'</p>';
  return '<h2>'+(way?way+'. ':'')+(v>=.93&&v<1.07?'It fills the jar. Whose numbers does it break?':'Whose numbers does this break?')+'</h2>'+row(DAY+'Day</b>',D0,'agrees with these numbers.')+row(CR+'Critics</b>',C0,'have none of their numbers broken.')+row('<b>Published studies</b>',P0,side=='day'?'allow this much time. They measure no human pace from bacteria: that is the dispute.':'allow each number, but they come from different studies.')}
 function go(sd){document.body.classList.remove('why');way='';view='';side=sd||side;apply();knobs();beads=[];t=tv=0;play=true;fresh=true}
@@ -241,7 +242,7 @@ let argK='';function labWords(ago){$('t').style.display=$('dial').style.display=
  if(done&&fresh&&!play&&!holding&&clock-chg>.7)record()}
 let holding=false;$('knobs').addEventListener('pointerdown',()=>holding=true);addEventListener('pointerup',()=>holding=false);addEventListener('pointercancel',()=>holding=false);
 function openLab(){mode='lab';key='';go('day')}
-function startStory(){mode='day';key='';play=false;t=tv=0;$('t').value=0;pace=1322;goal=SEEN;fin=false;BEAD=50000;setTime(6.3e6,25,1.2e-8);beads=[]}
+function startStory(){mode='day';key='';play=false;t=tv=0;$('t').value=0;pace=1322;goal=SEEN;fin=false;BEAD=50000;setTime(6.3e6,25,MU0);beads=[]}
 $('tabD').onclick=()=>go('day');$('tabC').onclick=()=>go('crit');$('run').onclick=()=>{const w=way;go();way=w};$('work').onclick=makeWork;$('reset').onclick=()=>{S[side]={...DEF[side]};go()};$('story').onclick=startStory;$('why').onclick=()=>$('why').setAttribute('aria-expanded',document.body.classList.toggle('why'));
 $('t').oninput=e=>{play=false;t=e.target.value/1000};
 let drag=null;c.onpointerdown=e=>{if(mode!='pull'&&mode!='crowd'){drag=[e.clientX,t];play=false;c.setPointerCapture(e.pointerId)}};c.onpointermove=e=>{if(drag){t=cl(drag[1]+(e.clientX-drag[0])/W);$('t').value=t*1000}};c.onpointerup=()=>drag=null;

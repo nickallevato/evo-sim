@@ -129,3 +129,154 @@ test('number formatting', () => {
   assert.equal(M.pct(1), '100%');
   assert.equal(M.pct(0.02), '2%');
 });
+
+// ---- The walk-through scene (scene.html). Figures checked in FIX-BUILD-4 (research/checks/results/FIX-BUILD-4.md)
+// and REVIEW-BUILD-4-combined.md (B4-..). Scene defaults: 6.3 My, 25 years, 76.8 per baby, 65,000 ancestors.
+const S = (o = {}) => ({ years: 6.3e6, genYears: 25, mu: M.muFromBaby(76.8), Nanc: 65e3, finished: false, ...o });
+const BOTH = [false, true];
+const pc0 = (x) => Math.round(x * 100) + '%';
+const sceneM = (v) => (v >= 1e6 ? (v / 1e6).toFixed(1).replace('.0', '') + ' million' : Math.round(v).toLocaleString('en-US'));
+
+test('scene rate: 76.8 per baby over 6.4 billion letters is 1.2e-8, 34 per generation on 2.85 billion', () => {
+  near(M.muFromBaby(76.8), 1.2e-8);
+  near(M.babyFromMu(1.2e-8), 76.8);
+  assert.equal(Math.round(M.jar(S()).perGeneration), 34); // "about 34 a generation" (B4-16)
+});
+
+test('the line: 35 million found today, at most 30.2 million finished, 4.84 million unfinished (CSAC 2005; FIX-BUILD-4 §2)', () => {
+  near(M.finishedCount(), 0.0106 * M.comparedLetters());
+  near(M.unfinishedCount(), 35e6 - 0.0106 * 35e6 / 0.0123);
+  assert.equal(sceneM(M.unfinishedCount()), '4.8 million');
+  assert.equal(sceneM(M.jar(S({ finished: true })).line.value), '30.2 million');
+  assert.equal(M.jar(S()).line.value, 35e6);
+});
+
+test('LAG = P / (2 mu L) is 70,833 generations at 1.2e-8 (B4-01)', () => {
+  assert.equal(Math.round(M.lag(1.2e-8)), 70833);
+  assert.equal(M.jar(S()).lag, 0);
+  near(M.jar(S({ finished: true })).lag, M.lag(1.2e-8));
+});
+
+test('scene default, every difference: 26.1 million expected, 75% of 35 million; story Part 3 gives 17.2 million by chance', () => {
+  const j = M.jar(S());
+  assert.equal(sceneM(j.total.value), '26.1 million');
+  assert.equal(pc0(j.fill), '75%');
+  assert.equal(sceneM(2 * j.newEach.value), '17.2 million'); // Part 3, "Chance alone gives 17.2 million"
+  assert.equal(sceneM(j.ancestral.value), '8.9 million');
+});
+
+test('finished only at 65,000: 21.3 million, 70.5% (B4-01; FIX-BUILD-4 §1, §2)', () => {
+  const j = M.jar(S({ finished: true }));
+  assert.equal(sceneM(j.total.value), '21.3 million');
+  assert.equal((j.fill * 100).toFixed(1), '70.5');
+  assert.equal(pc0(j.fill), '70%');
+  assert.equal(sceneM(2 * j.pending.value), '4.8 million'); // "◌ 4.8 million unfinished"
+});
+
+test('finished-only fills at 10,000 / 65,000 / 132,000 / 198,000 ancestors: 45.5 / 70.5 / 100.8 / 130.7% (FIX-BUILD-4 §2)', () => {
+  const got = [1e4, 65e3, 132e3, 198e3].map((n) => (M.jar(S({ Nanc: n, finished: true })).fill * 100).toFixed(1));
+  assert.deepEqual(got, ['45.5', '70.5', '100.8', '130.7']);
+  assert.equal((M.jar(S({ Nanc: 206e3, finished: true })).fill * 100).toFixed(1), '134.3'); // converted Yoo
+});
+
+test('identity: the bead gap is the same in both modes, and fill_finished = (A - P) / (S - P) (FIX-BUILD-4 §2)', () => {
+  for (const n of [1e4, 65e3, 132e3, 198e3]) {
+    for (const years of [5.5e6, 6.3e6, 8e6]) {
+      const a = M.jar(S({ Nanc: n, years })), f = M.jar(S({ Nanc: n, years, finished: true }));
+      near(f.gap, a.gap, 1e-12);
+      const P = M.unfinishedCount();
+      near(f.fill, (a.total.value - P) / (35e6 - P));
+    }
+  }
+  assert.equal(sceneM(M.jar(S()).gap), '8.9 million'); // "the gap stays 8.9 million" (B4-04)
+});
+
+test("Day's own comparison: his 4 x 10,000 lag off the prediction only gives 67% (66.7%) at 65,000 (B4-04)", () => {
+  assert.equal(M.DAY_LAG, 40000);
+  const d = M.dayComparison(S());
+  assert.equal((d.fill * 100).toFixed(1), '66.7');
+  assert.equal(pc0(d.fill), '67%');
+  assert.equal(d.total.scope, M.TWO);
+});
+
+test('the jar during the walk: new and unfinished parts add to the whole at every point', () => {
+  for (const fin of BOTH) {
+    for (const at of [0, 0.1, 0.25, 0.5, 1]) {
+      const j = M.jar(S({ finished: fin, at }));
+      near(j.newEach.value + j.pending.value, j.perGeneration * j.T * at);
+    }
+  }
+  near(M.jar(S({ finished: true, at: 0.2 })).newEach.value, 0); // 50,400 generations < LAG: nothing finished yet
+});
+
+test('Make it work, critics, way 1: 130,000 ancestors fill the jar in both modes (B4-01; FIX-BUILD-4 §1)', () => {
+  for (const finished of BOTH) {
+    const n = M.solveJar(S({ finished }), 'Nanc');
+    assert.equal(Math.round(n / 1e3) * 1e3, 130000);
+    near(M.jar(S({ finished, Nanc: n })).fill, 1);
+  }
+});
+
+test('Make it work, critics, way 2: the same longer time fills the jar in both modes, 9.6 million years', () => {
+  const y = BOTH.map((finished) => M.solveJar(S({ finished }), 'years'));
+  near(y[0], y[1]);
+  assert.equal((y[0] / 1e6).toFixed(1), '9.6');
+  for (const finished of BOTH) near(M.jar(S({ finished, years: y[0] })).fill, 1);
+});
+
+test('Make it work, critics, way 3: faster mutation, 103 per baby in both modes (B4-01; FIX-BUILD-4 §1)', () => {
+  for (const finished of BOTH) {
+    const mu = M.solveJar(S({ finished }), 'mu');
+    assert.equal(M.babyFromMu(mu).toFixed(0), '103');
+    near(M.jar(S({ finished, mu })).fill, 1);
+  }
+});
+
+test("Make it work, critics, way 4: published limits (95,000 ancestors, 8 million years) give 99.5% and 99.4% (B4-23; FIX-BUILD-4 §1)", () => {
+  const f = BOTH.map((finished) => (M.jar(S({ finished, years: 8e6, Nanc: 95e3 })).fill * 100).toFixed(1));
+  assert.deepEqual(f, ['99.5', '99.4']);
+});
+
+test("Day side, scene default: 191 changes at 1 per 1,322 generations against 205 million (Q14, Q18)", () => {
+  const r = M.sequential({ years: 6.3e6, genYears: 25, Gf: 1322, required: 205e6 });
+  assert.equal(Math.round(r.fits.value), 191);
+  assert.equal(Math.floor(r.fits.value + 0.4), 191); // story Part 1 at the end of the walk
+  assert.equal(M.INPUTS.Gf.day.value, 1322);
+  assert.equal(M.INPUTS.required.day.value, 205e6);
+});
+
+test('Make it work, Day side: the pace or the time that fits each count', () => {
+  const d = { years: 6.3e6, genYears: 25, Gf: 1322 };
+  const pace = M.solveSequential({ ...d, required: 205e6 }, 'Gf');
+  assert.equal(Math.round(1 / pace), 813); // "this needs 813" per generation (B4-05)
+  near(M.sequential({ ...d, Gf: pace, required: 205e6 }).ratio, 1);
+  assert.equal(Math.round(1 / M.solveSequential({ ...d, required: 17.5e6 }, 'Gf')), 69);
+  const years = M.solveSequential({ ...d, required: 205e6 }, 'years');
+  assert.equal((years / 1e12).toFixed(1), '6.8'); // 6.8 trillion years
+  near(M.sequential({ ...d, years, required: 205e6 }).ratio, 1);
+});
+
+test('the scene default ancestors is 65,000 (Hobolth); 132,000 is named as the gorilla ancestor; Yoo converted x1.042 (B4-09, B4-19)', () => {
+  assert.equal(M.INPUTS.Nanc.critics.value, 6.5e4);
+  assert.ok(M.INPUTS.Nanc.alternatives[1].src.includes('gorilla'));
+  assert.ok(M.INPUTS.Nanc.note.includes('137,500') && M.INPUTS.Nanc.note.includes('206,000'));
+  assert.ok(!M.INPUTS.Nanc.note.includes('has not recorded'));
+  assert.equal(Math.round(1.32e5 * 1.042 / 500) * 500, 137500);
+  assert.equal(Math.round(1.98e5 * 1.042 / 1000) * 1000, 206000);
+});
+
+test('scene counts keep their scope: one side is per-lineage, the jar and its line are two-lineage', () => {
+  const j = M.jar(S({ finished: true }));
+  for (const x of [j.newEach, j.pending]) assert.equal(x.scope, M.PER);
+  for (const x of [j.ancestral, j.total, j.line]) assert.equal(x.scope, M.TWO);
+  assert.throws(() => M.compare(j.newEach, j.line), /scope mismatch/);
+  assert.throws(() => M.solveJar(S(), 'C'), /unknown input/);
+});
+
+test('the key under the headline: parts are shares of the line and add up to it (B4-02, B4-20)', () => {
+  const f = M.jar(S({ finished: true })), share = (v) => ((v / f.line.value) * 100).toFixed(1);
+  assert.deepEqual([share(f.ancestral.value), share(f.newEach.value)], ['29.4', '20.5']); // 29.4 + 20.5 + 20.5 beside 70%
+  const a = M.jar(S()), r = (v) => Math.round((v / a.line.value) * 100);
+  assert.deepEqual([r(a.ancestral.value), r(a.newEach.value)], [25, 25]); // 25 + 25 + 25 = 75%
+  assert.equal(r(a.ancestral.value) + 2 * r(a.newEach.value), r(a.total.value));
+});
