@@ -7,7 +7,7 @@
 ### Can evolution make enough mutations fix in the available time?
 **An open, numerical audit of Vox Day's *Probability Zero* / MITTENS argument and of his critics, as the groundwork for a simulator you can tune yourself.**
 
-![phase](https://img.shields.io/badge/phase-research%20(R4%20of%205)-orange)
+![phase](https://img.shields.io/badge/phase-build%20(interactive%20guide)-orange)
 ![claims](https://img.shields.io/badge/claims%20mapped-234-blue)
 ![checks](https://img.shields.io/badge/checks%20run-57%20(10%20demonstrably%20blind)-blue)
 ![reviews](https://img.shields.io/badge/reviews-same--model%2C%20not%20blind-critical)
@@ -20,7 +20,26 @@
 
 > **Caveat first:** this is an AI-run audit with no independent human review yet. See [Known gaps](#known-gaps-stated-up-front) before relying on any tally.
 >
-> **New here?** Read the whole story at your level: **[ELI5](docs/explain/eli5/README.md)** · **[ELI8](docs/explain/eli8/README.md)** · **[ELI10](docs/explain/eli10/README.md)** · **[ELI12](docs/explain/eli12/README.md)** · **[ELI18](docs/explain/eli18/README.md)**
+> **New here?** Walk through it in the **[interactive guide](#walk-through-the-guide)**, or read the whole story at your level: **[ELI5](docs/explain/eli5/README.md)** · **[ELI8](docs/explain/eli8/README.md)** · **[ELI10](docs/explain/eli10/README.md)** · **[ELI12](docs/explain/eli12/README.md)** · **[ELI18](docs/explain/eli18/README.md)**
+
+## Walk through the guide
+
+**[Is there enough time?](https://nickallevato.github.io/evo-sim/guide/scene.html)** is a museum-style scene, not a chart. You walk our ancestors from the human–chimp split 6.3 million years ago to today and watch each side's numbers play out in the picture. Drag the DNA strand at the bottom to move through time. ([source](docs/guide/scene.html); a rough draft, still being finished)
+
+<p align="center"><a href="https://nickallevato.github.io/evo-sim/guide/scene.html"><img src="docs/img/guide/scene-walk.png" alt="The guide scene 3.8 million years ago: upright ancestors climb a hill at dusk; each gold light on the path is one DNA change that spread to everyone; chimpanzees walk the lower forest path" width="820"></a></p>
+
+The story has four parts:
+
+1. **Vox Day's pace.** Each gold light is one change that spread to every human ancestor. At Day's rate of one per 1,322 generations (about 33,000 years, measured in lab bacteria), 191 fit in the time.
+2. **The gap.** The camera pulls back to show his 205 million needed changes at true scale, one dot each, next to the 191 that fit.
+3. **His critics.** Changes don't wait in line. Neutral changes spread by chance on both sides at once, and a jar fills with beads. Chance alone gives 17.2 million of the 35 million single-letter differences we find today.
+4. **The number nobody agrees on.** The ancestors' DNA already varied, and both sides carried some of that variation away (the green beads). Choose how many ancestors there were and the jar falls short, fits or overflows.
+
+<p align="center"><a href="https://nickallevato.github.io/evo-sim/guide/scene.html"><img src="docs/img/guide/scene-free-play.png" alt="Free play: pick Vox Day or his critics, change the pace, the changes needed, the time since the split and the years per generation, then run it and watch the jar fill toward the 205 million line" width="820"></a></p>
+
+**Then run it yourself.** In free play you pick a side, change the numbers (pace, changes needed, time since the split, years per generation) and run it again. **Make it work** steps through the ways that side's numbers could be made to fit, and **What breaks?** says which published figure each way has to give up. **Both arguments** puts each side's case next to the other's, and every control links to its entry in the audit's [maths tree](docs/research/math/tree.html). Unsettled maths is shown as contested, with both sides' values.
+
+The guide is what this project now builds ([build list](docs/research/BUILD-LIST.md)). The audit below is its source material.
 
 ## Known gaps, stated up front
 
