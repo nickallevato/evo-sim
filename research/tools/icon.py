@@ -1,69 +1,65 @@
-"""Render the evo-sim icon: a double helix flowing into a cross that acts as a zipper,
-splitting it into two lineages (orange, blue) under an audit lens.
-Writes docs/img/icon.svg (static) and docs/img/icon-animated.svg (3 s seamless loop).
+"""Render the evo-sim icon: a stopwatch whose hand is a strand of DNA (is there enough time?).
+Writes three files to docs/img/:
+  icon.svg           the still icon, for 64 px and up
+  icon-small.svg     a bolder cut for 48 px and below
+  icon-animated.svg  the hand sweeps the dial once per 6 s and twists once per 3 s; the button clicks each lap.
+                     Readers who ask for reduced motion get the still icon.
     research/.venv/bin/python -I research/tools/icon.py
 """
 import math, os
-OR, BL, WH, LN = "#f59e0b", "#3b82f6", "#f8fafc", "#e2e8f0"
-CX = 110
+INK, CREAM, OR, BL = "#17150F", "#F7F4EE", "#FFB02E", "#4C9BFF"
+CX, TILT, LAP, TWIST = 50, 38, 6, 3
+K, N = 24, 20                                                # keyframes per twist, line segments per strand
 
-def frame(inner):
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0b1120"/></linearGradient>
-<clipPath id="lens"><circle cx="110" cy="110" r="59"/></clipPath></defs>
-<rect width="256" height="256" rx="56" fill="url(#bg)"/>
-<circle cx="110" cy="110" r="66" fill="#0f172a"/>
-<g clip-path="url(#lens)" stroke-linecap="round" stroke-linejoin="round" fill="none">{inner}</g>
-<circle cx="110" cy="110" r="66" fill="none" stroke="{LN}" stroke-width="14"/>
-<path d="M160 160 L206 206" stroke="{LN}" stroke-width="24" stroke-linecap="round"/></svg>'''
+def strand(side, ph, y0, y1, amp, lo=0.0, hi=1.0):
+    """Half a turn of helix, from fraction lo to hi of its length; side is +1 (blue) or -1 (orange)."""
+    ts = [lo + (hi - lo) * i / N for i in range(N + 1)]
+    return "M" + " L".join(f"{CX + side * amp * math.cos(math.pi * t + ph):.2f},{y0 + (y1 - y0) * t:.2f}" for t in ts)
 
-def smooth(x):
-    x = min(1, max(0, x)); return x * x * (3 - 2 * x)
+def tile(inner, scale, head=""):
+    return (f'<svg role="img" aria-label="evo-sim icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><title>evo-sim</title>{head}'
+            f'<rect width="100" height="100" rx="22.6" fill="{INK}"/><g transform="translate(50 50) scale({scale}) translate(-50 -50)">{inner}</g></svg>')
 
-def build(P, K=30, dur=3.0):
-    TIP, BAR, LAM, AMP, S, LOPEN, UNR, W = P["tip"], P["bar"], P["lam"], P["amp"], P["spread"], P["lopen"], P["unravel"], P["w"]
-    ys = [20 + i * 1.5 for i in range(121)]                      # 20..200
-    def strands(tau):
-        A, B = [], []
-        for y in ys:
-            ph = 2 * math.pi * (y / LAM - tau)                    # pattern travels down one wavelength per loop
-            o = smooth((y - TIP) / LOPEN)
-            a = AMP * (1 - UNR * o)
-            sp = S * o + P.get("drift", 0) * max(0, y - TIP - LOPEN)
-            A.append((CX + a * math.sin(ph) - sp, y)); B.append((CX - a * math.sin(ph) + sp, y))
-        return A, B
-    def rungs(tau):
-        out = []
-        for n in range(-2, 14):
-            y = LAM * (0.125 + n / 4) + LAM * tau
-            ph = 2 * math.pi * (y / LAM - tau); x = AMP * math.sin(ph)
-            vis = 0.85 if y < TIP - 4 else 0.0
-            out.append((f"M{CX + x:.1f} {y:.1f} L{CX - x:.1f} {y:.1f}", vis))
-        return out
-    d = lambda pts: "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in pts)
-    taus = [k / K for k in range(K + 1)]
-    fr = [strands(t) for t in taus]; rg = [rungs(t) for t in taus]
-    kt = ";".join(f"{i / K:.4f}" for i in range(K + 1))
-    an = lambda attr, vals: f'<animate attributeName="{attr}" dur="{dur}s" repeatCount="indefinite" calcMode="linear" keyTimes="{kt}" values="{";".join(vals)}"/>'
-    g = []
-    for j in range(len(rg[0])):
-        g.append(f'<path d="{rg[0][j][0]}" stroke="{WH}" stroke-width="3" opacity="{rg[0][j][1]}">{an("d", [r[j][0] for r in rg])}{an("opacity", [str(r[j][1]) for r in rg])}</path>')
-    for k, col in ((1, BL), (0, OR)):
-        g.append(f'<path d="{d(fr[0][k])}" stroke="{col}" stroke-width="{W}">{an("d", [d(f[k]) for f in fr])}</path>')
-    hw = P["arm"]
-    # the cross, drawn over the strands; its upper tip is a wedge (the zipper slider)
-    cross = (f'<path d="M{CX} {TIP + 10} V200" stroke="{WH}" stroke-width="14" stroke-linecap="butt"/>'
-             f'<path d="M{CX - 7} {TIP + 11} L{CX} {TIP - 3} L{CX + 7} {TIP + 11} Z" fill="{WH}" stroke="{WH}" stroke-width="2"/>'
-             f'<path d="M{CX - hw} {BAR} H{CX + hw}" stroke="{WH}" stroke-width="14"/>')
-    animated = frame("".join(g) + cross)
-    static = frame("".join(f'<path d="{r[0]}" stroke="{WH}" stroke-width="3" opacity="{r[1]}"/>' for r in rg[0])
-                   + "".join(f'<path d="{d(fr[0][k])}" stroke="{c}" stroke-width="{W}"/>' for k, c in ((1, BL), (0, OR))) + cross)
-    return animated, static
+def line(d, c, w, extra="", cap="round"):
+    return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="{cap}" stroke-linejoin="round">{extra}</path>'
 
-P = dict(tip=92, bar=118, lam=36, amp=12, spread=30, lopen=22, unravel=0.3, w=8, arm=28, drift=0.9)  # "J · Wide peel"
+def watch(crown, button, cy, ring, hand, click=""):
+    x, y, w, h, r = crown
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{CREAM}">{click}</rect>' + line(button[0], CREAM, button[1])
+            + f'<circle cx="{CX}" cy="{cy}" r="34" fill="none" stroke="{CREAM}" stroke-width="{ring}"/>' + hand)
+
+def still_hand(cy, y0, y1, amp, w, rungs):
+    bars = "".join(line(f"M{CX - q},{y} H{CX + q}", CREAM, 3.4, cap="butt") for y, q in rungs)
+    return f'<g transform="rotate({TILT} {CX} {cy})">{bars}{line(strand(-1, 0, y0, y1, amp), OR, w)}{line(strand(1, 0, y0, y1, amp), BL, w)}</g>'
+
+def moving_hand(cy, y0, y1, amp, w, rungs):
+    pi = math.pi
+    near = lambda f: (0, (pi - f) / pi) if f <= pi else ((2 * pi - f) / pi, 1)    # the part of the blue strand nearer to us
+    fr = []
+    for i in range(K + 1):
+        f = 2 * pi * i / K; fr.append((i / K, f, near(f)))
+        if i == K // 2: fr.append((i / K, f, (1, 1)))        # listed twice: the near part jumps from one tip to the other
+    times = ";".join(f"{t:.4f}" for t, _, _ in fr)
+    def moving(ds, c, width, cap="round"):
+        return line(ds[0], c, width, f'<animate attributeName="d" dur="{TWIST}s" repeatCount="indefinite" keyTimes="{times}" values="{";".join(ds)}"/>', cap)
+    def rung(y):
+        q = lambda f: amp * math.cos(pi * (y - y0) / (y1 - y0) + f)
+        return moving([f"M{CX - q(f):.2f},{y:.2f} L{CX + q(f):.2f},{y:.2f}" for _, f, _ in fr], CREAM, 3.4, "butt")
+    parts = "".join(rung(y) for y in (rungs[0][0], (y0 + y1) / 2, rungs[1][0]))
+    parts += moving([strand(1, f, y0, y1, amp) for _, f, _ in fr], BL, w)
+    parts += moving([strand(-1, f, y0, y1, amp) for _, f, _ in fr], OR, w)
+    parts += moving([strand(1, f, y0, y1, amp, *n) for _, f, n in fr], BL, w)
+    turn = f'<animateTransform attributeName="transform" type="rotate" from="{TILT} {CX} {cy}" to="{TILT + 360} {CX} {cy}" dur="{LAP}s" repeatCount="indefinite"/>'
+    return f'<g transform="rotate({TILT} {CX} {cy})">{turn}{parts}</g>'
+
+HAND = (55, 33, 77, 9.5, 7.5, [(38, 7.5), (72, 7.5)])
+BODY = ((43, 2, 14, 14, 3), ("M79,24 L86,17", 8.5), 55, 9)
+CLICK = f'<animate attributeName="y" dur="{LAP}s" repeatCount="indefinite" keyTimes="0;0.02;0.05;1" values="2;6;2;2"/>'
+STYLE = "<style>.still{display:none}@media (prefers-reduced-motion:reduce){.still{display:inline}.moving{display:none}}</style>"
+still = watch(*BODY, still_hand(*HAND))
+small = watch((42, 1, 16, 17, 2), ("M80,24 L87,17", 11), 56, 10.5, still_hand(56, 37, 75, 10.5, 10, []))
+both = f'<g class="still">{still}</g><g class="moving">{watch(*BODY, moving_hand(*HAND), CLICK)}</g>'
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "docs", "img")
-animated, static = build(P)
-for name, svg in (("icon.svg", static), ("icon-animated.svg", animated)):
-    svg = svg.replace("<svg ", '<svg role="img" aria-label="evo-sim icon" ', 1).replace("<defs>", "<title>evo-sim</title><defs>", 1)
-    open(os.path.join(OUT, name), "w").write(svg)
-print("wrote icon.svg, icon-animated.svg")
+for name, svg in (("icon.svg", tile(still, 0.7397)), ("icon-small.svg", tile(small, 0.7823)), ("icon-animated.svg", tile(both, 0.7397, STYLE))):
+    open(os.path.join(OUT, name), "w").write(svg + "\n")
+print("wrote icon.svg, icon-small.svg, icon-animated.svg")
