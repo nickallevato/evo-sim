@@ -3902,3 +3902,16 @@ objects:
   blocked_on: "a held study counting breed-differentiating variants in a breed formed in the last ~200 years, with their age or origin (new in the window against standing in the ancestral population); none is held"
   family: none
   note: 'added 2026-12-28 by the weekly judge-arguments run (D-75, EVOA-171) for AR-852406 and AR-d2d804; map only, nothing computed. Dedup: no object mentions breeding or breeds; M-202 is the start state of the human-chimp ancestral pipeline (standing variation at a split), and M-103 is whether the LTEE rate transfers given its clonal start with no standing variation (its record gives the sweep-time cut from a standing start), neither of which counts what breeding fixed; if either were settled, cf2@p44 would still be open. Pre-freeze source (CF-1/CF-2, 2026-01, M-932); the source-map rows list M-202 and node B6 and are not edited'
+- id: M-941
+  kind: inference
+  statement: "Window test of 'no significant human evolution in 50k or 300k years' (Day 12-29, ooa@L11; no number, trait or generation length stated): for 'neither 50k nor 300k years is sufficient for either [selection or drift] to accomplish anything' to hold, the number of fixations a lineage can complete in the window (serial T / t_fix, or aggregate T / G_f; the two differ when fixations overlap, M-706) must be too few to count as 'significant' change, with T = 50,000 or 300,000 years divided by a generation length the post does not give. 'Significant' has no definition in the post, and no trait is named, so the test has no threshold until a reader supplies one. The same sentence applies one limit to selection and to drift at once (compare M-203 for the drift time, M-925 for the selection time)"
+  used_by: []
+  new_claim: "proposal (day side, Vox Day, 2026-12-29): in 50,000 or 300,000 years humans could not have undergone significant evolution by natural selection or neutral drift, which Day applies to 'Out of Africa' and ties to the Probability Zero regime"
+  sources: [ooa@L11]
+  positions:
+    day: "Day-side: both windows are too short, so any claim of recent human evolution fails under the same fixation limit used for the human-chimp gap (ooa@L11, 'the Probability Zero regime'); the post gives no count"
+    critic: "Critic-side: not addressed (no critic item in the window). The critical question for either side: what counts as 'significant' (one fixation, a named trait, a divergence share), and does the window hold enough fixations to reach it, serial or aggregate, at what s, Ne and generation length. Standing critic points on the same limit are in M-706 and M-212"
+  resolution: derivation
+  status: open
+  family: none
+  note: 'added 2026-12-30 by the weekly digest (D-39, EVOA-175); map only, nothing computed. Dedup: M-201 and M-203 give the neutral count and time over 252,000 generations, M-706 the serial against aggregate reading, M-925 the selected-allele time; none puts a window of 50,000 or 300,000 years against a threshold of change, which is what this sentence does. If those are settled the threshold question remains open. Lines ooa@L6-L10 of the post are claims about species classification and human groups; they state no number and no test and are tagged rhetoric / out of scope, not mapped as maths'
